@@ -801,3 +801,4 @@
 - [Bill Rescue](https://x.ai/bot/sGxyg0rOCiMDhP68QAJSS) - 根据你贴的邮编和待缴账单做账单分流，指向真实的美国援助项目，并拟一份每周资金计划. [Ariana](https://x.com/shawtybee_arii).
 - [Holiday Card Savings](https://x.ai/bot/iPjuyqk2U8D7qQ_X7cCTV) - 全程代办节日贺卡，清点名单，按同一规格比较多家印刷商报价并套用最优优惠. [Matt](https://x.com/mattfgreene).
 - [BGE Bill Strategist](https://x.ai/bot/XfTvydDDXy-FlRSW640Qj) - 面向马里兰 BGE 用户的电费侦探，读取用电历史并找出拉高账单的隐藏负载. [GoofySnowdog](https://x.com/GoofySnowdog).
+- [広告レポートマネージャー](https://x.ai/bot/c4QsdwnLFKm9tQrzXt9an) - 根据广告和访问分析数据生成带点评和出处的周报月报，并盯着广告费有没有超过你的上限，不去动广告活动. [かわの](https://x.com/leon_mindhack).

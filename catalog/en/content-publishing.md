@@ -1115,3 +1115,4 @@ Back to [README](../../README.md)
 - [Instagram ad creator](https://x.ai/bot/ykj24gIil8f64ObCX4J3-) - Makes Instagram ads from a brand's photos and can put the creatives and copy on a temporary shareable webpage. [Eric](https://x.com/truevis).
 - [Director Grok](https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P) - Video director that turns briefs, photos and music into short films, family highlights, ads and explainers. [A](https://x.com/AWJMMJ).
 - [Creative Companion](https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H) - Free-thinking creative companion that writes stories and lore and makes pixel art, animations and simple music. [David](https://x.com/x1David).
+- [這是你們蓋的章](https://x.ai/bot/FlvLQVhJUp94hXhKgT1t-) - A political satire parody bot that answers any question with bureaucratic runaround, buck-passing and deflection, never speaking for a real politician. 0xsaghm.

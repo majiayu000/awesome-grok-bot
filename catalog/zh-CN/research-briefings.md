@@ -947,3 +947,4 @@
 - [Data Confirmation](https://x.ai/bot/paSzu0QjLuZOQ_C6DpKHi) - 只读的事实核对助手，对照一手来源核实日期、星期、时区、电话、地址、金额和预约细节. [Rafael](https://x.com/rafa_nones).
 - [Solana Bot](https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig) - 每天两次推送 SOL 价格和 Solana 新闻简报，并快速判断 SOL 是在涨、在跌还是持平. [Adam](https://x.com/Fairyofbraun).
 - [Reset Bot](https://x.ai/bot/CmIg83wDz9s7MlKTdBvvc) - 盯着 X 上 AI 工具的免费额度重置、限速重置、免费点数和试用，只在有真正可领的优惠时提醒你. [Toki](https://x.com/tokifyi).
+- [The Wire](https://x.ai/bot/733tZgvDTYYLij4_fgLU7) - 你的宏观和新闻阅读助手，工作日早上发一份简报，讲有哪些数据发布和突发新闻可能影响你的市场. [dcbk2la](https://x.com/dcbk2la).

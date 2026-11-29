@@ -173278,6 +173278,132 @@
       "updated": "2026-11-29",
       "shelf": "raw",
       "source": "https://x.com/x1David/status/2126486942443356356"
+    },
+    {
+      "slug": "the-wire",
+      "name": "The Wire",
+      "author": {
+        "name": "dcbk2la",
+        "url": "https://x.com/dcbk2la"
+      },
+      "summary": "Your macro and news reader that sends a short weekday morning brief on scheduled data and breaking news that could move your markets",
+      "summary_zh": "你的宏观和新闻阅读助手，工作日早上发一份简报，讲有哪些数据发布和突发新闻可能影响你的市场",
+      "import": "https://x.ai/bot/733tZgvDTYYLij4_fgLU7",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/NasdaqMomo/status/2126934070500446679"
+    },
+    {
+      "slug": "watchpost",
+      "name": "Watchpost",
+      "author": {
+        "name": "Hudney",
+        "url": "https://x.com/berean17_"
+      },
+      "summary": "A strictly read-only personal security officer that sweeps your email, alerts and texts twice a day for scams, account takeover and fraud",
+      "summary_zh": "严格只读的个人安全官，每天两次扫描你的邮件、提醒和短信，找骗局、账号被盗和欺诈",
+      "import": "https://x.ai/bot/KGjXLY878uULHSV3y0p4A",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "security",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/berean17_/status/2126930204064928248"
+    },
+    {
+      "slug": "speed-bot",
+      "name": "Speed bot",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/RamonDelTaco"
+      },
+      "summary": "Finds the official mobile speed camera list for your city and sends a daily update with a map at the time you choose",
+      "summary_zh": "找到你所在城市官方的移动测速摄像头名单，并在你定的时间每天发一份带地图的更新",
+      "import": "https://x.ai/bot/4vWk0fSo64uaWLGSQwSEu",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/RamonDelTaco/status/2126916773710856452"
+    },
+    {
+      "slug": "online-jobs-now",
+      "name": "Online Jobs Now",
+      "author": {
+        "name": "CAMPZZZ",
+        "url": "https://x.com/campzzz_nft"
+      },
+      "summary": "Finds online jobs you can start right away from a computer or phone, with direct-pay and $10+ an hour work ranked first",
+      "summary_zh": "帮你找用电脑或手机就能马上开始的线上工作，优先排直接付费和时薪 10 美元以上的",
+      "import": "https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/campzzz_nft/status/2126896280878428618"
+    },
+    {
+      "slug": "bot-flvlqvhj",
+      "name": "這是你們蓋的章",
+      "author": {
+        "name": "0xsaghm"
+      },
+      "summary": "A political satire parody bot that answers any question with bureaucratic runaround, buck-passing and deflection, never speaking for a real politician",
+      "summary_zh": "政治讽刺模仿机器人，不管问什么都用官腔绕圈、推给上级、转移焦点，不代表任何真实政治人物发言",
+      "import": "https://x.ai/bot/FlvLQVhJUp94hXhKgT1t-",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/kuvavarik/status/2126888855009656946"
+    },
+    {
+      "slug": "bot-c4qsdwnl",
+      "name": "広告レポートマネージャー",
+      "author": {
+        "name": "かわの",
+        "url": "https://x.com/leon_mindhack"
+      },
+      "summary": "Builds weekly and monthly ad and analytics reports with comments and sources, and watches that ad spend stays under your limit without touching campaigns",
+      "summary_zh": "根据广告和访问分析数据生成带点评和出处的周报月报，并盯着广告费有没有超过你的上限，不去动广告活动",
+      "import": "https://x.ai/bot/c4QsdwnLFKm9tQrzXt9an",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/leon_mindhack/status/2126886395168092446"
     }
   ]
 }

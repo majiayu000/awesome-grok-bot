@@ -359,3 +359,6 @@
 - [Paddock F1 Companion](https://x.ai/bot/TJIYdYFklWgKpV5O3q8WV) - 让 F1 周末免剧透，每节赛前按本地时间提醒，只在你开口时才给结果. [Kyle](https://x.com/thecyberseckyle).
 - [Gifter](https://x.ai/bot/OPYO0-wPMyL_Fh4JvtFHC) - 全年送礼助手，记住你在意的人，在生日纪念日和节日前提前提醒，并按预算推荐礼物. [Static](https://x.com/staticisgucci).
 - [Hush](https://x.ai/bot/9xx6f9XADJTvVGsqcPLZW) - 把你的手机号从电销和骚扰电话名单中移除，并记录骚扰来电以支持 FTC 和 TCPA 投诉. [Sabrinainnh](https://x.com/Sabrinainnh).
+- [Watchpost](https://x.ai/bot/KGjXLY878uULHSV3y0p4A) - 严格只读的个人安全官，每天两次扫描你的邮件、提醒和短信，找骗局、账号被盗和欺诈. [Hudney](https://x.com/berean17_).
+- [Speed bot](https://x.ai/bot/4vWk0fSo64uaWLGSQwSEu) - 找到你所在城市官方的移动测速摄像头名单，并在你定的时间每天发一份带地图的更新. [John](https://x.com/RamonDelTaco).
+- [Online Jobs Now](https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj) - 帮你找用电脑或手机就能马上开始的线上工作，优先排直接付费和时薪 10 美元以上的. [CAMPZZZ](https://x.com/campzzz_nft).

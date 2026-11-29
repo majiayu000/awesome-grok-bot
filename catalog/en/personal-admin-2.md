@@ -359,3 +359,6 @@ Back to [README](../../README.md) · Part 1: [personal-admin.md](personal-admin.
 - [Paddock F1 Companion](https://x.ai/bot/TJIYdYFklWgKpV5O3q8WV) - Keeps the F1 weekend spoiler-free with pings before each session in local time and results only when you ask. [Kyle](https://x.com/thecyberseckyle).
 - [Gifter](https://x.ai/bot/OPYO0-wPMyL_Fh4JvtFHC) - Year-round gift scout that remembers the people you love, reminds you early and suggests gifts within budget. [Static](https://x.com/staticisgucci).
 - [Hush](https://x.ai/bot/9xx6f9XADJTvVGsqcPLZW) - Gets your cell number off telemarketing and robocall lists and logs unwanted calls to support FTC and TCPA complaints. [Sabrinainnh](https://x.com/Sabrinainnh).
+- [Watchpost](https://x.ai/bot/KGjXLY878uULHSV3y0p4A) - A strictly read-only personal security officer that sweeps your email, alerts and texts twice a day for scams, account takeover and fraud. [Hudney](https://x.com/berean17_).
+- [Speed bot](https://x.ai/bot/4vWk0fSo64uaWLGSQwSEu) - Finds the official mobile speed camera list for your city and sends a daily update with a map at the time you choose. [John](https://x.com/RamonDelTaco).
+- [Online Jobs Now](https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj) - Finds online jobs you can start right away from a computer or phone, with direct-pay and $10+ an hour work ranked first. [CAMPZZZ](https://x.com/campzzz_nft).

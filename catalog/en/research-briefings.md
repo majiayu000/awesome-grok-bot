@@ -947,3 +947,4 @@ Back to [README](../../README.md)
 - [Data Confirmation](https://x.ai/bot/paSzu0QjLuZOQ_C6DpKHi) - Read-only fact-checker that verifies dates, weekdays, time zones, phone numbers, addresses, amounts and appointment details against primary sources. [Rafael](https://x.com/rafa_nones).
 - [Solana Bot](https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig) - Keeps you posted on SOL price and Solana news with twice-daily briefings and a quick read on whether SOL is rising, falling or steady. [Adam](https://x.com/Fairyofbraun).
 - [Reset Bot](https://x.ai/bot/CmIg83wDz9s7MlKTdBvvc) - Watches X for free usage resets, rate-limit resets, free credits and trials from AI tools, and pings you only for real offers. [Toki](https://x.com/tokifyi).
+- [The Wire](https://x.ai/bot/733tZgvDTYYLij4_fgLU7) - Your macro and news reader that sends a short weekday morning brief on scheduled data and breaking news that could move your markets. [dcbk2la](https://x.com/dcbk2la).

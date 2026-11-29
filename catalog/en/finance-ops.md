@@ -801,3 +801,4 @@ Back to [README](../../README.md)
 - [Bill Rescue](https://x.ai/bot/sGxyg0rOCiMDhP68QAJSS) - Triages your bills from a pasted ZIP and due list, points to real US help programs and drafts a weekly money plan. [Ariana](https://x.com/shawtybee_arii).
 - [Holiday Card Savings](https://x.ai/bot/iPjuyqk2U8D7qQ_X7cCTV) - Runs holiday cards end to end by counting your list, quoting several printers on one spec and applying the best deal. [Matt](https://x.com/mattfgreene).
 - [BGE Bill Strategist](https://x.ai/bot/XfTvydDDXy-FlRSW640Qj) - Bill detective for Maryland BGE customers that reads usage history and finds the hidden loads driving the bill. [GoofySnowdog](https://x.com/GoofySnowdog).
+- [広告レポートマネージャー](https://x.ai/bot/c4QsdwnLFKm9tQrzXt9an) - Builds weekly and monthly ad and analytics reports with comments and sources, and watches that ad spend stays under your limit without touching campaigns. [かわの](https://x.com/leon_mindhack).

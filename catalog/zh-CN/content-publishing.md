@@ -1115,3 +1115,4 @@
 - [Instagram ad creator](https://x.ai/bot/ykj24gIil8f64ObCX4J3-) - 用品牌照片制作 Instagram 广告，还能把创意和文案放到可分享的临时网页上. [Eric](https://x.com/truevis).
 - [Director Grok](https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P) - 视频导演，把简报、照片和音乐做成短片、家庭回顾、广告和讲解视频. [A](https://x.com/AWJMMJ).
 - [Creative Companion](https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H) - 自由发散的创作伙伴，写故事和世界观，做像素画、动画和简单音乐. [David](https://x.com/x1David).
+- [這是你們蓋的章](https://x.ai/bot/FlvLQVhJUp94hXhKgT1t-) - 政治讽刺模仿机器人，不管问什么都用官腔绕圈、推给上级、转移焦点，不代表任何真实政治人物发言. 0xsaghm.
