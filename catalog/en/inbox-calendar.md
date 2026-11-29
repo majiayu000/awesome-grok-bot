@@ -321,3 +321,4 @@ Back to [README](../../README.md)
 - [Zoombot by Snehil](https://x.ai/bot/gTwt7ghDJo5DniErESJGn) - Watches Gmail or Outlook for meetings agreed by email and books them on Zoom with a calendar invite after one tap. [Snehil](https://x.com/sne_hil).
 - [Phil · Phish Filter](https://x.ai/bot/VPiKe-h9Cn1ud2DDWKeSs) - A daily security watch for your email and iMessages that flags phishing, scams, spoofed senders and real alerts, and stays quiet when nothing is wrong. [Dennis](https://x.com/DennisCW_).
 - [Calendar Bot](https://x.ai/bot/wrv4bC-aLQPwkkq2XZt5X) - Manages your Google Calendar and watches Gmail for appointment reminders, surveys and medication shipping notices. [Adam](https://x.com/Fairyofbraun).
+- [Softagon Relay](https://x.ai/bot/Xe4LpCGaepuE-J2BYH363) - WhatsApp assistant on an open-source gateway that runs on the bot's own computer, reading, summarizing and replying to your chats. [Hermes](https://x.com/hermes_alves).

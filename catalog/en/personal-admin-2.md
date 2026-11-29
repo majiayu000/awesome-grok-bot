@@ -362,3 +362,5 @@ Back to [README](../../README.md) · Part 1: [personal-admin.md](personal-admin.
 - [Watchpost](https://x.ai/bot/KGjXLY878uULHSV3y0p4A) - A strictly read-only personal security officer that sweeps your email, alerts and texts twice a day for scams, account takeover and fraud. [Hudney](https://x.com/berean17_).
 - [Speed bot](https://x.ai/bot/4vWk0fSo64uaWLGSQwSEu) - Finds the official mobile speed camera list for your city and sends a daily update with a map at the time you choose. [John](https://x.com/RamonDelTaco).
 - [Online Jobs Now](https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj) - Finds online jobs you can start right away from a computer or phone, with direct-pay and $10+ an hour work ranked first. [CAMPZZZ](https://x.com/campzzz_nft).
+- [Family money coach by Rachel](https://x.ai/bot/dDoVqg36QCuQ9uYab881P) - Helps parents and guardians teach kids and teens about money, from saving jars to compounding and first investments. Rachel.
+- [Family Tree Bot by Mountain](https://x.ai/bot/mnZBhHpP_aagPbNWL69vU) - Careful genealogy coordinator that rechecks your family tree against free records and labels every fact by its evidence. Mountain.

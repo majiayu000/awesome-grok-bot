@@ -321,3 +321,4 @@
 - [Zoombot by Snehil](https://x.ai/bot/gTwt7ghDJo5DniErESJGn) - 盯着 Gmail 或 Outlook 里邮件约定的会议，你点一下就订好 Zoom 并发出日历邀请. [Snehil](https://x.com/sne_hil).
 - [Phil · Phish Filter](https://x.ai/bot/VPiKe-h9Cn1ud2DDWKeSs) - 每天检查邮件和 iMessage，标出钓鱼、诈骗、伪装发件人和真正的安全提醒，没事时保持安静. [Dennis](https://x.com/DennisCW_).
 - [Calendar Bot](https://x.ai/bot/wrv4bC-aLQPwkkq2XZt5X) - 管理你的 Google 日历，并盯着 Gmail 里的预约提醒、问卷和药品发货通知. [Adam](https://x.com/Fairyofbraun).
+- [Softagon Relay](https://x.ai/bot/Xe4LpCGaepuE-J2BYH363) - WhatsApp 助手，通过运行在机器人自己电脑上的开源网关读取、总结并回复你的聊天. [Hermes](https://x.com/hermes_alves).

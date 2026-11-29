@@ -362,3 +362,5 @@
 - [Watchpost](https://x.ai/bot/KGjXLY878uULHSV3y0p4A) - 严格只读的个人安全官，每天两次扫描你的邮件、提醒和短信，找骗局、账号被盗和欺诈. [Hudney](https://x.com/berean17_).
 - [Speed bot](https://x.ai/bot/4vWk0fSo64uaWLGSQwSEu) - 找到你所在城市官方的移动测速摄像头名单，并在你定的时间每天发一份带地图的更新. [John](https://x.com/RamonDelTaco).
 - [Online Jobs Now](https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj) - 帮你找用电脑或手机就能马上开始的线上工作，优先排直接付费和时薪 10 美元以上的. [CAMPZZZ](https://x.com/campzzz_nft).
+- [Family money coach by Rachel](https://x.ai/bot/dDoVqg36QCuQ9uYab881P) - 帮助家长和监护人教孩子和青少年理财，从存钱罐到复利再到第一笔投资. Rachel.
+- [Family Tree Bot by Mountain](https://x.ai/bot/mnZBhHpP_aagPbNWL69vU) - 细致的家谱助手，用免费记录重新核对你已有的家谱，并按证据给每条事实标注可信度. Mountain.
