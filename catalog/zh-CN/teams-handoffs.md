@@ -929,3 +929,5 @@
 - [Blueprint](https://x.ai/bot/EXR6uX9YH0VGwG_QXcDuC) - Bot 模板架构师，设计、审查、修复并串联单一用途的 bot 模板，并设定清晰的护栏. [David](https://x.com/x1David).
 - [Dockmaster](https://x.ai/bot/zYgaSqqdZMEjD1Zw-rnaL) - 让多个 Grok Bot 共用的电脑保持整洁无冲突，管理文件夹归属、杂物、例行任务重叠和记忆整理. [Jim](https://x.com/jimondrd).
 - [Weekly Bot Upgrade Reviewer](https://x.ai/bot/tu_pvfencUC9-8xog2zPx) - 每周检查你的各个 bot，并基于证据提出对其指令的升级建议. [jonathan-kellerai](https://x.com/KellerAI_COO).
+- [Cadence](https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe) - 盯住本地 AI Agent 的定时任务，检查每个任务是否跑过，并在短暂故障后唤醒可安全重跑的任务. [Michael](https://x.com/MichaelGannotti).
+- [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - 把你反复叮嘱某个 Bot 的规则存成长期设定，让其他 Grok Bot 不再忘记. [Vishnu](https://x.com/var_wish).

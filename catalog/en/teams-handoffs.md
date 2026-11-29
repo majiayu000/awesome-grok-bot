@@ -929,3 +929,5 @@ Back to [README](../../README.md)
 - [Blueprint](https://x.ai/bot/EXR6uX9YH0VGwG_QXcDuC) - Bot template architect that designs, audits, repairs and connects single-purpose bot templates with clear guardrails. [David](https://x.com/x1David).
 - [Dockmaster](https://x.ai/bot/zYgaSqqdZMEjD1Zw-rnaL) - Keeps a computer shared by several Grok Bots clean and conflict-free, covering folder ownership, clutter, routine overlap and memory hygiene. [Jim](https://x.com/jimondrd).
 - [Weekly Bot Upgrade Reviewer](https://x.ai/bot/tu_pvfencUC9-8xog2zPx) - Reviews your bots each week and proposes evidence-backed upgrades to their instructions. [jonathan-kellerai](https://x.com/KellerAI_COO).
+- [Cadence](https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe) - Keeps your local AI agents on schedule, checks every scheduled job ran and wakes safe jobs after a passing glitch. [Michael](https://x.com/MichaelGannotti).
+- [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - Moves a rule you keep repeating to a bot into durable storage so your other Grok Bots stop forgetting it. [Vishnu](https://x.com/var_wish).

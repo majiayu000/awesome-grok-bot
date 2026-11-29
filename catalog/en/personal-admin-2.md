@@ -352,3 +352,10 @@ Back to [README](../../README.md) · Part 1: [personal-admin.md](personal-admin.
 - [Goji](https://x.ai/bot/bNxBQz-UXRPzuMlarnmEN) - Watches your wish lists, hunts special and collector editions of what you collect, and tracks your parcels. [mvoos80](https://x.com/mvoos80).
 - [Left Hand](https://x.ai/bot/wrqNMrp9PeBuZihyctpAB) - Asks a few sharp questions about your topic, rough prompt or pasted chat, then hands back one copy-paste-ready prompt. [Warwick](https://x.com/hoyhoyai).
 - [Sniff Test](https://x.ai/bot/4KuqHNaLs94D-sgJ8rKxI) - A free read-only scam checker that takes a message, screenshot or X account and returns a verdict with warning signs. [MR.](https://x.com/wisebear_1).
+- [Elf On A Shelf Duty](https://x.ai/bot/_oSae9bE8Ujhh-AhmibdP) - Gives parents one fresh funny Elf on the Shelf setup idea a day through December and never repeats one. [Sean](https://x.com/MrSeanGoodall).
+- [Privacy Scrubber](https://x.ai/bot/qlYigRZYQt-uU5si4aN61) - Finds your name, address and phone on people-search sites, files opt-outs and rechecks monthly. [Alexander](https://x.com/amuse).
+- [Second Look](https://x.ai/bot/qKMVM3Vuoi6Hyf3-Qgbff) - Brings back one forgotten X bookmark on a schedule you pick, so saved posts get a second read. [Vishnu](https://x.com/var_wish).
+- [TV Setup Bot](https://x.ai/bot/rqbuOdg6911uQCrIaqLzt) - Sets up a new Fire TV or Apple TV with a clean ad-free home screen, your apps and wallpaper from your Mac. [Aaron](https://x.com/a_carpenter).
+- [Paddock F1 Companion](https://x.ai/bot/TJIYdYFklWgKpV5O3q8WV) - Keeps the F1 weekend spoiler-free with pings before each session in local time and results only when you ask. [Kyle](https://x.com/thecyberseckyle).
+- [Gifter](https://x.ai/bot/OPYO0-wPMyL_Fh4JvtFHC) - Year-round gift scout that remembers the people you love, reminds you early and suggests gifts within budget. [Static](https://x.com/staticisgucci).
+- [Hush](https://x.ai/bot/9xx6f9XADJTvVGsqcPLZW) - Gets your cell number off telemarketing and robocall lists and logs unwanted calls to support FTC and TCPA complaints. [Sabrinainnh](https://x.com/Sabrinainnh).

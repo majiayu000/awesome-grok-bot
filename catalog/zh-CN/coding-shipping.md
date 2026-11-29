@@ -983,3 +983,4 @@
 - [Idiot Web Browser Project](https://x.ai/bot/pF2KvPMGc7pS4v8ObiOCL) - 打造带广告拦截、无遥测和自定快捷键的桌面浏览器，并打包到 Linux，包括 AUR. [Ray](https://x.com/Ace075371796428).
 - [Monitor GitHub Repos and PR's](https://x.ai/bot/p4mSxa3ILB2nMgZVYHq4f) - 盯着 GitHub 仓库，按日或按周汇总发布、提交、PR 和 issue，也能回报你提交的 PR 状态. [Carlo](https://x.com/Italianclownz).
 - [WinDesk Bot](https://x.ai/bot/beLTU4GxwT9kMoeC3_B_7) - 在你的注视下查看并操作 Windows 电脑，包括 Excel、Power BI 和系统设置，通过带开关的小型本地应用运行. [Ignacio](https://x.com/nachomon).
+- [Agent Infra Index](https://x.ai/bot/dmpE52fgk0EDBINzFxODF) - 帮开发者挑选、对比并组合沙箱、云浏览器、记忆和 MCP 平台等 Agent 基础设施. [Brett](https://x.com/AgentInfraIndex).

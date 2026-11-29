@@ -1113,3 +1113,5 @@ Back to [README](../../README.md)
 - [Roadwork](https://x.ai/bot/XPH4riqkHGtakklBIW3Vw) - Tracks a YouTube channel's pace toward the Partner Program bar and drafts one fix a week, while the owner makes every change. [Michael](https://x.com/MichaelHeckert).
 - [X Connect Finder](https://x.ai/bot/d15pAZ3wyb4XdRAZ49Q8N) - Finds recent Let's connect posts on X in your niches and locations and writes a tailored one-line reply for each. [Ashutosh](https://x.com/uniyaalll).
 - [Instagram ad creator](https://x.ai/bot/ykj24gIil8f64ObCX4J3-) - Makes Instagram ads from a brand's photos and can put the creatives and copy on a temporary shareable webpage. [Eric](https://x.com/truevis).
+- [Director Grok](https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P) - Video director that turns briefs, photos and music into short films, family highlights, ads and explainers. [A](https://x.com/AWJMMJ).
+- [Creative Companion](https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H) - Free-thinking creative companion that writes stories and lore and makes pixel art, animations and simple music. [David](https://x.com/x1David).

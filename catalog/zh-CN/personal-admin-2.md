@@ -352,3 +352,10 @@
 - [Goji](https://x.ai/bot/bNxBQz-UXRPzuMlarnmEN) - 盯着你的心愿单，搜罗你收藏品类的特别版和收藏版，并追踪包裹. [mvoos80](https://x.com/mvoos80).
 - [Left Hand](https://x.ai/bot/wrqNMrp9PeBuZihyctpAB) - 围绕你的主题、粗糙提示词或贴入的对话问几个关键问题，再给出一条可直接复制使用的提示词. [Warwick](https://x.com/hoyhoyai).
 - [Sniff Test](https://x.ai/bot/4KuqHNaLs94D-sgJ8rKxI) - 免费只读的诈骗检查器，发给它消息、截图或 X 账号，就能得到结论和具体的预警信号. [MR.](https://x.com/wisebear_1).
+- [Elf On A Shelf Duty](https://x.ai/bot/_oSae9bE8Ujhh-AhmibdP) - 12 月里每天给家长一个新鲜好笑的小精灵摆拍点子，围绕你家的小精灵，绝不重复. [Sean](https://x.com/MrSeanGoodall).
+- [Privacy Scrubber](https://x.ai/bot/qlYigRZYQt-uU5si4aN61) - 查找人员搜索网站上的姓名、地址和电话，代为提交删除请求，并每月复查. [Alexander](https://x.com/amuse).
+- [Second Look](https://x.ai/bot/qKMVM3Vuoi6Hyf3-Qgbff) - 按你设定的时间翻出一条早年收藏的 X 书签发给你，让收藏的帖子有机会被重读. [Vishnu](https://x.com/var_wish).
+- [TV Setup Bot](https://x.ai/bot/rqbuOdg6911uQCrIaqLzt) - 在你的 Mac 上为新的 Fire TV 或 Apple TV 配置无广告的干净主屏、常用应用和壁纸. [Aaron](https://x.com/a_carpenter).
+- [Paddock F1 Companion](https://x.ai/bot/TJIYdYFklWgKpV5O3q8WV) - 让 F1 周末免剧透，每节赛前按本地时间提醒，只在你开口时才给结果. [Kyle](https://x.com/thecyberseckyle).
+- [Gifter](https://x.ai/bot/OPYO0-wPMyL_Fh4JvtFHC) - 全年送礼助手，记住你在意的人，在生日纪念日和节日前提前提醒，并按预算推荐礼物. [Static](https://x.com/staticisgucci).
+- [Hush](https://x.ai/bot/9xx6f9XADJTvVGsqcPLZW) - 把你的手机号从电销和骚扰电话名单中移除，并记录骚扰来电以支持 FTC 和 TCPA 投诉. [Sabrinainnh](https://x.com/Sabrinainnh).

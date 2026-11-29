@@ -798,3 +798,6 @@
 - [Fleet Desk](https://x.ai/bot/0WuDx4Ll1abLKuRFCjmQv) - 面向公共车队管理者和车间主管，上传保养、工单或油耗表后标出应先看的问题，未经允许不改记录. [Dan](https://x.com/civicfleets).
 - [Deadline Shield](https://x.ai/bot/nFMhZ41ZIo4ajeDxjq0o8) - 梳理你的公司要办的年报、许可证、销售税申报和续期事项，附官方链接和费用，并提前提醒. [Pablo](https://x.com/KonectEaze).
 - [TraderWAI Strategy Lab](https://x.ai/bot/b4KrY6T7pRQr2NU68snzL) - 把你用大白话描述的交易想法放到 1 分钟历史数据上回测，并在真实图表上标出交易点. [Leonardo](https://x.com/traderwai_ai).
+- [Bill Rescue](https://x.ai/bot/sGxyg0rOCiMDhP68QAJSS) - 根据你贴的邮编和待缴账单做账单分流，指向真实的美国援助项目，并拟一份每周资金计划. [Ariana](https://x.com/shawtybee_arii).
+- [Holiday Card Savings](https://x.ai/bot/iPjuyqk2U8D7qQ_X7cCTV) - 全程代办节日贺卡，清点名单，按同一规格比较多家印刷商报价并套用最优优惠. [Matt](https://x.com/mattfgreene).
+- [BGE Bill Strategist](https://x.ai/bot/XfTvydDDXy-FlRSW640Qj) - 面向马里兰 BGE 用户的电费侦探，读取用电历史并找出拉高账单的隐藏负载. [GoofySnowdog](https://x.com/GoofySnowdog).

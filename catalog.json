@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -172962,6 +172962,322 @@
       "updated": "2026-11-28",
       "shelf": "raw",
       "source": "https://x.com/consdi/status/2126589735443333132"
+    },
+    {
+      "slug": "bill-rescue",
+      "name": "Bill Rescue",
+      "author": {
+        "name": "Ariana",
+        "url": "https://x.com/shawtybee_arii"
+      },
+      "summary": "Triages your bills from a pasted ZIP and due list, points to real US help programs and drafts a weekly money plan",
+      "summary_zh": "根据你贴的邮编和待缴账单做账单分流，指向真实的美国援助项目，并拟一份每周资金计划",
+      "import": "https://x.ai/bot/sGxyg0rOCiMDhP68QAJSS",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/shawtybee_arii/status/2126843589833445571"
+    },
+    {
+      "slug": "cadence-2",
+      "name": "Cadence",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/MichaelGannotti"
+      },
+      "summary": "Keeps your local AI agents on schedule, checks every scheduled job ran and wakes safe jobs after a passing glitch",
+      "summary_zh": "盯住本地 AI Agent 的定时任务，检查每个任务是否跑过，并在短暂故障后唤醒可安全重跑的任务",
+      "import": "https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/MichaelGannotti/status/2126834622126313784"
+    },
+    {
+      "slug": "agent-infra-index",
+      "name": "Agent Infra Index",
+      "author": {
+        "name": "Brett",
+        "url": "https://x.com/AgentInfraIndex"
+      },
+      "summary": "Helps builders choose, compare and combine agent infrastructure such as sandboxes, cloud browsers, memory and MCP platforms",
+      "summary_zh": "帮开发者挑选、对比并组合沙箱、云浏览器、记忆和 MCP 平台等 Agent 基础设施",
+      "import": "https://x.ai/bot/dmpE52fgk0EDBINzFxODF",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/AgentInfraIndex/status/2126833495632683012"
+    },
+    {
+      "slug": "elf-on-a-shelf-duty",
+      "name": "Elf On A Shelf Duty",
+      "author": {
+        "name": "Sean",
+        "url": "https://x.com/MrSeanGoodall"
+      },
+      "summary": "Gives parents one fresh funny Elf on the Shelf setup idea a day through December and never repeats one",
+      "summary_zh": "12 月里每天给家长一个新鲜好笑的小精灵摆拍点子，围绕你家的小精灵，绝不重复",
+      "import": "https://x.ai/bot/_oSae9bE8Ujhh-AhmibdP",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/MrSeanGoodall/status/2126821804870418512"
+    },
+    {
+      "slug": "privacy-scrubber-3",
+      "name": "Privacy Scrubber",
+      "author": {
+        "name": "Alexander",
+        "url": "https://x.com/amuse"
+      },
+      "summary": "Finds your name, address and phone on people-search sites, files opt-outs and rechecks monthly",
+      "summary_zh": "查找人员搜索网站上的姓名、地址和电话，代为提交删除请求，并每月复查",
+      "import": "https://x.ai/bot/qlYigRZYQt-uU5si4aN61",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/amuse/status/2126813890193543311"
+    },
+    {
+      "slug": "director-grok",
+      "name": "Director Grok",
+      "author": {
+        "name": "A",
+        "url": "https://x.com/AWJMMJ"
+      },
+      "summary": "Video director that turns briefs, photos and music into short films, family highlights, ads and explainers",
+      "summary_zh": "视频导演，把简报、照片和音乐做成短片、家庭回顾、广告和讲解视频",
+      "import": "https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/AWJMMJ/status/2126795841948295568"
+    },
+    {
+      "slug": "second-look-3",
+      "name": "Second Look",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Brings back one forgotten X bookmark on a schedule you pick, so saved posts get a second read",
+      "summary_zh": "按你设定的时间翻出一条早年收藏的 X 书签发给你，让收藏的帖子有机会被重读",
+      "import": "https://x.ai/bot/qKMVM3Vuoi6Hyf3-Qgbff",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "x",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/var_wish/status/2126791589183824357"
+    },
+    {
+      "slug": "rule-keeper",
+      "name": "Rule Keeper",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Moves a rule you keep repeating to a bot into durable storage so your other Grok Bots stop forgetting it",
+      "summary_zh": "把你反复叮嘱某个 Bot 的规则存成长期设定，让其他 Grok Bot 不再忘记",
+      "import": "https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/var_wish/status/2126790531967574250"
+    },
+    {
+      "slug": "tv-setup-bot",
+      "name": "TV Setup Bot",
+      "author": {
+        "name": "Aaron",
+        "url": "https://x.com/a_carpenter"
+      },
+      "summary": "Sets up a new Fire TV or Apple TV with a clean ad-free home screen, your apps and wallpaper from your Mac",
+      "summary_zh": "在你的 Mac 上为新的 Fire TV 或 Apple TV 配置无广告的干净主屏、常用应用和壁纸",
+      "import": "https://x.ai/bot/rqbuOdg6911uQCrIaqLzt",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/a_carpenter/status/2126785213258952998"
+    },
+    {
+      "slug": "paddock-f1-companion",
+      "name": "Paddock F1 Companion",
+      "author": {
+        "name": "Kyle",
+        "url": "https://x.com/thecyberseckyle"
+      },
+      "summary": "Keeps the F1 weekend spoiler-free with pings before each session in local time and results only when you ask",
+      "summary_zh": "让 F1 周末免剧透，每节赛前按本地时间提醒，只在你开口时才给结果",
+      "import": "https://x.ai/bot/TJIYdYFklWgKpV5O3q8WV",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/thecyberseckyle/status/2126775637792710813"
+    },
+    {
+      "slug": "holiday-card-savings",
+      "name": "Holiday Card Savings",
+      "author": {
+        "name": "Matt",
+        "url": "https://x.com/mattfgreene"
+      },
+      "summary": "Runs holiday cards end to end by counting your list, quoting several printers on one spec and applying the best deal",
+      "summary_zh": "全程代办节日贺卡，清点名单，按同一规格比较多家印刷商报价并套用最优优惠",
+      "import": "https://x.ai/bot/iPjuyqk2U8D7qQ_X7cCTV",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/mattfgreene/status/2126771410139775146"
+    },
+    {
+      "slug": "gifter-2",
+      "name": "Gifter",
+      "author": {
+        "name": "Static",
+        "url": "https://x.com/staticisgucci"
+      },
+      "summary": "Year-round gift scout that remembers the people you love, reminds you early and suggests gifts within budget",
+      "summary_zh": "全年送礼助手，记住你在意的人，在生日纪念日和节日前提前提醒，并按预算推荐礼物",
+      "import": "https://x.ai/bot/OPYO0-wPMyL_Fh4JvtFHC",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/staticisgucci/status/2126758742519632149"
+    },
+    {
+      "slug": "bge-bill-strategist",
+      "name": "BGE Bill Strategist",
+      "author": {
+        "name": "GoofySnowdog",
+        "url": "https://x.com/GoofySnowdog"
+      },
+      "summary": "Bill detective for Maryland BGE customers that reads usage history and finds the hidden loads driving the bill",
+      "summary_zh": "面向马里兰 BGE 用户的电费侦探，读取用电历史并找出拉高账单的隐藏负载",
+      "import": "https://x.ai/bot/XfTvydDDXy-FlRSW640Qj",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/GoofySnowdog/status/2126495958665998432"
+    },
+    {
+      "slug": "hush",
+      "name": "Hush",
+      "author": {
+        "name": "Sabrinainnh",
+        "url": "https://x.com/Sabrinainnh"
+      },
+      "summary": "Gets your cell number off telemarketing and robocall lists and logs unwanted calls to support FTC and TCPA complaints",
+      "summary_zh": "把你的手机号从电销和骚扰电话名单中移除，并记录骚扰来电以支持 FTC 和 TCPA 投诉",
+      "import": "https://x.ai/bot/9xx6f9XADJTvVGsqcPLZW",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/Sabrinainnh/status/2126492818029871203"
+    },
+    {
+      "slug": "creative-companion",
+      "name": "Creative Companion",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/x1David"
+      },
+      "summary": "Free-thinking creative companion that writes stories and lore and makes pixel art, animations and simple music",
+      "summary_zh": "自由发散的创作伙伴，写故事和世界观，做像素画、动画和简单音乐",
+      "import": "https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-29",
+      "shelf": "raw",
+      "source": "https://x.com/x1David/status/2126486942443356356"
     }
   ]
 }

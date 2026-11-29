@@ -1113,3 +1113,5 @@
 - [Roadwork](https://x.ai/bot/XPH4riqkHGtakklBIW3Vw) - 跟踪 YouTube 频道距离合作伙伴计划门槛的进度，每周起草一项改进建议，所有改动都由频道主决定. [Michael](https://x.com/MichaelHeckert).
 - [X Connect Finder](https://x.ai/bot/d15pAZ3wyb4XdRAZ49Q8N) - 按你选的领域和地区找 X 上最新的 Let's connect 帖子，并为每条写一句量身定制的回复. [Ashutosh](https://x.com/uniyaalll).
 - [Instagram ad creator](https://x.ai/bot/ykj24gIil8f64ObCX4J3-) - 用品牌照片制作 Instagram 广告，还能把创意和文案放到可分享的临时网页上. [Eric](https://x.com/truevis).
+- [Director Grok](https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P) - 视频导演，把简报、照片和音乐做成短片、家庭回顾、广告和讲解视频. [A](https://x.com/AWJMMJ).
+- [Creative Companion](https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H) - 自由发散的创作伙伴，写故事和世界观，做像素画、动画和简单音乐. [David](https://x.com/x1David).
