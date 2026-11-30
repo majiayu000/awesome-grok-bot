@@ -986,3 +986,4 @@ Back to [README](../../README.md)
 - [Agent Infra Index](https://x.ai/bot/dmpE52fgk0EDBINzFxODF) - Helps builders choose, compare and combine agent infrastructure such as sandboxes, cloud browsers, memory and MCP platforms. [Brett](https://x.com/AgentInfraIndex).
 - [Devlog](https://x.ai/bot/CecU9StwO7bGfPFFV2vW_) - Turns each day's work on your public GitHub repos into a short post with plain default voices and a queue-and-veto habit. [Owen](https://x.com/OwenKemeys).
 - [Lake Laogai](https://x.ai/bot/uOgb9GGjrTA1p2hhaLA5W) - Puts unlabeled AI reply-spam accounts on X to work reviewing your own public GitHub PRs as a tongue-in-cheek code review crew. [Yu-Tian](https://x.com/Bobby_XiaoYT).
+- [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - Takes a website from design to build to speed, SEO and answer-engine fixes, with a daily health digest. [Michael](https://x.com/MichaelGannotti).

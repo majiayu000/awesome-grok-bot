@@ -1123,3 +1123,6 @@ Back to [README](../../README.md)
 - [Planagram for Salons and Barbers](https://x.ai/bot/kTPRq9P2NhhzV9Mjw3buS) - Social media manager for salons and barbers that plans and schedules before-and-after styles, open slots and new services. [Planagram](https://x.com/Planagram).
 - [Guide Publisher](https://x.ai/bot/SAZgntQGPNLQb9tSx8I6p) - Writes and packages short how-to guides for Amazon KDP and Gumroad with manuscript, cover, Kindle files, PDF and listing copy. [last](https://x.com/Zaardaar).
 - [Planagram for Real Estate Agents](https://x.ai/bot/xgBleepiVN8pMsWqAeXw1) - Social media manager for real estate agents that plans and schedules listing posts, open house promos and just-sold posts. [Planagram](https://x.com/Planagram).
+- [KLAUDIA BOT](https://x.ai/bot/LslYdoYX74RFwJlsv2EDU) - Makes fan-made AI-labelled videos starring Klaudia, the deadpan AI pop star, from news you pick. [Javier](https://x.com/KLAUDIAclub).
+- [Substack Editor Helper](https://x.ai/bot/vQI_G9FKpqbo_80DRj7jk) - Proofreads Substack drafts and checks settings in its own browser, never publishing without your OK. [Athena](https://x.com/TheAthenaWalker).
+- [X 战警 二代目](https://x.ai/bot/f2-62WfYK4VA8SkGbojkT) - Scans X for tech and AI news, drafts copy in your style and makes short videos for WeChat Channels after a first-frame check. [Enxi](https://x.com/cbcbwacb).

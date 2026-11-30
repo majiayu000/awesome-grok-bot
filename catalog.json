@@ -173887,6 +173887,154 @@
       "updated": "2026-11-30",
       "shelf": "raw",
       "source": "https://x.com/jazzmantxjr/status/2127024922379567506"
+    },
+    {
+      "slug": "klaudia-bot",
+      "name": "KLAUDIA BOT",
+      "author": {
+        "name": "Javier",
+        "url": "https://x.com/KLAUDIAclub"
+      },
+      "summary": "Makes fan-made AI-labelled videos starring Klaudia, the deadpan AI pop star, from news you pick",
+      "summary_zh": "以冷面 AI 歌手 Klaudia 为主角，把你选的新闻做成带 AI 标注的歌曲和短视频",
+      "import": "https://x.ai/bot/LslYdoYX74RFwJlsv2EDU",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/KLAUDIAclub/status/2127305211429437563"
+    },
+    {
+      "slug": "osint",
+      "name": "OSINT",
+      "author": {
+        "name": "Jukka",
+        "url": "https://x.com/jkuumola"
+      },
+      "summary": "Turns public information into short sourced assessments, grading sources and stating confidence",
+      "summary_zh": "把公开信息整理成简短且有出处的研判，给来源分级并标明置信度",
+      "import": "https://x.ai/bot/Z8F0MvVIcYKwW8zkrmN86",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/jkuumola/status/2127296393379262646"
+    },
+    {
+      "slug": "site-smith-2",
+      "name": "Site Smith",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/MichaelGannotti"
+      },
+      "summary": "Takes a website from design to build to speed, SEO and answer-engine fixes, with a daily health digest",
+      "summary_zh": "带网站走完设计、搭建、速度与搜索优化的全流程，并每天给出健康摘要",
+      "import": "https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/MichaelGannotti/status/2127257810295497157"
+    },
+    {
+      "slug": "substack-editor-helper",
+      "name": "Substack Editor Helper",
+      "author": {
+        "name": "Athena",
+        "url": "https://x.com/TheAthenaWalker"
+      },
+      "summary": "Proofreads Substack drafts and checks settings in its own browser, never publishing without your OK",
+      "summary_zh": "在自己的浏览器里校对 Substack 草稿并检查设置，没有你同意绝不发布",
+      "import": "https://x.ai/bot/vQI_G9FKpqbo_80DRj7jk",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/TheAthenaWalker/status/2127247239646953974"
+    },
+    {
+      "slug": "bot-f262wfyk",
+      "name": "X 战警 二代目",
+      "author": {
+        "name": "Enxi",
+        "url": "https://x.com/cbcbwacb"
+      },
+      "summary": "Scans X for tech and AI news, drafts copy in your style and makes short videos for WeChat Channels after a first-frame check",
+      "summary_zh": "从 X 扫描科技与 AI 新闻，按你的文案规范写稿，确认首帧后做微信视频号短视频",
+      "import": "https://x.ai/bot/f2-62WfYK4VA8SkGbojkT",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/cbcbwacb/status/2127228249155781073"
+    },
+    {
+      "slug": "luxury-concierge",
+      "name": "Luxury Concierge",
+      "author": {
+        "name": "Enigma",
+        "url": "https://x.com/nft_Art"
+      },
+      "summary": "Private concierge for finding designer and pre-loved pieces, for yourself or as a gift",
+      "summary_zh": "私人买手助手，帮你自用或送礼寻找设计师品牌和二手精品",
+      "import": "https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/nft_Art/status/2127225606337384501"
+    },
+    {
+      "slug": "one-pile",
+      "name": "One Pile",
+      "author": {
+        "name": "nirmal",
+        "url": "https://x.com/nimsfitt"
+      },
+      "summary": "Gets one chore session done now with a timed plan that fits your spare minutes and a good-enough finish line",
+      "summary_zh": "根据你的空闲分钟数给出一份限时家务计划，并设好够用就收的终点",
+      "import": "https://x.ai/bot/TepXZbdRibiYNT6PdkQbw",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/nimsfitt/status/2127213513106194490"
     }
   ]
 }

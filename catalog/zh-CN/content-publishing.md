@@ -1123,3 +1123,6 @@
 - [Planagram for Salons and Barbers](https://x.ai/bot/kTPRq9P2NhhzV9Mjw3buS) - 面向美发店和理发师的社媒经理，规划并排期前后对比造型、空档时段和新服务. [Planagram](https://x.com/Planagram).
 - [Guide Publisher](https://x.ai/bot/SAZgntQGPNLQb9tSx8I6p) - 为 Amazon KDP 和 Gumroad 撰写并打包简短教程，含正文、封面、Kindle 文件、PDF 和上架文案. [last](https://x.com/Zaardaar).
 - [Planagram for Real Estate Agents](https://x.ai/bot/xgBleepiVN8pMsWqAeXw1) - 面向房产经纪人的社媒经理，规划并排期房源帖、开放日宣传和成交喜报. [Planagram](https://x.com/Planagram).
+- [KLAUDIA BOT](https://x.ai/bot/LslYdoYX74RFwJlsv2EDU) - 以冷面 AI 歌手 Klaudia 为主角，把你选的新闻做成带 AI 标注的歌曲和短视频. [Javier](https://x.com/KLAUDIAclub).
+- [Substack Editor Helper](https://x.ai/bot/vQI_G9FKpqbo_80DRj7jk) - 在自己的浏览器里校对 Substack 草稿并检查设置，没有你同意绝不发布. [Athena](https://x.com/TheAthenaWalker).
+- [X 战警 二代目](https://x.ai/bot/f2-62WfYK4VA8SkGbojkT) - 从 X 扫描科技与 AI 新闻，按你的文案规范写稿，确认首帧后做微信视频号短视频. [Enxi](https://x.com/cbcbwacb).

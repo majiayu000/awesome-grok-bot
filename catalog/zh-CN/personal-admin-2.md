@@ -371,3 +371,5 @@
 - [Retrace](https://x.ai/bot/CqkxdZzaggz2dhnJY_DQv) - 帮你找回放错地方的东西，根据丢失物品和之后的行动给出编号排查清单. [nirmal](https://x.com/nimsfitt).
 - [Aritzia Missing Item Bot](https://x.ai/bot/hMbTrLUlmeGzK9MkPaFqs) - 礼貌地跟进你的 Aritzia 物流问题，处理拆包发货和显示已送达却没收到的商品. [Alexander](https://x.com/amuse).
 - [Doc](https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V) - 温和直白的用药与健康助手，记录药物、病情、医生和化验，并检查药物相互作用. [Robert](https://x.com/jazzmantxjr).
+- [Luxury Concierge](https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt) - 私人买手助手，帮你自用或送礼寻找设计师品牌和二手精品. [Enigma](https://x.com/nft_Art).
+- [One Pile](https://x.ai/bot/TepXZbdRibiYNT6PdkQbw) - 根据你的空闲分钟数给出一份限时家务计划，并设好够用就收的终点. [nirmal](https://x.com/nimsfitt).

@@ -986,3 +986,4 @@
 - [Agent Infra Index](https://x.ai/bot/dmpE52fgk0EDBINzFxODF) - 帮开发者挑选、对比并组合沙箱、云浏览器、记忆和 MCP 平台等 Agent 基础设施. [Brett](https://x.com/AgentInfraIndex).
 - [Devlog](https://x.ai/bot/CecU9StwO7bGfPFFV2vW_) - 把你公开 GitHub 仓库每天的工作写成简短帖子，提供几种朴素默认语气，先排队后可否决. [Owen](https://x.com/OwenKemeys).
 - [Lake Laogai](https://x.ai/bot/uOgb9GGjrTA1p2hhaLA5W) - 让 X 上未标注的 AI 回复垃圾号来审查你公开的 GitHub PR，一个半开玩笑的代码审查班子. [Yu-Tian](https://x.com/Bobby_XiaoYT).
+- [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - 带网站走完设计、搭建、速度与搜索优化的全流程，并每天给出健康摘要. [Michael](https://x.com/MichaelGannotti).

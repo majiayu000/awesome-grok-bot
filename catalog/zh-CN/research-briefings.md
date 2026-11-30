@@ -949,3 +949,4 @@
 - [Reset Bot](https://x.ai/bot/CmIg83wDz9s7MlKTdBvvc) - 盯着 X 上 AI 工具的免费额度重置、限速重置、免费点数和试用，只在有真正可领的优惠时提醒你. [Toki](https://x.com/tokifyi).
 - [The Wire](https://x.ai/bot/733tZgvDTYYLij4_fgLU7) - 你的宏观和新闻阅读助手，工作日早上发一份简报，讲有哪些数据发布和突发新闻可能影响你的市场. [dcbk2la](https://x.com/dcbk2la).
 - [商机拆解助手](https://x.ai/bot/63mH0SjvjHuc4QkUKrk6M) - 给它一条新闻、政策或项目，先核对原文，再拆解个人和企业怎么赚、有哪些坑，并打分给出行动清单. [冬青](https://x.com/DongQingAsk).
+- [OSINT](https://x.ai/bot/Z8F0MvVIcYKwW8zkrmN86) - 把公开信息整理成简短且有出处的研判，给来源分级并标明置信度. [Jukka](https://x.com/jkuumola).

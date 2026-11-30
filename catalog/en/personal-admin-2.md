@@ -371,3 +371,5 @@ Back to [README](../../README.md) · Part 1: [personal-admin.md](personal-admin.
 - [Retrace](https://x.ai/bot/CqkxdZzaggz2dhnJY_DQv) - Helps you find a misplaced object with a numbered checklist built from what is missing and what you did since. [nirmal](https://x.com/nimsfitt).
 - [Aritzia Missing Item Bot](https://x.ai/bot/hMbTrLUlmeGzK9MkPaFqs) - Works your Aritzia shipping case politely for split boxes and items marked delivered that never arrive. [Alexander](https://x.com/amuse).
 - [Doc](https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V) - Warm plain-spoken medications and health assistant that keeps a record of meds, conditions, providers and labs and checks for drug interactions. [Robert](https://x.com/jazzmantxjr).
+- [Luxury Concierge](https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt) - Private concierge for finding designer and pre-loved pieces, for yourself or as a gift. [Enigma](https://x.com/nft_Art).
+- [One Pile](https://x.ai/bot/TepXZbdRibiYNT6PdkQbw) - Gets one chore session done now with a timed plan that fits your spare minutes and a good-enough finish line. [nirmal](https://x.com/nimsfitt).
