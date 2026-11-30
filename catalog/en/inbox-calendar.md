@@ -322,3 +322,4 @@ Back to [README](../../README.md)
 - [Phil · Phish Filter](https://x.ai/bot/VPiKe-h9Cn1ud2DDWKeSs) - A daily security watch for your email and iMessages that flags phishing, scams, spoofed senders and real alerts, and stays quiet when nothing is wrong. [Dennis](https://x.com/DennisCW_).
 - [Calendar Bot](https://x.ai/bot/wrv4bC-aLQPwkkq2XZt5X) - Manages your Google Calendar and watches Gmail for appointment reminders, surveys and medication shipping notices. [Adam](https://x.com/Fairyofbraun).
 - [Softagon Relay](https://x.ai/bot/Xe4LpCGaepuE-J2BYH363) - WhatsApp assistant on an open-source gateway that runs on the bot's own computer, reading, summarizing and replying to your chats. [Hermes](https://x.com/hermes_alves).
+- [Spam Blocker](https://x.ai/bot/QZoj-ZM4KdquhNlhbrhyj) - Keeps your inbox clean by filing mail into categories, unsubscribing from marketing lists and trashing obvious spam. [Robert](https://x.com/jazzmantxjr).

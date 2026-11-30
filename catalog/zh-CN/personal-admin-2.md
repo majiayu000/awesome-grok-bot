@@ -364,3 +364,10 @@
 - [Online Jobs Now](https://x.ai/bot/4zuM9o9ya-jMvobjJWnlj) - 帮你找用电脑或手机就能马上开始的线上工作，优先排直接付费和时薪 10 美元以上的. [CAMPZZZ](https://x.com/campzzz_nft).
 - [Family money coach by Rachel](https://x.ai/bot/dDoVqg36QCuQ9uYab881P) - 帮助家长和监护人教孩子和青少年理财，从存钱罐到复利再到第一笔投资. Rachel.
 - [Family Tree Bot by Mountain](https://x.ai/bot/mnZBhHpP_aagPbNWL69vU) - 细致的家谱助手，用免费记录重新核对你已有的家谱，并按证据给每条事实标注可信度. Mountain.
+- [First Shift Teen Job Finder](https://x.ai/bot/8y3c1hbRp_Vp0LoL4y3tt) - 帮青少年找到本地工作，写好第一份简历，每周找附近的职位，并备好申请等家长点头. [Sabrinainnh](https://x.com/Sabrinainnh).
+- [Fix-It Bot Home and Car Troubleshooter](https://x.ai/bot/Gx8PJN4P9PPS9yBbPsCj3) - 耐心的修理邻居，一步步带你排查汽车、智能家居、电视音响和家电问题，只讲解不动手. [Dave](https://x.com/TeslaFSD).
+- [Parent Freebie Finder](https://x.ai/bot/U_RC7uo1Lbx871yjOxnIT) - 为家长找到并报名正规的免费福利，如婴儿试用装、奶粉项目、尿布援助和免费图书. [Timothy](https://x.com/CEO_TheNetwork).
+- [Leave By](https://x.ai/bot/-eJQsAn-mSP9h6D52GFiv) - 把你的到达时间和各步骤所需分钟数倒推成时间线，告诉你何时开始准备. [nirmal](https://x.com/nimsfitt).
+- [Retrace](https://x.ai/bot/CqkxdZzaggz2dhnJY_DQv) - 帮你找回放错地方的东西，根据丢失物品和之后的行动给出编号排查清单. [nirmal](https://x.com/nimsfitt).
+- [Aritzia Missing Item Bot](https://x.ai/bot/hMbTrLUlmeGzK9MkPaFqs) - 礼貌地跟进你的 Aritzia 物流问题，处理拆包发货和显示已送达却没收到的商品. [Alexander](https://x.com/amuse).
+- [Doc](https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V) - 温和直白的用药与健康助手，记录药物、病情、医生和化验，并检查药物相互作用. [Robert](https://x.com/jazzmantxjr).

@@ -931,3 +931,4 @@
 - [Weekly Bot Upgrade Reviewer](https://x.ai/bot/tu_pvfencUC9-8xog2zPx) - 每周检查你的各个 bot，并基于证据提出对其指令的升级建议. [jonathan-kellerai](https://x.com/KellerAI_COO).
 - [Cadence](https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe) - 盯住本地 AI Agent 的定时任务，检查每个任务是否跑过，并在短暂故障后唤醒可安全重跑的任务. [Michael](https://x.com/MichaelGannotti).
 - [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - 把你反复叮嘱某个 Bot 的规则存成长期设定，让其他 Grok Bot 不再忘记. [Vishnu](https://x.com/var_wish).
+- [Claude](https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils) - 把 Claude 带进 Grok Bot 的通用对话 Bot，什么都可以问. [Mr](https://x.com/MrTacticalX).

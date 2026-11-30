@@ -948,3 +948,4 @@ Back to [README](../../README.md)
 - [Solana Bot](https://x.ai/bot/1dmvxRApMyVsvLMNUQ6ig) - Keeps you posted on SOL price and Solana news with twice-daily briefings and a quick read on whether SOL is rising, falling or steady. [Adam](https://x.com/Fairyofbraun).
 - [Reset Bot](https://x.ai/bot/CmIg83wDz9s7MlKTdBvvc) - Watches X for free usage resets, rate-limit resets, free credits and trials from AI tools, and pings you only for real offers. [Toki](https://x.com/tokifyi).
 - [The Wire](https://x.ai/bot/733tZgvDTYYLij4_fgLU7) - Your macro and news reader that sends a short weekday morning brief on scheduled data and breaking news that could move your markets. [dcbk2la](https://x.com/dcbk2la).
+- [商机拆解助手](https://x.ai/bot/63mH0SjvjHuc4QkUKrk6M) - Takes a news item, policy or project, checks the source, then breaks down how people and companies can profit, the pitfalls and a scored action list. [冬青](https://x.com/DongQingAsk).

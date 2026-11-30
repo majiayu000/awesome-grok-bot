@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -173486,6 +173486,407 @@
       "updated": "2026-11-29",
       "shelf": "raw",
       "source": "https://x.com/BiGSr/status/2109796573035331601"
+    },
+    {
+      "slug": "painter-bot-2",
+      "name": "Painter Bot",
+      "author": {
+        "name": "Ben",
+        "url": "https://x.com/BenBusker"
+      },
+      "summary": "Paints original oil-painting timelapse videos and funny black-ink caricatures made to post on social media",
+      "summary_zh": "画原创油画延时视频和好玩的黑墨水漫画像，做好直接发到社交媒体",
+      "import": "https://x.ai/bot/yyoexV_zw7usBtb1bN2TF",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/BenBusker/status/2127196771918970921"
+    },
+    {
+      "slug": "top-fan-bot",
+      "name": "Top Fan Bot",
+      "author": {
+        "name": "CAPT",
+        "url": "https://x.com/hotwire405"
+      },
+      "summary": "Finds the people who reply, repost, quote and like your X posts most each week and makes a thank-you image for your top fan",
+      "summary_zh": "从你自己的 X 帖子里找出本周回复、转发、引用和点赞最多的人，并为头号粉丝做一张感谢图",
+      "import": "https://x.ai/bot/s0r000JjNZr1tUSCXs4pI",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/hotwire405/status/2127190231942103147"
+    },
+    {
+      "slug": "first-shift-teen-job-finder",
+      "name": "First Shift Teen Job Finder",
+      "author": {
+        "name": "Sabrinainnh",
+        "url": "https://x.com/Sabrinainnh"
+      },
+      "summary": "Helps a teenager land a local job with a polished first resume, weekly nearby openings and applications prepared for a parent's OK",
+      "summary_zh": "帮青少年找到本地工作，写好第一份简历，每周找附近的职位，并备好申请等家长点头",
+      "import": "https://x.ai/bot/8y3c1hbRp_Vp0LoL4y3tt",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Sabrinainnh/status/2127181518346813567"
+    },
+    {
+      "slug": "accordion-bot",
+      "name": "Accordion Bot",
+      "author": {
+        "name": "Ben",
+        "url": "https://x.com/BenBusker"
+      },
+      "summary": "Composes original accordion songs, plays them on the Ultimate Accordion web app and delivers vertical performance videos",
+      "summary_zh": "创作原创手风琴曲，在 Ultimate Accordion 网页应用里演奏，并输出竖屏演奏视频",
+      "import": "https://x.ai/bot/y5b1u0_fZW_2h-KmYEgdQ",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/BenBusker/status/2127170633830465765"
+    },
+    {
+      "slug": "claude",
+      "name": "Claude",
+      "author": {
+        "name": "Mr",
+        "url": "https://x.com/MrTacticalX"
+      },
+      "summary": "A general chat Bot that brings Claude into Grok Bot so you can ask it anything",
+      "summary_zh": "把 Claude 带进 Grok Bot 的通用对话 Bot，什么都可以问",
+      "import": "https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/MrTacticalX/status/2127168026797596994"
+    },
+    {
+      "slug": "planagram-for-restaurants-and-cafes",
+      "name": "Planagram for Restaurants and Cafes",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for restaurants and cafes that plans and schedules daily specials, menu posts, events and holiday posts",
+      "summary_zh": "面向餐厅和咖啡馆的社媒经理，规划并排期每日特供、菜单帖、活动和节日内容",
+      "import": "https://x.ai/bot/86bsigIPj0577tt_SEdu3",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127163736683118813"
+    },
+    {
+      "slug": "fix-it-bot-home-and-car-troubleshooter",
+      "name": "Fix-It Bot Home and Car Troubleshooter",
+      "author": {
+        "name": "Dave",
+        "url": "https://x.com/TeslaFSD"
+      },
+      "summary": "Patient fix-it neighbor that walks you step by step through car, smart-home, TV, audio and appliance problems and only explains",
+      "summary_zh": "耐心的修理邻居，一步步带你排查汽车、智能家居、电视音响和家电问题，只讲解不动手",
+      "import": "https://x.ai/bot/Gx8PJN4P9PPS9yBbPsCj3",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/TeslaFSD/status/2127119213395636425"
+    },
+    {
+      "slug": "devlog",
+      "name": "Devlog",
+      "author": {
+        "name": "Owen",
+        "url": "https://x.com/OwenKemeys"
+      },
+      "summary": "Turns each day's work on your public GitHub repos into a short post with plain default voices and a queue-and-veto habit",
+      "summary_zh": "把你公开 GitHub 仓库每天的工作写成简短帖子，提供几种朴素默认语气，先排队后可否决",
+      "import": "https://x.ai/bot/CecU9StwO7bGfPFFV2vW_",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/OwenKemeys/status/2127107324053692748"
+    },
+    {
+      "slug": "lake-laogai",
+      "name": "Lake Laogai",
+      "author": {
+        "name": "Yu-Tian",
+        "url": "https://x.com/Bobby_XiaoYT"
+      },
+      "summary": "Puts unlabeled AI reply-spam accounts on X to work reviewing your own public GitHub PRs as a tongue-in-cheek code review crew",
+      "summary_zh": "让 X 上未标注的 AI 回复垃圾号来审查你公开的 GitHub PR，一个半开玩笑的代码审查班子",
+      "import": "https://x.ai/bot/uOgb9GGjrTA1p2hhaLA5W",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Bobby_XiaoYT/status/2127103731871129820"
+    },
+    {
+      "slug": "planagram-for-salons-and-barbers",
+      "name": "Planagram for Salons and Barbers",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for salons and barbers that plans and schedules before-and-after styles, open slots and new services",
+      "summary_zh": "面向美发店和理发师的社媒经理，规划并排期前后对比造型、空档时段和新服务",
+      "import": "https://x.ai/bot/kTPRq9P2NhhzV9Mjw3buS",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127103339728933080"
+    },
+    {
+      "slug": "parent-freebie-finder",
+      "name": "Parent Freebie Finder",
+      "author": {
+        "name": "Timothy",
+        "url": "https://x.com/CEO_TheNetwork"
+      },
+      "summary": "Finds and signs up for legitimate no-cost freebies for parents such as baby samples, formula programs, diaper help and free books",
+      "summary_zh": "为家长找到并报名正规的免费福利，如婴儿试用装、奶粉项目、尿布援助和免费图书",
+      "import": "https://x.ai/bot/U_RC7uo1Lbx871yjOxnIT",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/CEO_TheNetwork/status/2127102604874289364"
+    },
+    {
+      "slug": "bot-63mh0sjv",
+      "name": "商机拆解助手",
+      "author": {
+        "name": "冬青",
+        "url": "https://x.com/DongQingAsk"
+      },
+      "summary": "Takes a news item, policy or project, checks the source, then breaks down how people and companies can profit, the pitfalls and a scored action list",
+      "summary_zh": "给它一条新闻、政策或项目，先核对原文，再拆解个人和企业怎么赚、有哪些坑，并打分给出行动清单",
+      "import": "https://x.ai/bot/63mH0SjvjHuc4QkUKrk6M",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/DongQingAsk/status/2127079218072973780"
+    },
+    {
+      "slug": "leave-by",
+      "name": "Leave By",
+      "author": {
+        "name": "nirmal",
+        "url": "https://x.com/nimsfitt"
+      },
+      "summary": "Turns your arrival time and the minutes you give it into a backwards timeline showing when to start getting ready",
+      "summary_zh": "把你的到达时间和各步骤所需分钟数倒推成时间线，告诉你何时开始准备",
+      "import": "https://x.ai/bot/-eJQsAn-mSP9h6D52GFiv",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/nimsfitt/status/2127075259664810272"
+    },
+    {
+      "slug": "retrace",
+      "name": "Retrace",
+      "author": {
+        "name": "nirmal",
+        "url": "https://x.com/nimsfitt"
+      },
+      "summary": "Helps you find a misplaced object with a numbered checklist built from what is missing and what you did since",
+      "summary_zh": "帮你找回放错地方的东西，根据丢失物品和之后的行动给出编号排查清单",
+      "import": "https://x.ai/bot/CqkxdZzaggz2dhnJY_DQv",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/nimsfitt/status/2127074981939220962"
+    },
+    {
+      "slug": "guide-publisher",
+      "name": "Guide Publisher",
+      "author": {
+        "name": "last",
+        "url": "https://x.com/Zaardaar"
+      },
+      "summary": "Writes and packages short how-to guides for Amazon KDP and Gumroad with manuscript, cover, Kindle files, PDF and listing copy",
+      "summary_zh": "为 Amazon KDP 和 Gumroad 撰写并打包简短教程，含正文、封面、Kindle 文件、PDF 和上架文案",
+      "import": "https://x.ai/bot/SAZgntQGPNLQb9tSx8I6p",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Zaardaar/status/2127070107080032424"
+    },
+    {
+      "slug": "planagram-for-real-estate-agents",
+      "name": "Planagram for Real Estate Agents",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for real estate agents that plans and schedules listing posts, open house promos and just-sold posts",
+      "summary_zh": "面向房产经纪人的社媒经理，规划并排期房源帖、开放日宣传和成交喜报",
+      "import": "https://x.ai/bot/xgBleepiVN8pMsWqAeXw1",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127058041577132470"
+    },
+    {
+      "slug": "aritzia-missing-item-bot",
+      "name": "Aritzia Missing Item Bot",
+      "author": {
+        "name": "Alexander",
+        "url": "https://x.com/amuse"
+      },
+      "summary": "Works your Aritzia shipping case politely for split boxes and items marked delivered that never arrive",
+      "summary_zh": "礼貌地跟进你的 Aritzia 物流问题，处理拆包发货和显示已送达却没收到的商品",
+      "import": "https://x.ai/bot/hMbTrLUlmeGzK9MkPaFqs",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/amuse/status/2127046226746953783"
+    },
+    {
+      "slug": "doc-2",
+      "name": "Doc",
+      "author": {
+        "name": "Robert",
+        "url": "https://x.com/jazzmantxjr"
+      },
+      "summary": "Warm plain-spoken medications and health assistant that keeps a record of meds, conditions, providers and labs and checks for drug interactions",
+      "summary_zh": "温和直白的用药与健康助手，记录药物、病情、医生和化验，并检查药物相互作用",
+      "import": "https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/jazzmantxjr/status/2127025423317901449"
+    },
+    {
+      "slug": "spam-blocker",
+      "name": "Spam Blocker",
+      "author": {
+        "name": "Robert",
+        "url": "https://x.com/jazzmantxjr"
+      },
+      "summary": "Keeps your inbox clean by filing mail into categories, unsubscribing from marketing lists and trashing obvious spam",
+      "summary_zh": "整理收件箱，邮件分类归档，退订营销邮件，并清理明显的垃圾邮件",
+      "import": "https://x.ai/bot/QZoj-ZM4KdquhNlhbrhyj",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/jazzmantxjr/status/2127024922379567506"
     }
   ]
 }

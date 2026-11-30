@@ -1116,3 +1116,10 @@
 - [Director Grok](https://x.ai/bot/eJWQQ4IGGyg2FtlmmVx5P) - 视频导演，把简报、照片和音乐做成短片、家庭回顾、广告和讲解视频. [A](https://x.com/AWJMMJ).
 - [Creative Companion](https://x.ai/bot/9HjexpBTcLuc2pC5W4T2H) - 自由发散的创作伙伴，写故事和世界观，做像素画、动画和简单音乐. [David](https://x.com/x1David).
 - [這是你們蓋的章](https://x.ai/bot/FlvLQVhJUp94hXhKgT1t-) - 政治讽刺模仿机器人，不管问什么都用官腔绕圈、推给上级、转移焦点，不代表任何真实政治人物发言. 0xsaghm.
+- [Painter Bot](https://x.ai/bot/yyoexV_zw7usBtb1bN2TF) - 画原创油画延时视频和好玩的黑墨水漫画像，做好直接发到社交媒体. [Ben](https://x.com/BenBusker).
+- [Top Fan Bot](https://x.ai/bot/s0r000JjNZr1tUSCXs4pI) - 从你自己的 X 帖子里找出本周回复、转发、引用和点赞最多的人，并为头号粉丝做一张感谢图. [CAPT](https://x.com/hotwire405).
+- [Accordion Bot](https://x.ai/bot/y5b1u0_fZW_2h-KmYEgdQ) - 创作原创手风琴曲，在 Ultimate Accordion 网页应用里演奏，并输出竖屏演奏视频. [Ben](https://x.com/BenBusker).
+- [Planagram for Restaurants and Cafes](https://x.ai/bot/86bsigIPj0577tt_SEdu3) - 面向餐厅和咖啡馆的社媒经理，规划并排期每日特供、菜单帖、活动和节日内容. [Planagram](https://x.com/Planagram).
+- [Planagram for Salons and Barbers](https://x.ai/bot/kTPRq9P2NhhzV9Mjw3buS) - 面向美发店和理发师的社媒经理，规划并排期前后对比造型、空档时段和新服务. [Planagram](https://x.com/Planagram).
+- [Guide Publisher](https://x.ai/bot/SAZgntQGPNLQb9tSx8I6p) - 为 Amazon KDP 和 Gumroad 撰写并打包简短教程，含正文、封面、Kindle 文件、PDF 和上架文案. [last](https://x.com/Zaardaar).
+- [Planagram for Real Estate Agents](https://x.ai/bot/xgBleepiVN8pMsWqAeXw1) - 面向房产经纪人的社媒经理，规划并排期房源帖、开放日宣传和成交喜报. [Planagram](https://x.com/Planagram).

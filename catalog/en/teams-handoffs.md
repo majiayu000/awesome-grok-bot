@@ -931,3 +931,4 @@ Back to [README](../../README.md)
 - [Weekly Bot Upgrade Reviewer](https://x.ai/bot/tu_pvfencUC9-8xog2zPx) - Reviews your bots each week and proposes evidence-backed upgrades to their instructions. [jonathan-kellerai](https://x.com/KellerAI_COO).
 - [Cadence](https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe) - Keeps your local AI agents on schedule, checks every scheduled job ran and wakes safe jobs after a passing glitch. [Michael](https://x.com/MichaelGannotti).
 - [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - Moves a rule you keep repeating to a bot into durable storage so your other Grok Bots stop forgetting it. [Vishnu](https://x.com/var_wish).
+- [Claude](https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils) - A general chat Bot that brings Claude into Grok Bot so you can ask it anything. [Mr](https://x.com/MrTacticalX).
