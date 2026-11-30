@@ -1126,3 +1126,4 @@
 - [KLAUDIA BOT](https://x.ai/bot/LslYdoYX74RFwJlsv2EDU) - 以冷面 AI 歌手 Klaudia 为主角，把你选的新闻做成带 AI 标注的歌曲和短视频. [Javier](https://x.com/KLAUDIAclub).
 - [Substack Editor Helper](https://x.ai/bot/vQI_G9FKpqbo_80DRj7jk) - 在自己的浏览器里校对 Substack 草稿并检查设置，没有你同意绝不发布. [Athena](https://x.com/TheAthenaWalker).
 - [X 战警 二代目](https://x.ai/bot/f2-62WfYK4VA8SkGbojkT) - 从 X 扫描科技与 AI 新闻，按你的文案规范写稿，确认首帧后做微信视频号短视频. [Enxi](https://x.com/cbcbwacb).
+- [Video Editor Pro](https://x.ai/bot/LFOPkUEr1ZBWqio787mZQ) - 剪辑 Reels、TikTok 和 Shorts 的竖屏短视频，素材可以是原始视频或 AI 片段，挑选最佳镜头并对齐多语言字幕. [sam](https://x.com/lucassam888).

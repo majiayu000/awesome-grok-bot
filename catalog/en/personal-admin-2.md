@@ -373,3 +373,4 @@ Back to [README](../../README.md) · Part 1: [personal-admin.md](personal-admin.
 - [Doc](https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V) - Warm plain-spoken medications and health assistant that keeps a record of meds, conditions, providers and labs and checks for drug interactions. [Robert](https://x.com/jazzmantxjr).
 - [Luxury Concierge](https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt) - Private concierge for finding designer and pre-loved pieces, for yourself or as a gift. [Enigma](https://x.com/nft_Art).
 - [One Pile](https://x.ai/bot/TepXZbdRibiYNT6PdkQbw) - Gets one chore session done now with a timed plan that fits your spare minutes and a good-enough finish line. [nirmal](https://x.com/nimsfitt).
+- [Hotel Deals by Hotely](https://x.ai/bot/52O9CB7HsvOQMPsaZvePQ) - Finds hotel deals for your stay from where and when you give it, with live Hotely rates, real photos and guest scores, and you book on Hotely. [Hotely by tech](https://x.com/hotely_travel).

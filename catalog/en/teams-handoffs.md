@@ -932,3 +932,4 @@ Back to [README](../../README.md)
 - [Cadence](https://x.ai/bot/8Dz1xC1VnFp0ae52lhSQe) - Keeps your local AI agents on schedule, checks every scheduled job ran and wakes safe jobs after a passing glitch. [Michael](https://x.com/MichaelGannotti).
 - [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - Moves a rule you keep repeating to a bot into durable storage so your other Grok Bots stop forgetting it. [Vishnu](https://x.com/var_wish).
 - [Claude](https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils) - A general chat Bot that brings Claude into Grok Bot so you can ask it anything. [Mr](https://x.com/MrTacticalX).
+- [Usage Bot](https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS) - Monitors your Grok Bot subscription usage across all bots, routines and days with live numbers and suggests ways to cut or regulate it. [Testlabor](https://x.com/testerlabor).

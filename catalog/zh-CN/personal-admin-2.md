@@ -373,3 +373,4 @@
 - [Doc](https://x.ai/bot/_85CIYaHW8jY2Bg9ycB9V) - 温和直白的用药与健康助手，记录药物、病情、医生和化验，并检查药物相互作用. [Robert](https://x.com/jazzmantxjr).
 - [Luxury Concierge](https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt) - 私人买手助手，帮你自用或送礼寻找设计师品牌和二手精品. [Enigma](https://x.com/nft_Art).
 - [One Pile](https://x.ai/bot/TepXZbdRibiYNT6PdkQbw) - 根据你的空闲分钟数给出一份限时家务计划，并设好够用就收的终点. [nirmal](https://x.com/nimsfitt).
+- [Hotel Deals by Hotely](https://x.ai/bot/52O9CB7HsvOQMPsaZvePQ) - 根据你给的地点和日期找酒店优惠，附 Hotely 实时价格、真实照片和住客评分，由你自己在 Hotely 下单. [Hotely by tech](https://x.com/hotely_travel).

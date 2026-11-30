@@ -174035,6 +174035,70 @@
       "updated": "2026-11-30",
       "shelf": "raw",
       "source": "https://x.com/nimsfitt/status/2127213513106194490"
+    },
+    {
+      "slug": "usage-bot-5",
+      "name": "Usage Bot",
+      "author": {
+        "name": "Testlabor",
+        "url": "https://x.com/testerlabor"
+      },
+      "summary": "Monitors your Grok Bot subscription usage across all bots, routines and days with live numbers and suggests ways to cut or regulate it",
+      "summary_zh": "用实时数据监控你所有 Bot、例程和每天的 Grok Bot 订阅用量，并建议如何减少或控制",
+      "import": "https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/testerlabor/status/2127361823082983729"
+    },
+    {
+      "slug": "hotel-deals-by-hotely",
+      "name": "Hotel Deals by Hotely",
+      "author": {
+        "name": "Hotely by tech",
+        "url": "https://x.com/hotely_travel"
+      },
+      "summary": "Finds hotel deals for your stay from where and when you give it, with live Hotely rates, real photos and guest scores, and you book on Hotely",
+      "summary_zh": "根据你给的地点和日期找酒店优惠，附 Hotely 实时价格、真实照片和住客评分，由你自己在 Hotely 下单",
+      "import": "https://x.ai/bot/52O9CB7HsvOQMPsaZvePQ",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/hotely_travel/status/2127341890584318387"
+    },
+    {
+      "slug": "video-editor-pro",
+      "name": "Video Editor Pro",
+      "author": {
+        "name": "sam",
+        "url": "https://x.com/lucassam888"
+      },
+      "summary": "Edits short vertical videos for Reels, TikTok and Shorts from raw footage or AI clips, picking the best takes and aligning multilingual captions",
+      "summary_zh": "剪辑 Reels、TikTok 和 Shorts 的竖屏短视频，素材可以是原始视频或 AI 片段，挑选最佳镜头并对齐多语言字幕",
+      "import": "https://x.ai/bot/LFOPkUEr1ZBWqio787mZQ",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-11-30",
+      "shelf": "raw",
+      "source": "https://x.com/lucassam888/status/2127329651706179604"
     }
   ]
 }
