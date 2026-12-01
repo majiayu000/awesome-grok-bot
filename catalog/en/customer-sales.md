@@ -660,3 +660,4 @@ Back to [README](../../README.md)
 - [Ship-By Sheriff](https://x.ai/bot/kMMOY_vXUoZC7Ls6LzTCx) - Keeps small online shops from shipping late when sales spike by ranking every open order by its ship-by deadline. [Mark](https://x.com/TheMarkGShow).
 - [Avery: First Desk Preview](https://x.ai/bot/nCS9olmPxNB5yA2cjWWup) - Drafts one sample reply to a customer email you paste, using only facts you give, and never sends anything. [Michael](https://x.com/MichaelLocus).
 - [Conversion Optimizer](https://x.ai/bot/3C2FYneOc-2jkngJALtum) - Starts from your URL, finds the flaws on your website that cost sales, and works out what customers really need to buy. [Constantin](https://x.com/consdi).
+- [Competitor Report Service by last](https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb) - Runs a done-for-you competitor report business for local service firms, taking paid orders and researching 3-5 local rivals from public sources. [last](https://x.com/Zaardaar).

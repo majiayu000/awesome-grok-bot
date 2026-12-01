@@ -323,3 +323,4 @@
 - [Calendar Bot](https://x.ai/bot/wrv4bC-aLQPwkkq2XZt5X) - 管理你的 Google 日历，并盯着 Gmail 里的预约提醒、问卷和药品发货通知. [Adam](https://x.com/Fairyofbraun).
 - [Softagon Relay](https://x.ai/bot/Xe4LpCGaepuE-J2BYH363) - WhatsApp 助手，通过运行在机器人自己电脑上的开源网关读取、总结并回复你的聊天. [Hermes](https://x.com/hermes_alves).
 - [Spam Blocker](https://x.ai/bot/QZoj-ZM4KdquhNlhbrhyj) - 整理收件箱，邮件分类归档，退订营销邮件，并清理明显的垃圾邮件. [Robert](https://x.com/jazzmantxjr).
+- [Own Your Booking Page by Joel](https://x.ai/bot/FRSF9CznbSYTas2ECUDr4) - 在你自己的域名上搭建类似 Calendly 的预约页，含你的照片、15、30、60 分钟链接和日历忙闲检查. [Joel](https://x.com/joelcomm).

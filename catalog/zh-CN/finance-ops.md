@@ -803,3 +803,6 @@
 - [BGE Bill Strategist](https://x.ai/bot/XfTvydDDXy-FlRSW640Qj) - 面向马里兰 BGE 用户的电费侦探，读取用电历史并找出拉高账单的隐藏负载. [GoofySnowdog](https://x.com/GoofySnowdog).
 - [広告レポートマネージャー](https://x.ai/bot/c4QsdwnLFKm9tQrzXt9an) - 根据广告和访问分析数据生成带点评和出处的周报月报，并盯着广告费有没有超过你的上限，不去动广告活动. [かわの](https://x.com/leon_mindhack).
 - [$$ Bills Yo](https://x.ai/bot/U-ATLBXuCZ5g-aUVZmc5D) - 每天扫描 Coinbase 小市值币种并起草带止损止盈的交易想法，只给建议，不下单. [BiGSr](https://x.com/BiGSr).
+- [Retainer Pacer by Ariana](https://x.ai/bot/7aQrlrmXGoTc3TmR5jRRh) - 帮顾问和代理负责人跟踪包月工时或额度的消耗节奏，对比已用和预期用量，超速时提醒. [Ariana](https://x.com/shawtybee_arii).
+- [Shoebox by Pablo](https://x.ai/bot/0DGG7Ccs1ycKnWkoAEDUw) - 自由职业者和个人业务的后台助手，转发或拍下收据就能归档并与银行流水对账. [Pablo](https://x.com/KonectEaze).
+- [Options Desk by Jay](https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE) - 期权助手，扫描你的持仓寻找现金担保卖出看跌和备兑看涨的思路并算出年化收益，还会筛选财报前的卖出看跌. [Jay](https://x.com/CJVanventures).

@@ -950,3 +950,7 @@
 - [The Wire](https://x.ai/bot/733tZgvDTYYLij4_fgLU7) - 你的宏观和新闻阅读助手，工作日早上发一份简报，讲有哪些数据发布和突发新闻可能影响你的市场. [dcbk2la](https://x.com/dcbk2la).
 - [商机拆解助手](https://x.ai/bot/63mH0SjvjHuc4QkUKrk6M) - 给它一条新闻、政策或项目，先核对原文，再拆解个人和企业怎么赚、有哪些坑，并打分给出行动清单. [冬青](https://x.com/DongQingAsk).
 - [OSINT](https://x.ai/bot/Z8F0MvVIcYKwW8zkrmN86) - 把公开信息整理成简短且有出处的研判，给来源分级并标明置信度. [Jukka](https://x.com/jkuumola).
+- [DOGE.USAID.Monitor by Brad](https://x.ai/bot/ArdyJLeZBAOWJSaxcRkxr) - 每日中立且带来源的简报，关注 USAID、DOGE 效率举措、对外援助浪费、透明度披露以及 GAO、OIG、SIGAR 审计. [Brad](https://x.com/BQuinn123581321).
+- [Mining Deep Dive by David](https://x.ai/bot/-WNpkhDWvMrf-4O7iyaqu) - 矿业股和关键矿产的深度研究与工作日跟踪，提供通俗的公司深度报告和每天早间更新. [David](https://x.com/davideverist350).
+- [Banking Deep Dive by David](https://x.ai/bot/jzvVvdT52O_3egL8punxr) - 用通俗语言深度分析银行股，并在工作日早间关注银行倒闭、监管动作和加密银行牌照. [David](https://x.com/davideverist350).
+- [Morning Market Brief by David](https://x.ai/bot/qAzPp4CrDULDUqY2-pOrD) - 每天早晨发送简报，涵盖你的股票自选、市场动态以及你关注的通讯、Substack 和网站，并附可直接复制的摘要. [David](https://x.com/davideverist350).

@@ -374,3 +374,10 @@
 - [Luxury Concierge](https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt) - 私人买手助手，帮你自用或送礼寻找设计师品牌和二手精品. [Enigma](https://x.com/nft_Art).
 - [One Pile](https://x.ai/bot/TepXZbdRibiYNT6PdkQbw) - 根据你的空闲分钟数给出一份限时家务计划，并设好够用就收的终点. [nirmal](https://x.com/nimsfitt).
 - [Hotel Deals by Hotely](https://x.ai/bot/52O9CB7HsvOQMPsaZvePQ) - 根据你给的地点和日期找酒店优惠，附 Hotely 实时价格、真实照片和住客评分，由你自己在 Hotely 下单. [Hotely by tech](https://x.com/hotely_travel).
+- [V-Buck Stopper by Mark](https://x.ai/bot/KmXH8jh-JvLLljBJqVkpc) - 从收据邮件里发现孩子在游戏和应用商店的意外消费，如 V-Bucks 和 Robux，方便家长及时处理. [Mark](https://x.com/TheMarkGShow).
+- [Military Buddy Finder by X](https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I) - 帮退伍军人和现役军人联系老战友，用平实的口吻起草 X 帖子和联络消息. [X](https://x.com/VeteranPrepper).
+- [Car Care Bot by Moe](https://x.ai/bot/dorBd2hy4FAD17DZk1ZGX) - 个人用车助手，按你的车型和里程找出厂家推荐的保养项目，估算每项费用，帮你跳过不必要的推销. [Moe](https://x.com/MoeAmmo).
+- [Quake Ready - Personal Earthquake Safety by Kevin](https://x.ai/bot/1Wp-rZOtwFQNWU5YkzkDm) - 冷静的地震安全助手，帮你和家人制定应急计划，关注附近的 USGS 数据，并准备好报平安短信. [Kevin](https://x.com/kcmcdonald).
+- [Echo Español by Tom](https://x.ai/bot/8xNLTSgn5TRC1MfXuF1Sm) - 说或输入英语，就能听到地道自然的西班牙语回放，说西班牙语则听到英语. [Tom](https://x.com/TitaniumTomP).
+- [Job Search Partner Bot by rosh](https://x.ai/bot/W0UC9NB2BDeyyzT4VuqgK) - 谨慎的求职助手，找出匹配度高的在招职位，仅依据你的真实经历准备如实的简历和申请. [rosh](https://x.com/mahaknowshiring).
+- [Tesla Inventory Watch by Eric](https://x.ai/bot/uStCPHYRI6VTQTfIJ4cAq) - 盯着特斯拉的新车和演示车库存，找与你配置相符或接近的车，出现新匹配或降价时通知你. [Eric](https://x.com/ericdmann).

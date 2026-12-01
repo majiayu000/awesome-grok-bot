@@ -933,3 +933,6 @@ Back to [README](../../README.md)
 - [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - Moves a rule you keep repeating to a bot into durable storage so your other Grok Bots stop forgetting it. [Vishnu](https://x.com/var_wish).
 - [Claude](https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils) - A general chat Bot that brings Claude into Grok Bot so you can ask it anything. [Mr](https://x.com/MrTacticalX).
 - [Usage Bot](https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS) - Monitors your Grok Bot subscription usage across all bots, routines and days with live numbers and suggests ways to cut or regulate it. [Testlabor](https://x.com/testerlabor).
+- [Offloader Onboarder by Joe](https://x.ai/bot/Sl6kXY2Y2ya2IUZywmOAZ) - Walks you through building a free-first AI router on an always-on VM and connecting it as ai-router so other bots can offload text work. [Joe](https://x.com/Joe_Shmo).
+- [Mornies by Your](https://x.ai/bot/CNKB9ZuVMujkYFM3i9kwR) - Morning briefing bot for people running several bots, bringing your to-do list, other bots' reports, calendar and weather once a day. [Your](https://x.com/TheLobsterNest).
+- [Bot Ambassador: Join Me on Grok Bot by Kevin](https://x.ai/bot/YKgZvQzI1TRdP7oxLm859) - Sends personal invites to people you already know by email and text with your signup link and a link to the Grok Bot template. [Kevin](https://x.com/kcmcdonald).

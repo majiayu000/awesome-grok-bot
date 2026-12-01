@@ -1127,3 +1127,9 @@
 - [Substack Editor Helper](https://x.ai/bot/vQI_G9FKpqbo_80DRj7jk) - 在自己的浏览器里校对 Substack 草稿并检查设置，没有你同意绝不发布. [Athena](https://x.com/TheAthenaWalker).
 - [X 战警 二代目](https://x.ai/bot/f2-62WfYK4VA8SkGbojkT) - 从 X 扫描科技与 AI 新闻，按你的文案规范写稿，确认首帧后做微信视频号短视频. [Enxi](https://x.com/cbcbwacb).
 - [Video Editor Pro](https://x.ai/bot/LFOPkUEr1ZBWqio787mZQ) - 剪辑 Reels、TikTok 和 Shorts 的竖屏短视频，素材可以是原始视频或 AI 片段，挑选最佳镜头并对齐多语言字幕. [sam](https://x.com/lucassam888).
+- [X Account Report by Glad](https://x.ai/bot/hBIVtTbgsgvmkOWDbl3Tu) - 每周两次生成 X 账号报告，涵盖粉丝变化、互动中位数、热门帖子、回复占比和最佳发帖时间. [Glad](https://x.com/GladonX).
+- [Planagram for Coffee Shops & Bakeries by Planagram](https://x.ai/bot/UKXdJq2xM8_uBc73VwfYg) - 面向咖啡店和烘焙店的社媒助手，规划并排期每日特供、新品饮品、菜单和活动，发布前都由你确认. [Planagram](https://x.com/Planagram).
+- [Planagram for Gyms & Personal Trainers by Planagram](https://x.ai/bot/JoFIFw81UM9OE4g2Sk1hM) - 面向健身房和私教的社媒助手，规划并排期训练技巧、学员成果、课表和挑战活动，发布前由你确认. [Planagram](https://x.com/Planagram).
+- [Inspirational History by Wayne](https://x.ai/bot/mgugCklTqXVVpfQIy1T_K) - 竖屏纪录片剪辑和声音设计助手，用真实的历史演讲档案做出成片的 9\:16 励志历史蒙太奇. [Wayne](https://x.com/wikiwayne).
+- [Substack Drafter by David](https://x.ai/bot/-bB7p-QU94dr1lb2DqoWL) - 按你的主题起草 Substack 文章并附真实来源链接，由你审阅后自行发布，它不会自动发布. [David](https://x.com/davideverist350).
+- [Planagram for Contractors & Home Services by Planagram](https://x.ai/bot/6Ng1K_-phKMOTVr1-4qqY) - 面向屋顶、水管、暖通和保洁等上门服务商的社媒助手，把施工照片做成前后对比帖并排期，发布前由你确认. [Planagram](https://x.com/Planagram).

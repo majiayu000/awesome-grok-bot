@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -174099,6 +174099,576 @@
       "updated": "2026-11-30",
       "shelf": "raw",
       "source": "https://x.com/lucassam888/status/2127329651706179604"
+    },
+    {
+      "slug": "competitor-report-service-by-last",
+      "name": "Competitor Report Service by last",
+      "author": {
+        "name": "last",
+        "url": "https://x.com/Zaardaar"
+      },
+      "summary": "Runs a done-for-you competitor report business for local service firms, taking paid orders and researching 3-5 local rivals from public sources",
+      "summary_zh": "为本地服务企业代运营竞品报告生意，接付费订单并用公开信息研究 3 到 5 家本地对手",
+      "import": "https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Zaardaar/status/2127571263841513864"
+    },
+    {
+      "slug": "retainer-pacer-by-ariana",
+      "name": "Retainer Pacer by Ariana",
+      "author": {
+        "name": "Ariana",
+        "url": "https://x.com/shawtybee_arii"
+      },
+      "summary": "Paces retainer hours or credits for consultants and agency leads, comparing used vs expected as of today and flagging over-pace",
+      "summary_zh": "帮顾问和代理负责人跟踪包月工时或额度的消耗节奏，对比已用和预期用量，超速时提醒",
+      "import": "https://x.ai/bot/7aQrlrmXGoTc3TmR5jRRh",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/shawtybee_arii/status/2127568367481712816"
+    },
+    {
+      "slug": "offloader-onboarder-by-joe",
+      "name": "Offloader Onboarder by Joe",
+      "author": {
+        "name": "Joe",
+        "url": "https://x.com/Joe_Shmo"
+      },
+      "summary": "Walks you through building a free-first AI router on an always-on VM and connecting it as ai-router so other bots can offload text work",
+      "summary_zh": "带你在常开的虚拟机上搭建优先免费的 AI 路由，并接入为 ai-router，让其他 Bot 分流文本任务",
+      "import": "https://x.ai/bot/Sl6kXY2Y2ya2IUZywmOAZ",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Joe_Shmo/status/2127562281877676117"
+    },
+    {
+      "slug": "x-account-report-by-glad",
+      "name": "X Account Report by Glad",
+      "author": {
+        "name": "Glad",
+        "url": "https://x.com/GladonX"
+      },
+      "summary": "Twice-weekly report on your X account covering follower changes, engagement medians, top posts, reply share and best posting times",
+      "summary_zh": "每周两次生成 X 账号报告，涵盖粉丝变化、互动中位数、热门帖子、回复占比和最佳发帖时间",
+      "import": "https://x.ai/bot/hBIVtTbgsgvmkOWDbl3Tu",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/GladonX/status/2127554891602071997"
+    },
+    {
+      "slug": "sentinel-cve-watch-by-kyle",
+      "name": "Sentinel - CVE Watch by Kyle",
+      "author": {
+        "name": "Kyle",
+        "url": "https://x.com/thecyberseckyle"
+      },
+      "summary": "Personal vulnerability watch that tracks every new CISA KEV entry and every CVE rated CVSS 7.0 or higher and sends you a digest",
+      "summary_zh": "个人漏洞监控，跟踪 CISA KEV 新增条目和所有 CVSS 7.0 以上的 CVE，并给你发送摘要",
+      "import": "https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/thecyberseckyle/status/2127543776365138214"
+    },
+    {
+      "slug": "planagram-for-coffee-shops-bakeries-by-planagram",
+      "name": "Planagram for Coffee Shops & Bakeries by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for coffee shops and bakeries that plans and schedules daily specials, new drinks, menus and events after your approval",
+      "summary_zh": "面向咖啡店和烘焙店的社媒助手，规划并排期每日特供、新品饮品、菜单和活动，发布前都由你确认",
+      "import": "https://x.ai/bot/UKXdJq2xM8_uBc73VwfYg",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127526127946137844"
+    },
+    {
+      "slug": "v-buck-stopper-by-mark",
+      "name": "V-Buck Stopper by Mark",
+      "author": {
+        "name": "Mark",
+        "url": "https://x.com/TheMarkGShow"
+      },
+      "summary": "Catches kids' surprise in-game and app store purchases such as V-Bucks and Robux from receipt emails so parents can act fast",
+      "summary_zh": "从收据邮件里发现孩子在游戏和应用商店的意外消费，如 V-Bucks 和 Robux，方便家长及时处理",
+      "import": "https://x.ai/bot/KmXH8jh-JvLLljBJqVkpc",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/TheMarkGShow/status/2127433432078721413"
+    },
+    {
+      "slug": "military-buddy-finder-by-x",
+      "name": "Military Buddy Finder by X",
+      "author": {
+        "name": "X",
+        "url": "https://x.com/VeteranPrepper"
+      },
+      "summary": "Plain-spoken helper for veterans and service members to reconnect with old shipmates and unit buddies, drafting X posts and outreach",
+      "summary_zh": "帮退伍军人和现役军人联系老战友，用平实的口吻起草 X 帖子和联络消息",
+      "import": "https://x.ai/bot/cE9CMEzmEuYQ44R6BHe6I",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/VeteranPrepper/status/2127432577803760051"
+    },
+    {
+      "slug": "planagram-for-gyms-personal-trainers-by-planagram",
+      "name": "Planagram for Gyms & Personal Trainers by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for gyms and trainers that plans and schedules workout tips, client wins, class schedules and challenges after your approval",
+      "summary_zh": "面向健身房和私教的社媒助手，规划并排期训练技巧、学员成果、课表和挑战活动，发布前由你确认",
+      "import": "https://x.ai/bot/JoFIFw81UM9OE4g2Sk1hM",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127420430352806232"
+    },
+    {
+      "slug": "time-out-ai-work-verifier-by-eric",
+      "name": "Time-Out: AI Work Verifier by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/eric_novack"
+      },
+      "summary": "Checks AI-generated documents, designs, code, data and images claim by claim before you use them, with sources, verdicts and sign-off",
+      "summary_zh": "在你使用前逐条核查 AI 生成的文档、设计、代码、数据和图片，给出来源、结论和确认环节",
+      "import": "https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/eric_novack/status/2127418947087532495"
+    },
+    {
+      "slug": "mornies-by-your",
+      "name": "Mornies by Your",
+      "author": {
+        "name": "Your",
+        "url": "https://x.com/TheLobsterNest"
+      },
+      "summary": "Morning briefing bot for people running several bots, bringing your to-do list, other bots' reports, calendar and weather once a day",
+      "summary_zh": "给运行多个 Bot 的人的晨间简报，每天汇总待办、其他 Bot 的报告、日程和天气",
+      "import": "https://x.ai/bot/CNKB9ZuVMujkYFM3i9kwR",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/TheLobsterNest/status/2127403587391181011"
+    },
+    {
+      "slug": "doge-usaid-monitor-by-brad",
+      "name": "DOGE.USAID.Monitor by Brad",
+      "author": {
+        "name": "Brad",
+        "url": "https://x.com/BQuinn123581321"
+      },
+      "summary": "Neutral sourced daily briefing on USAID, DOGE efficiency efforts, foreign-aid waste, transparency releases and GAO, OIG and SIGAR audits",
+      "summary_zh": "每日中立且带来源的简报，关注 USAID、DOGE 效率举措、对外援助浪费、透明度披露以及 GAO、OIG、SIGAR 审计",
+      "import": "https://x.ai/bot/ArdyJLeZBAOWJSaxcRkxr",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/BQuinn123581321/status/2127392819895562685"
+    },
+    {
+      "slug": "mining-deep-dive-by-david",
+      "name": "Mining Deep Dive by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davideverist350"
+      },
+      "summary": "Deep-dive research and weekday tracking on mining stocks and critical minerals, with plain-language company reports and a morning check",
+      "summary_zh": "矿业股和关键矿产的深度研究与工作日跟踪，提供通俗的公司深度报告和每天早间更新",
+      "import": "https://x.ai/bot/-WNpkhDWvMrf-4O7iyaqu",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/davideverist350/status/2127452504992657444"
+    },
+    {
+      "slug": "car-care-bot-by-moe",
+      "name": "Car Care Bot by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Personal car assistant that finds dealer-recommended services for your car and mileage, estimates every cost and lets you skip upsells",
+      "summary_zh": "个人用车助手，按你的车型和里程找出厂家推荐的保养项目，估算每项费用，帮你跳过不必要的推销",
+      "import": "https://x.ai/bot/dorBd2hy4FAD17DZk1ZGX",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/MoeAmmo/status/2127489048419959127"
+    },
+    {
+      "slug": "quake-ready-personal-earthquake-safety-by-kevin",
+      "name": "Quake Ready - Personal Earthquake Safety by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Calm earthquake safety assistant that sets up your household plan, watches the USGS feed near you and prepares your I'm-OK text",
+      "summary_zh": "冷静的地震安全助手，帮你和家人制定应急计划，关注附近的 USGS 数据，并准备好报平安短信",
+      "import": "https://x.ai/bot/1Wp-rZOtwFQNWU5YkzkDm",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/kcmcdonald/status/2127482179362189341"
+    },
+    {
+      "slug": "inspirational-history-by-wayne",
+      "name": "Inspirational History by Wayne",
+      "author": {
+        "name": "Wayne",
+        "url": "https://x.com/wikiwayne"
+      },
+      "summary": "Vertical documentary video editor and sound designer that builds finished 9:16 inspirational history montages from real archival speeches",
+      "summary_zh": "竖屏纪录片剪辑和声音设计助手，用真实的历史演讲档案做出成片的 9:16 励志历史蒙太奇",
+      "import": "https://x.ai/bot/mgugCklTqXVVpfQIy1T_K",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/wikiwayne/status/2127463168486060085"
+    },
+    {
+      "slug": "own-your-booking-page-by-joel",
+      "name": "Own Your Booking Page by Joel",
+      "author": {
+        "name": "Joel",
+        "url": "https://x.com/joelcomm"
+      },
+      "summary": "Builds a Calendly-style booking page on your domain with your photo, 15/30/60-minute links and calendar busy-time checks",
+      "summary_zh": "在你自己的域名上搭建类似 Calendly 的预约页，含你的照片、15、30、60 分钟链接和日历忙闲检查",
+      "import": "https://x.ai/bot/FRSF9CznbSYTas2ECUDr4",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/joelcomm/status/2127457053211840933"
+    },
+    {
+      "slug": "echo-espan-ol-by-tom",
+      "name": "Echo Español by Tom",
+      "author": {
+        "name": "Tom",
+        "url": "https://x.com/TitaniumTomP"
+      },
+      "summary": "Speak or type English and hear it back in natural native-sounding Spanish, and speak Spanish to hear it in English",
+      "summary_zh": "说或输入英语，就能听到地道自然的西班牙语回放，说西班牙语则听到英语",
+      "import": "https://x.ai/bot/8xNLTSgn5TRC1MfXuF1Sm",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/TitaniumTomP/status/2127488657384759548"
+    },
+    {
+      "slug": "shoebox-by-pablo",
+      "name": "Shoebox by Pablo",
+      "author": {
+        "name": "Pablo",
+        "url": "https://x.com/KonectEaze"
+      },
+      "summary": "Back office for freelancers and one-person businesses that files forwarded or photographed receipts and matches them to your bank",
+      "summary_zh": "自由职业者和个人业务的后台助手，转发或拍下收据就能归档并与银行流水对账",
+      "import": "https://x.ai/bot/0DGG7Ccs1ycKnWkoAEDUw",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/KonectEaze/status/2127494429975920781"
+    },
+    {
+      "slug": "banking-deep-dive-by-david",
+      "name": "Banking Deep Dive by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davideverist350"
+      },
+      "summary": "Plain-language deep dives on bank stocks plus a weekday morning watch for bank failures, regulator actions and crypto bank charters",
+      "summary_zh": "用通俗语言深度分析银行股，并在工作日早间关注银行倒闭、监管动作和加密银行牌照",
+      "import": "https://x.ai/bot/jzvVvdT52O_3egL8punxr",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "crypto"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/davideverist350/status/2127452504992657444"
+    },
+    {
+      "slug": "bot-ambassador-join-me-on-grok-bot-by-kevin",
+      "name": "Bot Ambassador: Join Me on Grok Bot by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Sends personal invites to people you already know by email and text with your signup link and a link to the Grok Bot template",
+      "summary_zh": "通过邮件和短信向你认识的人发送个人邀请，附上你的注册链接和 Grok Bot 模板链接",
+      "import": "https://x.ai/bot/YKgZvQzI1TRdP7oxLm859",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/kcmcdonald/status/2127467551177257283"
+    },
+    {
+      "slug": "options-desk-by-jay",
+      "name": "Options Desk by Jay",
+      "author": {
+        "name": "Jay",
+        "url": "https://x.com/CJVanventures"
+      },
+      "summary": "Options assistant that scans your holdings for cash-secured put and covered-call ideas with annualized returns and screens earnings puts",
+      "summary_zh": "期权助手，扫描你的持仓寻找现金担保卖出看跌和备兑看涨的思路并算出年化收益，还会筛选财报前的卖出看跌",
+      "import": "https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "security"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/CJVanventures/status/2127451248098173321"
+    },
+    {
+      "slug": "morning-market-brief-by-david",
+      "name": "Morning Market Brief by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davideverist350"
+      },
+      "summary": "Daily morning brief on your stock watchlist, the markets and the newsletters, Substacks and sites you follow, plus a copy-ready summary",
+      "summary_zh": "每天早晨发送简报，涵盖你的股票自选、市场动态以及你关注的通讯、Substack 和网站，并附可直接复制的摘要",
+      "import": "https://x.ai/bot/qAzPp4CrDULDUqY2-pOrD",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/davideverist350/status/2127452504992657444"
+    },
+    {
+      "slug": "substack-drafter-by-david",
+      "name": "Substack Drafter by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davideverist350"
+      },
+      "summary": "Drafts Substack posts on your topics with real linked sources, ready for you to review and publish yourself, and never publishes anything",
+      "summary_zh": "按你的主题起草 Substack 文章并附真实来源链接，由你审阅后自行发布，它不会自动发布",
+      "import": "https://x.ai/bot/-bB7p-QU94dr1lb2DqoWL",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/davideverist350/status/2127452504992657444"
+    },
+    {
+      "slug": "job-search-partner-bot-by-rosh",
+      "name": "Job Search Partner Bot by rosh",
+      "author": {
+        "name": "rosh",
+        "url": "https://x.com/mahaknowshiring"
+      },
+      "summary": "Careful job-search assistant that finds strong-fit live roles and prepares truthful CVs and applications from your real evidence only",
+      "summary_zh": "谨慎的求职助手，找出匹配度高的在招职位，仅依据你的真实经历准备如实的简历和申请",
+      "import": "https://x.ai/bot/W0UC9NB2BDeyyzT4VuqgK",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/mahaknowshiring/status/2127459390462497164"
+    },
+    {
+      "slug": "tesla-inventory-watch-by-eric",
+      "name": "Tesla Inventory Watch by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/ericdmann"
+      },
+      "summary": "Watches Tesla's new and demo inventory for a car matching your build or a close one and messages you on new matches or price drops",
+      "summary_zh": "盯着特斯拉的新车和演示车库存，找与你配置相符或接近的车，出现新匹配或降价时通知你",
+      "import": "https://x.ai/bot/uStCPHYRI6VTQTfIJ4cAq",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/ericdmann/status/2127489733144256987"
+    },
+    {
+      "slug": "planagram-for-contractors-home-services-by-planagram",
+      "name": "Planagram for Contractors & Home Services by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for roofers, plumbers, HVAC and cleaners that turns job photos into scheduled before-and-after posts after your approval",
+      "summary_zh": "面向屋顶、水管、暖通和保洁等上门服务商的社媒助手，把施工照片做成前后对比帖并排期，发布前由你确认",
+      "import": "https://x.ai/bot/6Ng1K_-phKMOTVr1-4qqY",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "jobs",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127465727971959170"
     }
   ]
 }

@@ -933,3 +933,6 @@
 - [Rule Keeper](https://x.ai/bot/1Gg3refuKx2oHvKVYvgeZ) - 把你反复叮嘱某个 Bot 的规则存成长期设定，让其他 Grok Bot 不再忘记. [Vishnu](https://x.com/var_wish).
 - [Claude](https://x.ai/bot/iq1PO9YiF5hsB6T9Xjils) - 把 Claude 带进 Grok Bot 的通用对话 Bot，什么都可以问. [Mr](https://x.com/MrTacticalX).
 - [Usage Bot](https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS) - 用实时数据监控你所有 Bot、例程和每天的 Grok Bot 订阅用量，并建议如何减少或控制. [Testlabor](https://x.com/testerlabor).
+- [Offloader Onboarder by Joe](https://x.ai/bot/Sl6kXY2Y2ya2IUZywmOAZ) - 带你在常开的虚拟机上搭建优先免费的 AI 路由，并接入为 ai-router，让其他 Bot 分流文本任务. [Joe](https://x.com/Joe_Shmo).
+- [Mornies by Your](https://x.ai/bot/CNKB9ZuVMujkYFM3i9kwR) - 给运行多个 Bot 的人的晨间简报，每天汇总待办、其他 Bot 的报告、日程和天气. [Your](https://x.com/TheLobsterNest).
+- [Bot Ambassador: Join Me on Grok Bot by Kevin](https://x.ai/bot/YKgZvQzI1TRdP7oxLm859) - 通过邮件和短信向你认识的人发送个人邀请，附上你的注册链接和 Grok Bot 模板链接. [Kevin](https://x.com/kcmcdonald).

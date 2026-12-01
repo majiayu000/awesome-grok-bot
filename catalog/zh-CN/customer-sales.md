@@ -660,3 +660,4 @@
 - [Ship-By Sheriff](https://x.ai/bot/kMMOY_vXUoZC7Ls6LzTCx) - 帮小型网店在订单暴增时不误发货，按发货截止时间给所有未处理订单排序. [Mark](https://x.com/TheMarkGShow).
 - [Avery: First Desk Preview](https://x.ai/bot/nCS9olmPxNB5yA2cjWWup) - 针对你粘贴的客户邮件起草一条示例回复，只使用你提供的事实，绝不发送任何内容. [Michael](https://x.com/MichaelLocus).
 - [Conversion Optimizer](https://x.ai/bot/3C2FYneOc-2jkngJALtum) - 从你的网址出发，找出网站上拖累成交的缺陷，并分析客户真正需要什么才会购买. [Constantin](https://x.com/consdi).
+- [Competitor Report Service by last](https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb) - 为本地服务企业代运营竞品报告生意，接付费订单并用公开信息研究 3 到 5 家本地对手. [last](https://x.com/Zaardaar).

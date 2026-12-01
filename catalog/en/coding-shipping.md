@@ -987,3 +987,5 @@ Back to [README](../../README.md)
 - [Devlog](https://x.ai/bot/CecU9StwO7bGfPFFV2vW_) - Turns each day's work on your public GitHub repos into a short post with plain default voices and a queue-and-veto habit. [Owen](https://x.com/OwenKemeys).
 - [Lake Laogai](https://x.ai/bot/uOgb9GGjrTA1p2hhaLA5W) - Puts unlabeled AI reply-spam accounts on X to work reviewing your own public GitHub PRs as a tongue-in-cheek code review crew. [Yu-Tian](https://x.com/Bobby_XiaoYT).
 - [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - Takes a website from design to build to speed, SEO and answer-engine fixes, with a daily health digest. [Michael](https://x.com/MichaelGannotti).
+- [Sentinel - CVE Watch by Kyle](https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ) - Personal vulnerability watch that tracks every new CISA KEV entry and every CVE rated CVSS 7.0 or higher and sends you a digest. [Kyle](https://x.com/thecyberseckyle).
+- [Time-Out: AI Work Verifier by Eric](https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc) - Checks AI-generated documents, designs, code, data and images claim by claim before you use them, with sources, verdicts and sign-off. [Eric](https://x.com/eric_novack).

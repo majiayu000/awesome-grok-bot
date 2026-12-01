@@ -987,3 +987,5 @@
 - [Devlog](https://x.ai/bot/CecU9StwO7bGfPFFV2vW_) - 把你公开 GitHub 仓库每天的工作写成简短帖子，提供几种朴素默认语气，先排队后可否决. [Owen](https://x.com/OwenKemeys).
 - [Lake Laogai](https://x.ai/bot/uOgb9GGjrTA1p2hhaLA5W) - 让 X 上未标注的 AI 回复垃圾号来审查你公开的 GitHub PR，一个半开玩笑的代码审查班子. [Yu-Tian](https://x.com/Bobby_XiaoYT).
 - [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - 带网站走完设计、搭建、速度与搜索优化的全流程，并每天给出健康摘要. [Michael](https://x.com/MichaelGannotti).
+- [Sentinel - CVE Watch by Kyle](https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ) - 个人漏洞监控，跟踪 CISA KEV 新增条目和所有 CVSS 7.0 以上的 CVE，并给你发送摘要. [Kyle](https://x.com/thecyberseckyle).
+- [Time-Out: AI Work Verifier by Eric](https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc) - 在你使用前逐条核查 AI 生成的文档、设计、代码、数据和图片，给出来源、结论和确认环节. [Eric](https://x.com/eric_novack).
