@@ -324,3 +324,4 @@
 - [Softagon Relay](https://x.ai/bot/Xe4LpCGaepuE-J2BYH363) - WhatsApp 助手，通过运行在机器人自己电脑上的开源网关读取、总结并回复你的聊天. [Hermes](https://x.com/hermes_alves).
 - [Spam Blocker](https://x.ai/bot/QZoj-ZM4KdquhNlhbrhyj) - 整理收件箱，邮件分类归档，退订营销邮件，并清理明显的垃圾邮件. [Robert](https://x.com/jazzmantxjr).
 - [Own Your Booking Page by Joel](https://x.ai/bot/FRSF9CznbSYTas2ECUDr4) - 在你自己的域名上搭建类似 Calendly 的预约页，含你的照片、15、30、60 分钟链接和日历忙闲检查. [Joel](https://x.com/joelcomm).
+- [Grok Bot Inbox](https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-) - 把你所有 Grok Bot 汇总到一个收件箱，全天检查它们，并且是唯一被允许通知你的 Bot. [Cuy](https://x.com/cuysheffield).

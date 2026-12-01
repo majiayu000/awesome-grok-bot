@@ -174669,6 +174669,27 @@
       "updated": "2026-12-01",
       "shelf": "raw",
       "source": "https://x.com/Planagram/status/2127465727971959170"
+    },
+    {
+      "slug": "grok-bot-inbox",
+      "name": "Grok Bot Inbox",
+      "author": {
+        "name": "Cuy",
+        "url": "https://x.com/cuysheffield"
+      },
+      "summary": "One inbox for all your Grok bots that checks them through the day and is the only bot allowed to notify you",
+      "summary_zh": "把你所有 Grok Bot 汇总到一个收件箱，全天检查它们，并且是唯一被允许通知你的 Bot",
+      "import": "https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/cuysheffield/status/2127626184892821716"
     }
   ]
 }
