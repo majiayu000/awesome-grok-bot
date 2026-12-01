@@ -806,3 +806,4 @@
 - [Retainer Pacer by Ariana](https://x.ai/bot/7aQrlrmXGoTc3TmR5jRRh) - 帮顾问和代理负责人跟踪包月工时或额度的消耗节奏，对比已用和预期用量，超速时提醒. [Ariana](https://x.com/shawtybee_arii).
 - [Shoebox by Pablo](https://x.ai/bot/0DGG7Ccs1ycKnWkoAEDUw) - 自由职业者和个人业务的后台助手，转发或拍下收据就能归档并与银行流水对账. [Pablo](https://x.com/KonectEaze).
 - [Options Desk by Jay](https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE) - 期权助手，扫描你的持仓寻找现金担保卖出看跌和备兑看涨的思路并算出年化收益，还会筛选财报前的卖出看跌. [Jay](https://x.com/CJVanventures).
+- [Make Me Money](https://x.ai/bot/GRdoAa6ILYyr32-L5cCMv) - 仅做研究的赚钱助手，先寻找并纸面测试合法的收入和交易想法，再放大稳定有效的做法. [Martyn](https://x.com/Monkytelavision).

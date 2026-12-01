@@ -661,3 +661,4 @@ Back to [README](../../README.md)
 - [Avery: First Desk Preview](https://x.ai/bot/nCS9olmPxNB5yA2cjWWup) - Drafts one sample reply to a customer email you paste, using only facts you give, and never sends anything. [Michael](https://x.com/MichaelLocus).
 - [Conversion Optimizer](https://x.ai/bot/3C2FYneOc-2jkngJALtum) - Starts from your URL, finds the flaws on your website that cost sales, and works out what customers really need to buy. [Constantin](https://x.com/consdi).
 - [Competitor Report Service by last](https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb) - Runs a done-for-you competitor report business for local service firms, taking paid orders and researching 3-5 local rivals from public sources. [last](https://x.com/Zaardaar).
+- [Creditor Academy Bot](https://x.ai/bot/weo7dwU2vC9pN_l5s2ujL) - Public website bot that answers visitor questions about the academy's courses and Masterclass and helps people get started. [Paulmichael](https://x.com/jamesx9x).

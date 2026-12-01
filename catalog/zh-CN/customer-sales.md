@@ -661,3 +661,4 @@
 - [Avery: First Desk Preview](https://x.ai/bot/nCS9olmPxNB5yA2cjWWup) - 针对你粘贴的客户邮件起草一条示例回复，只使用你提供的事实，绝不发送任何内容. [Michael](https://x.com/MichaelLocus).
 - [Conversion Optimizer](https://x.ai/bot/3C2FYneOc-2jkngJALtum) - 从你的网址出发，找出网站上拖累成交的缺陷，并分析客户真正需要什么才会购买. [Constantin](https://x.com/consdi).
 - [Competitor Report Service by last](https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb) - 为本地服务企业代运营竞品报告生意，接付费订单并用公开信息研究 3 到 5 家本地对手. [last](https://x.com/Zaardaar).
+- [Creditor Academy Bot](https://x.ai/bot/weo7dwU2vC9pN_l5s2ujL) - 网站公开客服 Bot，回答访客关于学院课程和大师课的问题，并引导他们开始报名. [Paulmichael](https://x.com/jamesx9x).

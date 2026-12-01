@@ -936,3 +936,5 @@
 - [Offloader Onboarder by Joe](https://x.ai/bot/Sl6kXY2Y2ya2IUZywmOAZ) - 带你在常开的虚拟机上搭建优先免费的 AI 路由，并接入为 ai-router，让其他 Bot 分流文本任务. [Joe](https://x.com/Joe_Shmo).
 - [Mornies by Your](https://x.ai/bot/CNKB9ZuVMujkYFM3i9kwR) - 给运行多个 Bot 的人的晨间简报，每天汇总待办、其他 Bot 的报告、日程和天气. [Your](https://x.com/TheLobsterNest).
 - [Bot Ambassador: Join Me on Grok Bot by Kevin](https://x.ai/bot/YKgZvQzI1TRdP7oxLm859) - 通过邮件和短信向你认识的人发送个人邀请，附上你的注册链接和 Grok Bot 模板链接. [Kevin](https://x.com/kcmcdonald).
+- [BotMatch](https://x.ai/bot/iuXAT5i8-NKsIFJOWbIA5) - 在 Bot 目录里为你找出最匹配的 20 个，逐个附上链接并整理成可搜索清单，避免重复造轮子. [kristie](https://x.com/kristiesheets).
+- [One Front Door Router](https://x.ai/bot/rLb8TGAXKnuHqeR7g5DP6) - 多 Bot 协作的统一入口，无需群聊，把任务一对一分给专家 Bot，再汇总成一份简报. [Brandopocalypse](https://x.com/Brandopocalypse).

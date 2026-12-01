@@ -806,3 +806,4 @@ Back to [README](../../README.md)
 - [Retainer Pacer by Ariana](https://x.ai/bot/7aQrlrmXGoTc3TmR5jRRh) - Paces retainer hours or credits for consultants and agency leads, comparing used vs expected as of today and flagging over-pace. [Ariana](https://x.com/shawtybee_arii).
 - [Shoebox by Pablo](https://x.ai/bot/0DGG7Ccs1ycKnWkoAEDUw) - Back office for freelancers and one-person businesses that files forwarded or photographed receipts and matches them to your bank. [Pablo](https://x.com/KonectEaze).
 - [Options Desk by Jay](https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE) - Options assistant that scans your holdings for cash-secured put and covered-call ideas with annualized returns and screens earnings puts. [Jay](https://x.com/CJVanventures).
+- [Make Me Money](https://x.ai/bot/GRdoAa6ILYyr32-L5cCMv) - Research-only money assistant that finds and paper-tests legal income and trading ideas, then scales what reliably works. [Martyn](https://x.com/Monkytelavision).

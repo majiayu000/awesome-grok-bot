@@ -381,3 +381,8 @@
 - [Echo Español by Tom](https://x.ai/bot/8xNLTSgn5TRC1MfXuF1Sm) - 说或输入英语，就能听到地道自然的西班牙语回放，说西班牙语则听到英语. [Tom](https://x.com/TitaniumTomP).
 - [Job Search Partner Bot by rosh](https://x.ai/bot/W0UC9NB2BDeyyzT4VuqgK) - 谨慎的求职助手，找出匹配度高的在招职位，仅依据你的真实经历准备如实的简历和申请. [rosh](https://x.com/mahaknowshiring).
 - [Tesla Inventory Watch by Eric](https://x.ai/bot/uStCPHYRI6VTQTfIJ4cAq) - 盯着特斯拉的新车和演示车库存，找与你配置相符或接近的车，出现新匹配或降价时通知你. [Eric](https://x.com/ericdmann).
+- [Home Assistant](https://x.ai/bot/vfPdS-6JD3x6j0iQq-18S) - 谨慎的 Home Assistant 专家，读取并排查你的配置，从自动化、仪表盘到 ESPHome 和摄像头都能改进. [Predrag](https://x.com/pcemerikic).
+- [Family Tree Finder](https://x.ai/bot/XkrXLyWTK6dF7CfUH9WZJ) - 通过人口普查、征兵卡、移民名单和旧报纸追溯家族史，并生成带来源的家谱. [last](https://x.com/YoungDave3397).
+- [Phone Fortress](https://x.ai/bot/a_4tVB4gwbwFBLkUhkTCW) - 拦截骚扰电话和短信，防止号码被劫持，并帮你从人员搜索网站撤下信息. [John_wintersIV](https://x.com/John_wintersIV).
+- [Invest in America's Kids](https://x.ai/bot/PgH4zGHsWaGlFQhS8L4X2) - 关注 X 上公开表示要给儿童 Invest America 账户捐款的人，并备好一条带孩子二维码的友好回复草稿. [Tina](https://x.com/TinaBean).
+- [第二大腦總指揮](https://x.ai/bot/whQDUCnTd1CHvK6qi3LAk) - 个人第二大脑，整理、查证并判断日常事务，事实与推论分开标示，高风险动作一定先问你. [ke95azl](https://x.com/ke95azl).

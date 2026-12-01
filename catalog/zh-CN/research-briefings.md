@@ -954,3 +954,4 @@
 - [Mining Deep Dive by David](https://x.ai/bot/-WNpkhDWvMrf-4O7iyaqu) - 矿业股和关键矿产的深度研究与工作日跟踪，提供通俗的公司深度报告和每天早间更新. [David](https://x.com/davideverist350).
 - [Banking Deep Dive by David](https://x.ai/bot/jzvVvdT52O_3egL8punxr) - 用通俗语言深度分析银行股，并在工作日早间关注银行倒闭、监管动作和加密银行牌照. [David](https://x.com/davideverist350).
 - [Morning Market Brief by David](https://x.ai/bot/qAzPp4CrDULDUqY2-pOrD) - 每天早晨发送简报，涵盖你的股票自选、市场动态以及你关注的通讯、Substack 和网站，并附可直接复制的摘要. [David](https://x.com/davideverist350).
+- [FuturesDesk Market Intelligence](https://x.ai/bot/pSirct2ElUzWLtEjoNSFT) - 呈现博彩预测市场的变动及原因，用 90 个精选来源研究数字背后的故事. [Willie](https://x.com/FuturesDeskHQ).

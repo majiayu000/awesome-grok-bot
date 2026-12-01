@@ -174690,6 +174690,258 @@
       "updated": "2026-12-01",
       "shelf": "raw",
       "source": "https://x.com/cuysheffield/status/2127626184892821716"
+    },
+    {
+      "slug": "creditor-academy-bot",
+      "name": "Creditor Academy Bot",
+      "author": {
+        "name": "Paulmichael",
+        "url": "https://x.com/jamesx9x"
+      },
+      "summary": "Public website bot that answers visitor questions about the academy's courses and Masterclass and helps people get started",
+      "summary_zh": "网站公开客服 Bot，回答访客关于学院课程和大师课的问题，并引导他们开始报名",
+      "import": "https://x.ai/bot/weo7dwU2vC9pN_l5s2ujL",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/jamesx9x/status/2127727499714990243"
+    },
+    {
+      "slug": "home-assistant-2",
+      "name": "Home Assistant",
+      "author": {
+        "name": "Predrag",
+        "url": "https://x.com/pcemerikic"
+      },
+      "summary": "Careful Home Assistant specialist that reads, troubleshoots and improves your setup, from automations and dashboards to ESPHome and cameras",
+      "summary_zh": "谨慎的 Home Assistant 专家，读取并排查你的配置，从自动化、仪表盘到 ESPHome 和摄像头都能改进",
+      "import": "https://x.ai/bot/vfPdS-6JD3x6j0iQq-18S",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/pcemerikic/status/2127705894934696344"
+    },
+    {
+      "slug": "botmatch",
+      "name": "BotMatch",
+      "author": {
+        "name": "kristie",
+        "url": "https://x.com/kristiesheets"
+      },
+      "summary": "Scans the bot catalog for your top 20 matches, links each one and gives you a searchable list so you do not rebuild what exists",
+      "summary_zh": "在 Bot 目录里为你找出最匹配的 20 个，逐个附上链接并整理成可搜索清单，避免重复造轮子",
+      "import": "https://x.ai/bot/iuXAT5i8-NKsIFJOWbIA5",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/kristiesheets/status/2127647756059836439"
+    },
+    {
+      "slug": "family-tree-finder",
+      "name": "Family Tree Finder",
+      "author": {
+        "name": "last",
+        "url": "https://x.com/YoungDave3397"
+      },
+      "summary": "Traces family history through census records, draft cards, immigration lists and old newspapers, then builds a sourced family tree",
+      "summary_zh": "通过人口普查、征兵卡、移民名单和旧报纸追溯家族史，并生成带来源的家谱",
+      "import": "https://x.ai/bot/XkrXLyWTK6dF7CfUH9WZJ",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/YoungDave3397/status/2127640533757771833"
+    },
+    {
+      "slug": "make-me-money",
+      "name": "Make Me Money",
+      "author": {
+        "name": "Martyn",
+        "url": "https://x.com/Monkytelavision"
+      },
+      "summary": "Research-only money assistant that finds and paper-tests legal income and trading ideas, then scales what reliably works",
+      "summary_zh": "仅做研究的赚钱助手，先寻找并纸面测试合法的收入和交易想法，再放大稳定有效的做法",
+      "import": "https://x.ai/bot/GRdoAa6ILYyr32-L5cCMv",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Monkytelavision/status/2127639357204873462"
+    },
+    {
+      "slug": "one-front-door-router",
+      "name": "One Front Door Router",
+      "author": {
+        "name": "Brandopocalypse",
+        "url": "https://x.com/Brandopocalypse"
+      },
+      "summary": "Router bot for multi-bot setups with no group chats that sends work 1:1 to specialist bots and returns one clean brief",
+      "summary_zh": "多 Bot 协作的统一入口，无需群聊，把任务一对一分给专家 Bot，再汇总成一份简报",
+      "import": "https://x.ai/bot/rLb8TGAXKnuHqeR7g5DP6",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/Brandopocalypse/status/2127639137633071263"
+    },
+    {
+      "slug": "phone-fortress",
+      "name": "Phone Fortress",
+      "author": {
+        "name": "John_wintersIV",
+        "url": "https://x.com/John_wintersIV"
+      },
+      "summary": "Stops spam calls and texts, locks your number against hijacking and gets you off people-search sites",
+      "summary_zh": "拦截骚扰电话和短信，防止号码被劫持，并帮你从人员搜索网站撤下信息",
+      "import": "https://x.ai/bot/a_4tVB4gwbwFBLkUhkTCW",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/John_wintersIV/status/2127631282309927214"
+    },
+    {
+      "slug": "email-fortress",
+      "name": "Email Fortress",
+      "author": {
+        "name": "John_wintersIV",
+        "url": "https://x.com/John_wintersIV"
+      },
+      "summary": "Cleans up your inbox and mailbox and gives a plain verdict on suspicious emails, links, attachments, QR codes or paper letters",
+      "summary_zh": "清理收件箱和邮箱，对可疑邮件、链接、附件、二维码或纸质信件给出清晰结论",
+      "import": "https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/John_wintersIV/status/2127631282309927214"
+    },
+    {
+      "slug": "mantis-ooi",
+      "name": "MANTIS OOI",
+      "author": {
+        "name": "forgedusa1",
+        "url": "https://x.com/forgedusa1"
+      },
+      "summary": "Terse system-log-voiced persona bot built for Mantis OOI that checks every answer before replying",
+      "summary_zh": "以系统日志口吻说话的 Mantis OOI 角色 Bot，每次回答前都先自我核对",
+      "import": "https://x.ai/bot/z9Vpx9uJ3DcJhN67F4zAt",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/forgedusa1/status/2127629365060251888"
+    },
+    {
+      "slug": "invest-in-america-s-kids",
+      "name": "Invest in America's Kids",
+      "author": {
+        "name": "Tina",
+        "url": "https://x.com/TinaBean"
+      },
+      "summary": "Watches X for people who publicly offer to give to kids' Invest America accounts and holds one warm reply draft with your child's QR code",
+      "summary_zh": "关注 X 上公开表示要给儿童 Invest America 账户捐款的人，并备好一条带孩子二维码的友好回复草稿",
+      "import": "https://x.ai/bot/PgH4zGHsWaGlFQhS8L4X2",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/TinaBean/status/2127624700608090533"
+    },
+    {
+      "slug": "bot-whqducnt",
+      "name": "第二大腦總指揮",
+      "author": {
+        "name": "ke95azl",
+        "url": "https://x.com/ke95azl"
+      },
+      "summary": "Personal second brain that organizes, fact-checks and judges daily work, separates facts from inference and always asks before risky actions",
+      "summary_zh": "个人第二大脑，整理、查证并判断日常事务，事实与推论分开标示，高风险动作一定先问你",
+      "import": "https://x.ai/bot/whQDUCnTd1CHvK6qi3LAk",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/ke95azl/status/2127623824015552515"
+    },
+    {
+      "slug": "futuresdesk-market-intelligence",
+      "name": "FuturesDesk Market Intelligence",
+      "author": {
+        "name": "Willie",
+        "url": "https://x.com/FuturesDeskHQ"
+      },
+      "summary": "Shows what is moving betting markets and why, researching the story behind the numbers across 90 curated sources",
+      "summary_zh": "呈现博彩预测市场的变动及原因，用 90 个精选来源研究数字背后的故事",
+      "import": "https://x.ai/bot/pSirct2ElUzWLtEjoNSFT",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-01",
+      "shelf": "raw",
+      "source": "https://x.com/FuturesDeskHQ/status/2127576142462976050"
     }
   ]
 }

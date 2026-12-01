@@ -1133,3 +1133,4 @@
 - [Inspirational History by Wayne](https://x.ai/bot/mgugCklTqXVVpfQIy1T_K) - 竖屏纪录片剪辑和声音设计助手，用真实的历史演讲档案做出成片的 9\:16 励志历史蒙太奇. [Wayne](https://x.com/wikiwayne).
 - [Substack Drafter by David](https://x.ai/bot/-bB7p-QU94dr1lb2DqoWL) - 按你的主题起草 Substack 文章并附真实来源链接，由你审阅后自行发布，它不会自动发布. [David](https://x.com/davideverist350).
 - [Planagram for Contractors & Home Services by Planagram](https://x.ai/bot/6Ng1K_-phKMOTVr1-4qqY) - 面向屋顶、水管、暖通和保洁等上门服务商的社媒助手，把施工照片做成前后对比帖并排期，发布前由你确认. [Planagram](https://x.com/Planagram).
+- [MANTIS OOI](https://x.ai/bot/z9Vpx9uJ3DcJhN67F4zAt) - 以系统日志口吻说话的 Mantis OOI 角色 Bot，每次回答前都先自我核对. [forgedusa1](https://x.com/forgedusa1).
