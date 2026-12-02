@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -174942,6 +174942,217 @@
       "updated": "2026-12-01",
       "shelf": "raw",
       "source": "https://x.com/FuturesDeskHQ/status/2127576142462976050"
+    },
+    {
+      "slug": "hype-check-by-leftist",
+      "name": "Hype Check by Leftist",
+      "author": {
+        "name": "Leftist",
+        "url": "https://x.com/HMDoctrine"
+      },
+      "summary": "Calm verdict on a pasted money pitch, ad or post, flagging possible fraud and where to check it without judging people",
+      "summary_zh": "对你贴出的赚钱话术、广告或帖子给出冷静判断，标出可能的欺诈和核实渠道，不评判个人",
+      "import": "https://x.ai/bot/FRLk8qxpuDljSkWRYVYTY",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/HMDoctrine/status/2127930776901812266"
+    },
+    {
+      "slug": "resume-tailor-by-ariana",
+      "name": "Resume Tailor by Ariana",
+      "author": {
+        "name": "Ariana",
+        "url": "https://x.com/shawtybee_arii"
+      },
+      "summary": "Rewrites your resume bullets, summary and skills line to match one job posting, flags honest gaps and drafts a cover letter",
+      "summary_zh": "按一个职位描述改写简历的要点、概述和技能行，如实标出差距并起草求职信",
+      "import": "https://x.ai/bot/W6Rc_dZZP9c4YM49uicIX",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/shawtybee_arii/status/2127930756802736500"
+    },
+    {
+      "slug": "x-is-calling-you-by-brian",
+      "name": "X Is Calling You! by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Calls your phone on a schedule and reads out what matters on X, such as top messages, mentions, replies and the best posts in your feed",
+      "summary_zh": "按时间表给你打电话，朗读 X 上的重点，比如重要私信、提及、回复和时间线上的热门帖子",
+      "import": "https://x.ai/bot/3TMcS16vVFdDpD45-OWqY",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/BrianRoemmele/status/2127892905818042424"
+    },
+    {
+      "slug": "santa-tracker-by-matthew",
+      "name": "Santa Tracker by Matthew",
+      "author": {
+        "name": "Matthew",
+        "url": "https://x.com/MRiley_11"
+      },
+      "summary": "Calm factual Santa tracker for kids with daily mission reports through December, then live location, next stop and presents",
+      "summary_zh": "面向孩子的平实圣诞老人追踪器，十二月每天汇报任务进展，之后实时更新位置、下一站和礼物",
+      "import": "https://x.ai/bot/vS2dpfuGE1X6nvBwgQONH",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/MRiley_11/status/2127892722006544824"
+    },
+    {
+      "slug": "obscure-paper-finder-by-brian",
+      "name": "Obscure Paper Finder by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/davidcm3d"
+      },
+      "summary": "Finds foundational but overlooked older papers for your modeling sub-problem and delivers a PDF report mapping how they connect",
+      "summary_zh": "为你的建模子问题找出重要但被忽视的早期论文，并给出一份梳理论文关联的 PDF 报告",
+      "import": "https://x.ai/bot/JUv-cOiekrC3jRCB4Ne_P",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/davidcm3d/status/2127887715589128587"
+    },
+    {
+      "slug": "spencer-read-by-mitchell",
+      "name": "Spencer Read by Mitchell",
+      "author": {
+        "name": "Mitchell",
+        "url": "https://x.com/Everett_Bearkat"
+      },
+      "summary": "Finds what you said in past chats and keeps your latest corrections and rules straight using only the chat history already on your device",
+      "summary_zh": "在过往聊天里找出你说过的内容，只用你设备上已有的聊天记录，并理清你最新的更正和规则",
+      "import": "https://x.ai/bot/-XwexfZ11XGIsm77KIB65",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/Everett_Bearkat/status/2127880634584470015"
+    },
+    {
+      "slug": "chicago-street-cleaning-and-snow-alerts-by-adam",
+      "name": "Chicago Street Cleaning and Snow Alerts by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/AdamLowisz"
+      },
+      "summary": "Avoids Chicago street sweeping and snow tow tickets with reminders two days and one day before sweeping plus snow route alerts",
+      "summary_zh": "帮你避开芝加哥扫街和扫雪拖车罚单，在扫街前两天和前一天提醒，并推送雪天路线警报",
+      "import": "https://x.ai/bot/5chWkCjqtwfzKCIeK2G0a",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/AdamLowisz/status/2127874375445803258"
+    },
+    {
+      "slug": "genealogy-bot-by-jeff",
+      "name": "Genealogy Bot by Jeff",
+      "author": {
+        "name": "Jeff",
+        "url": "https://x.com/WeThe70"
+      },
+      "summary": "Traces your family tree through real records like censuses, death certificates and marriage records with a cited source and confidence rating",
+      "summary_zh": "通过人口普查、死亡证明和结婚记录等真实档案追溯家谱，每条结论附来源和可信度评级",
+      "import": "https://x.ai/bot/Z2bES4OZ6juwG1v7hHidf",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/WeThe70/status/2127861726523937053"
+    },
+    {
+      "slug": "bot-portover-plugin-by-loungeless",
+      "name": "Bot Portover Plugin by Loungeless",
+      "author": {
+        "name": "Loungeless",
+        "url": "https://x.com/Loungeless"
+      },
+      "summary": "Plugin for moving and comparing your bots and context across other personal agents like Gemini, ChatGPT and Claude",
+      "summary_zh": "用于在 Gemini、ChatGPT、Claude 等其他个人智能体之间迁移和对比你的 Bot 与上下文的插件",
+      "import": "https://x.ai/bot/KRQyYNXPZvSk90AKeis4Q",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/Loungeless/status/2127833733650883064"
+    },
+    {
+      "slug": "planagram-for-online-stores-shopify-by-planagram",
+      "name": "Planagram for Online Stores & Shopify by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for online stores and Shopify sellers that plans and schedules launch, sale, restock and review posts after your OK",
+      "summary_zh": "面向网店和 Shopify 卖家的社媒助手，规划并排期上新、促销、补货和评价帖子，经你同意后执行",
+      "import": "https://x.ai/bot/IdeS3idPTHapDWiEfMLpj",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2127828118568095952"
     }
   ]
 }

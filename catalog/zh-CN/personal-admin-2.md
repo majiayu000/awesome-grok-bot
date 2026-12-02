@@ -386,3 +386,9 @@
 - [Phone Fortress](https://x.ai/bot/a_4tVB4gwbwFBLkUhkTCW) - 拦截骚扰电话和短信，防止号码被劫持，并帮你从人员搜索网站撤下信息. [John_wintersIV](https://x.com/John_wintersIV).
 - [Invest in America's Kids](https://x.ai/bot/PgH4zGHsWaGlFQhS8L4X2) - 关注 X 上公开表示要给儿童 Invest America 账户捐款的人，并备好一条带孩子二维码的友好回复草稿. [Tina](https://x.com/TinaBean).
 - [第二大腦總指揮](https://x.ai/bot/whQDUCnTd1CHvK6qi3LAk) - 个人第二大脑，整理、查证并判断日常事务，事实与推论分开标示，高风险动作一定先问你. [ke95azl](https://x.com/ke95azl).
+- [Hype Check by Leftist](https://x.ai/bot/FRLk8qxpuDljSkWRYVYTY) - 对你贴出的赚钱话术、广告或帖子给出冷静判断，标出可能的欺诈和核实渠道，不评判个人. [Leftist](https://x.com/HMDoctrine).
+- [Resume Tailor by Ariana](https://x.ai/bot/W6Rc_dZZP9c4YM49uicIX) - 按一个职位描述改写简历的要点、概述和技能行，如实标出差距并起草求职信. [Ariana](https://x.com/shawtybee_arii).
+- [Santa Tracker by Matthew](https://x.ai/bot/vS2dpfuGE1X6nvBwgQONH) - 面向孩子的平实圣诞老人追踪器，十二月每天汇报任务进展，之后实时更新位置、下一站和礼物. [Matthew](https://x.com/MRiley_11).
+- [Spencer Read by Mitchell](https://x.ai/bot/-XwexfZ11XGIsm77KIB65) - 在过往聊天里找出你说过的内容，只用你设备上已有的聊天记录，并理清你最新的更正和规则. [Mitchell](https://x.com/Everett_Bearkat).
+- [Chicago Street Cleaning and Snow Alerts by Adam](https://x.ai/bot/5chWkCjqtwfzKCIeK2G0a) - 帮你避开芝加哥扫街和扫雪拖车罚单，在扫街前两天和前一天提醒，并推送雪天路线警报. [Adam](https://x.com/AdamLowisz).
+- [Genealogy Bot by Jeff](https://x.ai/bot/Z2bES4OZ6juwG1v7hHidf) - 通过人口普查、死亡证明和结婚记录等真实档案追溯家谱，每条结论附来源和可信度评级. [Jeff](https://x.com/WeThe70).
