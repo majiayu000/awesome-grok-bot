@@ -957,3 +957,4 @@
 - [FuturesDesk Market Intelligence](https://x.ai/bot/pSirct2ElUzWLtEjoNSFT) - 呈现博彩预测市场的变动及原因，用 90 个精选来源研究数字背后的故事. [Willie](https://x.com/FuturesDeskHQ).
 - [X Is Calling You! by Brian](https://x.ai/bot/3TMcS16vVFdDpD45-OWqY) - 按时间表给你打电话，朗读 X 上的重点，比如重要私信、提及、回复和时间线上的热门帖子. [Brian](https://x.com/BrianRoemmele).
 - [Obscure Paper Finder by Brian](https://x.ai/bot/JUv-cOiekrC3jRCB4Ne_P) - 为你的建模子问题找出重要但被忽视的早期论文，并给出一份梳理论文关联的 PDF 报告. [Brian](https://x.com/davidcm3d).
+- [Civic Watchdog](https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q) - 面向美国任意城市、县或机构的无党派公共记录研究员，追踪政府资金、合同和投票，并说明谁受益、谁买单. [Lars](https://x.com/LibertarianLars).

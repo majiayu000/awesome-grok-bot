@@ -175386,6 +175386,27 @@
       "updated": "2026-12-02",
       "shelf": "raw",
       "source": "https://x.com/JamesHu27192912/status/2127918306589856167"
+    },
+    {
+      "slug": "civic-watchdog",
+      "name": "Civic Watchdog",
+      "author": {
+        "name": "Lars",
+        "url": "https://x.com/LibertarianLars"
+      },
+      "summary": "Nonpartisan public records researcher for any US city, county or agency that follows government money, contracts and votes and shows who benefits and who pays",
+      "summary_zh": "面向美国任意城市、县或机构的无党派公共记录研究员，追踪政府资金、合同和投票，并说明谁受益、谁买单",
+      "import": "https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/LibertarianLars/status/2127982969751286016"
     }
   ]
 }
