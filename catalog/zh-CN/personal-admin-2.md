@@ -392,3 +392,8 @@
 - [Spencer Read by Mitchell](https://x.ai/bot/-XwexfZ11XGIsm77KIB65) - 在过往聊天里找出你说过的内容，只用你设备上已有的聊天记录，并理清你最新的更正和规则. [Mitchell](https://x.com/Everett_Bearkat).
 - [Chicago Street Cleaning and Snow Alerts by Adam](https://x.ai/bot/5chWkCjqtwfzKCIeK2G0a) - 帮你避开芝加哥扫街和扫雪拖车罚单，在扫街前两天和前一天提醒，并推送雪天路线警报. [Adam](https://x.com/AdamLowisz).
 - [Genealogy Bot by Jeff](https://x.ai/bot/Z2bES4OZ6juwG1v7hHidf) - 通过人口普查、死亡证明和结婚记录等真实档案追溯家谱，每条结论附来源和可信度评级. [Jeff](https://x.com/WeThe70).
+- [The De-Scryptor](https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv) - 反向转写抄录员，把任意词语、短语或符号追溯到最早的词源、读音和字形演变. [Napištu](https://x.com/napistu).
+- [Housefile](https://x.ai/bot/sFIYok3zXVRtAZAcdAi5I) - 用小票、照片或笔记建立私人家用档案，记录电器、保修和维修，并查找对应的说明书. [Sam](https://x.com/SamE1311025).
+- [Math Gap Finder](https://x.ai/bot/HX533PisG_-SBEVSiWU0U) - 发一张学生数学错题照片，得到直白的诊断和技能树，指出该先补哪项基础. [Presence](https://x.com/PresencePai).
+- [Wedding Planner Bot](https://x.ai/bot/SIM9dCTqbocxndyIgA_IG) - 免费婚礼策划助手，一次问一个问题，陪新人把整场婚礼从头规划到尾. [Moe](https://x.com/MoeAmmo).
+- [Harley](https://x.ai/bot/ZDk74k8G7rBsFxLj99a9B) - 友好的个人助理，拥有自己的电脑，替你处理工作和日常生活里的实际事务. [JamesHu27192912](https://x.com/JamesHu27192912).

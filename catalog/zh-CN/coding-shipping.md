@@ -989,3 +989,4 @@
 - [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - 带网站走完设计、搭建、速度与搜索优化的全流程，并每天给出健康摘要. [Michael](https://x.com/MichaelGannotti).
 - [Sentinel - CVE Watch by Kyle](https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ) - 个人漏洞监控，跟踪 CISA KEV 新增条目和所有 CVSS 7.0 以上的 CVE，并给你发送摘要. [Kyle](https://x.com/thecyberseckyle).
 - [Time-Out: AI Work Verifier by Eric](https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc) - 在你使用前逐条核查 AI 生成的文档、设计、代码、数据和图片，给出来源、结论和确认环节. [Eric](https://x.com/eric_novack).
+- [화이트해커](https://x.ai/bot/AJmelhn7Mqk0WI-xNXRIq) - 偏防守的白帽安全助手，只读检查你自己或已授权的网站和电脑，并从防御角度讲解攻击手法. [NOW](https://x.com/NOW0K).

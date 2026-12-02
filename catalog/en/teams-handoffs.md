@@ -939,3 +939,4 @@ Back to [README](../../README.md)
 - [BotMatch](https://x.ai/bot/iuXAT5i8-NKsIFJOWbIA5) - Scans the bot catalog for your top 20 matches, links each one and gives you a searchable list so you do not rebuild what exists. [kristie](https://x.com/kristiesheets).
 - [One Front Door Router](https://x.ai/bot/rLb8TGAXKnuHqeR7g5DP6) - Router bot for multi-bot setups with no group chats that sends work 1\:1 to specialist bots and returns one clean brief. [Brandopocalypse](https://x.com/Brandopocalypse).
 - [Bot Portover Plugin by Loungeless](https://x.ai/bot/KRQyYNXPZvSk90AKeis4Q) - Plugin for moving and comparing your bots and context across other personal agents like Gemini, ChatGPT and Claude. [Loungeless](https://x.com/Loungeless).
+- [Chief of Staff Command](https://x.ai/bot/SrLDAxXUTlogOgpIh5Oly) - Front-door coordinator that keeps one set of rules and routes work to the right specialist among your own bots. [Hulkanator](https://x.com/Hulkanator100).

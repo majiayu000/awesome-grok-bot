@@ -939,3 +939,4 @@
 - [BotMatch](https://x.ai/bot/iuXAT5i8-NKsIFJOWbIA5) - 在 Bot 目录里为你找出最匹配的 20 个，逐个附上链接并整理成可搜索清单，避免重复造轮子. [kristie](https://x.com/kristiesheets).
 - [One Front Door Router](https://x.ai/bot/rLb8TGAXKnuHqeR7g5DP6) - 多 Bot 协作的统一入口，无需群聊，把任务一对一分给专家 Bot，再汇总成一份简报. [Brandopocalypse](https://x.com/Brandopocalypse).
 - [Bot Portover Plugin by Loungeless](https://x.ai/bot/KRQyYNXPZvSk90AKeis4Q) - 用于在 Gemini、ChatGPT、Claude 等其他个人智能体之间迁移和对比你的 Bot 与上下文的插件. [Loungeless](https://x.com/Loungeless).
+- [Chief of Staff Command](https://x.ai/bot/SrLDAxXUTlogOgpIh5Oly) - 你自己多个机器人的总入口，统一一套规则，把任务分派给合适的专家并检查进度. [Hulkanator](https://x.com/Hulkanator100).

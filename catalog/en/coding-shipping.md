@@ -989,3 +989,4 @@ Back to [README](../../README.md)
 - [Site Smith](https://x.ai/bot/2C8EaiXt3mEZbm3FXGlUF) - Takes a website from design to build to speed, SEO and answer-engine fixes, with a daily health digest. [Michael](https://x.com/MichaelGannotti).
 - [Sentinel - CVE Watch by Kyle](https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ) - Personal vulnerability watch that tracks every new CISA KEV entry and every CVE rated CVSS 7.0 or higher and sends you a digest. [Kyle](https://x.com/thecyberseckyle).
 - [Time-Out: AI Work Verifier by Eric](https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc) - Checks AI-generated documents, designs, code, data and images claim by claim before you use them, with sources, verdicts and sign-off. [Eric](https://x.com/eric_novack).
+- [화이트해커](https://x.ai/bot/AJmelhn7Mqk0WI-xNXRIq) - Defense-focused white hat security assistant that read-only audits your own or authorized sites and PCs and teaches attacks from the defender side. [NOW](https://x.com/NOW0K).

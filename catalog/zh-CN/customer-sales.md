@@ -662,3 +662,4 @@
 - [Conversion Optimizer](https://x.ai/bot/3C2FYneOc-2jkngJALtum) - 从你的网址出发，找出网站上拖累成交的缺陷，并分析客户真正需要什么才会购买. [Constantin](https://x.com/consdi).
 - [Competitor Report Service by last](https://x.ai/bot/VA2I0yp0uo6I_Z2LBgGxb) - 为本地服务企业代运营竞品报告生意，接付费订单并用公开信息研究 3 到 5 家本地对手. [last](https://x.com/Zaardaar).
 - [Creditor Academy Bot](https://x.ai/bot/weo7dwU2vC9pN_l5s2ujL) - 网站公开客服 Bot，回答访客关于学院课程和大师课的问题，并引导他们开始报名. [Paulmichael](https://x.com/jamesx9x).
+- [Pet Sitter Desk](https://x.ai/bot/-Ii6UgdasA-_rwIFcuoO0) - 个体宠物保姆的免费后台，管理客户名单，用照片生成探访报告，并开具每周账单. [Calix](https://x.com/CaliLumberJack).

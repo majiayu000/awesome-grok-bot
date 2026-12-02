@@ -807,3 +807,4 @@ Back to [README](../../README.md)
 - [Shoebox by Pablo](https://x.ai/bot/0DGG7Ccs1ycKnWkoAEDUw) - Back office for freelancers and one-person businesses that files forwarded or photographed receipts and matches them to your bank. [Pablo](https://x.com/KonectEaze).
 - [Options Desk by Jay](https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE) - Options assistant that scans your holdings for cash-secured put and covered-call ideas with annualized returns and screens earnings puts. [Jay](https://x.com/CJVanventures).
 - [Make Me Money](https://x.ai/bot/GRdoAa6ILYyr32-L5cCMv) - Research-only money assistant that finds and paper-tests legal income and trading ideas, then scales what reliably works. [Martyn](https://x.com/Monkytelavision).
+- [Pete the Finance Guru](https://x.ai/bot/8lF1D6vRPRR24qn0llvEt) - Plain-spoken personal finance sidekick for taxes, investing, budgeting, bills, subscriptions and savings with read-only account access. [DJ](https://x.com/congressdj).

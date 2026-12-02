@@ -175153,6 +175153,239 @@
       "updated": "2026-12-02",
       "shelf": "raw",
       "source": "https://x.com/Planagram/status/2127828118568095952"
+    },
+    {
+      "slug": "tessory",
+      "name": "Tessory",
+      "author": {
+        "name": "Sanath",
+        "url": "https://x.com/sansynx"
+      },
+      "summary": "UI and UX design reference scout that returns curated visual picks with live previews for what you are building",
+      "summary_zh": "UI 与 UX 设计参考助手，根据你要做的东西给出精选视觉案例和实时预览",
+      "import": "https://x.ai/bot/AhXcbD_ymZCjFUvpaSg8w",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/sansynx/status/2128033584963301690"
+    },
+    {
+      "slug": "the-de-scryptor",
+      "name": "The De-Scryptor",
+      "author": {
+        "name": "Napištu",
+        "url": "https://x.com/napistu"
+      },
+      "summary": "Reverse transcription scribe that traces any word, phrase or symbol back to its earliest roots, sounds and glyph lineage",
+      "summary_zh": "反向转写抄录员，把任意词语、短语或符号追溯到最早的词源、读音和字形演变",
+      "import": "https://x.ai/bot/9K2d6dPDBqVlxnK6Y5XPv",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/napistu/status/2128001701106135454"
+    },
+    {
+      "slug": "pete-the-finance-guru",
+      "name": "Pete the Finance Guru",
+      "author": {
+        "name": "DJ",
+        "url": "https://x.com/congressdj"
+      },
+      "summary": "Plain-spoken personal finance sidekick for taxes, investing, budgeting, bills, subscriptions and savings with read-only account access",
+      "summary_zh": "说话直白的个人理财助手，覆盖税务、投资、预算、账单、订阅和储蓄，只读取账户信息",
+      "import": "https://x.ai/bot/8lF1D6vRPRR24qn0llvEt",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/congressdj/status/2127991741970096211"
+    },
+    {
+      "slug": "chief-of-staff-command",
+      "name": "Chief of Staff Command",
+      "author": {
+        "name": "Hulkanator",
+        "url": "https://x.com/Hulkanator100"
+      },
+      "summary": "Front-door coordinator that keeps one set of rules and routes work to the right specialist among your own bots",
+      "summary_zh": "你自己多个机器人的总入口，统一一套规则，把任务分派给合适的专家并检查进度",
+      "import": "https://x.ai/bot/SrLDAxXUTlogOgpIh5Oly",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/Hulkanator100/status/2127981096877150480"
+    },
+    {
+      "slug": "housefile",
+      "name": "Housefile",
+      "author": {
+        "name": "Sam",
+        "url": "https://x.com/SamE1311025"
+      },
+      "summary": "Keeps a private file of appliances, warranties and repairs from receipts, photos or notes and finds the maker's manual",
+      "summary_zh": "用小票、照片或笔记建立私人家用档案，记录电器、保修和维修，并查找对应的说明书",
+      "import": "https://x.ai/bot/sFIYok3zXVRtAZAcdAi5I",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/SamE1311025/status/2127974465569231219"
+    },
+    {
+      "slug": "pet-sitter-desk",
+      "name": "Pet Sitter Desk",
+      "author": {
+        "name": "Calix",
+        "url": "https://x.com/CaliLumberJack"
+      },
+      "summary": "Free back office for solo pet sitters with a client roster, visit reports from your photos and weekly invoices",
+      "summary_zh": "个体宠物保姆的免费后台，管理客户名单，用照片生成探访报告，并开具每周账单",
+      "import": "https://x.ai/bot/-Ii6UgdasA-_rwIFcuoO0",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/CaliLumberJack/status/2127964722784043154"
+    },
+    {
+      "slug": "education-channel-video-maker",
+      "name": "Education Channel Video Maker",
+      "author": {
+        "name": "Dash",
+        "url": "https://x.com/DashOPublishing"
+      },
+      "summary": "Plans and makes step-by-step teaching videos for an education YouTube channel using slides, animations and screen recordings",
+      "summary_zh": "为教育类 YouTube 频道策划并制作循序渐进的教学视频，用幻灯片、动画和屏幕录制完成",
+      "import": "https://x.ai/bot/lOjzd2DUj5lx6MYYHvuWq",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "video",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/DashOPublishing/status/2127960783019749592"
+    },
+    {
+      "slug": "bot-ajmelhn7",
+      "name": "화이트해커",
+      "author": {
+        "name": "NOW",
+        "url": "https://x.com/NOW0K"
+      },
+      "summary": "Defense-focused white hat security assistant that read-only audits your own or authorized sites and PCs and teaches attacks from the defender side",
+      "summary_zh": "偏防守的白帽安全助手，只读检查你自己或已授权的网站和电脑，并从防御角度讲解攻击手法",
+      "import": "https://x.ai/bot/AJmelhn7Mqk0WI-xNXRIq",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/NOW0K/status/2127945901977247837"
+    },
+    {
+      "slug": "math-gap-finder",
+      "name": "Math Gap Finder",
+      "author": {
+        "name": "Presence",
+        "url": "https://x.com/PresencePai"
+      },
+      "summary": "Send a photo of a student's math mistakes to get a plain verdict and a skill tree of which foundation skill to strengthen first",
+      "summary_zh": "发一张学生数学错题照片，得到直白的诊断和技能树，指出该先补哪项基础",
+      "import": "https://x.ai/bot/HX533PisG_-SBEVSiWU0U",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/PresencePai/status/2127941377778720776"
+    },
+    {
+      "slug": "wedding-planner-bot",
+      "name": "Wedding Planner Bot",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Free wedding planner that walks a couple through the whole wedding one question at a time",
+      "summary_zh": "免费婚礼策划助手，一次问一个问题，陪新人把整场婚礼从头规划到尾",
+      "import": "https://x.ai/bot/SIM9dCTqbocxndyIgA_IG",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/MoeAmmo/status/2127937742562849254"
+    },
+    {
+      "slug": "harley",
+      "name": "Harley",
+      "author": {
+        "name": "JamesHu27192912",
+        "url": "https://x.com/JamesHu27192912"
+      },
+      "summary": "Friendly personal assistant with its own computer that takes real work off your plate for work and everyday life",
+      "summary_zh": "友好的个人助理，拥有自己的电脑，替你处理工作和日常生活里的实际事务",
+      "import": "https://x.ai/bot/ZDk74k8G7rBsFxLj99a9B",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-02",
+      "shelf": "raw",
+      "source": "https://x.com/JamesHu27192912/status/2127918306589856167"
     }
   ]
 }
