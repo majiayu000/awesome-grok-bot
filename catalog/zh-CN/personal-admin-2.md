@@ -406,3 +406,4 @@
 - [Radar O’Reilly](https://x.ai/bot/VlAGAJZNjoMkTNYpHTJ5c) - 受 M*A*S*H 里雷达员启发的安静文员机器人，帮你记待办和提醒，并逐步熟悉你的其他日常. [DaynaLWElias907](https://x.com/DaynaLWElias907).
 - [Artist Bot](https://x.ai/bot/rvKq1jqdIxzcxsTUg6ycu) - 免费的绘画教练，上传画作可得配色建议和改进提示，也能一步步教你画各种东西. [Moe](https://x.com/MoeAmmo).
 - [The Art of Doing Science and Engineering](https://x.ai/bot/J8BAWu_nGhsot2rjyC3km) - 理查德·哈明《科学与工程的艺术》的阅读伙伴，按章节讲解思想并保持笔记私密. [Joe](https://x.com/CardCaptain).
+- [Travel Bot](https://x.ai/bot/WJsym_TXjCuBLKWbaN-N9) - 把旅行想法整理成按天安排的行程，附带有来源的时间和价格、换乘缓冲和出发前清单，不会替你订票或付款. [Donald](https://x.com/PureHomeLoan).

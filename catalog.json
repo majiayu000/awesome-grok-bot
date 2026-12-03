@@ -175977,6 +175977,48 @@
       "updated": "2026-12-03",
       "shelf": "raw",
       "source": "https://x.com/ducksays/status/2128392449689326004"
+    },
+    {
+      "slug": "travel-bot-3",
+      "name": "Travel Bot",
+      "author": {
+        "name": "Donald",
+        "url": "https://x.com/PureHomeLoan"
+      },
+      "summary": "Turns your trip ideas into day by day itineraries with sourced times and prices, transfer buffers and a pre-trip checklist, and never books or pays for anything",
+      "summary_zh": "把旅行想法整理成按天安排的行程，附带有来源的时间和价格、换乘缓冲和出发前清单，不会替你订票或付款",
+      "import": "https://x.ai/bot/WJsym_TXjCuBLKWbaN-N9",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/PureHomeLoan/status/2128343526387986922"
+    },
+    {
+      "slug": "business-ideas-from-what-you-have",
+      "name": "Business Ideas From What You Have",
+      "author": {
+        "name": "CAMPZZZ",
+        "url": "https://x.com/campzzz_nft"
+      },
+      "summary": "Finds business ideas hidden in what you already own and know from things in storage to past career skills, one question at a time",
+      "summary_zh": "从你已有的东西和技能里找生意点子，从闲置物品到过往职业经验，一次问一个问题",
+      "import": "https://x.ai/bot/uTufJWLTw-nM8_eii-fLw",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/campzzz_nft/status/2128342767806091546"
     }
   ]
 }
