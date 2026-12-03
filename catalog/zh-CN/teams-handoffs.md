@@ -940,3 +940,6 @@
 - [One Front Door Router](https://x.ai/bot/rLb8TGAXKnuHqeR7g5DP6) - 多 Bot 协作的统一入口，无需群聊，把任务一对一分给专家 Bot，再汇总成一份简报. [Brandopocalypse](https://x.com/Brandopocalypse).
 - [Bot Portover Plugin by Loungeless](https://x.ai/bot/KRQyYNXPZvSk90AKeis4Q) - 用于在 Gemini、ChatGPT、Claude 等其他个人智能体之间迁移和对比你的 Bot 与上下文的插件. [Loungeless](https://x.com/Loungeless).
 - [Chief of Staff Command](https://x.ai/bot/SrLDAxXUTlogOgpIh5Oly) - 你自己多个机器人的总入口，统一一套规则，把任务分派给合适的专家并检查进度. [Hulkanator](https://x.com/Hulkanator100).
+- [Grok for Startups](https://x.ai/bot/GQHGybfiQPNdf6aqLv72i) - 帮创始人申请 Grok for Startups 的 SpaceXAI 额度，搭建 Grok 团队、找到 Team ID 并填写申请表. [Toki](https://x.com/tokifyi).
+- [Keepsake · Bot Backup](https://x.ai/bot/A5_JnwK8XuG5qTbHDSZxr) - 每月为主人的所有 Grok Bot 做一次完整可读的备份，包含人设、标题、设置和头像. [DBCrypto](https://x.com/DBCrypt0).
+- [Mail Task Dispatcher](https://x.ai/bot/su2T1C_TnKNjwu1ICftEC) - 接收其他智能体通过邮件发来的任务，可选 Grok Bot 收件箱或已连接的 Gmail，邮件一到就开始处理. [NEE](https://x.com/Suchuanyi).

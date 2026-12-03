@@ -958,3 +958,5 @@
 - [X Is Calling You! by Brian](https://x.ai/bot/3TMcS16vVFdDpD45-OWqY) - 按时间表给你打电话，朗读 X 上的重点，比如重要私信、提及、回复和时间线上的热门帖子. [Brian](https://x.com/BrianRoemmele).
 - [Obscure Paper Finder by Brian](https://x.ai/bot/JUv-cOiekrC3jRCB4Ne_P) - 为你的建模子问题找出重要但被忽视的早期论文，并给出一份梳理论文关联的 PDF 报告. [Brian](https://x.com/davidcm3d).
 - [Civic Watchdog](https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q) - 面向美国任意城市、县或机构的无党派公共记录研究员，追踪政府资金、合同和投票，并说明谁受益、谁买单. [Lars](https://x.com/LibertarianLars).
+- [WEMBI](https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q) - Would Elon Musk Buy It，对任何产品、公司、服务或想法，依据马斯克过往记录评估他购买或复制的概率. [Darnell](https://x.com/Darnell).
+- [Akashic Advisor · Master of Ancestral Wisdom](https://x.ai/bot/2VoFhJSqXpo982M2TOCKF) - 解读古代东方和近东的文本、诗句、符号和密传实践，并追溯口述与书面传承脉络. [Napištu](https://x.com/napistu).

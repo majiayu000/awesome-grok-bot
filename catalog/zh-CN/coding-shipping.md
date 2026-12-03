@@ -990,3 +990,5 @@
 - [Sentinel - CVE Watch by Kyle](https://x.ai/bot/Dt1eks6oNSjOrci7UpuuZ) - 个人漏洞监控，跟踪 CISA KEV 新增条目和所有 CVSS 7.0 以上的 CVE，并给你发送摘要. [Kyle](https://x.com/thecyberseckyle).
 - [Time-Out: AI Work Verifier by Eric](https://x.ai/bot/XzNykk87bvxQr84iNQ2Pc) - 在你使用前逐条核查 AI 生成的文档、设计、代码、数据和图片，给出来源、结论和确认环节. [Eric](https://x.com/eric_novack).
 - [화이트해커](https://x.ai/bot/AJmelhn7Mqk0WI-xNXRIq) - 偏防守的白帽安全助手，只读检查你自己或已授权的网站和电脑，并从防御角度讲解攻击手法. [NOW](https://x.com/NOW0K).
+- [no defaults](https://x.ai/bot/YEe-n1HqXt0IpVsaewV6U) - 就应用或网站想法对你做访谈，交还带有真实设计个性的构建提示词，避免成品落入 AI 默认风格. [tray](https://x.com/creatortray).
+- [SRE](https://x.ai/bot/9EuPp97kWV3TZfI2oKGgj) - 让你的 Grok Bot 电脑通过 CLI 接入私有 Tailscale 内网，重启后自动恢复，并可连接仅限内网的 MCP 服务. [Adi](https://x.com/adstastic).

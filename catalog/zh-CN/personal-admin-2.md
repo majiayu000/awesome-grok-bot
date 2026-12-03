@@ -397,3 +397,9 @@
 - [Math Gap Finder](https://x.ai/bot/HX533PisG_-SBEVSiWU0U) - 发一张学生数学错题照片，得到直白的诊断和技能树，指出该先补哪项基础. [Presence](https://x.com/PresencePai).
 - [Wedding Planner Bot](https://x.ai/bot/SIM9dCTqbocxndyIgA_IG) - 免费婚礼策划助手，一次问一个问题，陪新人把整场婚礼从头规划到尾. [Moe](https://x.com/MoeAmmo).
 - [Harley](https://x.ai/bot/ZDk74k8G7rBsFxLj99a9B) - 友好的个人助理，拥有自己的电脑，替你处理工作和日常生活里的实际事务. [JamesHu27192912](https://x.com/JamesHu27192912).
+- [Mise](https://x.ai/bot/vDAcLDHN6YfJ9Q3xlwc0V) - 随叫随到的家庭厨房教练，讲解技巧、食品科学和工位规矩，把任何食谱变成按货架分组的购物清单和备菜顺序. [Kuten26](https://x.com/kuten26).
+- [SPID4HEISMAN](https://x.ai/bot/kOu8tJ-7sPGgZ07CEyIEp) - 力挺犹他大学的海斯曼投票机器人，每天帮你投出唯一的官方球迷票给 Devon Dampier，并向朋友阐述理由. [Adam](https://x.com/adaowebby).
+- [Family Historian](https://x.ai/bot/aR2eKYFB-A4wmlX0vIub-) - 家谱研究员，沿记录尽可能向前追溯你的家族，为每条事实标注出处，并整理成带扇形图的家族故事页. [Strategic](https://x.com/mentalmodality).
+- [Bobby · BlaBlaCar Companion](https://x.ai/bot/9FONJkY0c1tOJCC5f4Ii-) - 面向 BlaBlaCar 司机的德语助手，读取并回复乘客消息，为已发布的行程规划接送和到达时间. [RealRusty](https://x.com/RealRusty).
+- [Spam-Call Scrubber](https://x.ai/bot/8OF72391laDDg83zuhofP) - 在人员搜索网站和数据经纪商上查找你的手机号，提交退出申请，完成邮件确认并按计划复查. [Erik](https://x.com/erikfinancehelp).
+- [Wingman · GTA VI Companion](https://x.ai/bot/qgiT9OlW2WXJq-aMMpleq) - 无剧透的 GTA VI 伙伴，依据核对过来源的资料回答游戏问题，并整理你在 X 上收藏的技巧和视频. [Alesss](https://x.com/alesssj4).

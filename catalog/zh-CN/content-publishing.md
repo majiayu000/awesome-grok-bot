@@ -1137,3 +1137,9 @@
 - [Planagram for Online Stores & Shopify by Planagram](https://x.ai/bot/IdeS3idPTHapDWiEfMLpj) - 面向网店和 Shopify 卖家的社媒助手，规划并排期上新、促销、补货和评价帖子，经你同意后执行. [Planagram](https://x.com/Planagram).
 - [Tessory](https://x.ai/bot/AhXcbD_ymZCjFUvpaSg8w) - UI 与 UX 设计参考助手，根据你要做的东西给出精选视觉案例和实时预览. [Sanath](https://x.com/sansynx).
 - [Education Channel Video Maker](https://x.ai/bot/lOjzd2DUj5lx6MYYHvuWq) - 为教育类 YouTube 频道策划并制作循序渐进的教学视频，用幻灯片、动画和屏幕录制完成. [Dash](https://x.com/DashOPublishing).
+- [Tutor Parent Update Writer](https://x.ai/bot/72lpif9Hi7EA5b9LEin25) - 把辅导课的粗略笔记整理成简短的家长短信和稍长的邮件，包含学了什么、一个进步、一项练习和下一步. [Ariana](https://x.com/shawtybee_arii).
+- [Planagram for Coaches & Consultants](https://x.ai/bot/yEl323WhRXq9DojHyzuZ7) - 面向教练和顾问的 AI 社交媒体经理，规划并排期技巧、客户成果、网络研讨会推广和 LinkedIn 观点帖. [Planagram](https://x.com/Planagram).
+- [Planagram for Photographers](https://x.ai/bot/DefwItAVPnfnisVAqIs_n) - 面向摄影师的 AI 社交媒体经理，规划并排期作品集帖子、档期空位、幕后花絮和迷你拍摄推广. [Planagram](https://x.com/Planagram).
+- [Stick Cut](https://x.ai/bot/rET0A-uXf1XKqb_z5vjwl) - 把有两面性的概念做成循环播放的火柴人讲解动画，适用于 X、Reels 或 TikTok，由你自己发布. [Michael](https://x.com/MichaelHeckert).
+- [Social Octopus](https://x.ai/bot/eC9Tx42KOw7M7cc43WPV4) - 从你的网站学习品牌调性，免费交付成品内容，如设计好的轮播图、Stories、Reels 和文案. [Nemanja](https://x.com/moonya_ai).
+- [Planagram for Law Firms](https://x.ai/bot/MSbGuMYzA0JFCeOnunZQ2) - 面向律所的 AI 社交媒体经理，规划并排期通俗易懂的法律提示、律所动态、常见问题和社区帖子，不提供法律建议. [Planagram](https://x.com/Planagram).

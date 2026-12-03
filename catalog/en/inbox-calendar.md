@@ -326,3 +326,4 @@ Back to [README](../../README.md)
 - [Own Your Booking Page by Joel](https://x.ai/bot/FRSF9CznbSYTas2ECUDr4) - Builds a Calendly-style booking page on your domain with your photo, 15/30/60-minute links and calendar busy-time checks. [Joel](https://x.com/joelcomm).
 - [Grok Bot Inbox](https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-) - One inbox for all your Grok bots that checks them through the day and is the only bot allowed to notify you. [Cuy](https://x.com/cuysheffield).
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - Cleans up your inbox and mailbox and gives a plain verdict on suspicious emails, links, attachments, QR codes or paper letters. [John_wintersIV](https://x.com/John_wintersIV).
+- [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - Public front desk and security watch for one owner that reads mail sent to your public address and drafts replies for your exact yes. [Hulkanator](https://x.com/Hulkanator100).

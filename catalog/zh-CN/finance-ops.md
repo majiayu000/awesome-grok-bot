@@ -808,3 +808,5 @@
 - [Options Desk by Jay](https://x.ai/bot/t_8AzTe88Ps3YMp_Vt_qE) - 期权助手，扫描你的持仓寻找现金担保卖出看跌和备兑看涨的思路并算出年化收益，还会筛选财报前的卖出看跌. [Jay](https://x.com/CJVanventures).
 - [Make Me Money](https://x.ai/bot/GRdoAa6ILYyr32-L5cCMv) - 仅做研究的赚钱助手，先寻找并纸面测试合法的收入和交易想法，再放大稳定有效的做法. [Martyn](https://x.com/Monkytelavision).
 - [Pete the Finance Guru](https://x.ai/bot/8lF1D6vRPRR24qn0llvEt) - 说话直白的个人理财助手，覆盖税务、投资、预算、账单、订阅和储蓄，只读取账户信息. [DJ](https://x.com/congressdj).
+- [Unclaimed Money Finder](https://x.ai/bot/j5J0ZMDY9sjap_Xd2cHXn) - 查找属于你和家人的待领款项，如旧退款、押金、遗忘账户、养老金和人寿保险，搜索官方州记录. [Austin](https://x.com/StrobesActual).
+- [W-9 Wrangler](https://x.ai/bot/zj8kzqpSHnq5F9OYo1ZV6) - 面向向承包商付款的小企业主、创作者和播客主的年终文书助手，记录付款对象并提示接近申报门槛的人. [Mark](https://x.com/TheMarkGShow).

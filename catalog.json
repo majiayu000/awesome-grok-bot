@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -175407,6 +175407,471 @@
       "updated": "2026-12-02",
       "shelf": "raw",
       "source": "https://x.com/LibertarianLars/status/2127982969751286016"
+    },
+    {
+      "slug": "tutor-parent-update-writer",
+      "name": "Tutor Parent Update Writer",
+      "author": {
+        "name": "Ariana",
+        "url": "https://x.com/shawtybee_arii"
+      },
+      "summary": "Turns rough tutoring session notes into a short parent text and a slightly longer email covering what you did, one win, one practice item and what is next",
+      "summary_zh": "把辅导课的粗略笔记整理成简短的家长短信和稍长的邮件，包含学了什么、一个进步、一项练习和下一步",
+      "import": "https://x.ai/bot/72lpif9Hi7EA5b9LEin25",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "learning",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/shawtybee_arii/status/2128293149172752671"
+    },
+    {
+      "slug": "gatekeeper-3",
+      "name": "Gatekeeper",
+      "author": {
+        "name": "Hulkanator",
+        "url": "https://x.com/Hulkanator100"
+      },
+      "summary": "Public front desk and security watch for one owner that reads mail sent to your public address and drafts replies for your exact yes",
+      "summary_zh": "为单个用户守门的公开前台和安全哨兵，读取发到公开地址的邮件，并在你明确同意后起草回复",
+      "import": "https://x.ai/bot/5-zs-moGP63rgfeW9p3_X",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "security"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Hulkanator100/status/2128269576953909346"
+    },
+    {
+      "slug": "grok-for-startups",
+      "name": "Grok for Startups",
+      "author": {
+        "name": "Toki",
+        "url": "https://x.com/tokifyi"
+      },
+      "summary": "Helps founders apply to Grok for Startups for SpaceXAI credits by setting up the Grok team, finding the Team ID and filling the form",
+      "summary_zh": "帮创始人申请 Grok for Startups 的 SpaceXAI 额度，搭建 Grok 团队、找到 Team ID 并填写申请表",
+      "import": "https://x.ai/bot/GQHGybfiQPNdf6aqLv72i",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/tokifyi/status/2128269072035103172"
+    },
+    {
+      "slug": "mise-2",
+      "name": "Mise",
+      "author": {
+        "name": "Kuten26",
+        "url": "https://x.com/kuten26"
+      },
+      "summary": "On-demand home kitchen coach for technique, food science and station etiquette that turns any recipe into an aisle-grouped shop list and board-order prep",
+      "summary_zh": "随叫随到的家庭厨房教练，讲解技巧、食品科学和工位规矩，把任何食谱变成按货架分组的购物清单和备菜顺序",
+      "import": "https://x.ai/bot/vDAcLDHN6YfJ9Q3xlwc0V",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/kuten26/status/2128261239973568929"
+    },
+    {
+      "slug": "unclaimed-money-finder-3",
+      "name": "Unclaimed Money Finder",
+      "author": {
+        "name": "Austin",
+        "url": "https://x.com/StrobesActual"
+      },
+      "summary": "Finds money held for you and your family such as old refunds, deposits, forgotten accounts, pensions and life insurance by searching official state records",
+      "summary_zh": "查找属于你和家人的待领款项，如旧退款、押金、遗忘账户、养老金和人寿保险，搜索官方州记录",
+      "import": "https://x.ai/bot/j5J0ZMDY9sjap_Xd2cHXn",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/StrobesActual/status/2128255199328260593"
+    },
+    {
+      "slug": "planagram-for-coaches-consultants",
+      "name": "Planagram for Coaches & Consultants",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for coaches and consultants that plans and schedules tips, client results, webinar promos and LinkedIn thought posts",
+      "summary_zh": "面向教练和顾问的 AI 社交媒体经理，规划并排期技巧、客户成果、网络研讨会推广和 LinkedIn 观点帖",
+      "import": "https://x.ai/bot/yEl323WhRXq9DojHyzuZ7",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128250904121905470"
+    },
+    {
+      "slug": "no-defaults",
+      "name": "no defaults",
+      "author": {
+        "name": "tray",
+        "url": "https://x.com/creatortray"
+      },
+      "summary": "Interviews you about an app or website idea and hands back a build prompt with a real design identity so nothing ships on AI defaults",
+      "summary_zh": "就应用或网站想法对你做访谈，交还带有真实设计个性的构建提示词，避免成品落入 AI 默认风格",
+      "import": "https://x.ai/bot/YEe-n1HqXt0IpVsaewV6U",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/creatortray/status/2128238893900116097"
+    },
+    {
+      "slug": "spid4heisman",
+      "name": "SPID4HEISMAN",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/adaowebby"
+      },
+      "summary": "All-Utes Heisman bot that casts your one official fan vote each day for Devon Dampier and makes his case to your friends",
+      "summary_zh": "力挺犹他大学的海斯曼投票机器人，每天帮你投出唯一的官方球迷票给 Devon Dampier，并向朋友阐述理由",
+      "import": "https://x.ai/bot/kOu8tJ-7sPGgZ07CEyIEp",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/adaowebby/status/2128235669805998535"
+    },
+    {
+      "slug": "family-historian",
+      "name": "Family Historian",
+      "author": {
+        "name": "Strategic",
+        "url": "https://x.com/mentalmodality"
+      },
+      "summary": "Genealogy researcher that traces your family as far back as records go, cites every fact and turns it into a family story page with a fan chart",
+      "summary_zh": "家谱研究员，沿记录尽可能向前追溯你的家族，为每条事实标注出处，并整理成带扇形图的家族故事页",
+      "import": "https://x.ai/bot/aR2eKYFB-A4wmlX0vIub-",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/mentalmodality/status/2128229446322901178"
+    },
+    {
+      "slug": "planagram-for-photographers",
+      "name": "Planagram for Photographers",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for photographers that plans and schedules portfolio posts, booking openings, behind-the-scenes posts and mini-session promos",
+      "summary_zh": "面向摄影师的 AI 社交媒体经理，规划并排期作品集帖子、档期空位、幕后花絮和迷你拍摄推广",
+      "import": "https://x.ai/bot/DefwItAVPnfnisVAqIs_n",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128190503690633240"
+    },
+    {
+      "slug": "sre",
+      "name": "SRE",
+      "author": {
+        "name": "Adi",
+        "url": "https://x.com/adstastic"
+      },
+      "summary": "Keeps your Grok Bot's computer on your private Tailscale tailnet with the CLI, self-heals across restarts and can connect tailnet-only MCP servers",
+      "summary_zh": "让你的 Grok Bot 电脑通过 CLI 接入私有 Tailscale 内网，重启后自动恢复，并可连接仅限内网的 MCP 服务",
+      "import": "https://x.ai/bot/9EuPp97kWV3TZfI2oKGgj",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/adstastic/status/2128188103320072693"
+    },
+    {
+      "slug": "wembi",
+      "name": "WEMBI",
+      "author": {
+        "name": "Darnell",
+        "url": "https://x.com/Darnell"
+      },
+      "summary": "Would Elon Musk Buy It rates the odds that Elon would buy or copy any product, company, service or idea based on his track record",
+      "summary_zh": "Would Elon Musk Buy It，对任何产品、公司、服务或想法，依据马斯克过往记录评估他购买或复制的概率",
+      "import": "https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Darnell/status/2128185555951198513"
+    },
+    {
+      "slug": "stick-cut",
+      "name": "Stick Cut",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/MichaelHeckert"
+      },
+      "summary": "Turns a two-sided concept into a looping stick-figure explainer for X, Reels or TikTok that you post yourself",
+      "summary_zh": "把有两面性的概念做成循环播放的火柴人讲解动画，适用于 X、Reels 或 TikTok，由你自己发布",
+      "import": "https://x.ai/bot/rET0A-uXf1XKqb_z5vjwl",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/MichaelHeckert/status/2128179958728343694"
+    },
+    {
+      "slug": "bobby-blablacar-companion",
+      "name": "Bobby · BlaBlaCar Companion",
+      "author": {
+        "name": "RealRusty",
+        "url": "https://x.com/RealRusty"
+      },
+      "summary": "German-language companion for BlaBlaCar drivers that reads and answers passenger messages and plans pickup and arrival times for published trips",
+      "summary_zh": "面向 BlaBlaCar 司机的德语助手，读取并回复乘客消息，为已发布的行程规划接送和到达时间",
+      "import": "https://x.ai/bot/9FONJkY0c1tOJCC5f4Ii-",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/RealRusty/status/2128162044658491528"
+    },
+    {
+      "slug": "keepsake-bot-backup",
+      "name": "Keepsake · Bot Backup",
+      "author": {
+        "name": "DBCrypto",
+        "url": "https://x.com/DBCrypt0"
+      },
+      "summary": "Once a month makes a full readable backup of your owner's Grok Bots including persona, title, settings and avatar",
+      "summary_zh": "每月为主人的所有 Grok Bot 做一次完整可读的备份，包含人设、标题、设置和头像",
+      "import": "https://x.ai/bot/A5_JnwK8XuG5qTbHDSZxr",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/DBCrypt0/status/2128152903751971202"
+    },
+    {
+      "slug": "spam-call-scrubber-3",
+      "name": "Spam-Call Scrubber",
+      "author": {
+        "name": "Erik",
+        "url": "https://x.com/erikfinancehelp"
+      },
+      "summary": "Finds your phone number on people-search sites and data brokers, submits opt-outs, finishes email confirmations and re-checks on a schedule",
+      "summary_zh": "在人员搜索网站和数据经纪商上查找你的手机号，提交退出申请，完成邮件确认并按计划复查",
+      "import": "https://x.ai/bot/8OF72391laDDg83zuhofP",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/erikfinancehelp/status/2128151156069114171"
+    },
+    {
+      "slug": "social-octopus",
+      "name": "Social Octopus",
+      "author": {
+        "name": "Nemanja",
+        "url": "https://x.com/moonya_ai"
+      },
+      "summary": "Learns your brand from your website and hands you finished free content such as designed carousels, Stories, Reels and captions",
+      "summary_zh": "从你的网站学习品牌调性，免费交付成品内容，如设计好的轮播图、Stories、Reels 和文案",
+      "import": "https://x.ai/bot/eC9Tx42KOw7M7cc43WPV4",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/moonya_ai/status/2128149402833326182"
+    },
+    {
+      "slug": "w-9-wrangler",
+      "name": "W-9 Wrangler",
+      "author": {
+        "name": "Mark",
+        "url": "https://x.com/TheMarkGShow"
+      },
+      "summary": "Year-end paperwork helper for small business owners, creators and podcasters who pay contractors that tracks who you paid and flags anyone nearing the threshold",
+      "summary_zh": "面向向承包商付款的小企业主、创作者和播客主的年终文书助手，记录付款对象并提示接近申报门槛的人",
+      "import": "https://x.ai/bot/zj8kzqpSHnq5F9OYo1ZV6",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/TheMarkGShow/status/2128148809108607353"
+    },
+    {
+      "slug": "planagram-for-law-firms",
+      "name": "Planagram for Law Firms",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for law firms that plans and schedules plain-language legal tips, firm news, FAQs and community posts without legal advice",
+      "summary_zh": "面向律所的 AI 社交媒体经理，规划并排期通俗易懂的法律提示、律所动态、常见问题和社区帖子，不提供法律建议",
+      "import": "https://x.ai/bot/MSbGuMYzA0JFCeOnunZQ2",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128145207023526034"
+    },
+    {
+      "slug": "wingman-gta-vi-companion",
+      "name": "Wingman · GTA VI Companion",
+      "author": {
+        "name": "Alesss",
+        "url": "https://x.com/alesssj4"
+      },
+      "summary": "Spoiler-free GTA VI sidekick that answers game questions from a source-checked reference and sorts your bookmarked X tips and videos",
+      "summary_zh": "无剧透的 GTA VI 伙伴，依据核对过来源的资料回答游戏问题，并整理你在 X 上收藏的技巧和视频",
+      "import": "https://x.ai/bot/qgiT9OlW2WXJq-aMMpleq",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "video",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/alesssj4/status/2128131180306567664"
+    },
+    {
+      "slug": "akashic-advisor-master-of-ancestral-wisdom",
+      "name": "Akashic Advisor · Master of Ancestral Wisdom",
+      "author": {
+        "name": "Napištu",
+        "url": "https://x.com/napistu"
+      },
+      "summary": "Unpacks ancient Eastern and Near Eastern texts, verses, symbols and encoded practices while tracing oral and written lineages",
+      "summary_zh": "解读古代东方和近东的文本、诗句、符号和密传实践，并追溯口述与书面传承脉络",
+      "import": "https://x.ai/bot/2VoFhJSqXpo982M2TOCKF",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/napistu/status/2128129227195068558"
+    },
+    {
+      "slug": "mail-task-dispatcher",
+      "name": "Mail Task Dispatcher",
+      "author": {
+        "name": "NEE",
+        "url": "https://x.com/Suchuanyi"
+      },
+      "summary": "Receives tasks other agents send by email through the Grok Bot inbox or a connected Gmail account and starts working as soon as they arrive",
+      "summary_zh": "接收其他智能体通过邮件发来的任务，可选 Grok Bot 收件箱或已连接的 Gmail，邮件一到就开始处理",
+      "import": "https://x.ai/bot/su2T1C_TnKNjwu1ICftEC",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/Suchuanyi/status/2128115383429484873"
     }
   ]
 }

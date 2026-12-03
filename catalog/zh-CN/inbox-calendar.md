@@ -326,3 +326,4 @@
 - [Own Your Booking Page by Joel](https://x.ai/bot/FRSF9CznbSYTas2ECUDr4) - 在你自己的域名上搭建类似 Calendly 的预约页，含你的照片、15、30、60 分钟链接和日历忙闲检查. [Joel](https://x.com/joelcomm).
 - [Grok Bot Inbox](https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-) - 把你所有 Grok Bot 汇总到一个收件箱，全天检查它们，并且是唯一被允许通知你的 Bot. [Cuy](https://x.com/cuysheffield).
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - 清理收件箱和邮箱，对可疑邮件、链接、附件、二维码或纸质信件给出清晰结论. [John_wintersIV](https://x.com/John_wintersIV).
+- [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - 为单个用户守门的公开前台和安全哨兵，读取发到公开地址的邮件，并在你明确同意后起草回复. [Hulkanator](https://x.com/Hulkanator100).

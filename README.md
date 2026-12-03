@@ -13,7 +13,7 @@
 > Public `x.ai/bot` shares to preview and add, with field cases from people who use them.
 
 <!-- generated:catalog-snapshot-start -->
-Catalog snapshot · 2026-12-02 · **0 verified / 8432 listed**
+Catalog snapshot · 2026-12-03 · **0 verified / 8454 listed**
 <!-- generated:catalog-snapshot-end -->
 
 **This week:** catalog grows daily; skim [recent commits](https://github.com/majiayu000/awesome-grok-bot/commits/main) or the [searchable site](https://majiayu000.github.io/awesome-grok-bot/) for what just landed.
@@ -114,17 +114,17 @@ The full list is below, grouped by job. Field cases and gotchas sit above the wa
 
 | Category | Listed |
 | --- | ---: |
-| [Coding & shipping](#coding--shipping) | 988 |
-| [Inbox & calendar](#inbox--calendar) | 324 |
-| [Research & briefings](#research--briefings) | 956 |
+| [Coding & shipping](#coding--shipping) | 990 |
+| [Inbox & calendar](#inbox--calendar) | 325 |
+| [Research & briefings](#research--briefings) | 958 |
 | [Customer & sales](#customer--sales) | 661 |
-| [Finance & ops](#finance--ops) | 806 |
-| [Content & publishing](#content--publishing) | 1135 |
-| [Personal admin](#personal-admin) | 2624 |
-| [Teams & handoffs](#teams--handoffs) | 938 |
-| **Total** | **8432** |
+| [Finance & ops](#finance--ops) | 808 |
+| [Content & publishing](#content--publishing) | 1141 |
+| [Personal admin](#personal-admin) | 2630 |
+| [Teams & handoffs](#teams--handoffs) | 941 |
+| **Total** | **8454** |
 
-On 27 Oct 2026, 6649 of 6688 share pages returned HTTP 200 (39 older shares now 404); on 2 Nov 2026, 711 of 726 new candidates returned 200 (15 skipped as 404); on 3 Nov 2026, 66 new shares returned 200 and were added; on 4 Nov 2026, 52 more new shares returned 200 and were added; on 6 Nov 2026, 108 more new shares returned 200 and were added; the same-day afternoon delta added 15 more that returned 200; the evening delta added 14 more that returned 200; on 7 Nov 2026, 32 more new shares returned 200 and were added; the same-day afternoon delta added 5 more that returned 200; on 8 Nov 2026, 21 more new shares returned 200 and were added; the 9 Nov 2026 afternoon delta added 8 more that returned 200; on 10 Nov 2026, the morning full hunt added 24 more and the afternoon delta added 7 more and the evening delta added 1 more that returned 200; on 11 Nov 2026, the morning full hunt added 33 more the afternoon delta added 15 more and the evening delta added 4 more that returned 200; on 12 Nov 2026, the morning full hunt added 33 more and the afternoon delta added 8 more and the evening delta added 1 more that returned 200; on 13 Nov 2026, the morning full hunt added 22 more the afternoon delta added 5 more, the evening delta added 2 more, on 14 Nov 2026 the morning full hunt added 26 more, and the afternoon delta added 4 more and the evening delta added 5 more, on 15 Nov 2026 the morning full hunt added 10 more, the afternoon delta added 5 more and the evening delta added 3 more, on 16 Nov 2026 the morning full hunt added 11 more and the afternoon delta added 8 more and the evening delta added 2 more, on 17 Nov 2026 the morning full hunt added 14 more and the afternoon delta added 10 more and the evening delta added 1 more, on 18 Nov 2026 the morning full hunt added 19 more and the afternoon delta added 3 more and the evening delta added 10 more, on 19 Nov 2026 the morning full hunt added 23 more and the afternoon delta added 9 more and the evening delta added 5 more, on 20 Nov 2026 the morning full hunt added 29 more and the afternoon delta added 11 more and the evening delta added 1 more, on 21 Nov 2026 the morning full hunt added 12 more and the afternoon delta added 1 more and the evening delta added 4 more, on 22 Nov 2026 the morning full hunt added 15 more and the afternoon delta added 1 more, on 23 Nov 2026 the morning full hunt added 17 more and the afternoon delta added 3 more, and on 24 Nov 2026 the morning full hunt added 28 more, the afternoon delta added 11 more and the evening delta added 25 more, and on 25 Nov 2026 the morning full hunt added 34 more and the evening delta added 19 more, on 26 Nov 2026 the afternoon delta added 4 more and the evening delta added 9 more that returned 200, and on 27 Nov 2026 the morning full hunt added 55 more, and on 28 Nov 2026 the morning full hunt added 33 more, and on 29 Nov 2026 the morning full hunt added 15 more, on 30 Nov 2026 the morning full hunt added 19 more and the afternoon delta added 7 more and the evening delta added 3 more, and on 1 Dec 2026 the morning full hunt added 27 more and the evening delta added 12 more, and on 2 Dec 2026 the morning full hunt added 10 more and the afternoon delta added 11 more that returned 200. Reachable is not the same as safe or correct. See the [maintainer checklist](docs/vetting.md#run-a-documented-first-task) for the evidence required to verify a share.
+On 27 Oct 2026, 6649 of 6688 share pages returned HTTP 200 (39 older shares now 404); on 2 Nov 2026, 711 of 726 new candidates returned 200 (15 skipped as 404); on 3 Nov 2026, 66 new shares returned 200 and were added; on 4 Nov 2026, 52 more new shares returned 200 and were added; on 6 Nov 2026, 108 more new shares returned 200 and were added; the same-day afternoon delta added 15 more that returned 200; the evening delta added 14 more that returned 200; on 7 Nov 2026, 32 more new shares returned 200 and were added; the same-day afternoon delta added 5 more that returned 200; on 8 Nov 2026, 21 more new shares returned 200 and were added; the 9 Nov 2026 afternoon delta added 8 more that returned 200; on 10 Nov 2026, the morning full hunt added 24 more and the afternoon delta added 7 more and the evening delta added 1 more that returned 200; on 11 Nov 2026, the morning full hunt added 33 more the afternoon delta added 15 more and the evening delta added 4 more that returned 200; on 12 Nov 2026, the morning full hunt added 33 more and the afternoon delta added 8 more and the evening delta added 1 more that returned 200; on 13 Nov 2026, the morning full hunt added 22 more the afternoon delta added 5 more, the evening delta added 2 more, on 14 Nov 2026 the morning full hunt added 26 more, and the afternoon delta added 4 more and the evening delta added 5 more, on 15 Nov 2026 the morning full hunt added 10 more, the afternoon delta added 5 more and the evening delta added 3 more, on 16 Nov 2026 the morning full hunt added 11 more and the afternoon delta added 8 more and the evening delta added 2 more, on 17 Nov 2026 the morning full hunt added 14 more and the afternoon delta added 10 more and the evening delta added 1 more, on 18 Nov 2026 the morning full hunt added 19 more and the afternoon delta added 3 more and the evening delta added 10 more, on 19 Nov 2026 the morning full hunt added 23 more and the afternoon delta added 9 more and the evening delta added 5 more, on 20 Nov 2026 the morning full hunt added 29 more and the afternoon delta added 11 more and the evening delta added 1 more, on 21 Nov 2026 the morning full hunt added 12 more and the afternoon delta added 1 more and the evening delta added 4 more, on 22 Nov 2026 the morning full hunt added 15 more and the afternoon delta added 1 more, on 23 Nov 2026 the morning full hunt added 17 more and the afternoon delta added 3 more, and on 24 Nov 2026 the morning full hunt added 28 more, the afternoon delta added 11 more and the evening delta added 25 more, and on 25 Nov 2026 the morning full hunt added 34 more and the evening delta added 19 more, on 26 Nov 2026 the afternoon delta added 4 more and the evening delta added 9 more that returned 200, and on 27 Nov 2026 the morning full hunt added 55 more, and on 28 Nov 2026 the morning full hunt added 33 more, and on 29 Nov 2026 the morning full hunt added 15 more, on 30 Nov 2026 the morning full hunt added 19 more and the afternoon delta added 7 more and the evening delta added 3 more, and on 1 Dec 2026 the morning full hunt added 27 more and the evening delta added 12 more, and on 2 Dec 2026 the morning full hunt added 10 more and the afternoon delta added 11 more and the evening delta added 1 more, and on 3 Dec 2026 the morning full hunt added 22 more that returned 200. Reachable is not the same as safe or correct. See the [maintainer checklist](docs/vetting.md#run-a-documented-first-task) for the evidence required to verify a share.
 
 ## Field cases
 
@@ -264,15 +264,15 @@ One share is one bot. Assemble the roster yourself.
 
 ## Coding & shipping
 
-Full list (988 shares): [catalog/en/coding-shipping.md](catalog/en/coding-shipping.md)
+Full list (990 shares): [catalog/en/coding-shipping.md](catalog/en/coding-shipping.md)
 
 ## Inbox & calendar
 
-Full list (324 shares): [catalog/en/inbox-calendar.md](catalog/en/inbox-calendar.md)
+Full list (325 shares): [catalog/en/inbox-calendar.md](catalog/en/inbox-calendar.md)
 
 ## Research & briefings
 
-Full list (956 shares): [catalog/en/research-briefings.md](catalog/en/research-briefings.md)
+Full list (958 shares): [catalog/en/research-briefings.md](catalog/en/research-briefings.md)
 
 ## Customer & sales
 
@@ -280,19 +280,19 @@ Full list (661 shares): [catalog/en/customer-sales.md](catalog/en/customer-sales
 
 ## Finance & ops
 
-Full list (806 shares): [catalog/en/finance-ops.md](catalog/en/finance-ops.md)
+Full list (808 shares): [catalog/en/finance-ops.md](catalog/en/finance-ops.md)
 
 ## Content & publishing
 
-Full list (1135 shares): [catalog/en/content-publishing.md](catalog/en/content-publishing.md)
+Full list (1141 shares): [catalog/en/content-publishing.md](catalog/en/content-publishing.md)
 
 ## Personal admin
 
-Full list (2624 shares): [catalog/en/personal-admin.md](catalog/en/personal-admin.md), [catalog/en/personal-admin-2.md](catalog/en/personal-admin-2.md)
+Full list (2630 shares): [catalog/en/personal-admin.md](catalog/en/personal-admin.md), [catalog/en/personal-admin-2.md](catalog/en/personal-admin-2.md)
 
 ## Teams & handoffs
 
-Full list (938 shares): [catalog/en/teams-handoffs.md](catalog/en/teams-handoffs.md)
+Full list (941 shares): [catalog/en/teams-handoffs.md](catalog/en/teams-handoffs.md)
 
 ## Skills and tools
 
