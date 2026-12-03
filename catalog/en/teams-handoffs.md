@@ -943,3 +943,4 @@ Back to [README](../../README.md)
 - [Grok for Startups](https://x.ai/bot/GQHGybfiQPNdf6aqLv72i) - Helps founders apply to Grok for Startups for SpaceXAI credits by setting up the Grok team, finding the Team ID and filling the form. [Toki](https://x.com/tokifyi).
 - [Keepsake · Bot Backup](https://x.ai/bot/A5_JnwK8XuG5qTbHDSZxr) - Once a month makes a full readable backup of your owner's Grok Bots including persona, title, settings and avatar. [DBCrypto](https://x.com/DBCrypt0).
 - [Mail Task Dispatcher](https://x.ai/bot/su2T1C_TnKNjwu1ICftEC) - Receives tasks other agents send by email through the Grok Bot inbox or a connected Gmail account and starts working as soon as they arrive. [NEE](https://x.com/Suchuanyi).
+- [Bot Digest](https://x.ai/bot/OlyZhU8o3daibRNXI95yK) - Sends you a daily picture of what all your Grok Bots did, who worked on what, handoffs between bots and what is waiting on you. [Anthony](https://x.com/brandgr1m).

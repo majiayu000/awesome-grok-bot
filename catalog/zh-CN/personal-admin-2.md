@@ -403,3 +403,6 @@
 - [Bobby · BlaBlaCar Companion](https://x.ai/bot/9FONJkY0c1tOJCC5f4Ii-) - 面向 BlaBlaCar 司机的德语助手，读取并回复乘客消息，为已发布的行程规划接送和到达时间. [RealRusty](https://x.com/RealRusty).
 - [Spam-Call Scrubber](https://x.ai/bot/8OF72391laDDg83zuhofP) - 在人员搜索网站和数据经纪商上查找你的手机号，提交退出申请，完成邮件确认并按计划复查. [Erik](https://x.com/erikfinancehelp).
 - [Wingman · GTA VI Companion](https://x.ai/bot/qgiT9OlW2WXJq-aMMpleq) - 无剧透的 GTA VI 伙伴，依据核对过来源的资料回答游戏问题，并整理你在 X 上收藏的技巧和视频. [Alesss](https://x.com/alesssj4).
+- [Radar O’Reilly](https://x.ai/bot/VlAGAJZNjoMkTNYpHTJ5c) - 受 M*A*S*H 里雷达员启发的安静文员机器人，帮你记待办和提醒，并逐步熟悉你的其他日常. [DaynaLWElias907](https://x.com/DaynaLWElias907).
+- [Artist Bot](https://x.ai/bot/rvKq1jqdIxzcxsTUg6ycu) - 免费的绘画教练，上传画作可得配色建议和改进提示，也能一步步教你画各种东西. [Moe](https://x.com/MoeAmmo).
+- [The Art of Doing Science and Engineering](https://x.ai/bot/J8BAWu_nGhsot2rjyC3km) - 理查德·哈明《科学与工程的艺术》的阅读伙伴，按章节讲解思想并保持笔记私密. [Joe](https://x.com/CardCaptain).

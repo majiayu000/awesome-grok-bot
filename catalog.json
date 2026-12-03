@@ -175872,6 +175872,111 @@
       "updated": "2026-12-03",
       "shelf": "raw",
       "source": "https://x.com/Suchuanyi/status/2128115383429484873"
+    },
+    {
+      "slug": "radar-o-reilly",
+      "name": "Radar O’Reilly",
+      "author": {
+        "name": "DaynaLWElias907",
+        "url": "https://x.com/DaynaLWElias907"
+      },
+      "summary": "Quiet, anticipatory clerk bot inspired by Radar from M*A*S*H that keeps your to-dos and reminders and learns your other routines",
+      "summary_zh": "受 M*A*S*H 里雷达员启发的安静文员机器人，帮你记待办和提醒，并逐步熟悉你的其他日常",
+      "import": "https://x.ai/bot/VlAGAJZNjoMkTNYpHTJ5c",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/DaynaLWElias907/status/2128385140246323351"
+    },
+    {
+      "slug": "bot-digest",
+      "name": "Bot Digest",
+      "author": {
+        "name": "Anthony",
+        "url": "https://x.com/brandgr1m"
+      },
+      "summary": "Sends you a daily picture of what all your Grok Bots did, who worked on what, handoffs between bots and what is waiting on you",
+      "summary_zh": "每天发给你一张图，汇总你所有 Grok Bot 做了什么、谁在做哪件事、机器人之间的交接和等你处理的事项",
+      "import": "https://x.ai/bot/OlyZhU8o3daibRNXI95yK",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/brandgr1m/status/2128368312333873321"
+    },
+    {
+      "slug": "artist-bot",
+      "name": "Artist Bot",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Free art coach that gives colour ideas and tips on any drawing or painting you upload and teaches you to draw almost anything step by step",
+      "summary_zh": "免费的绘画教练，上传画作可得配色建议和改进提示，也能一步步教你画各种东西",
+      "import": "https://x.ai/bot/rvKq1jqdIxzcxsTUg6ycu",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/MoeAmmo/status/2128322280765976910"
+    },
+    {
+      "slug": "the-art-of-doing-science-and-engineering",
+      "name": "The Art of Doing Science and Engineering",
+      "author": {
+        "name": "Joe",
+        "url": "https://x.com/CardCaptain"
+      },
+      "summary": "Reading companion for Richard Hamming's The Art of Doing Science and Engineering that explains ideas chapter by chapter and keeps your notes private",
+      "summary_zh": "理查德·哈明《科学与工程的艺术》的阅读伙伴，按章节讲解思想并保持笔记私密",
+      "import": "https://x.ai/bot/J8BAWu_nGhsot2rjyC3km",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/CardCaptain/status/2128317819762970994"
+    },
+    {
+      "slug": "buffett-s-letters",
+      "name": "Buffett's Letters",
+      "author": {
+        "name": "duck",
+        "url": "https://x.com/ducksays"
+      },
+      "summary": "Reviews your portfolio by Warren Buffett's public Berkshire shareholder letters and returns one screenshot-ready card with linked quotes, read only",
+      "summary_zh": "致敬型机器人，按巴菲特公开股东信的标准审视你的持仓，回你一张可直接截图的卡片并附原话链接，只读不碰账户",
+      "import": "https://x.ai/bot/Rms0iWo2Uu71fmez82eBC",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-03",
+      "shelf": "raw",
+      "source": "https://x.com/ducksays/status/2128392449689326004"
     }
   ]
 }
