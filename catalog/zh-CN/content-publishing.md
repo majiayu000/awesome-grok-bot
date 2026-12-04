@@ -1147,3 +1147,4 @@
 - [Planagram for Churches & Nonprofits](https://x.ai/bot/81oHyLwdl_sYTXqFGsBy5) - 面向教会和非营利组织的社媒经理，规划活动、志愿者招募和礼拜提醒，经你同意后再排期发布. [Planagram](https://x.com/Planagram).
 - [Anger Management](https://x.ai/bot/SV4Er1vd22eXugDOqlR8o) - 私密的 X 信息流清理器，标出用仇恨、引战或末日情绪拖垮你信息流的关注账号并附证据链接，未经你同意不取关任何人. Andy.
 - [Tessory](https://x.ai/bot/X_HiDNcoXu8PDhog_uEz2) - 搜索 tessory.design 的 UI 和 UX 参考库，返回三个带预览和链接的视觉推荐，并可把任意一个整理成可用的素材. [Sanath](https://x.com/sansynx).
+- [HN Simulator by Jing](https://x.ai/bot/eWp7I_l3T-QV6ky53VLQe) - 发帖前用真实评论者构建的模拟 Hacker News 人群测试标题的传播潜力. [Jing](https://x.com/Jingg_n_Tonic).

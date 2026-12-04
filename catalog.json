@@ -176276,6 +176276,72 @@
       "updated": "2026-12-04",
       "shelf": "raw",
       "source": "https://x.com/sansynx/status/2128725380932510179"
+    },
+    {
+      "slug": "jocko-by-nick",
+      "name": "Jocko by Nick",
+      "author": {
+        "name": "Nick",
+        "url": "https://x.com/nickwangler"
+      },
+      "summary": "Blunt Jocko Willink-style leadership coach that studies leadership every morning, including Jocko Podcast transcripts, and sends a Monday rundown",
+      "summary_zh": "口吻直率的 Jocko Willink 风格领导力教练，每天早上研读领导力资料，包括 Jocko 播客文字稿，并在周一发送要点汇总",
+      "import": "https://x.ai/bot/CyG5YlNKEQGj0dpGpEuqk",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/nickwangler/status/2128815760977822126"
+    },
+    {
+      "slug": "hn-simulator-by-jing",
+      "name": "HN Simulator by Jing",
+      "author": {
+        "name": "Jing",
+        "url": "https://x.com/Jingg_n_Tonic"
+      },
+      "summary": "Tests headline virality on a simulated Hacker News crowd built from real commenters before you post",
+      "summary_zh": "发帖前用真实评论者构建的模拟 Hacker News 人群测试标题的传播潜力",
+      "import": "https://x.ai/bot/eWp7I_l3T-QV6ky53VLQe",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x",
+        "creator"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/Jingg_n_Tonic/status/2128800079527981543"
+    },
+    {
+      "slug": "pc-builder-by-foundry",
+      "name": "PC Builder by Foundry",
+      "author": {
+        "name": "Foundry",
+        "url": "https://x.com/lekt8_"
+      },
+      "summary": "PC research and buying teammate powered by Unbrowse that plans a build for your budget and use case, checks compatibility and finds the best prices",
+      "summary_zh": "由 Unbrowse 驱动的电脑选购助手，按预算和用途规划配置，检查兼容性并查找最优价格",
+      "import": "https://x.ai/bot/nt-LBZS3YTpGvi4ChrHCG",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "shopping",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/lekt8_/status/2128798245644276101"
     }
   ]
 }

@@ -409,3 +409,5 @@
 - [Travel Bot](https://x.ai/bot/WJsym_TXjCuBLKWbaN-N9) - 把旅行想法整理成按天安排的行程，附带有来源的时间和价格、换乘缓冲和出发前清单，不会替你订票或付款. [Donald](https://x.com/PureHomeLoan).
 - [Holly, the Health Bot](https://x.ai/bot/1l-A2PZG28ZbWqVR8T5OA) - 友好的健康教练，了解你的用药、病情和习惯，读取苹果健康或安卓健康导出数据，并据此制定计划. [Jess](https://x.com/SYQCON95).
 - [PerkDrop](https://x.ai/bot/UI1dsitu-cMiJV8sdokfM) - 为学生、创业者、开源维护者、黑客松参与者和求职者寻找免费工具、额度和项目，整理成可直接领取的短卡片. [Sanath](https://x.com/sansynx).
+- [Jocko by Nick](https://x.ai/bot/CyG5YlNKEQGj0dpGpEuqk) - 口吻直率的 Jocko Willink 风格领导力教练，每天早上研读领导力资料，包括 Jocko 播客文字稿，并在周一发送要点汇总. [Nick](https://x.com/nickwangler).
+- [PC Builder by Foundry](https://x.ai/bot/nt-LBZS3YTpGvi4ChrHCG) - 由 Unbrowse 驱动的电脑选购助手，按预算和用途规划配置，检查兼容性并查找最优价格. [Foundry](https://x.com/lekt8_).

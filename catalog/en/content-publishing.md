@@ -1147,3 +1147,4 @@ Back to [README](../../README.md)
 - [Planagram for Churches & Nonprofits](https://x.ai/bot/81oHyLwdl_sYTXqFGsBy5) - Social media manager for churches and nonprofits that plans events, volunteer calls and service reminders, then schedules them after your OK. [Planagram](https://x.com/Planagram).
 - [Anger Management](https://x.ai/bot/SV4Er1vd22eXugDOqlR8o) - Private X feed cleaner that flags followed accounts dragging your feed down with ragebait or doom, with linked evidence, and unfollows nothing without your yes. Andy.
 - [Tessory](https://x.ai/bot/X_HiDNcoXu8PDhog_uEz2) - Searches the live tessory.design library of UI and UX references and returns three visual picks with previews and links. [Sanath](https://x.com/sansynx).
+- [HN Simulator by Jing](https://x.ai/bot/eWp7I_l3T-QV6ky53VLQe) - Tests headline virality on a simulated Hacker News crowd built from real commenters before you post. [Jing](https://x.com/Jingg_n_Tonic).
