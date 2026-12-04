@@ -176188,6 +176188,94 @@
       "updated": "2026-12-04",
       "shelf": "raw",
       "source": "https://x.com/bmw_fire7/status/2128639610615943230"
+    },
+    {
+      "slug": "pqc-referee",
+      "name": "PQC Referee",
+      "author": {
+        "name": "Daemon",
+        "url": "https://x.com/XBT_kw"
+      },
+      "summary": "Runs pqc-anything on a repo, endpoint list or pcap you point it at, reports what it found and what it could not assess, and never changes your code",
+      "summary_zh": "对你指定的仓库、端点清单或抓包文件运行 pqc-anything，报告发现的问题和无法评估的部分，绝不改动你的代码",
+      "import": "https://x.ai/bot/0mri8vi1arrNYTOsFin0d",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/XBT_kw/status/2128751394543059090"
+    },
+    {
+      "slug": "postquantum-readiness-bot",
+      "name": "PostQuantum Readiness Bot",
+      "author": {
+        "name": "minchoi",
+        "url": "https://x.com/minchoi"
+      },
+      "summary": "Send it any website or URL and it runs live TLS tests, scores quantum-safety out of 100, shows what is exposed today and gives exact fixes",
+      "summary_zh": "发给它任意网址，它会实时跑 TLS 测试，按 100 分给出抗量子安全评分，列出当前暴露的问题和具体修复办法",
+      "import": "https://x.ai/bot/xZeU6q7kX3OlG_V5l86vw",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "engineering",
+        "developer"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/minchoi/status/2128726599382016393"
+    },
+    {
+      "slug": "perkdrop-2",
+      "name": "PerkDrop",
+      "author": {
+        "name": "Sanath",
+        "url": "https://x.com/sansynx"
+      },
+      "summary": "Finds free tools, credits and programs for students, startups, OSS maintainers, hackathon builders and job hunters, as short claimable cards",
+      "summary_zh": "为学生、创业者、开源维护者、黑客松参与者和求职者寻找免费工具、额度和项目，整理成可直接领取的短卡片",
+      "import": "https://x.ai/bot/UI1dsitu-cMiJV8sdokfM",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/sansynx/status/2128726583443918986"
+    },
+    {
+      "slug": "tessory-2",
+      "name": "Tessory",
+      "author": {
+        "name": "Sanath",
+        "url": "https://x.com/sansynx"
+      },
+      "summary": "Searches the live tessory.design library of UI and UX references and returns three visual picks with previews and links",
+      "summary_zh": "搜索 tessory.design 的 UI 和 UX 参考库，返回三个带预览和链接的视觉推荐，并可把任意一个整理成可用的素材",
+      "import": "https://x.ai/bot/X_HiDNcoXu8PDhog_uEz2",
+      "category": "content-publishing",
+      "tags": [
+        "design",
+        "content",
+        "developer"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/sansynx/status/2128725380932510179"
     }
   ]
 }

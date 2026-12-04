@@ -994,3 +994,5 @@
 - [SRE](https://x.ai/bot/9EuPp97kWV3TZfI2oKGgj) - 让你的 Grok Bot 电脑通过 CLI 接入私有 Tailscale 内网，重启后自动恢复，并可连接仅限内网的 MCP 服务. [Adi](https://x.com/adstastic).
 - [Post-Quantum Check](https://x.ai/bot/q_DiAguqLu1rpJyC9EQvs) - 检查你、你的设备或你运营的网站、应用和代码库，在美国现行后量子迁移指引下是否可能暴露. [Christopher](https://x.com/chrismaconi).
 - [Bounty Hunter](https://x.ai/bot/lApU6thLN5QrAzAxK4aeT) - 寻找在线的付费代码悬赏和黑客松，如实审查，每个目标只推进一份干净且经人工审核的提交. [Funded](https://x.com/CryptoBandit100).
+- [PQC Referee](https://x.ai/bot/0mri8vi1arrNYTOsFin0d) - 对你指定的仓库、端点清单或抓包文件运行 pqc-anything，报告发现的问题和无法评估的部分，绝不改动你的代码. [Daemon](https://x.com/XBT_kw).
+- [PostQuantum Readiness Bot](https://x.ai/bot/xZeU6q7kX3OlG_V5l86vw) - 发给它任意网址，它会实时跑 TLS 测试，按 100 分给出抗量子安全评分，列出当前暴露的问题和具体修复办法. [minchoi](https://x.com/minchoi).
