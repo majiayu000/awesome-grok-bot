@@ -960,3 +960,4 @@
 - [Civic Watchdog](https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q) - 面向美国任意城市、县或机构的无党派公共记录研究员，追踪政府资金、合同和投票，并说明谁受益、谁买单. [Lars](https://x.com/LibertarianLars).
 - [WEMBI](https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q) - Would Elon Musk Buy It，对任何产品、公司、服务或想法，依据马斯克过往记录评估他购买或复制的概率. [Darnell](https://x.com/Darnell).
 - [Akashic Advisor · Master of Ancestral Wisdom](https://x.ai/bot/2VoFhJSqXpo982M2TOCKF) - 解读古代东方和近东的文本、诗句、符号和密传实践，并追溯口述与书面传承脉络. [Napištu](https://x.com/napistu).
+- [Musk Ecosystem News](https://x.ai/bot/BnWQzixNFiBejQp4yWzFt) - 跟踪特斯拉、SpaceX、星链、xAI 和 X 等动态，并把每条说法标为已证实、有报道或传闻. [Brandon](https://x.com/bmw_fire7).

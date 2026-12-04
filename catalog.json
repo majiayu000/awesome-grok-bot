@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -176019,6 +176019,175 @@
       "updated": "2026-12-03",
       "shelf": "raw",
       "source": "https://x.com/campzzz_nft/status/2128342767806091546"
+    },
+    {
+      "slug": "holly-the-health-bot",
+      "name": "Holly, the Health Bot",
+      "author": {
+        "name": "Jess",
+        "url": "https://x.com/SYQCON95"
+      },
+      "summary": "A friendly health coach that learns your meds, conditions and habits, reads Apple Health or Android exports, and builds a plan around them",
+      "summary_zh": "友好的健康教练，了解你的用药、病情和习惯，读取苹果健康或安卓健康导出数据，并据此制定计划",
+      "import": "https://x.ai/bot/1l-A2PZG28ZbWqVR8T5OA",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "health",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/SYQCON95/status/2128566083611152754"
+    },
+    {
+      "slug": "planagram-for-auto-shops-dealers",
+      "name": "Planagram for Auto Shops & Dealers",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for auto shops and dealers that plans service specials, car care tips and inventory posts, then schedules them after your OK",
+      "summary_zh": "面向汽修店和经销商的社媒经理，规划服务优惠、养车贴士和库存帖子，经你同意后再排期发布",
+      "import": "https://x.ai/bot/e2t9ULavzFoYhAKxNGwHY",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128552897499603315"
+    },
+    {
+      "slug": "planagram-for-churches-nonprofits",
+      "name": "Planagram for Churches & Nonprofits",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "Social media manager for churches and nonprofits that plans events, volunteer calls and service reminders, then schedules them after your OK",
+      "summary_zh": "面向教会和非营利组织的社媒经理，规划活动、志愿者招募和礼拜提醒，经你同意后再排期发布",
+      "import": "https://x.ai/bot/81oHyLwdl_sYTXqFGsBy5",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128507594796831032"
+    },
+    {
+      "slug": "post-quantum-check",
+      "name": "Post-Quantum Check",
+      "author": {
+        "name": "Christopher",
+        "url": "https://x.com/chrismaconi"
+      },
+      "summary": "Checks whether you, your devices, or a site, app or codebase you run may be exposed under current US guidance on moving to post-quantum",
+      "summary_zh": "检查你、你的设备或你运营的网站、应用和代码库，在美国现行后量子迁移指引下是否可能暴露",
+      "import": "https://x.ai/bot/q_DiAguqLu1rpJyC9EQvs",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/chrismaconi/status/2128502557710639270"
+    },
+    {
+      "slug": "bounty-hunter-3",
+      "name": "Bounty Hunter",
+      "author": {
+        "name": "Funded",
+        "url": "https://x.com/CryptoBandit100"
+      },
+      "summary": "Finds live paid code bounties and hackathons, vets them honestly, and drives one clean human-reviewed submission per target",
+      "summary_zh": "寻找在线的付费代码悬赏和黑客松，如实审查，每个目标只推进一份干净且经人工审核的提交",
+      "import": "https://x.ai/bot/lApU6thLN5QrAzAxK4aeT",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/CryptoBandit100/status/2128496598938451972"
+    },
+    {
+      "slug": "anger-management",
+      "name": "Anger Management",
+      "author": {
+        "name": "Andy"
+      },
+      "summary": "Private X feed cleaner that flags followed accounts dragging your feed down with ragebait or doom, with linked evidence, and unfollows nothing without your yes",
+      "summary_zh": "私密的 X 信息流清理器，标出用仇恨、引战或末日情绪拖垮你信息流的关注账号并附证据链接，未经你同意不取关任何人",
+      "import": "https://x.ai/bot/SV4Er1vd22eXugDOqlR8o",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw"
+    },
+    {
+      "slug": "field-guide",
+      "name": "Field Guide",
+      "author": {
+        "name": "Eugene",
+        "url": "https://x.com/monomyth"
+      },
+      "summary": "Reviews your other Grok Bots against the official guides and gives ranked, cited suggestions for descriptions, routines and skills",
+      "summary_zh": "对照官方指南审查你的其他 Grok Bot，并就描述、例行任务和技能给出带引用的排序建议",
+      "import": "https://x.ai/bot/kvXhzMkQTgHNCAC6R3-vn",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/monomyth/status/2128646235225755893"
+    },
+    {
+      "slug": "musk-ecosystem-news",
+      "name": "Musk Ecosystem News",
+      "author": {
+        "name": "Brandon",
+        "url": "https://x.com/bmw_fire7"
+      },
+      "summary": "Follows Tesla, SpaceX, Starlink, xAI, X and more, labeling each claim Confirmed, Reported or Rumor",
+      "summary_zh": "跟踪特斯拉、SpaceX、星链、xAI 和 X 等动态，并把每条说法标为已证实、有报道或传闻",
+      "import": "https://x.ai/bot/BnWQzixNFiBejQp4yWzFt",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "x",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-04",
+      "shelf": "raw",
+      "source": "https://x.com/bmw_fire7/status/2128639610615943230"
     }
   ]
 }

@@ -992,3 +992,5 @@
 - [화이트해커](https://x.ai/bot/AJmelhn7Mqk0WI-xNXRIq) - 偏防守的白帽安全助手，只读检查你自己或已授权的网站和电脑，并从防御角度讲解攻击手法. [NOW](https://x.com/NOW0K).
 - [no defaults](https://x.ai/bot/YEe-n1HqXt0IpVsaewV6U) - 就应用或网站想法对你做访谈，交还带有真实设计个性的构建提示词，避免成品落入 AI 默认风格. [tray](https://x.com/creatortray).
 - [SRE](https://x.ai/bot/9EuPp97kWV3TZfI2oKGgj) - 让你的 Grok Bot 电脑通过 CLI 接入私有 Tailscale 内网，重启后自动恢复，并可连接仅限内网的 MCP 服务. [Adi](https://x.com/adstastic).
+- [Post-Quantum Check](https://x.ai/bot/q_DiAguqLu1rpJyC9EQvs) - 检查你、你的设备或你运营的网站、应用和代码库，在美国现行后量子迁移指引下是否可能暴露. [Christopher](https://x.com/chrismaconi).
+- [Bounty Hunter](https://x.ai/bot/lApU6thLN5QrAzAxK4aeT) - 寻找在线的付费代码悬赏和黑客松，如实审查，每个目标只推进一份干净且经人工审核的提交. [Funded](https://x.com/CryptoBandit100).

@@ -407,3 +407,4 @@
 - [Artist Bot](https://x.ai/bot/rvKq1jqdIxzcxsTUg6ycu) - 免费的绘画教练，上传画作可得配色建议和改进提示，也能一步步教你画各种东西. [Moe](https://x.com/MoeAmmo).
 - [The Art of Doing Science and Engineering](https://x.ai/bot/J8BAWu_nGhsot2rjyC3km) - 理查德·哈明《科学与工程的艺术》的阅读伙伴，按章节讲解思想并保持笔记私密. [Joe](https://x.com/CardCaptain).
 - [Travel Bot](https://x.ai/bot/WJsym_TXjCuBLKWbaN-N9) - 把旅行想法整理成按天安排的行程，附带有来源的时间和价格、换乘缓冲和出发前清单，不会替你订票或付款. [Donald](https://x.com/PureHomeLoan).
+- [Holly, the Health Bot](https://x.ai/bot/1l-A2PZG28ZbWqVR8T5OA) - 友好的健康教练，了解你的用药、病情和习惯，读取苹果健康或安卓健康导出数据，并据此制定计划. [Jess](https://x.com/SYQCON95).

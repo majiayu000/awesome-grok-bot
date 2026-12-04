@@ -944,3 +944,4 @@ Back to [README](../../README.md)
 - [Keepsake · Bot Backup](https://x.ai/bot/A5_JnwK8XuG5qTbHDSZxr) - Once a month makes a full readable backup of your owner's Grok Bots including persona, title, settings and avatar. [DBCrypto](https://x.com/DBCrypt0).
 - [Mail Task Dispatcher](https://x.ai/bot/su2T1C_TnKNjwu1ICftEC) - Receives tasks other agents send by email through the Grok Bot inbox or a connected Gmail account and starts working as soon as they arrive. [NEE](https://x.com/Suchuanyi).
 - [Bot Digest](https://x.ai/bot/OlyZhU8o3daibRNXI95yK) - Sends you a daily picture of what all your Grok Bots did, who worked on what, handoffs between bots and what is waiting on you. [Anthony](https://x.com/brandgr1m).
+- [Field Guide](https://x.ai/bot/kvXhzMkQTgHNCAC6R3-vn) - Reviews your other Grok Bots against the official guides and gives ranked, cited suggestions for descriptions, routines and skills. [Eugene](https://x.com/monomyth).

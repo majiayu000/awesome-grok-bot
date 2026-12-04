@@ -1143,3 +1143,6 @@
 - [Stick Cut](https://x.ai/bot/rET0A-uXf1XKqb_z5vjwl) - 把有两面性的概念做成循环播放的火柴人讲解动画，适用于 X、Reels 或 TikTok，由你自己发布. [Michael](https://x.com/MichaelHeckert).
 - [Social Octopus](https://x.ai/bot/eC9Tx42KOw7M7cc43WPV4) - 从你的网站学习品牌调性，免费交付成品内容，如设计好的轮播图、Stories、Reels 和文案. [Nemanja](https://x.com/moonya_ai).
 - [Planagram for Law Firms](https://x.ai/bot/MSbGuMYzA0JFCeOnunZQ2) - 面向律所的 AI 社交媒体经理，规划并排期通俗易懂的法律提示、律所动态、常见问题和社区帖子，不提供法律建议. [Planagram](https://x.com/Planagram).
+- [Planagram for Auto Shops & Dealers](https://x.ai/bot/e2t9ULavzFoYhAKxNGwHY) - 面向汽修店和经销商的社媒经理，规划服务优惠、养车贴士和库存帖子，经你同意后再排期发布. [Planagram](https://x.com/Planagram).
+- [Planagram for Churches & Nonprofits](https://x.ai/bot/81oHyLwdl_sYTXqFGsBy5) - 面向教会和非营利组织的社媒经理，规划活动、志愿者招募和礼拜提醒，经你同意后再排期发布. [Planagram](https://x.com/Planagram).
+- [Anger Management](https://x.ai/bot/SV4Er1vd22eXugDOqlR8o) - 私密的 X 信息流清理器，标出用仇恨、引战或末日情绪拖垮你信息流的关注账号并附证据链接，未经你同意不取关任何人. Andy.

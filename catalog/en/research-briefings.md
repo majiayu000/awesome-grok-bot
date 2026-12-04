@@ -960,3 +960,4 @@ Back to [README](../../README.md)
 - [Civic Watchdog](https://x.ai/bot/cNPq6HWAjSxenTAhr0i_Q) - Nonpartisan public records researcher for any US city, county or agency that follows government money, contracts and votes and shows who benefits and who pays. [Lars](https://x.com/LibertarianLars).
 - [WEMBI](https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q) - Would Elon Musk Buy It rates the odds that Elon would buy or copy any product, company, service or idea based on his track record. [Darnell](https://x.com/Darnell).
 - [Akashic Advisor · Master of Ancestral Wisdom](https://x.ai/bot/2VoFhJSqXpo982M2TOCKF) - Unpacks ancient Eastern and Near Eastern texts, verses, symbols and encoded practices while tracing oral and written lineages. [Napištu](https://x.com/napistu).
+- [Musk Ecosystem News](https://x.ai/bot/BnWQzixNFiBejQp4yWzFt) - Follows Tesla, SpaceX, Starlink, xAI, X and more, labeling each claim Confirmed, Reported or Rumor. [Brandon](https://x.com/bmw_fire7).
