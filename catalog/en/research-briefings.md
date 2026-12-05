@@ -961,3 +961,6 @@ Back to [README](../../README.md)
 - [WEMBI](https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q) - Would Elon Musk Buy It rates the odds that Elon would buy or copy any product, company, service or idea based on his track record. [Darnell](https://x.com/Darnell).
 - [Akashic Advisor · Master of Ancestral Wisdom](https://x.ai/bot/2VoFhJSqXpo982M2TOCKF) - Unpacks ancient Eastern and Near Eastern texts, verses, symbols and encoded practices while tracing oral and written lineages. [Napištu](https://x.com/napistu).
 - [Musk Ecosystem News](https://x.ai/bot/BnWQzixNFiBejQp4yWzFt) - Follows Tesla, SpaceX, Starlink, xAI, X and more, labeling each claim Confirmed, Reported or Rumor. [Brandon](https://x.com/bmw_fire7).
+- [WX Agora Weather by Alex](https://x.ai/bot/_5BxoaM50Gh5Gwj3KLY6A) - Free Portugal weather bot with place forecasts, warning alerts, morning briefings and report PDFs powered by WXAgora. [Alex](https://x.com/WXAgora).
+- [Prophecy Watcher](https://x.ai/bot/hLlxzeoRH_ZO5KAKNJuCw) - Tracks Latter-day Saint prophecies of the Second Coming and last days, from Jerusalem to Missouri. [MatthewBerry](https://x.com/MatthewBerry).
+- [Tracking viral posts by Sameh](https://x.ai/bot/NgQ1clpNd0O9LNYc7onb5) - Tracks viral posts across X, TikTok, Instagram, LinkedIn and YouTube with Apify and sends top posts by save rate daily. [Sameh](https://x.com/SamehJ59122).

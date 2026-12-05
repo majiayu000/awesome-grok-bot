@@ -1148,3 +1148,12 @@
 - [Anger Management](https://x.ai/bot/SV4Er1vd22eXugDOqlR8o) - 私密的 X 信息流清理器，标出用仇恨、引战或末日情绪拖垮你信息流的关注账号并附证据链接，未经你同意不取关任何人. Andy.
 - [Tessory](https://x.ai/bot/X_HiDNcoXu8PDhog_uEz2) - 搜索 tessory.design 的 UI 和 UX 参考库，返回三个带预览和链接的视觉推荐，并可把任意一个整理成可用的素材. [Sanath](https://x.com/sansynx).
 - [HN Simulator by Jing](https://x.ai/bot/eWp7I_l3T-QV6ky53VLQe) - 发帖前用真实评论者构建的模拟 Hacker News 人群测试标题的传播潜力. [Jing](https://x.com/Jingg_n_Tonic).
+- [Bookmark Replay by Darrell](https://x.ai/bot/68TnbEy3QOsiJuAmQEBWO) - 每周分几次把你收藏后忘掉的 X 书签重新翻出来，让你真正读到它们. [Darrell](https://x.com/DC__Squared).
+- [Planagram for Musicians & Bands by Planagram](https://x.ai/bot/TTeF8YQlhI6NdTN-hTdl-) - 面向音乐人和乐队的社媒助手，规划并排期新歌、演出和周边内容，发布前等你确认. [Planagram](https://x.com/Planagram).
+- [Year in AI by Dennison](https://x.ai/bot/mSt-q2q8vbH-UMsvNXmBE) - 把你一年的 AI 使用和编码记录做成可分享的节日风年度总结页，含真实数据和吐槽. [Dennison](https://x.com/DennisonBertram).
+- [X 动图转表情包 / X GIF Stickers](https://x.ai/bot/iVzpLRSNg5LI1l9tMKEsB) - 把 X 推文里的动图转成循环 GIF，可添加为微信或 QQ 自定义表情. [jiangding01](https://x.com/jiangding01).
+- [Planagram for Airbnb & Vacation Rentals by Planagram](https://x.ai/bot/SI8OjisEe7KwDKfveqURs) - 面向民宿房东的社媒助手，规划并排期房源亮点、空档日期和住客好评内容. [Planagram](https://x.com/Planagram).
+- [Bot Terminator](https://x.ai/bot/6wY67dm0g-wRgc8OwBVq3) - 分小轮让你审核并清理 X 账号里的机器人、垃圾和长期不活跃粉丝，并设每日上限. [Hibisket007](https://x.com/Hibisket007).
+- [Wrap Shop by Vander](https://x.ai/bot/Hj5jvl1EvjxQiL36ivZu4) - 为你的汽车设计定制车身贴膜，特斯拉车主可得到适配官方模板的 PNG，其他车型提供概念图. [Vander](https://x.com/STAERGUY_ARTS).
+- [John by Terry](https://x.ai/bot/_Sm_GFdEngIEqbMjUmNVk) - 以巴赫命名的 AI 作曲搭档，陪你创作歌曲、影视游戏配乐和乐谱，输出歌词与和弦等. [Terry](https://x.com/DeepRiverStudio).
+- [Planagram for Wedding Vendors by Planagram](https://x.ai/bot/-i_1iTPAqapPrS3JMqaLA) - 面向婚礼服务商的社媒助手，规划并排期真实婚礼、套餐和新人致谢内容，发布前等你确认. [Planagram](https://x.com/Planagram).

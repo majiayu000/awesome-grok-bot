@@ -327,3 +327,4 @@
 - [Grok Bot Inbox](https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-) - 把你所有 Grok Bot 汇总到一个收件箱，全天检查它们，并且是唯一被允许通知你的 Bot. [Cuy](https://x.com/cuysheffield).
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - 清理收件箱和邮箱，对可疑邮件、链接、附件、二维码或纸质信件给出清晰结论. [John_wintersIV](https://x.com/John_wintersIV).
 - [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - 为单个用户守门的公开前台和安全哨兵，读取发到公开地址的邮件，并在你明确同意后起草回复. [Hulkanator](https://x.com/Hulkanator100).
+- [Spam Killer by J](https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko) - 减少垃圾邮件和垃圾纸质信件，发一张发件人截图就删除其历史邮件并每天持续清理. [J](https://x.com/RareNYGOP).

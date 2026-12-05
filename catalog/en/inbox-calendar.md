@@ -327,3 +327,4 @@ Back to [README](../../README.md)
 - [Grok Bot Inbox](https://x.ai/bot/2JhbEhIgU0aTPkzC9TwS-) - One inbox for all your Grok bots that checks them through the day and is the only bot allowed to notify you. [Cuy](https://x.com/cuysheffield).
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - Cleans up your inbox and mailbox and gives a plain verdict on suspicious emails, links, attachments, QR codes or paper letters. [John_wintersIV](https://x.com/John_wintersIV).
 - [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - Public front desk and security watch for one owner that reads mail sent to your public address and drafts replies for your exact yes. [Hulkanator](https://x.com/Hulkanator100).
+- [Spam Killer by J](https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko) - Cuts spam email and junk postal mail\: send a screenshot of a sender and it deletes their past mail and keeps them out daily. [J](https://x.com/RareNYGOP).

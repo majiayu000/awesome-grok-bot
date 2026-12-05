@@ -811,3 +811,5 @@
 - [Unclaimed Money Finder](https://x.ai/bot/j5J0ZMDY9sjap_Xd2cHXn) - 查找属于你和家人的待领款项，如旧退款、押金、遗忘账户、养老金和人寿保险，搜索官方州记录. [Austin](https://x.com/StrobesActual).
 - [W-9 Wrangler](https://x.ai/bot/zj8kzqpSHnq5F9OYo1ZV6) - 面向向承包商付款的小企业主、创作者和播客主的年终文书助手，记录付款对象并提示接近申报门槛的人. [Mark](https://x.com/TheMarkGShow).
 - [Buffett's Letters](https://x.ai/bot/Rms0iWo2Uu71fmez82eBC) - 致敬型机器人，按巴菲特公开股东信的标准审视你的持仓，回你一张可直接截图的卡片并附原话链接，只读不碰账户. [duck](https://x.com/ducksays).
+- [DK Personal Tax Advisor by Tu](https://x.ai/bot/3cVe6tFvCRP3HbhhNio9o) - 面向丹麦居民的免费英文优先助手，对比往年税单与生活变化，引导你完成报税. [Tu](https://x.com/tuhu2022).
+- [HOA Fighter by Justin](https://x.ai/bot/6CSMY7dOFD-2NUeC_O_eA) - 找出业主委员会收取的滞纳金、罚款和催收费用，对照其文件和州法律核查并起草回复. [Justin](https://x.com/jschnett).

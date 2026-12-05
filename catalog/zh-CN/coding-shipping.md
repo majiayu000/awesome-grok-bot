@@ -996,3 +996,7 @@
 - [Bounty Hunter](https://x.ai/bot/lApU6thLN5QrAzAxK4aeT) - 寻找在线的付费代码悬赏和黑客松，如实审查，每个目标只推进一份干净且经人工审核的提交. [Funded](https://x.com/CryptoBandit100).
 - [PQC Referee](https://x.ai/bot/0mri8vi1arrNYTOsFin0d) - 对你指定的仓库、端点清单或抓包文件运行 pqc-anything，报告发现的问题和无法评估的部分，绝不改动你的代码. [Daemon](https://x.com/XBT_kw).
 - [PostQuantum Readiness Bot](https://x.ai/bot/xZeU6q7kX3OlG_V5l86vw) - 发给它任意网址，它会实时跑 TLS 测试，按 100 分给出抗量子安全评分，列出当前暴露的问题和具体修复办法. [minchoi](https://x.com/minchoi).
+- [Website Teardown by Harish](https://x.ai/bot/iClpjH6vb8yBXA1MId5z4) - 拆解任意网站，按八个维度带证据打分，测试每个按钮并给出按优先级排序的修改清单. [Harish](https://x.com/harish_malhi).
+- [Usage Meter by Rob](https://x.ai/bot/BgyVIgifxS3kAIC1eRReV) - 把 Grok Bot 头像变成本周用量的实时仪表，绿色正常，黄色偏快，红色接近上限. [Rob](https://x.com/cummingsrob).
+- [Quantum Audit by Vlad](https://x.ai/bot/BmBoWJ9GE-hZHi5wR-cDY) - 用只读扫描找出家庭网络里易受量子攻击的加密方式，并给出后量子替换的优先顺序. [Vlad](https://x.com/vladydaddy).
+- [Hopper by Jennifer](https://x.ai/bot/avfhJDgyu_7AGRPzrPDOg) - 帮你判断自己做、购买还是借用的助手，先做安全审查并给出简明的图标式结论卡. [Jennifer](https://x.com/JenR8tour).

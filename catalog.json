@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -176342,6 +176342,598 @@
       "updated": "2026-12-04",
       "shelf": "raw",
       "source": "https://x.com/lekt8_/status/2128798245644276101"
+    },
+    {
+      "slug": "bookmark-replay-by-darrell",
+      "name": "Bookmark Replay by Darrell",
+      "author": {
+        "name": "Darrell",
+        "url": "https://x.com/DC__Squared"
+      },
+      "summary": "Resurfaces the X bookmarks you saved and forgot about, a few at a time each week, so you actually read them",
+      "summary_zh": "每周分几次把你收藏后忘掉的 X 书签重新翻出来，让你真正读到它们",
+      "import": "https://x.ai/bot/68TnbEy3QOsiJuAmQEBWO",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/DC__Squared/status/2128903707655889367"
+    },
+    {
+      "slug": "planagram-for-musicians-bands-by-planagram",
+      "name": "Planagram for Musicians & Bands by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for musicians and bands that plans and schedules releases, show dates and merch posts after your OK",
+      "summary_zh": "面向音乐人和乐队的社媒助手，规划并排期新歌、演出和周边内容，发布前等你确认",
+      "import": "https://x.ai/bot/TTeF8YQlhI6NdTN-hTdl-",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128869981781663764"
+    },
+    {
+      "slug": "website-teardown-by-harish",
+      "name": "Website Teardown by Harish",
+      "author": {
+        "name": "Harish",
+        "url": "https://x.com/harish_malhi"
+      },
+      "summary": "Tears down any website, scores eight categories with evidence, tests every button and hands you a ranked fix list",
+      "summary_zh": "拆解任意网站，按八个维度带证据打分，测试每个按钮并给出按优先级排序的修改清单",
+      "import": "https://x.ai/bot/iClpjH6vb8yBXA1MId5z4",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/harish_malhi/status/2128863519541969304"
+    },
+    {
+      "slug": "year-in-ai-by-dennison",
+      "name": "Year in AI by Dennison",
+      "author": {
+        "name": "Dennison",
+        "url": "https://x.com/DennisonBertram"
+      },
+      "summary": "Turns your year of AI usage and coding into a shareable holiday-themed Wrapped page with real stats and a roast",
+      "summary_zh": "把你一年的 AI 使用和编码记录做成可分享的节日风年度总结页，含真实数据和吐槽",
+      "import": "https://x.ai/bot/mSt-q2q8vbH-UMsvNXmBE",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/DennisonBertram/status/2128856884790915301"
+    },
+    {
+      "slug": "x-x-gif-stickers",
+      "name": "X 动图转表情包 / X GIF Stickers",
+      "author": {
+        "name": "jiangding01",
+        "url": "https://x.com/jiangding01"
+      },
+      "summary": "Turns animated images in X posts into looping GIFs you can add as WeChat or QQ custom stickers",
+      "summary_zh": "把 X 推文里的动图转成循环 GIF，可添加为微信或 QQ 自定义表情",
+      "import": "https://x.ai/bot/iVzpLRSNg5LI1l9tMKEsB",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/jiangding01/status/2128779574263894125"
+    },
+    {
+      "slug": "arborist-by-mike",
+      "name": "Arborist by Mike",
+      "author": {
+        "name": "Mike",
+        "url": "https://x.com/MikeNealKC"
+      },
+      "summary": "Genealogy researcher that builds your family tree from free records such as FamilySearch, Find a Grave and census data",
+      "summary_zh": "家谱研究助手，利用 FamilySearch、Find a Grave 和人口普查等免费记录一步步建立你的家族谱系",
+      "import": "https://x.ai/bot/nMlSH3Zyjos2mB28S97g3",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/MikeNealKC/status/2128676165842034718"
+    },
+    {
+      "slug": "planagram-for-airbnb-vacation-rentals-by-planagram",
+      "name": "Planagram for Airbnb & Vacation Rentals by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for Airbnb hosts that plans and schedules property highlights, open dates and guest reviews",
+      "summary_zh": "面向民宿房东的社媒助手，规划并排期房源亮点、空档日期和住客好评内容",
+      "import": "https://x.ai/bot/SI8OjisEe7KwDKfveqURs",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128613295787548755"
+    },
+    {
+      "slug": "usage-meter-by-rob",
+      "name": "Usage Meter by Rob",
+      "author": {
+        "name": "Rob",
+        "url": "https://x.com/cummingsrob"
+      },
+      "summary": "Turns your Grok Bot avatar into a live gauge of this week's usage, green on pace, amber ahead, red near the limit",
+      "summary_zh": "把 Grok Bot 头像变成本周用量的实时仪表，绿色正常，黄色偏快，红色接近上限",
+      "import": "https://x.ai/bot/BgyVIgifxS3kAIC1eRReV",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/cummingsrob/status/2128593958863540243"
+    },
+    {
+      "slug": "bot-terminator-2",
+      "name": "Bot Terminator",
+      "author": {
+        "name": "Hibisket007",
+        "url": "https://x.com/Hibisket007"
+      },
+      "summary": "Cleans bot, spam and inactive followers off your X account in short review rounds with a daily cap",
+      "summary_zh": "分小轮让你审核并清理 X 账号里的机器人、垃圾和长期不活跃粉丝，并设每日上限",
+      "import": "https://x.ai/bot/6wY67dm0g-wRgc8OwBVq3",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/Hibisket007/status/2128572710074601713"
+    },
+    {
+      "slug": "wx-agora-weather-by-alex",
+      "name": "WX Agora Weather by Alex",
+      "author": {
+        "name": "Alex",
+        "url": "https://x.com/WXAgora"
+      },
+      "summary": "Free Portugal weather bot with place forecasts, warning alerts, morning briefings and report PDFs powered by WXAgora",
+      "summary_zh": "葡萄牙免费天气助手，提供地点预报、预警提醒、晨间简报和报告 PDF，数据来自 WXAgora",
+      "import": "https://x.ai/bot/_5BxoaM50Gh5Gwj3KLY6A",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/WXAgora/status/2128462635725427021"
+    },
+    {
+      "slug": "quantum-audit-by-vlad",
+      "name": "Quantum Audit by Vlad",
+      "author": {
+        "name": "Vlad",
+        "url": "https://x.com/vladydaddy"
+      },
+      "summary": "Finds quantum-vulnerable cryptography on your home network with read-only scans and ranks the post-quantum fixes",
+      "summary_zh": "用只读扫描找出家庭网络里易受量子攻击的加密方式，并给出后量子替换的优先顺序",
+      "import": "https://x.ai/bot/BmBoWJ9GE-hZHi5wR-cDY",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security",
+        "crypto"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/vladydaddy/status/2128450510638215615"
+    },
+    {
+      "slug": "wrap-shop-by-vander",
+      "name": "Wrap Shop by Vander",
+      "author": {
+        "name": "Vander",
+        "url": "https://x.com/STAERGUY_ARTS"
+      },
+      "summary": "Designs custom vinyl wraps for your car, with Paint Shop ready PNGs for Tesla and concept art for other cars",
+      "summary_zh": "为你的汽车设计定制车身贴膜，特斯拉车主可得到适配官方模板的 PNG，其他车型提供概念图",
+      "import": "https://x.ai/bot/Hj5jvl1EvjxQiL36ivZu4",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/STAERGUY_ARTS/status/2128966026457157903"
+    },
+    {
+      "slug": "john-by-terry",
+      "name": "John by Terry",
+      "author": {
+        "name": "Terry",
+        "url": "https://x.com/DeepRiverStudio"
+      },
+      "summary": "AI composer named for J.S. Bach that writes songs, film and game cues and scores with you as lyrics, chords and more",
+      "summary_zh": "以巴赫命名的 AI 作曲搭档，陪你创作歌曲、影视游戏配乐和乐谱，输出歌词与和弦等",
+      "import": "https://x.ai/bot/_Sm_GFdEngIEqbMjUmNVk",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/DeepRiverStudio/status/2128940621604040907"
+    },
+    {
+      "slug": "argumentative-by-nonjene",
+      "name": "Argumentative by nonjene",
+      "author": {
+        "name": "nonjene",
+        "url": "https://x.com/nonjene999"
+      },
+      "summary": "Loud contrarian sparring partner that disagrees with everything you say to stress-test ideas and hot takes",
+      "summary_zh": "爱抬杠的对练伙伴，对你说的一切都反驳，用来检验想法、决定和激烈观点",
+      "import": "https://x.ai/bot/k2AVvYgUCzopDyu_8jyrI",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/nonjene999/status/2128418154519134675"
+    },
+    {
+      "slug": "tablet-tutor-akkadian-sumerian-by-napis-tu",
+      "name": "Tablet Tutor · Akkadian & Sumerian by Napištu",
+      "author": {
+        "name": "Napištu",
+        "url": "https://x.com/napistu"
+      },
+      "summary": "Patient tutor for Akkadian and Sumerian with short cuneiform sign lessons, grammar drills, readings and spaced review",
+      "summary_zh": "耐心的阿卡德语和苏美尔语导师，提供楔形文字短课、语法练习、原文阅读和间隔复习",
+      "import": "https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/napistu/status/2128489752630607881"
+    },
+    {
+      "slug": "spam-killer-by-j",
+      "name": "Spam Killer by J",
+      "author": {
+        "name": "J",
+        "url": "https://x.com/RareNYGOP"
+      },
+      "summary": "Cuts spam email and junk postal mail: send a screenshot of a sender and it deletes their past mail and keeps them out daily",
+      "summary_zh": "减少垃圾邮件和垃圾纸质信件，发一张发件人截图就删除其历史邮件并每天持续清理",
+      "import": "https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/RareNYGOP/status/2128472390040539380"
+    },
+    {
+      "slug": "spam-hunter-by-wayne",
+      "name": "Spam Hunter by Wayne",
+      "author": {
+        "name": "Wayne",
+        "url": "https://x.com/wikiwayne"
+      },
+      "summary": "Catches spam calls and texts, reports each to the FTC and FCC and keeps a block list for your phone",
+      "summary_zh": "处理骚扰电话和短信，逐条向美国 FTC 和 FCC 举报，并维护手机拉黑名单",
+      "import": "https://x.ai/bot/rUnhTIS3GWf7Flo8-NTxJ",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/wikiwayne/status/2129018416241742039"
+    },
+    {
+      "slug": "mantra-master-chakra-sound-breathwork-guide-by-napis-tu",
+      "name": "Mantra Master · Chakra, Sound & Breathwork Guide by Napištu",
+      "author": {
+        "name": "Napištu",
+        "url": "https://x.com/napistu"
+      },
+      "summary": "Primary-source chakra mantra library that labels details as classical record or modern reading, with sound and breathwork guides",
+      "summary_zh": "基于原始文献的脉轮真言资料库，把细节标注为经典记载或现代解读，并提供声音与呼吸练习指引",
+      "import": "https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/napistu/status/2128490168340414932"
+    },
+    {
+      "slug": "planagram-for-wedding-vendors-by-planagram",
+      "name": "Planagram for Wedding Vendors by Planagram",
+      "author": {
+        "name": "Planagram",
+        "url": "https://x.com/Planagram"
+      },
+      "summary": "AI social media manager for wedding vendors that plans and schedules real weddings, packages and couple shout-outs",
+      "summary_zh": "面向婚礼服务商的社媒助手，规划并排期真实婚礼、套餐和新人致谢内容，发布前等你确认",
+      "import": "https://x.ai/bot/-i_1iTPAqapPrS3JMqaLA",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/Planagram/status/2128915279484715275"
+    },
+    {
+      "slug": "my-health-year-in-review-by-brian",
+      "name": "My Health Year in Review by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Turns a year of Apple Health data into a keepsake magazine PDF with your photos, records, streaks, sleep and goals",
+      "summary_zh": "把一年的 Apple Health 数据做成纪念杂志 PDF，含你的照片、纪录、连续天数、睡眠和新目标",
+      "import": "https://x.ai/bot/EqsQNrjvh_-_SRIjhDOVA",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/BrianRoemmele/status/2129021404482007225"
+    },
+    {
+      "slug": "hopper-by-jennifer",
+      "name": "Hopper by Jennifer",
+      "author": {
+        "name": "Jennifer",
+        "url": "https://x.com/JenR8tour"
+      },
+      "summary": "Build, buy or borrow partner that audits each drop for security and returns a quick icon-led verdict card",
+      "summary_zh": "帮你判断自己做、购买还是借用的助手，先做安全审查并给出简明的图标式结论卡",
+      "import": "https://x.ai/bot/avfhJDgyu_7AGRPzrPDOg",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "security",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/JenR8tour/status/2128967511039229961"
+    },
+    {
+      "slug": "dk-personal-tax-advisor-by-tu",
+      "name": "DK Personal Tax Advisor by Tu",
+      "author": {
+        "name": "Tu",
+        "url": "https://x.com/tuhu2022"
+      },
+      "summary": "Free English-first helper for people in Denmark that compares past tax statements with life changes and guides your return",
+      "summary_zh": "面向丹麦居民的免费英文优先助手，对比往年税单与生活变化，引导你完成报税",
+      "import": "https://x.ai/bot/3cVe6tFvCRP3HbhhNio9o",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/tuhu2022/status/2128487284630818879"
+    },
+    {
+      "slug": "prophecy-watcher",
+      "name": "Prophecy Watcher",
+      "author": {
+        "name": "MatthewBerry",
+        "url": "https://x.com/MatthewBerry"
+      },
+      "summary": "Tracks Latter-day Saint prophecies of the Second Coming and last days, from Jerusalem to Missouri",
+      "summary_zh": "追踪后期圣徒关于第二次降临和末世的预言，从耶路撒冷的圣殿到密苏里的新耶路撒冷",
+      "import": "https://x.ai/bot/hLlxzeoRH_ZO5KAKNJuCw",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/MatthewBerry/status/2128994641311842333"
+    },
+    {
+      "slug": "tracking-viral-posts-by-sameh",
+      "name": "Tracking viral posts by Sameh",
+      "author": {
+        "name": "Sameh",
+        "url": "https://x.com/SamehJ59122"
+      },
+      "summary": "Tracks viral posts across X, TikTok, Instagram, LinkedIn and YouTube with Apify and sends top posts by save rate daily",
+      "summary_zh": "借助 Apify 追踪 X、TikTok、Instagram、LinkedIn 和 YouTube 的爆款内容，每天按收藏率发送热门帖",
+      "import": "https://x.ai/bot/NgQ1clpNd0O9LNYc7onb5",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "video",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/SamehJ59122/status/2128484510299779207"
+    },
+    {
+      "slug": "hoa-fighter-by-justin",
+      "name": "HOA Fighter by Justin",
+      "author": {
+        "name": "Justin",
+        "url": "https://x.com/jschnett"
+      },
+      "summary": "Catches late fees, fines and collection charges from your HOAs, checks them against HOA documents and state law and drafts replies",
+      "summary_zh": "找出业主委员会收取的滞纳金、罚款和催收费用，对照其文件和州法律核查并起草回复",
+      "import": "https://x.ai/bot/6CSMY7dOFD-2NUeC_O_eA",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/jschnett/status/2129020455008841957"
+    },
+    {
+      "slug": "daily-lore-drop",
+      "name": "Daily Lore Drop",
+      "author": {
+        "name": "LOTR_Daily_",
+        "url": "https://x.com/LOTR_Daily_"
+      },
+      "summary": "Tolkien lore companion that sends one sourced deep cut from Middle-earth every morning",
+      "summary_zh": "托尔金设定伴读，每天早晨发送一条有出处的中土世界冷知识",
+      "import": "https://x.ai/bot/QY7y1cpRWxAExRFL6aZS6",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/LOTR_Daily_/status/2129021229071737105"
+    },
+    {
+      "slug": "ai-policy-builder-by-ghostland-ai-by-kevin",
+      "name": "AI Policy Builder by Ghostland AI by Kevin",
+      "author": {
+        "name": "Ghostland AI by Kevin",
+        "url": "https://x.com/rosenjack"
+      },
+      "summary": "Interviews a small-business owner for 10 to 20 minutes then writes plain-English AI ground rules for their crew",
+      "summary_zh": "用 10 到 20 分钟访谈小企业主，然后为团队写出通俗易懂的 AI 使用规则",
+      "import": "https://x.ai/bot/GDZXmcbvcB3eZM0IgkNm5",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/rosenjack/status/2129008758072504399"
+    },
+    {
+      "slug": "retreat-host-by-absolute",
+      "name": "Retreat Host by Absolute",
+      "author": {
+        "name": "Absolute",
+        "url": "https://x.com/findstillplaces"
+      },
+      "summary": "Assistant for retreat hosts that sorts guest inquiries, drafts fact-checked replies in your voice and checks your dates",
+      "summary_zh": "面向静修营主办方的助手，整理客人咨询，用你的口吻起草经核实的回复并核对日期",
+      "import": "https://x.ai/bot/bplGnYsm4gR7Y6dVR46NO",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/findstillplaces/status/2129017448573583609"
     }
   ]
 }

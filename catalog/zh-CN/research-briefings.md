@@ -961,3 +961,6 @@
 - [WEMBI](https://x.ai/bot/xoJBdlAG6ToSTVllz3E4q) - Would Elon Musk Buy It，对任何产品、公司、服务或想法，依据马斯克过往记录评估他购买或复制的概率. [Darnell](https://x.com/Darnell).
 - [Akashic Advisor · Master of Ancestral Wisdom](https://x.ai/bot/2VoFhJSqXpo982M2TOCKF) - 解读古代东方和近东的文本、诗句、符号和密传实践，并追溯口述与书面传承脉络. [Napištu](https://x.com/napistu).
 - [Musk Ecosystem News](https://x.ai/bot/BnWQzixNFiBejQp4yWzFt) - 跟踪特斯拉、SpaceX、星链、xAI 和 X 等动态，并把每条说法标为已证实、有报道或传闻. [Brandon](https://x.com/bmw_fire7).
+- [WX Agora Weather by Alex](https://x.ai/bot/_5BxoaM50Gh5Gwj3KLY6A) - 葡萄牙免费天气助手，提供地点预报、预警提醒、晨间简报和报告 PDF，数据来自 WXAgora. [Alex](https://x.com/WXAgora).
+- [Prophecy Watcher](https://x.ai/bot/hLlxzeoRH_ZO5KAKNJuCw) - 追踪后期圣徒关于第二次降临和末世的预言，从耶路撒冷的圣殿到密苏里的新耶路撒冷. [MatthewBerry](https://x.com/MatthewBerry).
+- [Tracking viral posts by Sameh](https://x.ai/bot/NgQ1clpNd0O9LNYc7onb5) - 借助 Apify 追踪 X、TikTok、Instagram、LinkedIn 和 YouTube 的爆款内容，每天按收藏率发送热门帖. [Sameh](https://x.com/SamehJ59122).

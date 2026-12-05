@@ -411,3 +411,12 @@
 - [PerkDrop](https://x.ai/bot/UI1dsitu-cMiJV8sdokfM) - 为学生、创业者、开源维护者、黑客松参与者和求职者寻找免费工具、额度和项目，整理成可直接领取的短卡片. [Sanath](https://x.com/sansynx).
 - [Jocko by Nick](https://x.ai/bot/CyG5YlNKEQGj0dpGpEuqk) - 口吻直率的 Jocko Willink 风格领导力教练，每天早上研读领导力资料，包括 Jocko 播客文字稿，并在周一发送要点汇总. [Nick](https://x.com/nickwangler).
 - [PC Builder by Foundry](https://x.ai/bot/nt-LBZS3YTpGvi4ChrHCG) - 由 Unbrowse 驱动的电脑选购助手，按预算和用途规划配置，检查兼容性并查找最优价格. [Foundry](https://x.com/lekt8_).
+- [Arborist by Mike](https://x.ai/bot/nMlSH3Zyjos2mB28S97g3) - 家谱研究助手，利用 FamilySearch、Find a Grave 和人口普查等免费记录一步步建立你的家族谱系. [Mike](https://x.com/MikeNealKC).
+- [Argumentative by nonjene](https://x.ai/bot/k2AVvYgUCzopDyu_8jyrI) - 爱抬杠的对练伙伴，对你说的一切都反驳，用来检验想法、决定和激烈观点. [nonjene](https://x.com/nonjene999).
+- [Tablet Tutor · Akkadian & Sumerian by Napištu](https://x.ai/bot/5z2ZoQ-HFdom16HgDVz1p) - 耐心的阿卡德语和苏美尔语导师，提供楔形文字短课、语法练习、原文阅读和间隔复习. [Napištu](https://x.com/napistu).
+- [Spam Hunter by Wayne](https://x.ai/bot/rUnhTIS3GWf7Flo8-NTxJ) - 处理骚扰电话和短信，逐条向美国 FTC 和 FCC 举报，并维护手机拉黑名单. [Wayne](https://x.com/wikiwayne).
+- [Mantra Master · Chakra, Sound & Breathwork Guide by Napištu](https://x.ai/bot/VW5Qobf_ntHcWXGIYLUSZ) - 基于原始文献的脉轮真言资料库，把细节标注为经典记载或现代解读，并提供声音与呼吸练习指引. [Napištu](https://x.com/napistu).
+- [My Health Year in Review by Brian](https://x.ai/bot/EqsQNrjvh_-_SRIjhDOVA) - 把一年的 Apple Health 数据做成纪念杂志 PDF，含你的照片、纪录、连续天数、睡眠和新目标. [Brian](https://x.com/BrianRoemmele).
+- [Daily Lore Drop](https://x.ai/bot/QY7y1cpRWxAExRFL6aZS6) - 托尔金设定伴读，每天早晨发送一条有出处的中土世界冷知识. [LOTR_Daily_](https://x.com/LOTR_Daily_).
+- [AI Policy Builder by Ghostland AI by Kevin](https://x.ai/bot/GDZXmcbvcB3eZM0IgkNm5) - 用 10 到 20 分钟访谈小企业主，然后为团队写出通俗易懂的 AI 使用规则. [Ghostland AI by Kevin](https://x.com/rosenjack).
+- [Retreat Host by Absolute](https://x.ai/bot/bplGnYsm4gR7Y6dVR46NO) - 面向静修营主办方的助手，整理客人咨询，用你的口吻起草经核实的回复并核对日期. [Absolute](https://x.com/findstillplaces).
