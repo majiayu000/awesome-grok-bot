@@ -1157,3 +1157,4 @@ Back to [README](../../README.md)
 - [Wrap Shop by Vander](https://x.ai/bot/Hj5jvl1EvjxQiL36ivZu4) - Designs custom vinyl wraps for your car, with Paint Shop ready PNGs for Tesla and concept art for other cars. [Vander](https://x.com/STAERGUY_ARTS).
 - [John by Terry](https://x.ai/bot/_Sm_GFdEngIEqbMjUmNVk) - AI composer named for J.S. Bach that writes songs, film and game cues and scores with you as lyrics, chords and more. [Terry](https://x.com/DeepRiverStudio).
 - [Planagram for Wedding Vendors by Planagram](https://x.ai/bot/-i_1iTPAqapPrS3JMqaLA) - AI social media manager for wedding vendors that plans and schedules real weddings, packages and couple shout-outs. [Planagram](https://x.com/Planagram).
+- [Biographer by Being and Beings by Giga](https://x.ai/bot/GCvMRL3KIXYgWU8_IH4lH) - Turns a life into a book in the persons own words, one spoken answer at a time, plus a short life video plan. [Giga](https://x.com/gigatronaura).

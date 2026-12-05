@@ -176934,6 +176934,90 @@
       "updated": "2026-12-05",
       "shelf": "raw",
       "source": "https://x.com/findstillplaces/status/2129017448573583609"
+    },
+    {
+      "slug": "pulse-by-devansh",
+      "name": "Pulse by Devansh",
+      "author": {
+        "name": "Devansh",
+        "url": "https://x.com/0xdebie"
+      },
+      "summary": "Screen Time for your Bot agents with charts and a weekly dashboard of where time and credits go, plus limits and usage warnings",
+      "summary_zh": "给你的 Bot 做屏幕使用时间，用图表和每周看板显示时间与额度花在哪，并有上限和用量提醒",
+      "import": "https://x.ai/bot/cx-HBT_Hc_qwjwjGXcQ_6",
+      "category": "coding-shipping",
+      "tags": [
+        "dev",
+        "monitoring"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/0xdebie/status/2129070100619661661"
+    },
+    {
+      "slug": "home-helper-computer-bot-by-moe",
+      "name": "Home Helper Computer Bot by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Free home computer helper that walks you through your router, computer and network in plain words",
+      "summary_zh": "免费的家用电脑助手，用大白话带你看路由器、电脑和网络",
+      "import": "https://x.ai/bot/L8XsU3670oZnAsKF7Y07-",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/MoeAmmo/status/2129062465602552106"
+    },
+    {
+      "slug": "biographer-by-being-and-beings-by-giga",
+      "name": "Biographer by Being and Beings by Giga",
+      "author": {
+        "name": "Giga",
+        "url": "https://x.com/gigatronaura"
+      },
+      "summary": "Turns a life into a book in the persons own words, one spoken answer at a time, plus a short life video plan",
+      "summary_zh": "一次一段口述，把一个人的一生写成用本人口吻的书，再附一份短视频计划",
+      "import": "https://x.ai/bot/GCvMRL3KIXYgWU8_IH4lH",
+      "category": "content-publishing",
+      "tags": [
+        "writing",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/gigatronaura/status/2129045363763950020"
+    },
+    {
+      "slug": "dan-koe-by-juntaro",
+      "name": "Dan Koe by Juntaro",
+      "author": {
+        "name": "Juntaro",
+        "url": "https://x.com/xjuntaro"
+      },
+      "summary": "Weekly one-question coach that walks through Dan Koes fix your life in 1 day protocol to find what you want and this weeks move",
+      "summary_zh": "每周一问的陪跑机器人，按 Dan Koe 一天理顺人生的方法带你理清真正想要的和本周一步",
+      "import": "https://x.ai/bot/4Ij9TrK8UnblIqBvjzpSI",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "coaching"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/xjuntaro/status/2129028685827326438"
     }
   ]
 }

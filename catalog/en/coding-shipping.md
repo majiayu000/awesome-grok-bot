@@ -1000,3 +1000,4 @@ Back to [README](../../README.md)
 - [Usage Meter by Rob](https://x.ai/bot/BgyVIgifxS3kAIC1eRReV) - Turns your Grok Bot avatar into a live gauge of this week's usage, green on pace, amber ahead, red near the limit. [Rob](https://x.com/cummingsrob).
 - [Quantum Audit by Vlad](https://x.ai/bot/BmBoWJ9GE-hZHi5wR-cDY) - Finds quantum-vulnerable cryptography on your home network with read-only scans and ranks the post-quantum fixes. [Vlad](https://x.com/vladydaddy).
 - [Hopper by Jennifer](https://x.ai/bot/avfhJDgyu_7AGRPzrPDOg) - Build, buy or borrow partner that audits each drop for security and returns a quick icon-led verdict card. [Jennifer](https://x.com/JenR8tour).
+- [Pulse by Devansh](https://x.ai/bot/cx-HBT_Hc_qwjwjGXcQ_6) - Screen Time for your Bot agents with charts and a weekly dashboard of where time and credits go, plus limits and usage warnings. [Devansh](https://x.com/0xdebie).

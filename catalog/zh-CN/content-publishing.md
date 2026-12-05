@@ -1157,3 +1157,4 @@
 - [Wrap Shop by Vander](https://x.ai/bot/Hj5jvl1EvjxQiL36ivZu4) - 为你的汽车设计定制车身贴膜，特斯拉车主可得到适配官方模板的 PNG，其他车型提供概念图. [Vander](https://x.com/STAERGUY_ARTS).
 - [John by Terry](https://x.ai/bot/_Sm_GFdEngIEqbMjUmNVk) - 以巴赫命名的 AI 作曲搭档，陪你创作歌曲、影视游戏配乐和乐谱，输出歌词与和弦等. [Terry](https://x.com/DeepRiverStudio).
 - [Planagram for Wedding Vendors by Planagram](https://x.ai/bot/-i_1iTPAqapPrS3JMqaLA) - 面向婚礼服务商的社媒助手，规划并排期真实婚礼、套餐和新人致谢内容，发布前等你确认. [Planagram](https://x.com/Planagram).
+- [Biographer by Being and Beings by Giga](https://x.ai/bot/GCvMRL3KIXYgWU8_IH4lH) - 一次一段口述，把一个人的一生写成用本人口吻的书，再附一份短视频计划. [Giga](https://x.com/gigatronaura).

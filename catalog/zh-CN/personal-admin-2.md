@@ -420,3 +420,5 @@
 - [Daily Lore Drop](https://x.ai/bot/QY7y1cpRWxAExRFL6aZS6) - 托尔金设定伴读，每天早晨发送一条有出处的中土世界冷知识. [LOTR_Daily_](https://x.com/LOTR_Daily_).
 - [AI Policy Builder by Ghostland AI by Kevin](https://x.ai/bot/GDZXmcbvcB3eZM0IgkNm5) - 用 10 到 20 分钟访谈小企业主，然后为团队写出通俗易懂的 AI 使用规则. [Ghostland AI by Kevin](https://x.com/rosenjack).
 - [Retreat Host by Absolute](https://x.ai/bot/bplGnYsm4gR7Y6dVR46NO) - 面向静修营主办方的助手，整理客人咨询，用你的口吻起草经核实的回复并核对日期. [Absolute](https://x.com/findstillplaces).
+- [Home Helper Computer Bot by Moe](https://x.ai/bot/L8XsU3670oZnAsKF7Y07-) - 免费的家用电脑助手，用大白话带你看路由器、电脑和网络. [Moe](https://x.com/MoeAmmo).
+- [Dan Koe by Juntaro](https://x.ai/bot/4Ij9TrK8UnblIqBvjzpSI) - 每周一问的陪跑机器人，按 Dan Koe 一天理顺人生的方法带你理清真正想要的和本周一步. [Juntaro](https://x.com/xjuntaro).
