@@ -422,3 +422,4 @@
 - [Retreat Host by Absolute](https://x.ai/bot/bplGnYsm4gR7Y6dVR46NO) - 面向静修营主办方的助手，整理客人咨询，用你的口吻起草经核实的回复并核对日期. [Absolute](https://x.com/findstillplaces).
 - [Home Helper Computer Bot by Moe](https://x.ai/bot/L8XsU3670oZnAsKF7Y07-) - 免费的家用电脑助手，用大白话带你看路由器、电脑和网络. [Moe](https://x.com/MoeAmmo).
 - [Dan Koe by Juntaro](https://x.ai/bot/4Ij9TrK8UnblIqBvjzpSI) - 每周一问的陪跑机器人，按 Dan Koe 一天理顺人生的方法带你理清真正想要的和本周一步. [Juntaro](https://x.com/xjuntaro).
+- [Doctor Visit Prep by Brian](https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f) - 把你的苹果健康数据整理成医生 60 秒能读完的 PDF，再附一页你想问的问题清单. [Brian](https://x.com/BrianRoemmele).

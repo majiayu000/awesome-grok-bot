@@ -177018,6 +177018,27 @@
       "updated": "2026-12-05",
       "shelf": "raw",
       "source": "https://x.com/xjuntaro/status/2129028685827326438"
+    },
+    {
+      "slug": "doctor-visit-prep-by-brian",
+      "name": "Doctor Visit Prep by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Turns your Apple Health data into a clear doctor-ready PDF your clinician can read in 60 seconds, plus a one-page sheet of your questions",
+      "summary_zh": "把你的苹果健康数据整理成医生 60 秒能读完的 PDF，再附一页你想问的问题清单",
+      "import": "https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-05",
+      "shelf": "raw",
+      "source": "https://x.com/BrianRoemmele/status/2129175664268128738"
     }
   ]
 }
