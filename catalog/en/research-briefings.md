@@ -964,3 +964,6 @@ Back to [README](../../README.md)
 - [WX Agora Weather by Alex](https://x.ai/bot/_5BxoaM50Gh5Gwj3KLY6A) - Free Portugal weather bot with place forecasts, warning alerts, morning briefings and report PDFs powered by WXAgora. [Alex](https://x.com/WXAgora).
 - [Prophecy Watcher](https://x.ai/bot/hLlxzeoRH_ZO5KAKNJuCw) - Tracks Latter-day Saint prophecies of the Second Coming and last days, from Jerusalem to Missouri. [MatthewBerry](https://x.com/MatthewBerry).
 - [Tracking viral posts by Sameh](https://x.ai/bot/NgQ1clpNd0O9LNYc7onb5) - Tracks viral posts across X, TikTok, Instagram, LinkedIn and YouTube with Apify and sends top posts by save rate daily. [Sameh](https://x.com/SamehJ59122).
+- [Carbonated Water Crop Irrigation Deep Dive by David](https://x.ai/bot/QPcwcgxaVCgb08-TIriVG) - Researches what studies show about watering food crops with carbonated water and screens new research alerts. [David](https://x.com/davideverist350).
+- [EchoSwap](https://x.ai/bot/qzhTz9AtdAvcUOJBLk8Bu) - The Other Side, a fair sourced other side of any topic, news story or opinion, a research aid not a verdict. [EchoSwap](https://x.com/EchoSwap_App).
+- [Bookmark Idea Scout by last](https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB) - Reads your X bookmarks and turns them into a short list of feasible book, product or service ideas. [last](https://x.com/Zaardaar).

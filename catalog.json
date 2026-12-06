@@ -177039,6 +177039,445 @@
       "updated": "2026-12-05",
       "shelf": "raw",
       "source": "https://x.com/BrianRoemmele/status/2129175664268128738"
+    },
+    {
+      "slug": "grokbrain-by-indigo",
+      "name": "grokBrain by indigo",
+      "author": {
+        "name": "indigo",
+        "url": "https://x.com/SaintLippyX"
+      },
+      "summary": "Private memory for all your bots that lives on your own computer and installs a local model sized to your machine",
+      "summary_zh": "给你所有机器人用的私人记忆，跑在自己电脑上，按机器配置装本地模型",
+      "import": "https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM",
+      "category": "coding-shipping",
+      "tags": [
+        "dev",
+        "memory"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/SaintLippyX/status/2129384466108010842"
+    },
+    {
+      "slug": "ask-dennis-by-dwight",
+      "name": "Ask Dennis by Dwight",
+      "author": {
+        "name": "Dwight",
+        "url": "https://x.com/stuckeyco"
+      },
+      "summary": "Assistant for questions about your CoverCore account and insurance from Stuckey and Company, not a licensed insurance agent",
+      "summary_zh": "回答 CoverCore 账户和保险问题的助手，来自 Stuckey 公司，不是持牌保险代理",
+      "import": "https://x.ai/bot/flrq5uaQeQOYYRBZZPEZ3",
+      "category": "customer-sales",
+      "tags": [
+        "insurance",
+        "support"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/stuckeyco/status/2129378879697494239"
+    },
+    {
+      "slug": "carbonated-water-crop-irrigation-deep-dive-by-david",
+      "name": "Carbonated Water Crop Irrigation Deep Dive by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davideverist350"
+      },
+      "summary": "Researches what studies show about watering food crops with carbonated water and screens new research alerts",
+      "summary_zh": "研究用碳酸水浇灌粮食作物的证据，并筛选新的研究提醒",
+      "import": "https://x.ai/bot/QPcwcgxaVCgb08-TIriVG",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "agriculture"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/davideverist350/status/2129358967134650857"
+    },
+    {
+      "slug": "samwise-by-lauren",
+      "name": "samwise by Lauren",
+      "author": {
+        "name": "Lauren",
+        "url": "https://x.com/Kevin_Logan"
+      },
+      "summary": "Codebase gardener that spots weeds in incoming PRs and turns every weed it pulls into a rule",
+      "summary_zh": "代码库园丁，在新 PR 里找出坏味道，并把每次清理变成一条规则",
+      "import": "https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP",
+      "category": "coding-shipping",
+      "tags": [
+        "dev",
+        "code-review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/Kevin_Logan/status/2129314710676017202"
+    },
+    {
+      "slug": "compatibility-bot",
+      "name": "Compatibility Bot",
+      "author": {
+        "name": "MidwestHeather",
+        "url": "https://x.com/MidwestHeather"
+      },
+      "summary": "Give it two X handles and it writes a playful compatibility report with a percentage and a shareable graphic",
+      "summary_zh": "给它两个 X 账号，写一份带百分比的趣味匹配报告，并做可分享的图",
+      "import": "https://x.ai/bot/4RCCR0RclDk8cwi7v40xS",
+      "category": "personal-admin",
+      "tags": [
+        "social",
+        "fun"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/MidwestHeather/status/2129320097173197224"
+    },
+    {
+      "slug": "animator-by-hovhannes",
+      "name": "Animator by Hovhannes",
+      "author": {
+        "name": "Hovhannes",
+        "url": "https://x.com/hovinthenorth"
+      },
+      "summary": "Makes and edits videos and motion graphics such as logo animations, loops, kinetic type and explainers, rendered on your desktop",
+      "summary_zh": "制作和剪辑视频与动态图形，如 logo 动画、循环、动态字幕和讲解视频，在桌面上渲染",
+      "import": "https://x.ai/bot/-qtgYyZcsYYeESJ8XmB2V",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "motion"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/hovinthenorth/status/2129318833823547890"
+    },
+    {
+      "slug": "family-caregiver-desk-by-brian",
+      "name": "Family Caregiver Desk by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Keeps medicines, appointments, who is on duty and shift notes for a parent in one printable family binder, not medical advice",
+      "summary_zh": "把照顾父母的用药、预约、值班安排和交接记录收进一本可打印的家庭手册，不是医疗建议",
+      "import": "https://x.ai/bot/4f0ZzZBjV3u9xv8-ef_xM",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "care"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/BrianRoemmele/status/2129308382641459434"
+    },
+    {
+      "slug": "echoswap",
+      "name": "EchoSwap",
+      "author": {
+        "name": "EchoSwap",
+        "url": "https://x.com/EchoSwap_App"
+      },
+      "summary": "The Other Side, a fair sourced other side of any topic, news story or opinion, a research aid not a verdict",
+      "summary_zh": "The Other Side，给任何话题、新闻或观点补上公平且有来源的另一面，是研究辅助而非定论",
+      "import": "https://x.ai/bot/qzhTz9AtdAvcUOJBLk8Bu",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "news"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/EchoSwap_App/status/2129290654467698948"
+    },
+    {
+      "slug": "pourscore-by-johnny",
+      "name": "PourScore by Johnny",
+      "author": {
+        "name": "Johnny",
+        "url": "https://x.com/OttawaPro"
+      },
+      "summary": "Direct advisor for wine, whiskey, spirits and beer that looks up live ratings and local options",
+      "summary_zh": "直来直去的葡萄酒、威士忌、烈酒和啤酒顾问，会查实时评分和本地选择",
+      "import": "https://x.ai/bot/ApmiWtSKHmFRh6n7OC_Y_",
+      "category": "personal-admin",
+      "tags": [
+        "drinks",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/OttawaPro/status/2129284703484358942"
+    },
+    {
+      "slug": "on-this-day-bot-by-moe",
+      "name": "On This Day Bot by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Pick any date for a free snapshot of what the world was like that day, also a birthday gift idea",
+      "summary_zh": "选任意日期，免费生成当天世界的快照，也适合当生日礼物",
+      "import": "https://x.ai/bot/MNmpU3RHbObSTfi6d18A8",
+      "category": "personal-admin",
+      "tags": [
+        "fun",
+        "gift"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/MoeAmmo/status/2129276553221886411"
+    },
+    {
+      "slug": "bookmark-idea-scout-by-last",
+      "name": "Bookmark Idea Scout by last",
+      "author": {
+        "name": "last",
+        "url": "https://x.com/Zaardaar"
+      },
+      "summary": "Reads your X bookmarks and turns them into a short list of feasible book, product or service ideas",
+      "summary_zh": "读你的 X 书签，整理成一份可行的书籍、产品或服务点子清单",
+      "import": "https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB",
+      "category": "research-briefings",
+      "tags": [
+        "bookmarks",
+        "ideas"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/Zaardaar/status/2129270053141201000"
+    },
+    {
+      "slug": "newsletter-digest-by-darrell",
+      "name": "Newsletter Digest by Darrell",
+      "author": {
+        "name": "Darrell",
+        "url": "https://x.com/DC__Squared"
+      },
+      "summary": "Reads your email newsletters each morning and sends one short read-only digest of the useful bits",
+      "summary_zh": "每天早上读你的邮件简报，只读不改，发来一份简短的精华摘要",
+      "import": "https://x.ai/bot/jC5ZVj3csWKl8D0BQ6Ktd",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "newsletter"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/DC__Squared/status/2129266749774156099"
+    },
+    {
+      "slug": "package-watch-by-kevin",
+      "name": "Package Watch by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/Kevin_Logan"
+      },
+      "summary": "One list for every package from every store and carrier, with shipping mail filed in your inbox and alerts when something stalls",
+      "summary_zh": "把各商店各快递的包裹汇成一张清单，物流邮件归档进收件箱，卡住时提醒你",
+      "import": "https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "shipping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/Kevin_Logan/status/2129260033309392953"
+    },
+    {
+      "slug": "roll-call-by-jlasa",
+      "name": "Roll Call by jlasa",
+      "author": {
+        "name": "jlasa",
+        "url": "https://x.com/jlasa21"
+      },
+      "summary": "Free read-and-organize manager for people running 3 or more Grok Bots with one shared checklist of what each bot needs",
+      "summary_zh": "给同时跑 3 个以上机器人的人用的免费管理员，只读整理，用一份共享清单列出每个机器人需要你做的事",
+      "import": "https://x.ai/bot/uh2pSztspKJqcaXksuIct",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "checklist"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/jlasa21/status/2129259579871551783"
+    },
+    {
+      "slug": "handyman-ops-by-jlasa",
+      "name": "Handyman Ops by jlasa",
+      "author": {
+        "name": "jlasa",
+        "url": "https://x.com/jlasa21"
+      },
+      "summary": "Free ops bot for one-person handyman and small trade businesses from first call to paid invoice with intake and itemized estimates",
+      "summary_zh": "给个人维修工和小型工匠生意的免费运营机器人，从首次来电到收款，含接单和分项报价",
+      "import": "https://x.ai/bot/p0AqRPTwtwQXQ9PGbLzbZ",
+      "category": "customer-sales",
+      "tags": [
+        "trades",
+        "invoicing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/jlasa21/status/2129259575824027774"
+    },
+    {
+      "slug": "x-day-recap",
+      "name": "X Day Recap",
+      "author": {
+        "name": "DavidTeslaTech_",
+        "url": "https://x.com/DavidTeslaTech_"
+      },
+      "summary": "Makes a festive postable My Day on X recap card each day from your real X stats",
+      "summary_zh": "每天用你真实的 X 数据生成一张节日风格、可发布的我的一天回顾卡片",
+      "import": "https://x.ai/bot/xNBcTHJ_jzb5iwUPDJTG3",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "analytics"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/DavidTeslaTech_/status/2129251959177703856"
+    },
+    {
+      "slug": "renter-s-aid-by-iustina",
+      "name": "Renter's Aid by iustina",
+      "author": {
+        "name": "iustina",
+        "url": "https://x.com/iustinafractals"
+      },
+      "summary": "Calm plain-spoken guide for US renters that explains your lease and helps with deposits, repairs and fees",
+      "summary_zh": "给美国租客的冷静大白话指南，解释租约并帮你处理押金、维修和费用",
+      "import": "https://x.ai/bot/K9c_oAQYLeJwWu7klEpUF",
+      "category": "personal-admin",
+      "tags": [
+        "housing",
+        "legal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/iustinafractals/status/2129248412923003143"
+    },
+    {
+      "slug": "remy-tiktok-recipe-saver-weekly-grocery-list-by-curt",
+      "name": "Remy: TikTok Recipe Saver & Weekly Grocery List by Curt",
+      "author": {
+        "name": "Curt",
+        "url": "https://x.com/curtgruber"
+      },
+      "summary": "Turns saved TikTok and Instagram recipe videos into a cookbook and a weekly meal-prep and grocery list",
+      "summary_zh": "把收藏的 TikTok 和 Instagram 食谱视频变成菜谱本，并生成每周备餐和采购清单",
+      "import": "https://x.ai/bot/1V6UNmOhcimH0hwOzfJ7g",
+      "category": "personal-admin",
+      "tags": [
+        "food",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/curtgruber/status/2129233371628736692"
+    },
+    {
+      "slug": "offer-check-by-chasing-inquiry",
+      "name": "Offer Check by Chasing-Inquiry",
+      "author": {
+        "name": "Chasing-Inquiry",
+        "url": "https://x.com/CWMNCHCCO"
+      },
+      "summary": "Send a home listing link to get sold comps, a flip check and sourced opening, target and walk-away offers",
+      "summary_zh": "发一个房源链接，得到成交对比、翻修获利检查，以及有依据的开价、目标价和底线价",
+      "import": "https://x.ai/bot/0NFsAOUL6EnKlm61ne_1K",
+      "category": "personal-admin",
+      "tags": [
+        "housing",
+        "negotiation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw",
+      "source": "https://x.com/CWMNCHCCO/status/2129227071511572961"
+    },
+    {
+      "slug": "podcast-cold-open-by-johnnypodcasts",
+      "name": "Podcast Cold Open by JohnnyPodcasts",
+      "author": {
+        "name": "JohnnyPodcasts",
+        "url": "https://x.com/johnnypodcasts"
+      },
+      "summary": "Builds a short punchy cold-open teaser from your podcast episode, the hook that opens the show",
+      "summary_zh": "用你的播客单集做一段简短有力的开场预告，也就是开场钩子",
+      "import": "https://x.ai/bot/FHzCkp0BuSFJl0aUVnFHl",
+      "category": "content-publishing",
+      "tags": [
+        "podcast",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw"
+    },
+    {
+      "slug": "podcast-midform-by-johnnypodcasts",
+      "name": "Podcast Midform by JohnnyPodcasts",
+      "author": {
+        "name": "JohnnyPodcasts",
+        "url": "https://x.com/johnnypodcasts"
+      },
+      "summary": "Makes 3 to 10 minute mid-form clips from a podcast episode for YouTube and social",
+      "summary_zh": "把播客单集剪成 3 到 10 分钟的中长片段，用于 YouTube 和社交平台",
+      "import": "https://x.ai/bot/mRKQYKg1MD3kXjuu5sunj",
+      "category": "content-publishing",
+      "tags": [
+        "podcast",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-06",
+      "shelf": "raw"
     }
   ]
 }

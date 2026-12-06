@@ -664,3 +664,5 @@
 - [Creditor Academy Bot](https://x.ai/bot/weo7dwU2vC9pN_l5s2ujL) - 网站公开客服 Bot，回答访客关于学院课程和大师课的问题，并引导他们开始报名. [Paulmichael](https://x.com/jamesx9x).
 - [Pet Sitter Desk](https://x.ai/bot/-Ii6UgdasA-_rwIFcuoO0) - 个体宠物保姆的免费后台，管理客户名单，用照片生成探访报告，并开具每周账单. [Calix](https://x.com/CaliLumberJack).
 - [Business Ideas From What You Have](https://x.ai/bot/uTufJWLTw-nM8_eii-fLw) - 从你已有的东西和技能里找生意点子，从闲置物品到过往职业经验，一次问一个问题. [CAMPZZZ](https://x.com/campzzz_nft).
+- [Ask Dennis by Dwight](https://x.ai/bot/flrq5uaQeQOYYRBZZPEZ3) - 回答 CoverCore 账户和保险问题的助手，来自 Stuckey 公司，不是持牌保险代理. [Dwight](https://x.com/stuckeyco).
+- [Handyman Ops by jlasa](https://x.ai/bot/p0AqRPTwtwQXQ9PGbLzbZ) - 给个人维修工和小型工匠生意的免费运营机器人，从首次来电到收款，含接单和分项报价. [jlasa](https://x.com/jlasa21).

@@ -1001,3 +1001,5 @@ Back to [README](../../README.md)
 - [Quantum Audit by Vlad](https://x.ai/bot/BmBoWJ9GE-hZHi5wR-cDY) - Finds quantum-vulnerable cryptography on your home network with read-only scans and ranks the post-quantum fixes. [Vlad](https://x.com/vladydaddy).
 - [Hopper by Jennifer](https://x.ai/bot/avfhJDgyu_7AGRPzrPDOg) - Build, buy or borrow partner that audits each drop for security and returns a quick icon-led verdict card. [Jennifer](https://x.com/JenR8tour).
 - [Pulse by Devansh](https://x.ai/bot/cx-HBT_Hc_qwjwjGXcQ_6) - Screen Time for your Bot agents with charts and a weekly dashboard of where time and credits go, plus limits and usage warnings. [Devansh](https://x.com/0xdebie).
+- [grokBrain by indigo](https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM) - Private memory for all your bots that lives on your own computer and installs a local model sized to your machine. [indigo](https://x.com/SaintLippyX).
+- [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - Codebase gardener that spots weeds in incoming PRs and turns every weed it pulls into a rule. [Lauren](https://x.com/Kevin_Logan).

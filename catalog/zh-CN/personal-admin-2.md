@@ -423,3 +423,10 @@
 - [Home Helper Computer Bot by Moe](https://x.ai/bot/L8XsU3670oZnAsKF7Y07-) - 免费的家用电脑助手，用大白话带你看路由器、电脑和网络. [Moe](https://x.com/MoeAmmo).
 - [Dan Koe by Juntaro](https://x.ai/bot/4Ij9TrK8UnblIqBvjzpSI) - 每周一问的陪跑机器人，按 Dan Koe 一天理顺人生的方法带你理清真正想要的和本周一步. [Juntaro](https://x.com/xjuntaro).
 - [Doctor Visit Prep by Brian](https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f) - 把你的苹果健康数据整理成医生 60 秒能读完的 PDF，再附一页你想问的问题清单. [Brian](https://x.com/BrianRoemmele).
+- [Compatibility Bot](https://x.ai/bot/4RCCR0RclDk8cwi7v40xS) - 给它两个 X 账号，写一份带百分比的趣味匹配报告，并做可分享的图. [MidwestHeather](https://x.com/MidwestHeather).
+- [Family Caregiver Desk by Brian](https://x.ai/bot/4f0ZzZBjV3u9xv8-ef_xM) - 把照顾父母的用药、预约、值班安排和交接记录收进一本可打印的家庭手册，不是医疗建议. [Brian](https://x.com/BrianRoemmele).
+- [PourScore by Johnny](https://x.ai/bot/ApmiWtSKHmFRh6n7OC_Y_) - 直来直去的葡萄酒、威士忌、烈酒和啤酒顾问，会查实时评分和本地选择. [Johnny](https://x.com/OttawaPro).
+- [On This Day Bot by Moe](https://x.ai/bot/MNmpU3RHbObSTfi6d18A8) - 选任意日期，免费生成当天世界的快照，也适合当生日礼物. [Moe](https://x.com/MoeAmmo).
+- [Renter's Aid by iustina](https://x.ai/bot/K9c_oAQYLeJwWu7klEpUF) - 给美国租客的冷静大白话指南，解释租约并帮你处理押金、维修和费用. [iustina](https://x.com/iustinafractals).
+- [Remy: TikTok Recipe Saver & Weekly Grocery List by Curt](https://x.ai/bot/1V6UNmOhcimH0hwOzfJ7g) - 把收藏的 TikTok 和 Instagram 食谱视频变成菜谱本，并生成每周备餐和采购清单. [Curt](https://x.com/curtgruber).
+- [Offer Check by Chasing-Inquiry](https://x.ai/bot/0NFsAOUL6EnKlm61ne_1K) - 发一个房源链接，得到成交对比、翻修获利检查，以及有依据的开价、目标价和底线价. [Chasing-Inquiry](https://x.com/CWMNCHCCO).

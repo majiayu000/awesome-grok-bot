@@ -328,3 +328,5 @@ Back to [README](../../README.md)
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - Cleans up your inbox and mailbox and gives a plain verdict on suspicious emails, links, attachments, QR codes or paper letters. [John_wintersIV](https://x.com/John_wintersIV).
 - [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - Public front desk and security watch for one owner that reads mail sent to your public address and drafts replies for your exact yes. [Hulkanator](https://x.com/Hulkanator100).
 - [Spam Killer by J](https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko) - Cuts spam email and junk postal mail\: send a screenshot of a sender and it deletes their past mail and keeps them out daily. [J](https://x.com/RareNYGOP).
+- [Newsletter Digest by Darrell](https://x.ai/bot/jC5ZVj3csWKl8D0BQ6Ktd) - Reads your email newsletters each morning and sends one short read-only digest of the useful bits. [Darrell](https://x.com/DC__Squared).
+- [Package Watch by Kevin](https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t) - One list for every package from every store and carrier, with shipping mail filed in your inbox and alerts when something stalls. [Kevin](https://x.com/Kevin_Logan).

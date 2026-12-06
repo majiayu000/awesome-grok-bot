@@ -328,3 +328,5 @@
 - [Email Fortress](https://x.ai/bot/MyKDbPYVwJeJpCNtVTFym) - 清理收件箱和邮箱，对可疑邮件、链接、附件、二维码或纸质信件给出清晰结论. [John_wintersIV](https://x.com/John_wintersIV).
 - [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - 为单个用户守门的公开前台和安全哨兵，读取发到公开地址的邮件，并在你明确同意后起草回复. [Hulkanator](https://x.com/Hulkanator100).
 - [Spam Killer by J](https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko) - 减少垃圾邮件和垃圾纸质信件，发一张发件人截图就删除其历史邮件并每天持续清理. [J](https://x.com/RareNYGOP).
+- [Newsletter Digest by Darrell](https://x.ai/bot/jC5ZVj3csWKl8D0BQ6Ktd) - 每天早上读你的邮件简报，只读不改，发来一份简短的精华摘要. [Darrell](https://x.com/DC__Squared).
+- [Package Watch by Kevin](https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t) - 把各商店各快递的包裹汇成一张清单，物流邮件归档进收件箱，卡住时提醒你. [Kevin](https://x.com/Kevin_Logan).

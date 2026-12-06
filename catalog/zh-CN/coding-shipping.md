@@ -1001,3 +1001,5 @@
 - [Quantum Audit by Vlad](https://x.ai/bot/BmBoWJ9GE-hZHi5wR-cDY) - 用只读扫描找出家庭网络里易受量子攻击的加密方式，并给出后量子替换的优先顺序. [Vlad](https://x.com/vladydaddy).
 - [Hopper by Jennifer](https://x.ai/bot/avfhJDgyu_7AGRPzrPDOg) - 帮你判断自己做、购买还是借用的助手，先做安全审查并给出简明的图标式结论卡. [Jennifer](https://x.com/JenR8tour).
 - [Pulse by Devansh](https://x.ai/bot/cx-HBT_Hc_qwjwjGXcQ_6) - 给你的 Bot 做屏幕使用时间，用图表和每周看板显示时间与额度花在哪，并有上限和用量提醒. [Devansh](https://x.com/0xdebie).
+- [grokBrain by indigo](https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM) - 给你所有机器人用的私人记忆，跑在自己电脑上，按机器配置装本地模型. [indigo](https://x.com/SaintLippyX).
+- [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - 代码库园丁，在新 PR 里找出坏味道，并把每次清理变成一条规则. [Lauren](https://x.com/Kevin_Logan).

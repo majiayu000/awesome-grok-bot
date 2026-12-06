@@ -1158,3 +1158,7 @@
 - [John by Terry](https://x.ai/bot/_Sm_GFdEngIEqbMjUmNVk) - 以巴赫命名的 AI 作曲搭档，陪你创作歌曲、影视游戏配乐和乐谱，输出歌词与和弦等. [Terry](https://x.com/DeepRiverStudio).
 - [Planagram for Wedding Vendors by Planagram](https://x.ai/bot/-i_1iTPAqapPrS3JMqaLA) - 面向婚礼服务商的社媒助手，规划并排期真实婚礼、套餐和新人致谢内容，发布前等你确认. [Planagram](https://x.com/Planagram).
 - [Biographer by Being and Beings by Giga](https://x.ai/bot/GCvMRL3KIXYgWU8_IH4lH) - 一次一段口述，把一个人的一生写成用本人口吻的书，再附一份短视频计划. [Giga](https://x.com/gigatronaura).
+- [Animator by Hovhannes](https://x.ai/bot/-qtgYyZcsYYeESJ8XmB2V) - 制作和剪辑视频与动态图形，如 logo 动画、循环、动态字幕和讲解视频，在桌面上渲染. [Hovhannes](https://x.com/hovinthenorth).
+- [X Day Recap](https://x.ai/bot/xNBcTHJ_jzb5iwUPDJTG3) - 每天用你真实的 X 数据生成一张节日风格、可发布的我的一天回顾卡片. [DavidTeslaTech_](https://x.com/DavidTeslaTech_).
+- [Podcast Cold Open by JohnnyPodcasts](https://x.ai/bot/FHzCkp0BuSFJl0aUVnFHl) - 用你的播客单集做一段简短有力的开场预告，也就是开场钩子. [JohnnyPodcasts](https://x.com/johnnypodcasts).
+- [Podcast Midform by JohnnyPodcasts](https://x.ai/bot/mRKQYKg1MD3kXjuu5sunj) - 把播客单集剪成 3 到 10 分钟的中长片段，用于 YouTube 和社交平台. [JohnnyPodcasts](https://x.com/johnnypodcasts).

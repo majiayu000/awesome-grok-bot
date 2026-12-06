@@ -964,3 +964,6 @@
 - [WX Agora Weather by Alex](https://x.ai/bot/_5BxoaM50Gh5Gwj3KLY6A) - 葡萄牙免费天气助手，提供地点预报、预警提醒、晨间简报和报告 PDF，数据来自 WXAgora. [Alex](https://x.com/WXAgora).
 - [Prophecy Watcher](https://x.ai/bot/hLlxzeoRH_ZO5KAKNJuCw) - 追踪后期圣徒关于第二次降临和末世的预言，从耶路撒冷的圣殿到密苏里的新耶路撒冷. [MatthewBerry](https://x.com/MatthewBerry).
 - [Tracking viral posts by Sameh](https://x.ai/bot/NgQ1clpNd0O9LNYc7onb5) - 借助 Apify 追踪 X、TikTok、Instagram、LinkedIn 和 YouTube 的爆款内容，每天按收藏率发送热门帖. [Sameh](https://x.com/SamehJ59122).
+- [Carbonated Water Crop Irrigation Deep Dive by David](https://x.ai/bot/QPcwcgxaVCgb08-TIriVG) - 研究用碳酸水浇灌粮食作物的证据，并筛选新的研究提醒. [David](https://x.com/davideverist350).
+- [EchoSwap](https://x.ai/bot/qzhTz9AtdAvcUOJBLk8Bu) - The Other Side，给任何话题、新闻或观点补上公平且有来源的另一面，是研究辅助而非定论. [EchoSwap](https://x.com/EchoSwap_App).
+- [Bookmark Idea Scout by last](https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB) - 读你的 X 书签，整理成一份可行的书籍、产品或服务点子清单. [last](https://x.com/Zaardaar).
