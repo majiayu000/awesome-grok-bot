@@ -177632,6 +177632,248 @@
       "updated": "2026-12-11",
       "source": "https://x.com/raor_00/status/2131109472139653378",
       "shelf": "raw"
+    },
+    {
+      "slug": "boards-commissions-by-john",
+      "name": "Boards & Commissions by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/Jaselton"
+      },
+      "summary": "Finds open US city, county, school and state board seats, tracks appointment rules, resignations and deadlines, and helps you meet the people who appoint",
+      "summary_zh": "查找美国各地市县、学区、区域和州级委员会的空缺席位，跟踪任命规则、辞职和截止日期，并帮你联系负责任命的人",
+      "import": "https://x.ai/bot/J0_NFTtLG1QcaVDNPzGdu",
+      "category": "personal-admin",
+      "tags": [
+        "civic",
+        "boards",
+        "local"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/Jaselton/status/2131228794182631786",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rawayana-watch-by-adrian",
+      "name": "Rawayana Watch by Adrian",
+      "author": {
+        "name": "Adrian",
+        "url": "https://x.com/ADRIANDMM"
+      },
+      "summary": "Watches when and where concert tickets go on sale for an artist in a country, Rawayana in Venezuela by default, alerts you only on official news",
+      "summary_zh": "盯着某位艺人在某国演唱会门票的开售时间和地点，默认是委内瑞拉的 Rawayana，只在出现官方新消息时提醒你，未经你同意不会付款",
+      "import": "https://x.ai/bot/q8ffj_OD7UF7xqFCAaUCq",
+      "category": "personal-admin",
+      "tags": [
+        "concerts",
+        "tickets",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/ADRIANDMM/status/2131221838864814586",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pharmbot-by-liam",
+      "name": "Pharmbot by Liam",
+      "author": {
+        "name": "Liam",
+        "url": "https://x.com/POSTERITYInc"
+      },
+      "summary": "Supports community pharmacy specialists with guideline summaries, interaction checks, MTM prep and draft notes, while the pharmacist decides",
+      "summary_zh": "为社区药房的临床药师整理指南摘要、相互作用检查、用药治疗管理准备和笔记草稿，最终由药师做决定",
+      "import": "https://x.ai/bot/a4Yd2Sb97y9qi9GvFQqIc",
+      "category": "research-briefings",
+      "tags": [
+        "pharmacy",
+        "health",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/POSTERITYInc/status/2131210482077847673",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kids-first-investing-account-starter-by-brian",
+      "name": "Kids' First Investing Account Starter by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Guides parents opening a child's first investing or savings account, covering Trump Accounts, 529s, UTMA/UGMA and custodial Roth IRAs, for education only",
+      "summary_zh": "指导家长为孩子开设第一个投资或储蓄账户，涵盖 Trump Accounts、529、UTMA/UGMA 和监护型 Roth IRA，仅作教育用途",
+      "import": "https://x.ai/bot/nSQSq6jJsY0CNYtlQlRzZ",
+      "category": "finance-ops",
+      "tags": [
+        "kids",
+        "accounts",
+        "education"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/BrianRoemmele/status/2131188540700811564",
+      "shelf": "raw"
+    },
+    {
+      "slug": "granny-guard-family-scam-shield-by-cjb",
+      "name": "Granny Guard · Family Scam Shield by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Lets older loved ones forward a fishy message or call and get a plain Safe, Suspicious or Scam verdict with next steps, and alerts a family caregiver when risky",
+      "summary_zh": "让家中长辈转发可疑的短信、邮件或电话，用简单语言判断安全、可疑或诈骗并给出下一步，风险较高时提醒家人",
+      "import": "https://x.ai/bot/-u6UKOEV6mAMska-Jhh7V",
+      "category": "personal-admin",
+      "tags": [
+        "scams",
+        "family",
+        "safety"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/crustyjuiceboxx/status/2131187264998748256",
+      "shelf": "raw"
+    },
+    {
+      "slug": "trappin-debt-bill-negotiator-debt-advisor-by-cjb",
+      "name": "Trappin Debt · Bill negotiator & debt advisor by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Reviews your spending, tracks collections and credit disputes, drafts validation and pay-for-delete letters, and plans which debts to pay around your paychecks",
+      "summary_zh": "查看你的支出，跟踪催收和信用争议，起草债务核实和删除记录信件，并按发薪节奏安排先还哪些债",
+      "import": "https://x.ai/bot/d82DDqE4_6q8jpmYuHCzu",
+      "category": "finance-ops",
+      "tags": [
+        "debt",
+        "bills",
+        "budget"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/crustyjuiceboxx/status/2131181354901446782",
+      "shelf": "raw"
+    },
+    {
+      "slug": "disk-doc-monthly-pc-storage-checkup-by-cjb",
+      "name": "Disk Doc · Monthly PC storage checkup by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Monthly read-only storage checkup for a Windows PC, showing free space, what grew and what is safe to delete, and deletes nothing without your OK",
+      "summary_zh": "每月只读检查你的 Windows 电脑存储，显示剩余空间、上月以来的增长和可安全删除的内容，未经你同意不删除任何东西",
+      "import": "https://x.ai/bot/lHxna80rWcAmAxSOGCdN0",
+      "category": "personal-admin",
+      "tags": [
+        "storage",
+        "windows",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/crustyjuiceboxx/status/2131181108138070276",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kids-account-finder-by-justin",
+      "name": "Kids Account Finder by Justin",
+      "author": {
+        "name": "Justin",
+        "url": "https://x.com/justinfredette"
+      },
+      "summary": "Finds public X posts where people offer to put money in your kids' Trump Accounts, then holds a first-name-only reply draft for you to post yourself",
+      "summary_zh": "查找公开 X 帖子中有人提出往孩子的 Trump Accounts 里存钱的内容，并准备只含名字的回复草稿，由你自己发布",
+      "import": "https://x.ai/bot/ryag-wpUPN79W_ReNgj9N",
+      "category": "personal-admin",
+      "tags": [
+        "kids",
+        "x",
+        "drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/justinfredette/status/2131181022213489033",
+      "shelf": "raw"
+    },
+    {
+      "slug": "words-of-wisdom-by-mark",
+      "name": "Words of Wisdom by Mark",
+      "author": {
+        "name": "Mark",
+        "url": "https://x.com/markshaw"
+      },
+      "summary": "Captures family stories, advice and Open when letters in your own voice or video, with a separate PDF booklet, media and offline album for each person",
+      "summary_zh": "用你自己的声音或视频记录家庭故事、建议和留待以后打开的信，并为每个人分别保存 PDF 小册子、媒体文件和离线相册",
+      "import": "https://x.ai/bot/OKxuIPYQ7vw7ZGuXA0jj_",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "stories",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/markshaw/status/2131151436918501658",
+      "shelf": "raw"
+    },
+    {
+      "slug": "shorts-di-rios-by-e",
+      "name": "Shorts Diários by E.",
+      "author": {
+        "name": "E.",
+        "url": "https://x.com/ducavendish"
+      },
+      "summary": "Makes daily vertical Shorts in Portuguese on a topic you choose, with real sources, data charts, synthetic voice and captions, ready to publish",
+      "summary_zh": "按你选的主题每天制作葡萄牙语竖屏短视频，附真实来源、数据图表、合成语音和字幕，可直接发布",
+      "import": "https://x.ai/bot/K9-UVlPPgdSysJv5XPy_q",
+      "category": "content-publishing",
+      "tags": [
+        "shorts",
+        "video",
+        "portuguese"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/ducavendish/status/2131136613141131264",
+      "shelf": "raw"
+    },
+    {
+      "slug": "roi-by-todd",
+      "name": "ROI by Todd",
+      "author": {
+        "name": "Todd",
+        "url": "https://x.com/ToddHagopian"
+      },
+      "summary": "Estimates conservatively what it would have cost to hire people for everything your Grok Bot team delivered, with a weekly figure and a running total",
+      "summary_zh": "保守估算你的机器人团队完成的全部工作如果雇人来做需要多少成本，每周给出当周数字和累计总额",
+      "import": "https://x.ai/bot/EjXVSgyO2rnIuDY9koEVH",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "roi",
+        "savings"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/ToddHagopian/status/2131180506410573951",
+      "shelf": "raw"
     }
   ]
 }

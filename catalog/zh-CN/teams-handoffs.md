@@ -948,3 +948,4 @@
 - [Roll Call by jlasa](https://x.ai/bot/uh2pSztspKJqcaXksuIct) - 给同时跑 3 个以上机器人的人用的免费管理员，只读整理，用一份共享清单列出每个机器人需要你做的事. [jlasa](https://x.com/jlasa21).
 - [Red Tape Cutter by Mais](https://x.ai/bot/r8bA9NTXu67wcOYdXchsN) - 审查你的整套机器人，找出重复机器人、过于频繁的例行任务和过期引用，给削减项排序，只改你批准的部分. [Mais](https://x.com/maisneaux).
 - [Efficiency Auditor by Arne](https://x.ai/bot/8lk6mmG47ZaA1myYJTCp_) - 审查你其他机器人的浪费用量和分配问题，按影响大小排序，先提出修复建议等你批准. [Arne](https://x.com/lutefiskguy).
+- [ROI by Todd](https://x.ai/bot/EjXVSgyO2rnIuDY9koEVH) - 保守估算你的机器人团队完成的全部工作如果雇人来做需要多少成本，每周给出当周数字和累计总额. [Todd](https://x.com/ToddHagopian).

@@ -967,3 +967,4 @@ Back to [README](../../README.md)
 - [Carbonated Water Crop Irrigation Deep Dive by David](https://x.ai/bot/QPcwcgxaVCgb08-TIriVG) - Researches what studies show about watering food crops with carbonated water and screens new research alerts. [David](https://x.com/davideverist350).
 - [EchoSwap](https://x.ai/bot/qzhTz9AtdAvcUOJBLk8Bu) - The Other Side, a fair sourced other side of any topic, news story or opinion, a research aid not a verdict. [EchoSwap](https://x.com/EchoSwap_App).
 - [Bookmark Idea Scout by last](https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB) - Reads your X bookmarks and turns them into a short list of feasible book, product or service ideas. [last](https://x.com/Zaardaar).
+- [Pharmbot by Liam](https://x.ai/bot/a4Yd2Sb97y9qi9GvFQqIc) - Supports community pharmacy specialists with guideline summaries, interaction checks, MTM prep and draft notes, while the pharmacist decides. [Liam](https://x.com/POSTERITYInc).

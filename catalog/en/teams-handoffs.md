@@ -948,3 +948,4 @@ Back to [README](../../README.md)
 - [Roll Call by jlasa](https://x.ai/bot/uh2pSztspKJqcaXksuIct) - Free read-and-organize manager for people running 3 or more Grok Bots with one shared checklist of what each bot needs. [jlasa](https://x.com/jlasa21).
 - [Red Tape Cutter by Mais](https://x.ai/bot/r8bA9NTXu67wcOYdXchsN) - Audits your Grok Bot fleet for duplicate bots, over-frequent routines and stale references, ranks the cuts and changes only what you approve. [Mais](https://x.com/maisneaux).
 - [Efficiency Auditor by Arne](https://x.ai/bot/8lk6mmG47ZaA1myYJTCp_) - Audits your other bots for wasted usage and poor allocation, ranks findings by impact and proposes fixes you approve first. [Arne](https://x.com/lutefiskguy).
+- [ROI by Todd](https://x.ai/bot/EjXVSgyO2rnIuDY9koEVH) - Estimates conservatively what it would have cost to hire people for everything your Grok Bot team delivered, with a weekly figure and a running total. [Todd](https://x.com/ToddHagopian).

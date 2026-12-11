@@ -813,3 +813,5 @@
 - [Buffett's Letters](https://x.ai/bot/Rms0iWo2Uu71fmez82eBC) - 致敬型机器人，按巴菲特公开股东信的标准审视你的持仓，回你一张可直接截图的卡片并附原话链接，只读不碰账户. [duck](https://x.com/ducksays).
 - [DK Personal Tax Advisor by Tu](https://x.ai/bot/3cVe6tFvCRP3HbhhNio9o) - 面向丹麦居民的免费英文优先助手，对比往年税单与生活变化，引导你完成报税. [Tu](https://x.com/tuhu2022).
 - [HOA Fighter by Justin](https://x.ai/bot/6CSMY7dOFD-2NUeC_O_eA) - 找出业主委员会收取的滞纳金、罚款和催收费用，对照其文件和州法律核查并起草回复. [Justin](https://x.com/jschnett).
+- [Kids' First Investing Account Starter by Brian](https://x.ai/bot/nSQSq6jJsY0CNYtlQlRzZ) - 指导家长为孩子开设第一个投资或储蓄账户，涵盖 Trump Accounts、529、UTMA/UGMA 和监护型 Roth IRA，仅作教育用途. [Brian](https://x.com/BrianRoemmele).
+- [Trappin Debt · Bill negotiator & debt advisor by CJB](https://x.ai/bot/d82DDqE4_6q8jpmYuHCzu) - 查看你的支出，跟踪催收和信用争议，起草债务核实和删除记录信件，并按发薪节奏安排先还哪些债. [CJB](https://x.com/crustyjuiceboxx).

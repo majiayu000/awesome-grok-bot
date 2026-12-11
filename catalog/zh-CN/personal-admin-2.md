@@ -433,3 +433,9 @@
 - [GrTD by Andy](https://x.ai/bot/BJsGqKNL8RindyBAcoNWQ) - 每日计划助手，工作日每天三次查看任务和日历，挑出当天最重要的三件事. [Andy](https://x.com/ahalvor).
 - [Bot Upkeep by Robert](https://x.ai/bot/KzGkO1bXaCPLFxGHjtbsF) - 帮你整理机器人，找出多余的备份、过大的档案和失效的文件链接，经你同意后做安全修复. [Robert](https://x.com/tuggboat2).
 - [Rawayana Watch by Rafael](https://x.ai/bot/NZlyFKWj2X1TN_0o-gqM1) - 盯着某位艺人在某国演唱会门票的开售时间和地点，默认是委内瑞拉的 Rawayana，只在有变化时提醒你. [Rafael](https://x.com/raor_00).
+- [Boards & Commissions by John](https://x.ai/bot/J0_NFTtLG1QcaVDNPzGdu) - 查找美国各地市县、学区、区域和州级委员会的空缺席位，跟踪任命规则、辞职和截止日期，并帮你联系负责任命的人. [John](https://x.com/Jaselton).
+- [Rawayana Watch by Adrian](https://x.ai/bot/q8ffj_OD7UF7xqFCAaUCq) - 盯着某位艺人在某国演唱会门票的开售时间和地点，默认是委内瑞拉的 Rawayana，只在出现官方新消息时提醒你，未经你同意不会付款. [Adrian](https://x.com/ADRIANDMM).
+- [Granny Guard · Family Scam Shield by CJB](https://x.ai/bot/-u6UKOEV6mAMska-Jhh7V) - 让家中长辈转发可疑的短信、邮件或电话，用简单语言判断安全、可疑或诈骗并给出下一步，风险较高时提醒家人. [CJB](https://x.com/crustyjuiceboxx).
+- [Disk Doc · Monthly PC storage checkup by CJB](https://x.ai/bot/lHxna80rWcAmAxSOGCdN0) - 每月只读检查你的 Windows 电脑存储，显示剩余空间、上月以来的增长和可安全删除的内容，未经你同意不删除任何东西. [CJB](https://x.com/crustyjuiceboxx).
+- [Kids Account Finder by Justin](https://x.ai/bot/ryag-wpUPN79W_ReNgj9N) - 查找公开 X 帖子中有人提出往孩子的 Trump Accounts 里存钱的内容，并准备只含名字的回复草稿，由你自己发布. [Justin](https://x.com/justinfredette).
+- [Words of Wisdom by Mark](https://x.ai/bot/OKxuIPYQ7vw7ZGuXA0jj_) - 用你自己的声音或视频记录家庭故事、建议和留待以后打开的信，并为每个人分别保存 PDF 小册子、媒体文件和离线相册. [Mark](https://x.com/markshaw).

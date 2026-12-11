@@ -1162,3 +1162,4 @@ Back to [README](../../README.md)
 - [X Day Recap](https://x.ai/bot/xNBcTHJ_jzb5iwUPDJTG3) - Makes a festive postable My Day on X recap card each day from your real X stats. [DavidTeslaTech_](https://x.com/DavidTeslaTech_).
 - [Podcast Cold Open by JohnnyPodcasts](https://x.ai/bot/FHzCkp0BuSFJl0aUVnFHl) - Builds a short punchy cold-open teaser from your podcast episode, the hook that opens the show. [JohnnyPodcasts](https://x.com/johnnypodcasts).
 - [Podcast Midform by JohnnyPodcasts](https://x.ai/bot/mRKQYKg1MD3kXjuu5sunj) - Makes 3 to 10 minute mid-form clips from a podcast episode for YouTube and social. [JohnnyPodcasts](https://x.com/johnnypodcasts).
+- [Shorts Diários by E.](https://x.ai/bot/K9-UVlPPgdSysJv5XPy_q) - Makes daily vertical Shorts in Portuguese on a topic you choose, with real sources, data charts, synthetic voice and captions, ready to publish. [E.](https://x.com/ducavendish).
