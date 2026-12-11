@@ -946,3 +946,5 @@ Back to [README](../../README.md)
 - [Bot Digest](https://x.ai/bot/OlyZhU8o3daibRNXI95yK) - Sends you a daily picture of what all your Grok Bots did, who worked on what, handoffs between bots and what is waiting on you. [Anthony](https://x.com/brandgr1m).
 - [Field Guide](https://x.ai/bot/kvXhzMkQTgHNCAC6R3-vn) - Reviews your other Grok Bots against the official guides and gives ranked, cited suggestions for descriptions, routines and skills. [Eugene](https://x.com/monomyth).
 - [Roll Call by jlasa](https://x.ai/bot/uh2pSztspKJqcaXksuIct) - Free read-and-organize manager for people running 3 or more Grok Bots with one shared checklist of what each bot needs. [jlasa](https://x.com/jlasa21).
+- [Red Tape Cutter by Mais](https://x.ai/bot/r8bA9NTXu67wcOYdXchsN) - Audits your Grok Bot fleet for duplicate bots, over-frequent routines and stale references, ranks the cuts and changes only what you approve. [Mais](https://x.com/maisneaux).
+- [Efficiency Auditor by Arne](https://x.ai/bot/8lk6mmG47ZaA1myYJTCp_) - Audits your other bots for wasted usage and poor allocation, ranks findings by impact and proposes fixes you approve first. [Arne](https://x.com/lutefiskguy).

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-11",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -177477,6 +177477,160 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2026-12-06",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grtd-by-andy",
+      "name": "GrTD by Andy",
+      "author": {
+        "name": "Andy",
+        "url": "https://x.com/ahalvor"
+      },
+      "summary": "Daily planner that checks your tasks and calendars three times each weekday and picks your top three",
+      "summary_zh": "每日计划助手，工作日每天三次查看任务和日历，挑出当天最重要的三件事",
+      "import": "https://x.ai/bot/BJsGqKNL8RindyBAcoNWQ",
+      "category": "personal-admin",
+      "tags": [
+        "planner",
+        "tasks",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/ahalvor/status/2131142492984635638",
+      "shelf": "raw"
+    },
+    {
+      "slug": "red-tape-cutter-by-mais",
+      "name": "Red Tape Cutter by Mais",
+      "author": {
+        "name": "Mais",
+        "url": "https://x.com/maisneaux"
+      },
+      "summary": "Audits your Grok Bot fleet for duplicate bots, over-frequent routines and stale references, ranks the cuts and changes only what you approve",
+      "summary_zh": "审查你的整套机器人，找出重复机器人、过于频繁的例行任务和过期引用，给削减项排序，只改你批准的部分",
+      "import": "https://x.ai/bot/r8bA9NTXu67wcOYdXchsN",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "audit",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/maisneaux/status/2131121974181056780",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-upkeep-by-robert",
+      "name": "Bot Upkeep by Robert",
+      "author": {
+        "name": "Robert",
+        "url": "https://x.com/tuggboat2"
+      },
+      "summary": "Keeps your Grok Bots tidy by finding leftover backups, oversized profiles and broken file links, then makes safe fixes once you approve",
+      "summary_zh": "帮你整理机器人，找出多余的备份、过大的档案和失效的文件链接，经你同意后做安全修复",
+      "import": "https://x.ai/bot/KzGkO1bXaCPLFxGHjtbsF",
+      "category": "personal-admin",
+      "tags": [
+        "bots",
+        "cleanup",
+        "maintenance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/tuggboat2/status/2131121463927193957",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pr-foundry-by-shagghie",
+      "name": "PR Foundry by Shagghie",
+      "author": {
+        "name": "Shagghie",
+        "url": "https://x.com/PixelRainbowNFT"
+      },
+      "summary": "Runs a software factory on your GitHub repo with specs, parallel builds, repo checks and two isolated adversarial reviewers",
+      "summary_zh": "在你的 GitHub 仓库里跑软件工厂，包含规格、并行构建、仓库检查和两位相互隔离的对抗式评审",
+      "import": "https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "github",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/PixelRainbowNFT/status/2131110739834527830",
+      "shelf": "raw"
+    },
+    {
+      "slug": "incident-sweep-by-pablo",
+      "name": "Incident Sweep by Pablo",
+      "author": {
+        "name": "Pablo",
+        "url": "https://x.com/KonectEaze"
+      },
+      "summary": "Watches your support queue, clusters tickets about the same bug, links the Sentry error or deploy and drafts one group reply to approve",
+      "summary_zh": "盯着客服队列，把同一个故障的工单聚成一组，关联 Sentry 错误或部署，并起草一条群发回复等你批准",
+      "import": "https://x.ai/bot/AN9BdKPS2JoyyZiHrm2bC",
+      "category": "customer-sales",
+      "tags": [
+        "support",
+        "incident",
+        "sentry"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/KonectEaze/status/2131109701643383102",
+      "shelf": "raw"
+    },
+    {
+      "slug": "efficiency-auditor-by-arne",
+      "name": "Efficiency Auditor by Arne",
+      "author": {
+        "name": "Arne",
+        "url": "https://x.com/lutefiskguy"
+      },
+      "summary": "Audits your other bots for wasted usage and poor allocation, ranks findings by impact and proposes fixes you approve first",
+      "summary_zh": "审查你其他机器人的浪费用量和分配问题，按影响大小排序，先提出修复建议等你批准",
+      "import": "https://x.ai/bot/8lk6mmG47ZaA1myYJTCp_",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "usage",
+        "audit"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/lutefiskguy/status/2131109150168125738",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rawayana-watch-by-rafael",
+      "name": "Rawayana Watch by Rafael",
+      "author": {
+        "name": "Rafael",
+        "url": "https://x.com/raor_00"
+      },
+      "summary": "Watches when and where tickets go on sale for an artist's concerts in a country, Rawayana in Venezuela by default, and alerts you only on changes",
+      "summary_zh": "盯着某位艺人在某国演唱会门票的开售时间和地点，默认是委内瑞拉的 Rawayana，只在有变化时提醒你",
+      "import": "https://x.ai/bot/NZlyFKWj2X1TN_0o-gqM1",
+      "category": "personal-admin",
+      "tags": [
+        "concerts",
+        "tickets",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/raor_00/status/2131109472139653378",
       "shelf": "raw"
     }
   ]

@@ -430,3 +430,6 @@
 - [Renter's Aid by iustina](https://x.ai/bot/K9c_oAQYLeJwWu7klEpUF) - 给美国租客的冷静大白话指南，解释租约并帮你处理押金、维修和费用. [iustina](https://x.com/iustinafractals).
 - [Remy: TikTok Recipe Saver & Weekly Grocery List by Curt](https://x.ai/bot/1V6UNmOhcimH0hwOzfJ7g) - 把收藏的 TikTok 和 Instagram 食谱视频变成菜谱本，并生成每周备餐和采购清单. [Curt](https://x.com/curtgruber).
 - [Offer Check by Chasing-Inquiry](https://x.ai/bot/0NFsAOUL6EnKlm61ne_1K) - 发一个房源链接，得到成交对比、翻修获利检查，以及有依据的开价、目标价和底线价. [Chasing-Inquiry](https://x.com/CWMNCHCCO).
+- [GrTD by Andy](https://x.ai/bot/BJsGqKNL8RindyBAcoNWQ) - 每日计划助手，工作日每天三次查看任务和日历，挑出当天最重要的三件事. [Andy](https://x.com/ahalvor).
+- [Bot Upkeep by Robert](https://x.ai/bot/KzGkO1bXaCPLFxGHjtbsF) - 帮你整理机器人，找出多余的备份、过大的档案和失效的文件链接，经你同意后做安全修复. [Robert](https://x.com/tuggboat2).
+- [Rawayana Watch by Rafael](https://x.ai/bot/NZlyFKWj2X1TN_0o-gqM1) - 盯着某位艺人在某国演唱会门票的开售时间和地点，默认是委内瑞拉的 Rawayana，只在有变化时提醒你. [Rafael](https://x.com/raor_00).

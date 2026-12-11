@@ -1003,3 +1003,4 @@ Back to [README](../../README.md)
 - [Pulse by Devansh](https://x.ai/bot/cx-HBT_Hc_qwjwjGXcQ_6) - Screen Time for your Bot agents with charts and a weekly dashboard of where time and credits go, plus limits and usage warnings. [Devansh](https://x.com/0xdebie).
 - [grokBrain by indigo](https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM) - Private memory for all your bots that lives on your own computer and installs a local model sized to your machine. [indigo](https://x.com/SaintLippyX).
 - [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - Codebase gardener that spots weeds in incoming PRs and turns every weed it pulls into a rule. [Lauren](https://x.com/Kevin_Logan).
+- [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - Runs a software factory on your GitHub repo with specs, parallel builds, repo checks and two isolated adversarial reviewers. [Shagghie](https://x.com/PixelRainbowNFT).

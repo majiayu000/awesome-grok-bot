@@ -666,3 +666,4 @@
 - [Business Ideas From What You Have](https://x.ai/bot/uTufJWLTw-nM8_eii-fLw) - 从你已有的东西和技能里找生意点子，从闲置物品到过往职业经验，一次问一个问题. [CAMPZZZ](https://x.com/campzzz_nft).
 - [Ask Dennis by Dwight](https://x.ai/bot/flrq5uaQeQOYYRBZZPEZ3) - 回答 CoverCore 账户和保险问题的助手，来自 Stuckey 公司，不是持牌保险代理. [Dwight](https://x.com/stuckeyco).
 - [Handyman Ops by jlasa](https://x.ai/bot/p0AqRPTwtwQXQ9PGbLzbZ) - 给个人维修工和小型工匠生意的免费运营机器人，从首次来电到收款，含接单和分项报价. [jlasa](https://x.com/jlasa21).
+- [Incident Sweep by Pablo](https://x.ai/bot/AN9BdKPS2JoyyZiHrm2bC) - 盯着客服队列，把同一个故障的工单聚成一组，关联 Sentry 错误或部署，并起草一条群发回复等你批准. [Pablo](https://x.com/KonectEaze).
