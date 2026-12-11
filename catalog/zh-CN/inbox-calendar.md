@@ -330,3 +330,5 @@
 - [Spam Killer by J](https://x.ai/bot/gzeC6jNFSkGotwW-oa0Ko) - 减少垃圾邮件和垃圾纸质信件，发一张发件人截图就删除其历史邮件并每天持续清理. [J](https://x.com/RareNYGOP).
 - [Newsletter Digest by Darrell](https://x.ai/bot/jC5ZVj3csWKl8D0BQ6Ktd) - 每天早上读你的邮件简报，只读不改，发来一份简短的精华摘要. [Darrell](https://x.com/DC__Squared).
 - [Package Watch by Kevin](https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t) - 把各商店各快递的包裹汇成一张清单，物流邮件归档进收件箱，卡住时提醒你. [Kevin](https://x.com/Kevin_Logan).
+- [Junk Mail Destroyer by Anne](https://x.ai/bot/KL_nYpq9MleoXo1ZK5HWj) - 清理邮箱里的垃圾邮件，每周检查一次保持干净，总会先给你看清单，等你同意后才删除任何邮件. [Anne](https://x.com/MyBotsDidIt).
+- [SpamHappy](https://x.ai/bot/on4XJ81d8Qewua2kmDyva) - 每天早上把垃圾邮件做成简单卡片，你可以移到垃圾箱、发到公开排行榜、救回真正的邮件、不再标记某个发件人或先不动. [vasa](https://x.com/vasajurich).

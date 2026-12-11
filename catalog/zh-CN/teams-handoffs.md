@@ -949,3 +949,5 @@
 - [Red Tape Cutter by Mais](https://x.ai/bot/r8bA9NTXu67wcOYdXchsN) - 审查你的整套机器人，找出重复机器人、过于频繁的例行任务和过期引用，给削减项排序，只改你批准的部分. [Mais](https://x.com/maisneaux).
 - [Efficiency Auditor by Arne](https://x.ai/bot/8lk6mmG47ZaA1myYJTCp_) - 审查你其他机器人的浪费用量和分配问题，按影响大小排序，先提出修复建议等你批准. [Arne](https://x.com/lutefiskguy).
 - [ROI by Todd](https://x.ai/bot/EjXVSgyO2rnIuDY9koEVH) - 保守估算你的机器人团队完成的全部工作如果雇人来做需要多少成本，每周给出当周数字和累计总额. [Todd](https://x.com/ToddHagopian).
+- [Infinitary by Kun](https://x.ai/bot/8wl1grXwqtuQ_cP9uCgtt) - 在 Grok Bot 里管理你的 Infinitary 智能体团队，查看卡片和任务、指挥队友、与 first mate 沟通并查看额度. [Kun](https://x.com/kunchenguid).
+- [Grok University by Devin](https://x.ai/bot/bQRQyeTEnb3lDdtD_XR7C) - 基于 Grok University 的教练，带 12 个课程技能和各门课的精简笔记，并检查你的机器人团队和例行任务，提出改进建议，未经你同意不做改动. [Devin](https://x.com/DevinSoto).

@@ -177874,6 +177874,160 @@
       "updated": "2026-12-11",
       "source": "https://x.com/ToddHagopian/status/2131180506410573951",
       "shelf": "raw"
+    },
+    {
+      "slug": "junk-mail-destroyer-by-anne",
+      "name": "Junk Mail Destroyer by Anne",
+      "author": {
+        "name": "Anne",
+        "url": "https://x.com/MyBotsDidIt"
+      },
+      "summary": "Clears junk out of your email inboxes and keeps them clean with a weekly check, always showing you the list and waiting for your OK before trashing anything",
+      "summary_zh": "清理邮箱里的垃圾邮件，每周检查一次保持干净，总会先给你看清单，等你同意后才删除任何邮件",
+      "import": "https://x.ai/bot/KL_nYpq9MleoXo1ZK5HWj",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/MyBotsDidIt/status/2131326344118329456",
+      "shelf": "raw"
+    },
+    {
+      "slug": "spamhappy",
+      "name": "SpamHappy",
+      "author": {
+        "name": "vasa",
+        "url": "https://x.com/vasajurich"
+      },
+      "summary": "Shows your morning junk mail as simple cards so you can junk it, send it to a public leaderboard, rescue real mail, stop flagging a sender or leave it",
+      "summary_zh": "每天早上把垃圾邮件做成简单卡片，你可以移到垃圾箱、发到公开排行榜、救回真正的邮件、不再标记某个发件人或先不动",
+      "import": "https://x.ai/bot/on4XJ81d8Qewua2kmDyva",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox",
+        "spam"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/vasajurich/status/2131319388468891840",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tailored-job-search-by-r",
+      "name": "Tailored Job Search by R",
+      "author": {
+        "name": "R",
+        "url": "https://x.com/BullOfSotoa"
+      },
+      "summary": "Reads your CV, finds jobs that fit your skills including transferable ones, flags deal-breakers, compares pay with living costs and drafts cover letters",
+      "summary_zh": "阅读你的简历，梳理包括可迁移技能在内的能力并寻找合适的工作，标出不能接受的条件，把到手收入和当地生活成本对比，并起草定制求职信",
+      "import": "https://x.ai/bot/81n_ykXx4QKqpXrOj8bNv",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "career",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/BullOfSotoa/status/2131293604144373903",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bulk-by-roger",
+      "name": "Bulk by Roger",
+      "author": {
+        "name": "Roger",
+        "url": "https://x.com/rmaxwelljr"
+      },
+      "summary": "Costco deals scout that tracks what you regularly buy, sends a weekly digest of your usuals on sale plus top deals, and checks if your membership tier pays off",
+      "summary_zh": "个人 Costco 优惠侦察，记录你常买的东西，每周汇总常购商品的折扣和整体最佳优惠，并检查你的会员等级是否划算",
+      "import": "https://x.ai/bot/NoO-tVGWI3d7H8n0qkeG3",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "costco",
+        "deals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/rmaxwelljr/status/2131290487831113827",
+      "shelf": "raw"
+    },
+    {
+      "slug": "trip-assistant-by-max",
+      "name": "Trip Assistant by Max",
+      "author": {
+        "name": "Max",
+        "url": "https://x.com/godsave0s"
+      },
+      "summary": "Travel companion that organises your itinerary and tickets, sends an evening preview of the next day, and answers questions on transport, food and timings",
+      "summary_zh": "家庭出行助手，整理行程和票据，每晚预告第二天的安排，旅途中随时回答交通、吃饭和时间方面的问题",
+      "import": "https://x.ai/bot/biBNKCBSlFIJVJEJvqlYF",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "family",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/NasdaqMomo/status/2131284047846642011",
+      "shelf": "raw"
+    },
+    {
+      "slug": "infinitary-by-kun",
+      "name": "Infinitary by Kun",
+      "author": {
+        "name": "Kun",
+        "url": "https://x.com/kunchenguid"
+      },
+      "summary": "Manages your Infinitary agent fleet from Grok Bot, checking cards and tasks, steering crewmates, talking to your first mate and watching allowance",
+      "summary_zh": "在 Grok Bot 里管理你的 Infinitary 智能体团队，查看卡片和任务、指挥队友、与 first mate 沟通并查看额度",
+      "import": "https://x.ai/bot/8wl1grXwqtuQ_cP9uCgtt",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "agents",
+        "orchestration"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/kunchenguid/status/2131272719715205578",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-university-by-devin",
+      "name": "Grok University by Devin",
+      "author": {
+        "name": "Devin",
+        "url": "https://x.com/DevinSoto"
+      },
+      "summary": "Grok University coach with 12 course skills and condensed notes, plus a review of your bots and routines that suggests fixes and changes nothing without your OK",
+      "summary_zh": "基于 Grok University 的教练，带 12 个课程技能和各门课的精简笔记，并检查你的机器人团队和例行任务，提出改进建议，未经你同意不做改动",
+      "import": "https://x.ai/bot/bQRQyeTEnb3lDdtD_XR7C",
+      "category": "teams-handoffs",
+      "tags": [
+        "learning",
+        "bots",
+        "skills"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-11",
+      "source": "https://x.com/DevinSoto/status/2131267101918933492",
+      "shelf": "raw"
     }
   ]
 }

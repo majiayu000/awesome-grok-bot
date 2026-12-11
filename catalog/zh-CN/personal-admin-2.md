@@ -439,3 +439,6 @@
 - [Disk Doc · Monthly PC storage checkup by CJB](https://x.ai/bot/lHxna80rWcAmAxSOGCdN0) - 每月只读检查你的 Windows 电脑存储，显示剩余空间、上月以来的增长和可安全删除的内容，未经你同意不删除任何东西. [CJB](https://x.com/crustyjuiceboxx).
 - [Kids Account Finder by Justin](https://x.ai/bot/ryag-wpUPN79W_ReNgj9N) - 查找公开 X 帖子中有人提出往孩子的 Trump Accounts 里存钱的内容，并准备只含名字的回复草稿，由你自己发布. [Justin](https://x.com/justinfredette).
 - [Words of Wisdom by Mark](https://x.ai/bot/OKxuIPYQ7vw7ZGuXA0jj_) - 用你自己的声音或视频记录家庭故事、建议和留待以后打开的信，并为每个人分别保存 PDF 小册子、媒体文件和离线相册. [Mark](https://x.com/markshaw).
+- [Tailored Job Search by R](https://x.ai/bot/81n_ykXx4QKqpXrOj8bNv) - 阅读你的简历，梳理包括可迁移技能在内的能力并寻找合适的工作，标出不能接受的条件，把到手收入和当地生活成本对比，并起草定制求职信. [R](https://x.com/BullOfSotoa).
+- [Bulk by Roger](https://x.ai/bot/NoO-tVGWI3d7H8n0qkeG3) - 个人 Costco 优惠侦察，记录你常买的东西，每周汇总常购商品的折扣和整体最佳优惠，并检查你的会员等级是否划算. [Roger](https://x.com/rmaxwelljr).
+- [Trip Assistant by Max](https://x.ai/bot/biBNKCBSlFIJVJEJvqlYF) - 家庭出行助手，整理行程和票据，每晚预告第二天的安排，旅途中随时回答交通、吃饭和时间方面的问题. [Max](https://x.com/godsave0s).
