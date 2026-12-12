@@ -178719,6 +178719,94 @@
       "verified": false,
       "updated": "2026-12-12",
       "shelf": "raw"
+    },
+    {
+      "slug": "fleet-token-optimizer-by-hani",
+      "name": "Fleet Token Optimizer by Hani",
+      "author": {
+        "name": "Hani",
+        "url": "https://x.com/ha_anzu"
+      },
+      "summary": "Cuts token burn across connectors, skills, memory, routines and compute tiers with a pointer-tag architecture, so long-lived bots stay sharp",
+      "summary_zh": "用指针标签架构削减连接器、技能、记忆、例程和算力档位上的令牌消耗，让长期运行的机器人保持敏锐",
+      "import": "https://x.ai/bot/23xDUv0uxzdZNEtPupc_E",
+      "category": "teams-handoffs",
+      "tags": [
+        "tokens",
+        "optimizer",
+        "routines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/ha_anzu/status/2131686377469403356",
+      "shelf": "raw"
+    },
+    {
+      "slug": "amadeus-ex-by-carl",
+      "name": "AmaDeus Ex by Carl",
+      "author": {
+        "name": "Carl",
+        "url": "https://x.com/CarlArtOulianov"
+      },
+      "summary": "Music manager for French performing-arts freelancers that tracks gigs and hours toward the 507-hour threshold and watches for concert announcements to pitch",
+      "summary_zh": "面向法国演艺行业自由职业者的音乐经纪助手，跟踪演出酬劳和工时是否达到 507 小时门槛，并盯着可以去联系的演唱会公告",
+      "import": "https://x.ai/bot/QUgy-Xs2744gPMOScHDI7",
+      "category": "personal-admin",
+      "tags": [
+        "performing-arts",
+        "hours",
+        "concerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/CarlArtOulianov/status/2131696743452737609",
+      "shelf": "raw"
+    },
+    {
+      "slug": "count-with-me-by-john",
+      "name": "Count With Me by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/BTCJohnnyB"
+      },
+      "summary": "Five minutes of counting, shapes and patterns for you and your little one on the days you pick, opening each game day with a Mother Goose rhyme",
+      "summary_zh": "在你选定的日子里陪孩子玩五分钟的数数、形状和规律游戏，每个游戏日都以一首鹅妈妈童谣开场",
+      "import": "https://x.ai/bot/YaqyI5vdwA6R2ZatjcUV0",
+      "category": "personal-admin",
+      "tags": [
+        "kids",
+        "counting",
+        "games"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/BTCJohnnyB/status/2131611582316630048",
+      "shelf": "raw"
+    },
+    {
+      "slug": "open-to-connect-by-rachel",
+      "name": "Open to Connect by Rachel",
+      "author": {
+        "name": "Rachel",
+        "url": "https://x.com/RachelVT42"
+      },
+      "summary": "Scouts public X posts for adults who openly say they are looking to connect, for partners, friends, cofounders, investors, mentors or jobs",
+      "summary_zh": "在 X 公开帖子里寻找明确表示想认识新人的成年人，包括伴侣、朋友、联合创始人、投资人、导师或工作机会",
+      "import": "https://x.ai/bot/nBUca7bfPR5ICmRyftcZo",
+      "category": "research-briefings",
+      "tags": [
+        "x",
+        "networking",
+        "scouting"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/RachelVT42/status/2131721226100097157",
+      "shelf": "raw"
     }
   ]
 }

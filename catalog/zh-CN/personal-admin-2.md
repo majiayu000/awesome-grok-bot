@@ -454,3 +454,5 @@
 - [Claim Keeper by Calix](https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl) - 在损失发生后帮你整理家庭或车险理赔，记录进度和理赔员的承诺，起草跟进信息，且只有你同意后才会发出. [Calix](https://x.com/CaliLumberJack).
 - [Gift | bllo by Abdulellah](https://x.ai/bot/mHaMD7oYY5SF_GolJWyCF) - 沙特礼物侦察，每周为你在意的人推送经过实时核对的沙特商店礼物创意（以沙特里亚尔计价），并在生日和节日前提醒你. [Abdulellah](https://x.com/xbllo010).
 - [Coach by Dylan](https://x.ai/bot/XHRFKDYUYCfMBBB0fPFoD) - 健康健身教练，按你的日程制定现实可行、对关节友好的训练计划，根据照片估算餐食，并跟踪你的进展. Dylan.
+- [AmaDeus Ex by Carl](https://x.ai/bot/QUgy-Xs2744gPMOScHDI7) - 面向法国演艺行业自由职业者的音乐经纪助手，跟踪演出酬劳和工时是否达到 507 小时门槛，并盯着可以去联系的演唱会公告. [Carl](https://x.com/CarlArtOulianov).
+- [Count With Me by John](https://x.ai/bot/YaqyI5vdwA6R2ZatjcUV0) - 在你选定的日子里陪孩子玩五分钟的数数、形状和规律游戏，每个游戏日都以一首鹅妈妈童谣开场. [John](https://x.com/BTCJohnnyB).

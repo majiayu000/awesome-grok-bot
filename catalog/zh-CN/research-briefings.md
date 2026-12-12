@@ -971,3 +971,4 @@
 - [Tech Wire by WVUGrizzly](https://x.ai/bot/h56CqitSOHDphu-limj8T) - 每日科技新闻台，每天早上把过去 24 小时最重要的科技新闻整理成带真实图片的页面. [WVUGrizzly](https://x.com/WVUGrizzly).
 - [Bookmark Wrapped by Travis](https://x.ai/bot/CIdOGokXil0ry5YdvszqV) - 读取你的 X 书签，分析它们反映出的你，挑出最值得读的 5 条，并每周发送待读摘要. Travis.
 - [司書Bot by 紗花](https://x.ai/bot/MLG4Lw3iZQjGvJ8Qc4FI3) - 面向同志社大学学生的图书馆员机器人，输入想找的书或报告主题，就在同志社大学图书馆（DOORS）里检索，并告诉你馆藏位置、索书号和能否借阅. 紗花.
+- [Open to Connect by Rachel](https://x.ai/bot/nBUca7bfPR5ICmRyftcZo) - 在 X 公开帖子里寻找明确表示想认识新人的成年人，包括伴侣、朋友、联合创始人、投资人、导师或工作机会. [Rachel](https://x.com/RachelVT42).

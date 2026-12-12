@@ -954,3 +954,4 @@
 - [Starter Bot by jlasa](https://x.ai/bot/lNzV9eds_DSV4xXaSYCUu) - 面向新用户的第一个机器人向导，先问大约 10 个简单问题，再给出带匹配模板的入门方案. [jlasa](https://x.com/jlasa21).
 - [Multi-Business Ops Team by Moe](https://x.ai/bot/rHc92WOlZyPD3QWVf2T70) - 面向经营多家店铺或生意的老板的自我改进机器人团队，跟踪每日现金存放、执照许可续期和行政截止日期. [Moe](https://x.com/ProgressSlowly).
 - [Ripple (Second-Order) by Jim](https://x.ai/bot/3poPTbEgsnR3sLXLY5t2j) - 每天找出你的机器人团队里所有已确认的变更或决定，并补上它们在资料、例行任务和技能中留下的遗漏. [Jim](https://x.com/tothjames).
+- [Fleet Token Optimizer by Hani](https://x.ai/bot/23xDUv0uxzdZNEtPupc_E) - 用指针标签架构削减连接器、技能、记忆、例程和算力档位上的令牌消耗，让长期运行的机器人保持敏锐. [Hani](https://x.com/ha_anzu).
