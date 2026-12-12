@@ -60809,42 +60809,19 @@
     }
     const matched = filterEntries();
 
-    const showFeaturedHighlight = !$('shelf').value || $('shelf').value === 'featured';
-    const showDoorsHighlight = !$('shelf').value || $('shelf').value === 'studio-door';
-    const qActive = !!($('q').value || '').trim() || !!$('category').value;
+    // Highlights belong to the unfiltered view only. With any active filter,
+    // paint each match once in the results grid, including the Featured shelf.
+    const browsingAll = !$('shelf').value && !$('category').value && !($('q').value || '').trim();
+    const featuredPainted = browsingAll ? matched.filter((e) => e.shelf === 'featured') : [];
+    const strip = browsingAll ? matched.filter((e) => e.shelf === 'studio-door').slice(0, 8) : [];
 
-    const featured = matched.filter((e) => e.shelf === 'featured');
-    const doors = matched.filter((e) => e.shelf === 'studio-door');
+    $('featuredBlock').hidden = !featuredPainted.length;
+    $('featuredGrid').innerHTML = featuredPainted.map((e) => cardHTML(e, 'featured')).join('');
+    $('doorsBlock').hidden = !strip.length;
+    $('doorsGrid').innerHTML = strip.map((e) => cardHTML(e, 'studio-door')).join('');
 
-    // Featured section on top when not narrowly filtered away
-    let featuredPainted = [];
-    if (showFeaturedHighlight && featured.length && !qActive) {
-      featuredPainted = featured;
-      $('featuredBlock').hidden = false;
-      $('featuredGrid').innerHTML = featured.map((e) => cardHTML(e, 'featured')).join('');
-    } else {
-      $('featuredBlock').hidden = true;
-      $('featuredGrid').innerHTML = '';
-    }
-
-    let strip = [];
-    if (showDoorsHighlight && doors.length && !qActive && !$('shelf').value) {
-      // When browsing all, show a compact studio-door strip (cap) then all
-      const cap = 8;
-      strip = doors.slice(0, cap);
-      $('doorsBlock').hidden = false;
-      $('doorsGrid').innerHTML = strip.map((e) => cardHTML(e, 'studio-door')).join('');
-    } else if ($('shelf').value === 'studio-door' && doors.length) {
-      $('doorsBlock').hidden = true;
-      $('doorsGrid').innerHTML = '';
-    } else {
-      $('doorsBlock').hidden = true;
-      $('doorsGrid').innerHTML = '';
-    }
-
-    // Unfiltered view already paints featured and the index-order door strip above.
     let pool = matched;
-    if (!qActive && !$('shelf').value) {
+    if (browsingAll) {
       const stripSlugs = new Set(strip.map((e) => e.slug));
       pool = matched.filter((e) => e.shelf !== 'featured' && !stripSlugs.has(e.slug));
     }
