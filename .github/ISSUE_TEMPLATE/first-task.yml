@@ -1,0 +1,58 @@
+name: First-task report / 首测反馈
+description: Report one read-only trial, including failed or blocked attempts. / 记录一次只读试用，失败或受阻也欢迎。
+title: "First task: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use only synthetic examples. Never share credentials, personal data, private URLs, or raw logs. [Report security issues privately](https://github.com/majiayu000/awesome-grok-bot/security/advisories/new).
+        此处公开可见。请只用虚构示例，不要贴凭据、个人信息、私有链接或原始日志。[安全问题请私下报告](https://github.com/majiayu000/awesome-grok-bot/security/advisories/new)。
+
+        A community report does not set `verified`. Only a maintainer's documented import and successful first task count. [Trial guide / 首测指南](https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/vetting.md#run-a-documented-first-task)
+        社区反馈不会自动标记为已核验。维护者须亲自导入、完成安全首测并记录结果。
+  - type: input
+    id: share
+    attributes:
+      label: Public share URL / 公开分享链接
+      placeholder: https://x.ai/bot/…
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Date, app version and connected tools / 日期、应用版本和已连接的工具
+      description: Use tool names only, not account details. / 只写工具名称，不写账号信息。
+      placeholder: "YYYY-MM-DD, Grok Bot x.y, none / 未连接"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome / 结果
+      options:
+        - Passed / 通过
+        - Failed / 失败
+        - Blocked / 受阻
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: Read-only task and expected result / 只读任务和预期结果
+      description: If blocked before running, describe the intended test. Do not grant extra access to finish. / 若未能运行，写下原计划即可，不要为了完成测试而额外授权。
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Redacted result or blocker / 脱敏后的结果或阻碍
+      description: Summarize the visible result and any unexpected tool or approval requests. / 简述可见结果，以及是否出现意外的工具调用或授权请求。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting / 提交前确认
+      options:
+        - label: I removed private details and checked that this report can be public. / 已移除隐私信息，并确认此反馈可公开。
+          required: true
