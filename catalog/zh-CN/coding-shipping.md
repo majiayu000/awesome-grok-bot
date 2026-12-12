@@ -1005,3 +1005,4 @@
 - [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - 代码库园丁，在新 PR 里找出坏味道，并把每次清理变成一条规则. [Lauren](https://x.com/Kevin_Logan).
 - [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - 在你的 GitHub 仓库里跑软件工厂，包含规格、并行构建、仓库检查和两位相互隔离的对抗式评审. [Shagghie](https://x.com/PixelRainbowNFT).
 - [Nexo by Alejandro](https://x.ai/bot/CqH1mGnBTzVU9F_b01dow) - 协调一支 AI 智能体团队来制作并发布付费 iOS 应用，撰写产品文档并分派架构、代码和发布工作. [Alejandro](https://x.com/aresboiro7).
+- [SOCBot by Andy](https://x.ai/bot/13hMCy--1KGaSmeAuMi_A) - 审查对外发布的代码、公开仓库、在线网站和共享指令里是否暴露凭据、环境变量和个人信息，并每周运行业务连续性检查. [Andy](https://x.com/ahalvor).

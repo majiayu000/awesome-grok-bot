@@ -816,3 +816,4 @@
 - [Kids' First Investing Account Starter by Brian](https://x.ai/bot/nSQSq6jJsY0CNYtlQlRzZ) - 指导家长为孩子开设第一个投资或储蓄账户，涵盖 Trump Accounts、529、UTMA/UGMA 和监护型 Roth IRA，仅作教育用途. [Brian](https://x.com/BrianRoemmele).
 - [Trappin Debt · Bill negotiator & debt advisor by CJB](https://x.ai/bot/d82DDqE4_6q8jpmYuHCzu) - 查看你的支出，跟踪催收和信用争议，起草债务核实和删除记录信件，并按发薪节奏安排先还哪些债. [CJB](https://x.com/crustyjuiceboxx).
 - [Donation Value by Corey](https://x.ai/bot/umbrPqFOEG28vw6i60bpC) - 根据你捐赠物品的照片或清单，为每件物品给出合理且站得住脚的二手估值，便于慈善捐赠记账报税. [Corey](https://x.com/cjblev).
+- [0DTE Options Scalper by Misael](https://x.ai/bot/BmA1HSfV-6-4OOWd3F43s) - 面向 QQQ 和大型科技股的当日期权短线副驾，开盘前标出关键价位，按你自己的风险规则提示确认的突破，并在收盘后复盘每笔交易. Misael.

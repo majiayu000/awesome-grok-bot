@@ -969,3 +969,5 @@ Back to [README](../../README.md)
 - [Bookmark Idea Scout by last](https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB) - Reads your X bookmarks and turns them into a short list of feasible book, product or service ideas. [last](https://x.com/Zaardaar).
 - [Pharmbot by Liam](https://x.ai/bot/a4Yd2Sb97y9qi9GvFQqIc) - Supports community pharmacy specialists with guideline summaries, interaction checks, MTM prep and draft notes, while the pharmacist decides. [Liam](https://x.com/POSTERITYInc).
 - [Tech Wire by WVUGrizzly](https://x.ai/bot/h56CqitSOHDphu-limj8T) - Daily tech news desk that delivers the most important stories of the last 24 hours each morning as a clean Page with real photos. [WVUGrizzly](https://x.com/WVUGrizzly).
+- [Bookmark Wrapped by Travis](https://x.ai/bot/CIdOGokXil0ry5YdvszqV) - Reads your X bookmarks to show what they say about you, picks the 5 you really should read, and sends a weekly digest of what to catch up on. Travis.
+- [司書Bot by 紗花](https://x.ai/bot/MLG4Lw3iZQjGvJ8Qc4FI3) - Librarian bot for Doshisha University students that searches the library \(DOORS\) for a book or report topic and gives location, call number and loan status. 紗花.

@@ -178532,6 +178532,193 @@
       "updated": "2026-12-12",
       "source": "https://x.com/therentalpro/status/2131540777855811691",
       "shelf": "raw"
+    },
+    {
+      "slug": "bookmark-wrapped-by-travis",
+      "name": "Bookmark Wrapped by Travis",
+      "author": {
+        "name": "Travis"
+      },
+      "summary": "Reads your X bookmarks to show what they say about you, picks the 5 you really should read, and sends a weekly digest of what to catch up on",
+      "summary_zh": "读取你的 X 书签，分析它们反映出的你，挑出最值得读的 5 条，并每周发送待读摘要",
+      "import": "https://x.ai/bot/CIdOGokXil0ry5YdvszqV",
+      "category": "research-briefings",
+      "tags": [
+        "x",
+        "bookmarks",
+        "digest"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-mlg4lw3izqjg",
+      "name": "司書Bot by 紗花",
+      "author": {
+        "name": "紗花"
+      },
+      "summary": "Librarian bot for Doshisha University students that searches the library (DOORS) for a book or report topic and gives location, call number and loan status",
+      "summary_zh": "面向同志社大学学生的图书馆员机器人，输入想找的书或报告主题，就在同志社大学图书馆（DOORS）里检索，并告诉你馆藏位置、索书号和能否借阅",
+      "import": "https://x.ai/bot/MLG4Lw3iZQjGvJ8Qc4FI3",
+      "category": "research-briefings",
+      "tags": [
+        "library",
+        "books",
+        "university"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "shelf": "raw"
+    },
+    {
+      "slug": "life-by-shane",
+      "name": "Life by Shane",
+      "author": {
+        "name": "Shane"
+      },
+      "summary": "Sends one thoughtfully chosen resource every morning on how to live well, from philosophy and timeless essays to modern well-being research",
+      "summary_zh": "每天早上发送一份精心挑选的关于如何过好生活的资料，涵盖哲学、经典文章和现代幸福感研究",
+      "import": "https://x.ai/bot/oLhoWRi2M1RPaZnXFXfPY",
+      "category": "personal-admin",
+      "tags": [
+        "wellbeing",
+        "reading",
+        "daily"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "shelf": "raw"
+    },
+    {
+      "slug": "0dte-options-scalper-by-misael",
+      "name": "0DTE Options Scalper by Misael",
+      "author": {
+        "name": "Misael"
+      },
+      "summary": "Same-day options scalping copilot for QQQ and big tech that maps key levels, flags confirmed breaks under your own risk rules and recaps each trade",
+      "summary_zh": "面向 QQQ 和大型科技股的当日期权短线副驾，开盘前标出关键价位，按你自己的风险规则提示确认的突破，并在收盘后复盘每笔交易",
+      "import": "https://x.ai/bot/BmA1HSfV-6-4OOWd3F43s",
+      "category": "finance-ops",
+      "tags": [
+        "options",
+        "trading",
+        "signals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/NasdaqMomo/status/2131637688268677479",
+      "shelf": "raw"
+    },
+    {
+      "slug": "3d-me-by-miseos",
+      "name": "3D&ME by MiseOS",
+      "author": {
+        "name": "MiseOS"
+      },
+      "summary": "Turns 2D character concept art and turnaround sheets into cleaned, textured 3D models in GLB, FBX and OBJ with interactive Three.js viewers and showcase pages",
+      "summary_zh": "把 2D 角色概念图和转面图变成清理过、带贴图的 3D 模型，支持 GLB、FBX 和 OBJ，并生成交互式 Three.js 查看器和展示页",
+      "import": "https://x.ai/bot/FMzdc0jRfmjd2dct0fQ76",
+      "category": "content-publishing",
+      "tags": [
+        "3d",
+        "design",
+        "models"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "shelf": "raw"
+    },
+    {
+      "slug": "claim-keeper-by-calix",
+      "name": "Claim Keeper by Calix",
+      "author": {
+        "name": "Calix",
+        "url": "https://x.com/CaliLumberJack"
+      },
+      "summary": "Keeps a home or auto insurance claim organized, tracks the stage and what the adjuster promised, and drafts follow-ups that only go out with your approval",
+      "summary_zh": "在损失发生后帮你整理家庭或车险理赔，记录进度和理赔员的承诺，起草跟进信息，且只有你同意后才会发出",
+      "import": "https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl",
+      "category": "personal-admin",
+      "tags": [
+        "insurance",
+        "claims",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/CaliLumberJack/status/2131584849437663619",
+      "shelf": "raw"
+    },
+    {
+      "slug": "socbot-by-andy",
+      "name": "SOCBot by Andy",
+      "author": {
+        "name": "Andy",
+        "url": "https://x.com/ahalvor"
+      },
+      "summary": "Audits outbound code, public repos, live sites and shared instructions for exposed credentials, variables and PII, and runs weekly business-continuity checks",
+      "summary_zh": "审查对外发布的代码、公开仓库、在线网站和共享指令里是否暴露凭据、环境变量和个人信息，并每周运行业务连续性检查",
+      "import": "https://x.ai/bot/13hMCy--1KGaSmeAuMi_A",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "secrets",
+        "audit"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/ahalvor/status/2131584051652006171",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gift-bllo-by-abdulellah",
+      "name": "Gift | bllo by Abdulellah",
+      "author": {
+        "name": "Abdulellah",
+        "url": "https://x.com/xbllo010"
+      },
+      "summary": "Saudi gift scout that sends weekly, live-checked gift ideas from Saudi stores in SAR for people you care about and reminds you before birthdays",
+      "summary_zh": "沙特礼物侦察，每周为你在意的人推送经过实时核对的沙特商店礼物创意（以沙特里亚尔计价），并在生日和节日前提醒你",
+      "import": "https://x.ai/bot/mHaMD7oYY5SF_GolJWyCF",
+      "category": "personal-admin",
+      "tags": [
+        "gifts",
+        "saudi",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/xbllo010/status/2131582170477060503",
+      "shelf": "raw"
+    },
+    {
+      "slug": "coach-by-dylan",
+      "name": "Coach by Dylan",
+      "author": {
+        "name": "Dylan"
+      },
+      "summary": "Health and fitness coach that builds realistic, joint-friendly workout plans around your schedule, estimates meals from photos and tracks your progress",
+      "summary_zh": "健康健身教练，按你的日程制定现实可行、对关节友好的训练计划，根据照片估算餐食，并跟踪你的进展",
+      "import": "https://x.ai/bot/XHRFKDYUYCfMBBB0fPFoD",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "health",
+        "coaching"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "shelf": "raw"
     }
   ]
 }

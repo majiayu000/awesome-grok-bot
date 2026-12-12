@@ -1005,3 +1005,4 @@ Back to [README](../../README.md)
 - [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - Codebase gardener that spots weeds in incoming PRs and turns every weed it pulls into a rule. [Lauren](https://x.com/Kevin_Logan).
 - [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - Runs a software factory on your GitHub repo with specs, parallel builds, repo checks and two isolated adversarial reviewers. [Shagghie](https://x.com/PixelRainbowNFT).
 - [Nexo by Alejandro](https://x.ai/bot/CqH1mGnBTzVU9F_b01dow) - Coordinates a team of AI agents that builds and publishes paid iOS apps, writing the product doc and handing out architecture, code and release work. [Alejandro](https://x.com/aresboiro7).
+- [SOCBot by Andy](https://x.ai/bot/13hMCy--1KGaSmeAuMi_A) - Audits outbound code, public repos, live sites and shared instructions for exposed credentials, variables and PII, and runs weekly business-continuity checks. [Andy](https://x.com/ahalvor).

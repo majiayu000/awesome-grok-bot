@@ -450,3 +450,7 @@
 - [Raise Ready by CJB](https://x.ai/bot/lUmKBbwWw6F5odZ3EUfWg) - 根据你的工作成果和带引用的市场薪酬数据准备加薪理由，包括成就清单、目标数字、谈话要点和应对反驳的回答. [CJB](https://x.com/crustyjuiceboxx).
 - [NYC Robotaxi Action by Roman](https://x.ai/bot/q9YQVCq0wBSnBIyNA2VTr) - 帮纽约市居民为无人驾驶出租车发声，查找你的州参议员和州众议员并起草联系信息. [Roman](https://x.com/m4vrick).
 - [Napoleon: Your First Grok Bot by Greg](https://x.ai/bot/K6eTXeWsCkvobD_oEMHx4) - 复活的拿破仑担任你的指挥官，先问你想赢下什么，再帮你守住时间、金钱和精力. [Greg](https://x.com/LegendAgentsAI).
+- [Life by Shane](https://x.ai/bot/oLhoWRi2M1RPaZnXFXfPY) - 每天早上发送一份精心挑选的关于如何过好生活的资料，涵盖哲学、经典文章和现代幸福感研究. Shane.
+- [Claim Keeper by Calix](https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl) - 在损失发生后帮你整理家庭或车险理赔，记录进度和理赔员的承诺，起草跟进信息，且只有你同意后才会发出. [Calix](https://x.com/CaliLumberJack).
+- [Gift | bllo by Abdulellah](https://x.ai/bot/mHaMD7oYY5SF_GolJWyCF) - 沙特礼物侦察，每周为你在意的人推送经过实时核对的沙特商店礼物创意（以沙特里亚尔计价），并在生日和节日前提醒你. [Abdulellah](https://x.com/xbllo010).
+- [Coach by Dylan](https://x.ai/bot/XHRFKDYUYCfMBBB0fPFoD) - 健康健身教练，按你的日程制定现实可行、对关节友好的训练计划，根据照片估算餐食，并跟踪你的进展. Dylan.
