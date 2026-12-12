@@ -31,6 +31,7 @@
   - [可搜索站点](https://majiayu000.github.io/awesome-grok-bot/)
   - [如何导入分享与运行首次任务](https://majiayu000.github.io/awesome-grok-bot/#getting-started)
   - [精选 Bot 的首次任务检查](docs/vetting.md#run-a-documented-first-task)
+  - [哪些精选 Bot 有首测示例？](catalog/README.md)
 - [SEO 备忘](docs/seo.md)
 - [贡献](CONTRIBUTING.md)
 - [真人案例](#真人案例)
