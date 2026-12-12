@@ -71,9 +71,11 @@ The lint command is: `node scripts/lint.mjs`
 
 After catalog changes, set `catalog.generated` to the source snapshot date and
 run `node scripts/build-pages-index.mjs`. Commit the generated README snapshot
-lines, search index, static homepage catalog, sitemap, robots.txt, and llms.txt
-together. Run `npm test` before opening the PR to check that the generated
-outputs are current. `node scripts/build-pages-index.mjs --check` checks them
+lines, search index, static homepage catalog, sitemap, robots.txt, and both
+`llms.txt` files together. Edit the root copy; the generator updates its counts
+and mirrors it to `docs/llms.txt` for Pages. Run `npm test` before opening the PR
+to check that the generated outputs are current.
+`node scripts/build-pages-index.mjs --check` checks them
 without writing files. The generator requires each generation marker and
 anchor exactly once. Generated regions must not overlap each other or contain
 count/section anchors; every generated llms.txt count line must occur exactly once.

@@ -25,6 +25,7 @@ const categories = {};
 let verified = 0;
 
 const entries = catalog.entries.map((e) => {
+  if (typeof e.verified !== "boolean") throw new Error(`catalog.json:${e.slug}: verified must be a boolean`);
   if (e.shelf in shelves) shelves[e.shelf]++;
   categories[e.category] = (categories[e.category] || 0) + 1;
   if (e.verified) verified++;
@@ -38,7 +39,7 @@ const entries = catalog.entries.map((e) => {
     tags: Array.isArray(e.tags) ? e.tags : [],
     shelf: e.shelf,
     author: e.author?.name || "",
-    verified: !!e.verified,
+    verified: e.verified,
   };
 });
 
@@ -163,6 +164,8 @@ let llms = readFileSync(llmsPath, "utf8");
 for (const [pattern, replacement] of [
   [/^> \d+ live x\.ai\/bot shares/m, `> ${entries.length} live x.ai/bot shares`],
   [/^\d+ live shares in catalog\.json:/m, `${entries.length} live shares in catalog.json:`],
+  [/^Verification:.*$/m,
+    `Verification: ${verified} verified / ${entries.length} listed. Verified means a maintainer imported the share and ran a documented safe first task. Featured is editorial, not verification.`],
   [/^Shelf \(editorial\): .*? — see docs\/studio-doors\.md$/m,
     `Shelf (editorial): featured ${shelves.featured}, ${shelves.solid ? `solid ${shelves.solid}, ` : ""}studio-door ${shelves["studio-door"]}, aka ${shelves.aka}, raw ${shelves.raw} — see docs/studio-doors.md`],
 ]) {
@@ -172,6 +175,8 @@ for (const [pattern, replacement] of [
   llms = llms.replace(pattern, () => replacement);
 }
 emit(llmsPath, llms);
+// Pages serves docs/, not the repository root.
+emit(join(root, "docs", "llms.txt"), llms);
 
 let stale = false;
 for (const [path, content] of outputs) {

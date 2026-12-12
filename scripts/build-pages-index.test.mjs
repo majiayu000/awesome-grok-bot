@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import test from "node:test";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const outputs = ["docs/catalog-index.json", "docs/index.html", "docs/sitemap.xml", "docs/robots.txt", "llms.txt", "README.md", "README.zh-CN.md"];
+const outputs = ["docs/catalog-index.json", "docs/index.html", "docs/sitemap.xml", "docs/robots.txt", "docs/llms.txt", "llms.txt", "README.md", "README.zh-CN.md"];
 function fixture(t) {
   const dir = mkdtempSync(join(tmpdir(), "generated-catalog-test-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
@@ -53,7 +53,7 @@ test("generated catalog check detects stale outputs and build repairs them idemp
   const before = outputs.map(f.read);
   const stale = f.run("--check");
   assert.equal(stale.status, 1, stale.stderr);
-  for (const path of ["docs/catalog-index.json", "docs/index.html", "llms.txt", "README.md", "README.zh-CN.md"]) assert.ok(stale.stderr.includes(path), stale.stderr);
+  for (const path of ["docs/catalog-index.json", "docs/index.html", "docs/llms.txt", "llms.txt", "README.md", "README.zh-CN.md"]) assert.ok(stale.stderr.includes(path), stale.stderr);
   assert.deepEqual(outputs.map(f.read), before, "check mode must not repair files");
   assert.equal(f.run().status, 0);
   assert.equal(f.run("--check").status, 0);
@@ -69,6 +69,37 @@ test("generated catalog check detects stale outputs and build repairs them idemp
   assert.deepEqual(outputs.map(f.read), built);
 });
 
+test("Pages and repository discovery count verification separately from Featured", (t) => {
+  const f = fixture(t);
+  const entries = ["featured", "raw"].map((shelf) => ({
+    name: shelf, slug: shelf, shelf, verified: false, tags: ["fixture"],
+    import: `https://x.ai/bot/fixture-${shelf}`, category: "personal-admin", summary: "Example",
+  }));
+  for (const count of [0, 1]) {
+    entries[1].verified = count === 1;
+    f.write("catalog.json", JSON.stringify({ entries }));
+    const result = f.run();
+    assert.equal(result.status, 0, result.stderr);
+    const discovery = f.read("llms.txt");
+    assert.ok(discovery.includes(`Verification: ${count} verified / 2 listed.`));
+    assert.ok(discovery.includes("Shelf (editorial): featured 1,"));
+    assert.equal(f.read("docs/llms.txt"), discovery);
+    assert.equal(f.run("--check").status, 0);
+  }
+});
+
+test("standalone builds reject a string verification flag before writing", (t) => {
+  const f = fixture(t);
+  f.write("catalog.json", JSON.stringify({ entries: [{ slug: "fixture", verified: "false" }] }));
+  const before = outputs.map(f.read);
+  for (const args of [[], ["--check"]]) {
+    const result = f.run(...args);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /fixture: verified must be a boolean/);
+    assert.deepEqual(outputs.map(f.read), before);
+  }
+});
+
 test("each generated output is checked independently", (t) => {
   const f = fixture(t);
   for (const path of outputs) {
@@ -76,7 +107,7 @@ test("each generated output is checked independently", (t) => {
     let corrupted = original + "\n";
     if (path === "docs/index.html") {
       corrupted = original.replace(/(<strong id="count">)[^<]*/, "$199999");
-    } else if (path === "llms.txt") {
+    } else if (path.endsWith("llms.txt")) {
       corrupted = original.replace(/raw \d+/, "raw 99999");
     } else if (path.startsWith("README")) {
       corrupted = original.replace(/(<!-- generated:catalog-snapshot-start -->\n).*/, "$1stale snapshot");
@@ -238,7 +269,7 @@ test("duplicate llms count lines fail even when one or both counts are current",
   const f = fixture(t);
   const original = f.read("llms.txt");
   for (const pattern of [/^> \d+ live x\.ai\/bot shares.*$/m,
-    /^\d+ live shares in catalog\.json:.*$/m, /^Shelf \(editorial\):.*$/m]) {
+    /^\d+ live shares in catalog\.json:.*$/m, /^Verification:.*$/m, /^Shelf \(editorial\):.*$/m]) {
     const [line] = original.match(pattern);
     const stale = line.replace(/\d+/, "999999");
     for (const replacement of [`${line}\n${stale}`, `${stale}\n${line}`, `${line}\n${line}`]) {
