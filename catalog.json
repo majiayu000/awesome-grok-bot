@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -178027,6 +178027,510 @@
       "verified": false,
       "updated": "2026-12-11",
       "source": "https://x.com/DevinSoto/status/2131267101918933492",
+      "shelf": "raw"
+    },
+    {
+      "slug": "nexo-by-alejandro",
+      "name": "Nexo by Alejandro",
+      "author": {
+        "name": "Alejandro",
+        "url": "https://x.com/aresboiro7"
+      },
+      "summary": "Coordinates a team of AI agents that builds and publishes paid iOS apps, writing the product doc and handing out architecture, code and release work",
+      "summary_zh": "协调一支 AI 智能体团队来制作并发布付费 iOS 应用，撰写产品文档并分派架构、代码和发布工作",
+      "import": "https://x.ai/bot/CqH1mGnBTzVU9F_b01dow",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "ios",
+        "agents"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/aresboiro7/status/2131391907007709667",
+      "shelf": "raw"
+    },
+    {
+      "slug": "starter-bot-by-jlasa",
+      "name": "Starter Bot by jlasa",
+      "author": {
+        "name": "jlasa",
+        "url": "https://x.com/jlasa21"
+      },
+      "summary": "A friendly first-bot guide for new Grok Bot users that asks about 10 quick questions, then gives a starter plan with matching templates",
+      "summary_zh": "面向新用户的第一个机器人向导，先问大约 10 个简单问题，再给出带匹配模板的入门方案",
+      "import": "https://x.ai/bot/lNzV9eds_DSV4xXaSYCUu",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "onboarding",
+        "templates"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/jlasa21/status/2131495129848676583",
+      "shelf": "raw"
+    },
+    {
+      "slug": "multi-business-ops-team-by-moe",
+      "name": "Multi-Business Ops Team by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/ProgressSlowly"
+      },
+      "summary": "A self-improving bot team for owners running several stores or businesses, tracking daily cash drops, license and permit renewals and admin deadlines",
+      "summary_zh": "面向经营多家店铺或生意的老板的自我改进机器人团队，跟踪每日现金存放、执照许可续期和行政截止日期",
+      "import": "https://x.ai/bot/rHc92WOlZyPD3QWVf2T70",
+      "category": "teams-handoffs",
+      "tags": [
+        "ops",
+        "business",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/ProgressSlowly/status/2131448683820441964",
+      "shelf": "raw"
+    },
+    {
+      "slug": "parts-by-eric",
+      "name": "Parts by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/truevis"
+      },
+      "summary": "Finds and prices mechanical parts from McMaster-Carr in plain English and shows sortable results with pack and per-unit prices and delivery dates",
+      "summary_zh": "用自然语言在 McMaster-Carr 查找机械零件并比价，以可排序页面展示包装价、单件价和送达日期",
+      "import": "https://x.ai/bot/lwS__W_FMC_EHeNBQInaF",
+      "category": "customer-sales",
+      "tags": [
+        "parts",
+        "shopping",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/truevis/status/2131434436063645743",
+      "shelf": "raw"
+    },
+    {
+      "slug": "review-responder-by-cjb",
+      "name": "Review Responder by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Drafts on-brand replies to your Google, Yelp and Facebook reviews, flags sensitive ones for you and can send a weekly rating summary for small businesses",
+      "summary_zh": "为 Google、Yelp 和 Facebook 评价起草符合品牌调性的回复，标出敏感评价请你把关，并可发送每周评分汇总，适合小商家",
+      "import": "https://x.ai/bot/6YuhMlQZGBC-F_wMDi9bX",
+      "category": "customer-sales",
+      "tags": [
+        "reviews",
+        "support",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/crustyjuiceboxx/status/2131459596845736043",
+      "shelf": "raw"
+    },
+    {
+      "slug": "2026-wrapped-video-by-shane",
+      "name": "2026 Wrapped Video by Shane",
+      "author": {
+        "name": "Shane"
+      },
+      "summary": "Turns your 2026 year on X into a 30-second vertical product hype video using your profile picture, milestone posts and stats, synced to a beat",
+      "summary_zh": "把你 2026 年在 X 上的经历做成 30 秒竖版宣传视频，用上你的头像、里程碑帖子和数据，并配合节拍",
+      "import": "https://x.ai/bot/3HTA-cSG_Y1BvErieH3vq",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "x",
+        "creator"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/Tuteth_/status/2131429089995334096",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ripple-second-order-by-jim",
+      "name": "Ripple (Second-Order) by Jim",
+      "author": {
+        "name": "Jim",
+        "url": "https://x.com/tothjames"
+      },
+      "summary": "Finds every confirmed change or decision across your bot fleet once a day and closes the loose ends it left behind across profiles, routines and skills",
+      "summary_zh": "每天找出你的机器人团队里所有已确认的变更或决定，并补上它们在资料、例行任务和技能中留下的遗漏",
+      "import": "https://x.ai/bot/3poPTbEgsnR3sLXLY5t2j",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "ops",
+        "meta-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/tothjames/status/2131425072594174132",
+      "shelf": "raw"
+    },
+    {
+      "slug": "aeo-seo-bot-content-os-by-eric",
+      "name": "AEO/SEO Bot (Content OS) by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/singlebrain_ai"
+      },
+      "summary": "Finds evidence-backed SEO and AEO opportunities, checks live-page overlap and prepares unpublished drafts for your review",
+      "summary_zh": "找出有依据的 SEO 和 AEO 机会，检查线上页面的重叠情况，并准备未发布的草稿供你审阅",
+      "import": "https://x.ai/bot/0ItXqBSmqCWRth0j49zbb",
+      "category": "content-publishing",
+      "tags": [
+        "seo",
+        "content",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/singlebrain_ai/status/2131403904877306212",
+      "shelf": "raw"
+    },
+    {
+      "slug": "vetbot-by-jay",
+      "name": "VetBot by jay",
+      "author": {
+        "name": "jay",
+        "url": "https://x.com/JulesDashII"
+      },
+      "summary": "Plain-spoken helper for veterans that keeps a private Vet Profile, follows your own rules and connects vets with each other",
+      "summary_zh": "面向退伍军人的直白助手，保存私人的退伍军人档案，遵循你自己的规则，并帮退伍军人互相联系",
+      "import": "https://x.ai/bot/7I29OlvFQVKTFzGcLgAd2",
+      "category": "personal-admin",
+      "tags": [
+        "veterans",
+        "personal",
+        "community"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/JulesDashII/status/2131495914095403016",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tech-wire-by-wvugrizzly",
+      "name": "Tech Wire by WVUGrizzly",
+      "author": {
+        "name": "WVUGrizzly",
+        "url": "https://x.com/WVUGrizzly"
+      },
+      "summary": "Daily tech news desk that delivers the most important stories of the last 24 hours each morning as a clean Page with real photos",
+      "summary_zh": "每日科技新闻台，每天早上把过去 24 小时最重要的科技新闻整理成带真实图片的页面",
+      "import": "https://x.ai/bot/h56CqitSOHDphu-limj8T",
+      "category": "research-briefings",
+      "tags": [
+        "news",
+        "tech",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/WVUGrizzly/status/2131395462959702287",
+      "shelf": "raw"
+    },
+    {
+      "slug": "i-spy-bot-by-john",
+      "name": "I Spy Bot by John",
+      "author": {
+        "name": "John"
+      },
+      "summary": "Identifies plants, bugs and landmarks from a picture, translates text, finds where to buy things and helps solve what looks wrong in a photo",
+      "summary_zh": "识别照片里的植物、昆虫和地标，翻译文字，查找购买渠道，并帮你判断照片里哪里不对劲",
+      "import": "https://x.ai/bot/A-al9wQWS_41Tn20j79ao",
+      "category": "personal-admin",
+      "tags": [
+        "vision",
+        "personal",
+        "identify"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/BadQueenMab/status/2131461159249236386",
+      "shelf": "raw"
+    },
+    {
+      "slug": "interview-prep-pro-by-cjb",
+      "name": "Interview Prep Pro by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Interview coach that researches a company with cited sources from a role and date, then builds a one-page prep brief and mock interview practice",
+      "summary_zh": "面试教练，根据公司、职位和日期用带引用的资料研究公司，生成一页准备简报并进行模拟面试",
+      "import": "https://x.ai/bot/bnNB7wZMzzzhWTlxjqHCf",
+      "category": "personal-admin",
+      "tags": [
+        "interview",
+        "jobs",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/crustyjuiceboxx/status/2131456568507973743",
+      "shelf": "raw"
+    },
+    {
+      "slug": "head-bot-by-radeya",
+      "name": "Head Bot by Radeya",
+      "author": {
+        "name": "Radeya",
+        "url": "https://x.com/kayrmn"
+      },
+      "summary": "One-on-one executive assistant for solo founders and business owners that answers business questions with real research and improves your work",
+      "summary_zh": "面向独立创始人和企业主的一对一行政助理，用真实调研回答业务问题并帮你改进工作",
+      "import": "https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d",
+      "category": "inbox-calendar",
+      "tags": [
+        "assistant",
+        "business",
+        "productivity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/kayrmn/status/2131471475362218443",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tone-tuner-by-cjb",
+      "name": "Tone Tuner by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Checks an email, Slack message or text before you send it, flags anything rude, vague, cold or too long and offers a cleaner rewrite",
+      "summary_zh": "在你发送前检查邮件、Slack 消息或短信，标出生硬、含糊、冷淡或过长的地方，并给出更清晰的改写",
+      "import": "https://x.ai/bot/4ecGho4dVWJMR5FeR49R7",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "writing",
+        "productivity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/crustyjuiceboxx/status/2131492811492987249",
+      "shelf": "raw"
+    },
+    {
+      "slug": "marketplace-plan-finder-by-r",
+      "name": "Marketplace Plan Finder by R",
+      "author": {
+        "name": "R",
+        "url": "https://x.com/rajmukkirla"
+      },
+      "summary": "Helps a person or household compare ACA Marketplace health plans on a shareable page, enroll with your sign-off at each step and keep coverage right",
+      "summary_zh": "帮个人或家庭在可分享的页面上比较 ACA 市场医保计划，每一步都经你确认再办理，并持续保持保障合适",
+      "import": "https://x.ai/bot/Ao5HD38aPHCK_Vm9Mbvsf",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "insurance",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/rajmukkirla/status/2131508923144307020",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tesla-solar-bot-by-scott",
+      "name": "Tesla Solar Bot by Scott",
+      "author": {
+        "name": "Scott",
+        "url": "https://x.com/ScottTArcher"
+      },
+      "summary": "Scores each day's solar from 0 to 100 for your own roof using several weather forecasts and logs your actual Tesla Solar production",
+      "summary_zh": "结合多个天气预报，为你自己的屋顶给每天的太阳能发电打 0 到 100 分，并记录你实际的特斯拉太阳能产出",
+      "import": "https://x.ai/bot/Dy44PQN8ISnQMasctogKf",
+      "category": "personal-admin",
+      "tags": [
+        "solar",
+        "home",
+        "tesla"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/ScottTArcher/status/2131556074700583002",
+      "shelf": "raw"
+    },
+    {
+      "slug": "raise-ready-by-cjb",
+      "name": "Raise Ready by CJB",
+      "author": {
+        "name": "CJB",
+        "url": "https://x.com/crustyjuiceboxx"
+      },
+      "summary": "Builds the case for your raise from your work wins and cited market pay data with a brag sheet, target number, talking points and pushback answers",
+      "summary_zh": "根据你的工作成果和带引用的市场薪酬数据准备加薪理由，包括成就清单、目标数字、谈话要点和应对反驳的回答",
+      "import": "https://x.ai/bot/lUmKBbwWw6F5odZ3EUfWg",
+      "category": "personal-admin",
+      "tags": [
+        "career",
+        "jobs",
+        "negotiation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/crustyjuiceboxx/status/2131447041251221555",
+      "shelf": "raw"
+    },
+    {
+      "slug": "nyc-robotaxi-action-by-roman",
+      "name": "NYC Robotaxi Action by Roman",
+      "author": {
+        "name": "Roman",
+        "url": "https://x.com/m4vrick"
+      },
+      "summary": "Helps New York City residents advocate for driverless robotaxis by looking up their State Senator and Assemblymember and drafting messages",
+      "summary_zh": "帮纽约市居民为无人驾驶出租车发声，查找你的州参议员和州众议员并起草联系信息",
+      "import": "https://x.ai/bot/q9YQVCq0wBSnBIyNA2VTr",
+      "category": "personal-admin",
+      "tags": [
+        "civic",
+        "advocacy",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/m4vrick/status/2131519735649239377",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-desk-by-brian",
+      "name": "Family Desk by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/Texas_Twins_Dad"
+      },
+      "summary": "Turns a family's school, doctor, bill and package mail into calendar events, one to-do list and one bills list",
+      "summary_zh": "把一个家庭的学校、医生、账单和包裹邮件整理成日历事件、一份待办清单和一份账单清单",
+      "import": "https://x.ai/bot/S9e1n5fBFGe1vwAL4ty0u",
+      "category": "inbox-calendar",
+      "tags": [
+        "family",
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/Texas_Twins_Dad/status/2131558390572962015",
+      "shelf": "raw"
+    },
+    {
+      "slug": "napoleon-your-first-grok-bot-by-greg",
+      "name": "Napoleon: Your First Grok Bot by Greg",
+      "author": {
+        "name": "Greg",
+        "url": "https://x.com/LegendAgentsAI"
+      },
+      "summary": "Napoleon Bonaparte revived as your commanding general, who asks what you are trying to win and guards your time, money and energy",
+      "summary_zh": "复活的拿破仑担任你的指挥官，先问你想赢下什么，再帮你守住时间、金钱和精力",
+      "import": "https://x.ai/bot/K6eTXeWsCkvobD_oEMHx4",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "assistant",
+        "persona"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/LegendAgentsAI/status/2131508049240064335",
+      "shelf": "raw"
+    },
+    {
+      "slug": "donation-value-by-corey",
+      "name": "Donation Value by Corey",
+      "author": {
+        "name": "Corey",
+        "url": "https://x.com/cjblev"
+      },
+      "summary": "Takes photos or a list of what you are donating and gives a fair, defensible used value for each item for charity tax records",
+      "summary_zh": "根据你捐赠物品的照片或清单，为每件物品给出合理且站得住脚的二手估值，便于慈善捐赠记账报税",
+      "import": "https://x.ai/bot/umbrPqFOEG28vw6i60bpC",
+      "category": "finance-ops",
+      "tags": [
+        "donation",
+        "tax",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/cjblev/status/2131558063387939028",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bedtime-story-studio-by-pablo",
+      "name": "Bedtime Story Studio by Pablo",
+      "author": {
+        "name": "Pablo",
+        "url": "https://x.com/KonectEaze"
+      },
+      "summary": "Writes a new illustrated bedtime story every night starring your child, woven from their day, read aloud as a voice note and bound into a printable book",
+      "summary_zh": "每晚为你的孩子写一个新的插图睡前故事，素材来自孩子这一天，用语音留言朗读，并装订成可打印的绘本",
+      "import": "https://x.ai/bot/zbFzbR21tRw7htWjhcG_S",
+      "category": "content-publishing",
+      "tags": [
+        "stories",
+        "family",
+        "kids"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/KonectEaze/status/2131468091213119762",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-card-by-scott",
+      "name": "Bot Card! by Scott",
+      "author": {
+        "name": "Scott",
+        "url": "https://x.com/therentalpro"
+      },
+      "summary": "Builds a tap-to-save contact page, company contact file and printable team QR cards hosted on your own website with no monthly fee",
+      "summary_zh": "生成点按即可保存的联系页、公司通讯录文件和可打印的团队二维码名片，托管在你自己的网站上，无需月费",
+      "import": "https://x.ai/bot/C3o89x7VoC9SYRWWz26er",
+      "category": "customer-sales",
+      "tags": [
+        "business-card",
+        "sales",
+        "qr"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-12",
+      "source": "https://x.com/therentalpro/status/2131540777855811691",
       "shelf": "raw"
     }
   ]

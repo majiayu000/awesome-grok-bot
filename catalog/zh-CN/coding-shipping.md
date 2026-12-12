@@ -1004,3 +1004,4 @@
 - [grokBrain by indigo](https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM) - 给你所有机器人用的私人记忆，跑在自己电脑上，按机器配置装本地模型. [indigo](https://x.com/SaintLippyX).
 - [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - 代码库园丁，在新 PR 里找出坏味道，并把每次清理变成一条规则. [Lauren](https://x.com/Kevin_Logan).
 - [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - 在你的 GitHub 仓库里跑软件工厂，包含规格、并行构建、仓库检查和两位相互隔离的对抗式评审. [Shagghie](https://x.com/PixelRainbowNFT).
+- [Nexo by Alejandro](https://x.ai/bot/CqH1mGnBTzVU9F_b01dow) - 协调一支 AI 智能体团队来制作并发布付费 iOS 应用，撰写产品文档并分派架构、代码和发布工作. [Alejandro](https://x.com/aresboiro7).

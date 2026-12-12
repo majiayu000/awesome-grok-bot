@@ -1004,3 +1004,4 @@ Back to [README](../../README.md)
 - [grokBrain by indigo](https://x.ai/bot/VqfB5bOVP51s0DlSBPfYM) - Private memory for all your bots that lives on your own computer and installs a local model sized to your machine. [indigo](https://x.com/SaintLippyX).
 - [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP) - Codebase gardener that spots weeds in incoming PRs and turns every weed it pulls into a rule. [Lauren](https://x.com/Kevin_Logan).
 - [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - Runs a software factory on your GitHub repo with specs, parallel builds, repo checks and two isolated adversarial reviewers. [Shagghie](https://x.com/PixelRainbowNFT).
+- [Nexo by Alejandro](https://x.ai/bot/CqH1mGnBTzVU9F_b01dow) - Coordinates a team of AI agents that builds and publishes paid iOS apps, writing the product doc and handing out architecture, code and release work. [Alejandro](https://x.com/aresboiro7).

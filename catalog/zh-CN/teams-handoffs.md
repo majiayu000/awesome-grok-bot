@@ -951,3 +951,6 @@
 - [ROI by Todd](https://x.ai/bot/EjXVSgyO2rnIuDY9koEVH) - 保守估算你的机器人团队完成的全部工作如果雇人来做需要多少成本，每周给出当周数字和累计总额. [Todd](https://x.com/ToddHagopian).
 - [Infinitary by Kun](https://x.ai/bot/8wl1grXwqtuQ_cP9uCgtt) - 在 Grok Bot 里管理你的 Infinitary 智能体团队，查看卡片和任务、指挥队友、与 first mate 沟通并查看额度. [Kun](https://x.com/kunchenguid).
 - [Grok University by Devin](https://x.ai/bot/bQRQyeTEnb3lDdtD_XR7C) - 基于 Grok University 的教练，带 12 个课程技能和各门课的精简笔记，并检查你的机器人团队和例行任务，提出改进建议，未经你同意不做改动. [Devin](https://x.com/DevinSoto).
+- [Starter Bot by jlasa](https://x.ai/bot/lNzV9eds_DSV4xXaSYCUu) - 面向新用户的第一个机器人向导，先问大约 10 个简单问题，再给出带匹配模板的入门方案. [jlasa](https://x.com/jlasa21).
+- [Multi-Business Ops Team by Moe](https://x.ai/bot/rHc92WOlZyPD3QWVf2T70) - 面向经营多家店铺或生意的老板的自我改进机器人团队，跟踪每日现金存放、执照许可续期和行政截止日期. [Moe](https://x.com/ProgressSlowly).
+- [Ripple (Second-Order) by Jim](https://x.ai/bot/3poPTbEgsnR3sLXLY5t2j) - 每天找出你的机器人团队里所有已确认的变更或决定，并补上它们在资料、例行任务和技能中留下的遗漏. [Jim](https://x.com/tothjames).

@@ -667,3 +667,6 @@
 - [Ask Dennis by Dwight](https://x.ai/bot/flrq5uaQeQOYYRBZZPEZ3) - 回答 CoverCore 账户和保险问题的助手，来自 Stuckey 公司，不是持牌保险代理. [Dwight](https://x.com/stuckeyco).
 - [Handyman Ops by jlasa](https://x.ai/bot/p0AqRPTwtwQXQ9PGbLzbZ) - 给个人维修工和小型工匠生意的免费运营机器人，从首次来电到收款，含接单和分项报价. [jlasa](https://x.com/jlasa21).
 - [Incident Sweep by Pablo](https://x.ai/bot/AN9BdKPS2JoyyZiHrm2bC) - 盯着客服队列，把同一个故障的工单聚成一组，关联 Sentry 错误或部署，并起草一条群发回复等你批准. [Pablo](https://x.com/KonectEaze).
+- [Parts by Eric](https://x.ai/bot/lwS__W_FMC_EHeNBQInaF) - 用自然语言在 McMaster-Carr 查找机械零件并比价，以可排序页面展示包装价、单件价和送达日期. [Eric](https://x.com/truevis).
+- [Review Responder by CJB](https://x.ai/bot/6YuhMlQZGBC-F_wMDi9bX) - 为 Google、Yelp 和 Facebook 评价起草符合品牌调性的回复，标出敏感评价请你把关，并可发送每周评分汇总，适合小商家. [CJB](https://x.com/crustyjuiceboxx).
+- [Bot Card! by Scott](https://x.ai/bot/C3o89x7VoC9SYRWWz26er) - 生成点按即可保存的联系页、公司通讯录文件和可打印的团队二维码名片，托管在你自己的网站上，无需月费. [Scott](https://x.com/therentalpro).

@@ -332,3 +332,6 @@
 - [Package Watch by Kevin](https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t) - 把各商店各快递的包裹汇成一张清单，物流邮件归档进收件箱，卡住时提醒你. [Kevin](https://x.com/Kevin_Logan).
 - [Junk Mail Destroyer by Anne](https://x.ai/bot/KL_nYpq9MleoXo1ZK5HWj) - 清理邮箱里的垃圾邮件，每周检查一次保持干净，总会先给你看清单，等你同意后才删除任何邮件. [Anne](https://x.com/MyBotsDidIt).
 - [SpamHappy](https://x.ai/bot/on4XJ81d8Qewua2kmDyva) - 每天早上把垃圾邮件做成简单卡片，你可以移到垃圾箱、发到公开排行榜、救回真正的邮件、不再标记某个发件人或先不动. [vasa](https://x.com/vasajurich).
+- [Head Bot by Radeya](https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d) - 面向独立创始人和企业主的一对一行政助理，用真实调研回答业务问题并帮你改进工作. [Radeya](https://x.com/kayrmn).
+- [Tone Tuner by CJB](https://x.ai/bot/4ecGho4dVWJMR5FeR49R7) - 在你发送前检查邮件、Slack 消息或短信，标出生硬、含糊、冷淡或过长的地方，并给出更清晰的改写. [CJB](https://x.com/crustyjuiceboxx).
+- [Family Desk by Brian](https://x.ai/bot/S9e1n5fBFGe1vwAL4ty0u) - 把一个家庭的学校、医生、账单和包裹邮件整理成日历事件、一份待办清单和一份账单清单. [Brian](https://x.com/Texas_Twins_Dad).

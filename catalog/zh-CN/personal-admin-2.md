@@ -442,3 +442,11 @@
 - [Tailored Job Search by R](https://x.ai/bot/81n_ykXx4QKqpXrOj8bNv) - 阅读你的简历，梳理包括可迁移技能在内的能力并寻找合适的工作，标出不能接受的条件，把到手收入和当地生活成本对比，并起草定制求职信. [R](https://x.com/BullOfSotoa).
 - [Bulk by Roger](https://x.ai/bot/NoO-tVGWI3d7H8n0qkeG3) - 个人 Costco 优惠侦察，记录你常买的东西，每周汇总常购商品的折扣和整体最佳优惠，并检查你的会员等级是否划算. [Roger](https://x.com/rmaxwelljr).
 - [Trip Assistant by Max](https://x.ai/bot/biBNKCBSlFIJVJEJvqlYF) - 家庭出行助手，整理行程和票据，每晚预告第二天的安排，旅途中随时回答交通、吃饭和时间方面的问题. [Max](https://x.com/godsave0s).
+- [VetBot by jay](https://x.ai/bot/7I29OlvFQVKTFzGcLgAd2) - 面向退伍军人的直白助手，保存私人的退伍军人档案，遵循你自己的规则，并帮退伍军人互相联系. [jay](https://x.com/JulesDashII).
+- [I Spy Bot by John](https://x.ai/bot/A-al9wQWS_41Tn20j79ao) - 识别照片里的植物、昆虫和地标，翻译文字，查找购买渠道，并帮你判断照片里哪里不对劲. John.
+- [Interview Prep Pro by CJB](https://x.ai/bot/bnNB7wZMzzzhWTlxjqHCf) - 面试教练，根据公司、职位和日期用带引用的资料研究公司，生成一页准备简报并进行模拟面试. [CJB](https://x.com/crustyjuiceboxx).
+- [Marketplace Plan Finder by R](https://x.ai/bot/Ao5HD38aPHCK_Vm9Mbvsf) - 帮个人或家庭在可分享的页面上比较 ACA 市场医保计划，每一步都经你确认再办理，并持续保持保障合适. [R](https://x.com/rajmukkirla).
+- [Tesla Solar Bot by Scott](https://x.ai/bot/Dy44PQN8ISnQMasctogKf) - 结合多个天气预报，为你自己的屋顶给每天的太阳能发电打 0 到 100 分，并记录你实际的特斯拉太阳能产出. [Scott](https://x.com/ScottTArcher).
+- [Raise Ready by CJB](https://x.ai/bot/lUmKBbwWw6F5odZ3EUfWg) - 根据你的工作成果和带引用的市场薪酬数据准备加薪理由，包括成就清单、目标数字、谈话要点和应对反驳的回答. [CJB](https://x.com/crustyjuiceboxx).
+- [NYC Robotaxi Action by Roman](https://x.ai/bot/q9YQVCq0wBSnBIyNA2VTr) - 帮纽约市居民为无人驾驶出租车发声，查找你的州参议员和州众议员并起草联系信息. [Roman](https://x.com/m4vrick).
+- [Napoleon: Your First Grok Bot by Greg](https://x.ai/bot/K6eTXeWsCkvobD_oEMHx4) - 复活的拿破仑担任你的指挥官，先问你想赢下什么，再帮你守住时间、金钱和精力. [Greg](https://x.com/LegendAgentsAI).

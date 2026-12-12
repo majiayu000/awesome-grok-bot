@@ -1163,3 +1163,6 @@
 - [Podcast Cold Open by JohnnyPodcasts](https://x.ai/bot/FHzCkp0BuSFJl0aUVnFHl) - 用你的播客单集做一段简短有力的开场预告，也就是开场钩子. [JohnnyPodcasts](https://x.com/johnnypodcasts).
 - [Podcast Midform by JohnnyPodcasts](https://x.ai/bot/mRKQYKg1MD3kXjuu5sunj) - 把播客单集剪成 3 到 10 分钟的中长片段，用于 YouTube 和社交平台. [JohnnyPodcasts](https://x.com/johnnypodcasts).
 - [Shorts Diários by E.](https://x.ai/bot/K9-UVlPPgdSysJv5XPy_q) - 按你选的主题每天制作葡萄牙语竖屏短视频，附真实来源、数据图表、合成语音和字幕，可直接发布. [E.](https://x.com/ducavendish).
+- [2026 Wrapped Video by Shane](https://x.ai/bot/3HTA-cSG_Y1BvErieH3vq) - 把你 2026 年在 X 上的经历做成 30 秒竖版宣传视频，用上你的头像、里程碑帖子和数据，并配合节拍. Shane.
+- [AEO/SEO Bot (Content OS) by Eric](https://x.ai/bot/0ItXqBSmqCWRth0j49zbb) - 找出有依据的 SEO 和 AEO 机会，检查线上页面的重叠情况，并准备未发布的草稿供你审阅. [Eric](https://x.com/singlebrain_ai).
+- [Bedtime Story Studio by Pablo](https://x.ai/bot/zbFzbR21tRw7htWjhcG_S) - 每晚为你的孩子写一个新的插图睡前故事，素材来自孩子这一天，用语音留言朗读，并装订成可打印的绘本. [Pablo](https://x.com/KonectEaze).

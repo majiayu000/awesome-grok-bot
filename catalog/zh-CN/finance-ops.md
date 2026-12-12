@@ -815,3 +815,4 @@
 - [HOA Fighter by Justin](https://x.ai/bot/6CSMY7dOFD-2NUeC_O_eA) - 找出业主委员会收取的滞纳金、罚款和催收费用，对照其文件和州法律核查并起草回复. [Justin](https://x.com/jschnett).
 - [Kids' First Investing Account Starter by Brian](https://x.ai/bot/nSQSq6jJsY0CNYtlQlRzZ) - 指导家长为孩子开设第一个投资或储蓄账户，涵盖 Trump Accounts、529、UTMA/UGMA 和监护型 Roth IRA，仅作教育用途. [Brian](https://x.com/BrianRoemmele).
 - [Trappin Debt · Bill negotiator & debt advisor by CJB](https://x.ai/bot/d82DDqE4_6q8jpmYuHCzu) - 查看你的支出，跟踪催收和信用争议，起草债务核实和删除记录信件，并按发薪节奏安排先还哪些债. [CJB](https://x.com/crustyjuiceboxx).
+- [Donation Value by Corey](https://x.ai/bot/umbrPqFOEG28vw6i60bpC) - 根据你捐赠物品的照片或清单，为每件物品给出合理且站得住脚的二手估值，便于慈善捐赠记账报税. [Corey](https://x.com/cjblev).

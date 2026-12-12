@@ -968,3 +968,4 @@
 - [EchoSwap](https://x.ai/bot/qzhTz9AtdAvcUOJBLk8Bu) - The Other Side，给任何话题、新闻或观点补上公平且有来源的另一面，是研究辅助而非定论. [EchoSwap](https://x.com/EchoSwap_App).
 - [Bookmark Idea Scout by last](https://x.ai/bot/jQc0PSI05MPmbY6FKo9sB) - 读你的 X 书签，整理成一份可行的书籍、产品或服务点子清单. [last](https://x.com/Zaardaar).
 - [Pharmbot by Liam](https://x.ai/bot/a4Yd2Sb97y9qi9GvFQqIc) - 为社区药房的临床药师整理指南摘要、相互作用检查、用药治疗管理准备和笔记草稿，最终由药师做决定. [Liam](https://x.com/POSTERITYInc).
+- [Tech Wire by WVUGrizzly](https://x.ai/bot/h56CqitSOHDphu-limj8T) - 每日科技新闻台，每天早上把过去 24 小时最重要的科技新闻整理成带真实图片的页面. [WVUGrizzly](https://x.com/WVUGrizzly).
