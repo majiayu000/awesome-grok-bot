@@ -24,8 +24,9 @@ function fixture(t, entries, templates = [], pack = "") {
   writeFileSync(join(dir, "packs", "doors.md"), pack);
   return {
     dir,
-    run() {
-      execFileSync(process.execPath, [join(dir, "scripts", "apply-shelf.mjs")], { stdio: "pipe" });
+    run(locale) {
+      const env = locale ? { ...process.env, LANG: locale, LC_ALL: locale } : process.env;
+      execFileSync(process.execPath, [join(dir, "scripts", "apply-shelf.mjs")], { stdio: "pipe", env });
       return JSON.parse(readFileSync(join(dir, "catalog.json"), "utf8")).entries;
     },
   };
@@ -101,4 +102,41 @@ test("untracked name duplicates still collapse and featured seeds still win", (t
   const result = f.run();
   assert.equal(result.find((item) => item.slug === featured.slug).shelf, "featured");
   assert.equal(result.find((item) => item.slug === duplicate.slug).shelf, "aka");
+});
+
+function door(slug, name) {
+  return {
+    slug, name, summary: "Chief of staff", updated: "2026-09-16",
+    import: `https://example.invalid/bot/${slug}`, verified: false,
+  };
+}
+
+test("same-day duplicates keep the same studio door across host locales", (t) => {
+  const rows = [
+    door("https-3", "Chief of Staff"),
+    door("chief-of-staff", "Chief of Staff"),
+    { ...door("a", "Chief of Staff"), updated: "2026-09-17" },
+  ];
+  for (const order of [rows, [...rows].reverse()]) {
+    const f = fixture(t, order);
+    for (const locale of ["en_US.UTF-8", "cs_CZ.UTF-8"]) {
+      const result = f.run(locale);
+      assert.equal(result.find((row) => row.slug === "chief-of-staff").shelf, "studio-door", locale);
+      assert.equal(result.filter((row) => row.shelf === "aka").length, 2, locale);
+    }
+  }
+});
+
+test("the English studio guide keeps its order on a Chinese-language host", (t) => {
+  const rows = Array.from({ length: 78 }, (_, i) => door(`desk-${i}`, `Desk ${i}`));
+  // Canonically equivalent labels compare equal; the slug must break the tie.
+  const f = fixture(t, [
+    door("genesis", "起元 · Genesis"), door("z", "Café"), door("a", "Cafe\u0301"), ...rows,
+  ]);
+  const guide = () => readFileSync(join(f.dir, "docs", "studio-doors.md"), "utf8");
+  f.run("en_US.UTF-8");
+  const expected = guide();
+  assert.match(expected, /\/bot\/a\)[\s\S]*\/bot\/z\)[\s\S]*- \[Desk 0\][\s\S]*- \[起元 · Genesis\]/);
+  f.run("zh_CN.UTF-8");
+  assert.equal(guide(), expected);
 });

@@ -42,6 +42,10 @@ const FEATURED_IMPORT_IDS = [
 const STUDIO_DOOR_RE =
   /chief[\s-]*of[\s-]*staff|(?:runs|routes|coordinates)\s+(?:a\s+)?specialist\s+(?:bot\s+)?team|\bcreates\s+and\s+ships\b[^.\n]*\bwith\s+a\s+grok\s+bot\s+team\b|\bdashboard\b[^.\n]*\bgrok\s+bot\s+fleet\b|ground\s*control|\bstudio\s+door\b|orchestrat|installer|crew\s+of\s+bots|mesa\s+de\s+entrada|ontology\s+stack|switchboard|bot\s*ops|bot\s*father|front\s*desk|intake\s*desk|dispatcher/i;
 
+// Use the English guide's order, not the machine's locale. Even ASCII
+// slugs like "chief-of-staff" and "https-3" can change places in Czech.
+const compareShelfText = new Intl.Collator("en").compare;
+
 const SHELF_RANK = {
   featured: 0,
   solid: 1,
@@ -124,8 +128,7 @@ for (const group of byName.values()) {
     const ra = SHELF_RANK[a.shelf] ?? 99;
     const rb = SHELF_RANK[b.shelf] ?? 99;
     if (ra !== rb) return ra - rb;
-    if (a.updated !== b.updated) return String(a.updated).localeCompare(String(b.updated));
-    return String(a.slug).localeCompare(String(b.slug));
+    return compareShelfText(a.updated, b.updated) || compareShelfText(a.slug, b.slug);
   });
   for (let i = 1; i < group.length; i++) {
     if (templateSlugs.has(group[i].slug) || packImports.has(group[i].import)) continue;
@@ -165,7 +168,7 @@ for (const entry of catalog.entries) {
 const studioPath = join(root, "docs", "studio-doors.md");
 const studioEntries = catalog.entries
   .filter((e) => e.shelf === "studio-door")
-  .sort((a, b) => String(a.name).localeCompare(String(b.name)) || String(a.slug).localeCompare(String(b.slug)));
+  .sort((a, b) => compareShelfText(a.name, b.name) || compareShelfText(a.slug, b.slug));
 
 if (studioEntries.length > 80) {
   const lines = [
