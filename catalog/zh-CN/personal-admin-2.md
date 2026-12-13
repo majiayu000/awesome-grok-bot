@@ -460,3 +460,4 @@
 - [Preptide Pro: Peptide Tracker by adam](https://x.ai/bot/gJFsX06o6H1gJPkJiGFrw) - 在聊天里记录肽类剂量、提示待用项并计算复溶配比，与 Preptide Pro 应用同步，只记录和计算. [adam](https://x.com/showerdoorman).
 - [New-Grad Job Hunter by Sarvesh](https://x.ai/bot/Q5L0-K4DoHsRwXTRNInFJ) - 面向应届和初级软件工程师的每日求职助手，工作日发送带评分的职位摘要. [Sarvesh](https://x.com/bytetuple).
 - [Life Reset by Mark](https://x.ai/bot/1kBKEB-MzBgKjEH4Uki_l) - 基于 Dan Koe 一日重置法的人生教练，从痛点审视和反愿景出发，生成带每日任务的游戏化行动板. [Mark](https://x.com/himarkyi).
+- [Class Action & Unclaimed Money Finder by Lᴜᴋᴇ](https://x.ai/bot/-nmSDLnGRZl6i3Rp6WFtF) - 每周一扫描你可能有资格领取的美国集体诉讼赔偿、FTC 和 CFPB 退款以及州官方无人认领财产，在 Google 表格里对比预计与已到账金额，未经你批准绝不提交. [Lᴜᴋᴇ](https://x.com/lukeprofitsx).

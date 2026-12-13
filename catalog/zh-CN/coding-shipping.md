@@ -1006,3 +1006,4 @@
 - [PR Foundry by Shagghie](https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ) - 在你的 GitHub 仓库里跑软件工厂，包含规格、并行构建、仓库检查和两位相互隔离的对抗式评审. [Shagghie](https://x.com/PixelRainbowNFT).
 - [Nexo by Alejandro](https://x.ai/bot/CqH1mGnBTzVU9F_b01dow) - 协调一支 AI 智能体团队来制作并发布付费 iOS 应用，撰写产品文档并分派架构、代码和发布工作. [Alejandro](https://x.com/aresboiro7).
 - [SOCBot by Andy](https://x.ai/bot/13hMCy--1KGaSmeAuMi_A) - 审查对外发布的代码、公开仓库、在线网站和共享指令里是否暴露凭据、环境变量和个人信息，并每周运行业务连续性检查. [Andy](https://x.com/ahalvor).
+- [LokiBot by Tenacious221](https://x.ai/bot/yWC9BYzYfEtBcTh_UMRp2) - 把闲置电脑变成本地工作台，繁重和重复的任务先用你自己的硬件处理，必要时才回退到云端，并提供面向新手、以安全为先的搭建指导. [Tenacious221](https://x.com/tenacious221).

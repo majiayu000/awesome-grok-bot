@@ -179122,6 +179122,70 @@
       "updated": "2026-12-13",
       "source": "https://x.com/himarkyi/status/2132023007124304041",
       "shelf": "raw"
+    },
+    {
+      "slug": "meme-coin-bot-by-adam",
+      "name": "Meme Coin Bot by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/fairyofbraun"
+      },
+      "summary": "Helps you spot new and trending meme coins, research established ones and check coins you hold, with twice-daily roundups and honest risk flags",
+      "summary_zh": "帮你发现新出现和正在走热的迷因币，研究已有币种并检查你持有的币，每天两次汇总并如实标出风险",
+      "import": "https://x.ai/bot/OLLDxB4WyFt-BDik3amJh",
+      "category": "research-briefings",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/Fairyofbraun/status/2131987387844603912",
+      "shelf": "raw"
+    },
+    {
+      "slug": "class-action-unclaimed-money-finder-by-luke",
+      "name": "Class Action & Unclaimed Money Finder by Lᴜᴋᴇ",
+      "author": {
+        "name": "Lᴜᴋᴇ",
+        "url": "https://x.com/lukeprofitsx"
+      },
+      "summary": "Weekly scan for US class action settlements, FTC and CFPB refunds and state unclaimed property you may qualify for, tracked in Sheets, never filed unasked",
+      "summary_zh": "每周一扫描你可能有资格领取的美国集体诉讼赔偿、FTC 和 CFPB 退款以及州官方无人认领财产，在 Google 表格里对比预计与已到账金额，未经你批准绝不提交",
+      "import": "https://x.ai/bot/-nmSDLnGRZl6i3Rp6WFtF",
+      "category": "personal-admin",
+      "tags": [
+        "refunds",
+        "sheets",
+        "gmail"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/LukeProfitsX/status/2131975086190006403",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lokibot-by-tenacious221",
+      "name": "LokiBot by Tenacious221",
+      "author": {
+        "name": "Tenacious221",
+        "url": "https://x.com/tenacious221"
+      },
+      "summary": "Turns a spare PC into a local workbench that runs heavy, repetitive jobs on your own hardware first and uses the cloud only if needed, with setup coaching",
+      "summary_zh": "把闲置电脑变成本地工作台，繁重和重复的任务先用你自己的硬件处理，必要时才回退到云端，并提供面向新手、以安全为先的搭建指导",
+      "import": "https://x.ai/bot/yWC9BYzYfEtBcTh_UMRp2",
+      "category": "coding-shipping",
+      "tags": [
+        "local-first",
+        "automation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/Tenacious221/status/2131916077156233523",
+      "shelf": "raw"
     }
   ]
 }
