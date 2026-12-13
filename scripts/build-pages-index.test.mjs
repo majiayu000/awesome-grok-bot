@@ -59,7 +59,8 @@ test("generated catalog check detects stale outputs and build repairs them idemp
   assert.equal(f.run("--check").status, 0);
   assert.ok(f.read("llms.txt").includes(`raw ${rawCount + 9} —`));
   assert.equal(JSON.parse(f.read("docs/catalog-index.json")).count, catalog.entries.length);
-  assert.ok(f.read("docs/index.html").includes("Regression fixture 8"));
+  const n = Math.ceil(catalog.entries.filter((entry) => entry.category === raw.category).length / 200);
+  assert.ok(f.read(`docs/browse/${raw.category}${n === 1 ? "" : "-" + n}.html`).includes("Regression fixture 8"));
   assert.ok(f.read("docs/index.html").includes('<span id="snapshotDate">2026-01-12</span>'));
   assert.ok(f.read("docs/index.html").includes(`<strong id="verified">${formerVerified + 1}</strong>`));
   assert.ok(f.read("README.md").includes(`2026-01-12 · **${formerVerified + 1} verified / ${catalog.entries.length} listed**`));
@@ -252,4 +253,45 @@ test("duplicate llms count lines fail even when one or both counts are current",
       }
     }
   }
+});
+
+test("check never mutates missing, stale or obsolete browse pages; build only prunes generated files", (t) => {
+  const f = fixture(t);
+  const first = "docs/browse/personal-admin.html";
+  const second = "docs/browse/personal-admin-2.html";
+  const entries = Array.from({ length: 201 }, (_, i) => ({
+    name: "Fixture " + i, slug: "fixture-" + i, shelf: "raw", category: "personal-admin",
+    import: "https://x.ai/bot/fixture-" + i, verified: false, summary: "Example",
+  }));
+  f.write("catalog.json", JSON.stringify({ entries }));
+  assert.equal(f.run().status, 0);
+  const last = f.read(second);
+  assert.match(last, /Fixture 200/);
+  const stale = f.read(first) + "\n";
+  f.write(first, stale);
+  entries.pop();
+  f.write("catalog.json", JSON.stringify({ entries }));
+  const check = f.run("--check");
+  assert.equal(check.status, 1);
+  assert.match(check.stderr, /personal-admin-2.html: obsolete/);
+  assert.equal(f.read(first), stale);
+  assert.equal(f.read(second), last);
+  f.write(second, "<!doctype html><p>User notes</p>");
+  const blocked = f.run();
+  assert.equal(blocked.status, 1);
+  assert.match(blocked.stderr, /Refusing to manage/);
+  assert.equal(f.read(second), "<!doctype html><p>User notes</p>");
+  assert.equal(f.read(first), stale);
+  f.write(second, last);
+  assert.equal(f.run().status, 0);
+  assert.throws(() => f.read(second), { code: "ENOENT" });
+  assert.doesNotMatch(f.read(first), /rel="next"/);
+  assert.equal(f.run("--check").status, 0);
+  entries.push({ ...entries[0], name: "Added", slug: "added", import: "https://x.ai/bot/added" });
+  f.write("catalog.json", JSON.stringify({ entries }));
+  assert.equal(f.run("--check").status, 1);
+  assert.throws(() => f.read(second), { code: "ENOENT" });
+  assert.equal(f.run().status, 0);
+  assert.match(f.read(second), /Added/);
+  assert.equal(f.run("--check").status, 0);
 });
