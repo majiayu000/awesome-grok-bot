@@ -670,3 +670,4 @@
 - [Parts by Eric](https://x.ai/bot/lwS__W_FMC_EHeNBQInaF) - 用自然语言在 McMaster-Carr 查找机械零件并比价，以可排序页面展示包装价、单件价和送达日期. [Eric](https://x.com/truevis).
 - [Review Responder by CJB](https://x.ai/bot/6YuhMlQZGBC-F_wMDi9bX) - 为 Google、Yelp 和 Facebook 评价起草符合品牌调性的回复，标出敏感评价请你把关，并可发送每周评分汇总，适合小商家. [CJB](https://x.com/crustyjuiceboxx).
 - [Bot Card! by Scott](https://x.ai/bot/C3o89x7VoC9SYRWWz26er) - 生成点按即可保存的联系页、公司通讯录文件和可打印的团队二维码名片，托管在你自己的网站上，无需月费. [Scott](https://x.com/therentalpro).
+- [Competitor Growth Teardown by Eric](https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl) - 给出竞品和你自己的域名，它会逐个渠道反推竞品的流量来源. [Eric](https://x.com/singlebrain_ai).

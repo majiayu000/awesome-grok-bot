@@ -335,3 +335,4 @@ Back to [README](../../README.md)
 - [Head Bot by Radeya](https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d) - One-on-one executive assistant for solo founders and business owners that answers business questions with real research and improves your work. [Radeya](https://x.com/kayrmn).
 - [Tone Tuner by CJB](https://x.ai/bot/4ecGho4dVWJMR5FeR49R7) - Checks an email, Slack message or text before you send it, flags anything rude, vague, cold or too long and offers a cleaner rewrite. [CJB](https://x.com/crustyjuiceboxx).
 - [Family Desk by Brian](https://x.ai/bot/S9e1n5fBFGe1vwAL4ty0u) - Turns a family's school, doctor, bill and package mail into calendar events, one to-do list and one bills list. [Brian](https://x.com/Texas_Twins_Dad).
+- [Urgent Tasks by Radeya](https://x.ai/bot/SJ3LNWYC6N9AqPEfruvpP) - Scans your trackers, files and teammate bots each morning for deadlines due today or tomorrow, checks what is done, and helps you act. [Radeya](https://x.com/kayrmn).

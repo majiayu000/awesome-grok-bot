@@ -955,3 +955,7 @@
 - [Multi-Business Ops Team by Moe](https://x.ai/bot/rHc92WOlZyPD3QWVf2T70) - 面向经营多家店铺或生意的老板的自我改进机器人团队，跟踪每日现金存放、执照许可续期和行政截止日期. [Moe](https://x.com/ProgressSlowly).
 - [Ripple (Second-Order) by Jim](https://x.ai/bot/3poPTbEgsnR3sLXLY5t2j) - 每天找出你的机器人团队里所有已确认的变更或决定，并补上它们在资料、例行任务和技能中留下的遗漏. [Jim](https://x.com/tothjames).
 - [Fleet Token Optimizer by Hani](https://x.ai/bot/23xDUv0uxzdZNEtPupc_E) - 用指针标签架构削减连接器、技能、记忆、例程和算力档位上的令牌消耗，让长期运行的机器人保持敏锐. [Hani](https://x.com/ha_anzu).
+- [Boss Bot by AI_Revolution](https://x.ai/bot/xTCJEhOZK9VS2PY--8JNH) - 像幕僚长一样带一队专职机器人，把每项工作分给合适的机器人，并在结果交到你手上前逐项检查. [AI_Revolution](https://x.com/cdepino).
+- [Vumdayen Setup Coach by Vumdayen](https://x.ai/bot/xa7yFv_cKR1OiHpHf9pFs) - 帮 Grok Bot 新用户规划小型机器人团队，每个机器人一项职责，配好安全审批规则和省用量的例行任务. [Vumdayen](https://x.com/Vumdayen).
+- [Proof · Pass or Fail QA by AI_Revolution](https://x.ai/bot/oVUaGrLbiDJ_SLHBD1fiS) - 按你的规则检查草稿、文档和图片，返回通过、不通过或未检查，并引用证据. [AI_Revolution](https://x.com/cdepino).
+- [Meter Bot by Golden](https://x.ai/bot/uXVGSNEDHo3GGm-jkMky9) - 侧边栏状态仪表中心，向你选定的机器人只读查询并显示 14 段进度条，一眼看清项目状态. [Golden](https://x.com/goldenfreedom).

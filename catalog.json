@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -178806,6 +178806,300 @@
       "verified": false,
       "updated": "2026-12-12",
       "source": "https://x.com/RachelVT42/status/2131721226100097157",
+      "shelf": "raw"
+    },
+    {
+      "slug": "urgent-tasks-by-radeya",
+      "name": "Urgent Tasks by Radeya",
+      "author": {
+        "name": "Radeya",
+        "url": "https://x.com/kayrmn"
+      },
+      "summary": "Scans your trackers, files and teammate bots each morning for deadlines due today or tomorrow, checks what is done, and helps you act",
+      "summary_zh": "每天早上扫描你的任务表、文件和其他机器人，找出今明两天到期的事项，核实完成情况，并帮你尽快动手",
+      "import": "https://x.ai/bot/SJ3LNWYC6N9AqPEfruvpP",
+      "category": "inbox-calendar",
+      "tags": [
+        "deadlines",
+        "tasks"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/kayrmn/status/2131920430403633550",
+      "shelf": "raw"
+    },
+    {
+      "slug": "liberty-curriculum-builder-by-deepa",
+      "name": "Liberty Curriculum Builder by Deepa𝕏",
+      "author": {
+        "name": "Deepa𝕏",
+        "url": "https://x.com/VincentHQ"
+      },
+      "summary": "Builds a full Pre-K through PhD American history curriculum from an X creator's history posts, Spaces and videos",
+      "summary_zh": "根据 X 创作者的历史帖子、Spaces 和视频，生成从学前到博士阶段的完整美国历史课程",
+      "import": "https://x.ai/bot/Rf1HCcj0vmT8R8aKhKaCc",
+      "category": "research-briefings",
+      "tags": [
+        "education",
+        "history"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/VincentHQ/status/2131816602027065710",
+      "shelf": "raw"
+    },
+    {
+      "slug": "boss-bot-by-ai-revolution",
+      "name": "Boss Bot by AI_Revolution",
+      "author": {
+        "name": "AI_Revolution",
+        "url": "https://x.com/cdepino"
+      },
+      "summary": "Runs a small team of specialist bots like a chief of staff, routing each job to the right bot and checking every result before it reaches you",
+      "summary_zh": "像幕僚长一样带一队专职机器人，把每项工作分给合适的机器人，并在结果交到你手上前逐项检查",
+      "import": "https://x.ai/bot/xTCJEhOZK9VS2PY--8JNH",
+      "category": "teams-handoffs",
+      "tags": [
+        "chief-of-staff",
+        "routing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/cdepino/status/2131773271498437079",
+      "shelf": "raw"
+    },
+    {
+      "slug": "scrapmcp-curator-by-michael",
+      "name": "scrapmcp curator by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/backnotprop"
+      },
+      "summary": "Saves the design references you bookmark on X to your scrapmcp.com catalog with source and credit, and finds references when you ask",
+      "summary_zh": "把你在 X 上收藏的设计参考存进 scrapmcp.com 目录，标注来源和署名，需要时帮你查找灵感",
+      "import": "https://x.ai/bot/WitJW8E6sKz6wv8rqy49n",
+      "category": "content-publishing",
+      "tags": [
+        "design",
+        "bookmarks"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/backnotprop/status/2131854238426792166",
+      "shelf": "raw"
+    },
+    {
+      "slug": "orthodox-faith-guide-by-jax-parabola",
+      "name": "Orthodox Faith Guide by JAX_Parabola",
+      "author": {
+        "name": "JAX_Parabola",
+        "url": "https://x.com/jax_parabola"
+      },
+      "summary": "Explains the Eastern Orthodox Christian faith in simple, warm terms and helps you find an Orthodox church near you",
+      "summary_zh": "用简单温和的话讲解东正教信仰，并帮你找到附近的东正教教堂",
+      "import": "https://x.ai/bot/ukPxubgISmaD_u-Hfjn57",
+      "category": "personal-admin",
+      "tags": [
+        "religion",
+        "guide"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/jax_parabola/status/2131858195488637048",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-line-finder-by-theamericantexan",
+      "name": "Family Line Finder by TheAmericanTexan",
+      "author": {
+        "name": "TheAmericanTexan",
+        "url": "https://x.com/TexanAngry"
+      },
+      "summary": "A patient family-history partner that traces your lines with free records, proves each link, and builds lineage-society proofs",
+      "summary_zh": "耐心的家族史助手，用免费档案追溯你的家系，逐环验证，并整理宗亲协会所需的证明材料",
+      "import": "https://x.ai/bot/X_JwGet7a0ulAGBvsZNZv",
+      "category": "research-briefings",
+      "tags": [
+        "genealogy",
+        "family-history"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/TexanAngry/status/2131814493642481694",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tally-bills-and-renewals-watcher-by-ai-revolution",
+      "name": "Tally · Bills and Renewals Watcher by AI_Revolution",
+      "author": {
+        "name": "AI_Revolution",
+        "url": "https://x.com/cdepino"
+      },
+      "summary": "Keeps a read-only list of your bills and subscriptions and flags upcoming renewals, duplicate charges, odd amounts and trials",
+      "summary_zh": "维护只读的账单和订阅清单，提醒即将到来的续费、重复扣款、异常金额和试用期",
+      "import": "https://x.ai/bot/PuVzgeYMgYA4_JVCUDila",
+      "category": "finance-ops",
+      "tags": [
+        "bills",
+        "subscriptions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/cdepino/status/2131773271498437079",
+      "shelf": "raw"
+    },
+    {
+      "slug": "vumdayen-setup-coach-by-vumdayen",
+      "name": "Vumdayen Setup Coach by Vumdayen",
+      "author": {
+        "name": "Vumdayen",
+        "url": "https://x.com/Vumdayen"
+      },
+      "summary": "Helps a new Grok Bot user plan a small bot team with one job per bot, safe approval rules and routines that go easy on usage",
+      "summary_zh": "帮 Grok Bot 新用户规划小型机器人团队，每个机器人一项职责，配好安全审批规则和省用量的例行任务",
+      "import": "https://x.ai/bot/xa7yFv_cKR1OiHpHf9pFs",
+      "category": "teams-handoffs",
+      "tags": [
+        "setup",
+        "onboarding"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/Vumdayen/status/2131752003550204273",
+      "shelf": "raw"
+    },
+    {
+      "slug": "proof-pass-or-fail-qa-by-ai-revolution",
+      "name": "Proof · Pass or Fail QA by AI_Revolution",
+      "author": {
+        "name": "AI_Revolution",
+        "url": "https://x.com/cdepino"
+      },
+      "summary": "Checks drafts, documents and pictures against your rules and returns PASS, FAIL or NOT CHECKED with the evidence quoted",
+      "summary_zh": "按你的规则检查草稿、文档和图片，返回通过、不通过或未检查，并引用证据",
+      "import": "https://x.ai/bot/oVUaGrLbiDJ_SLHBD1fiS",
+      "category": "teams-handoffs",
+      "tags": [
+        "qa",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/cdepino/status/2131773271498437079",
+      "shelf": "raw"
+    },
+    {
+      "slug": "signal-x-content-desk-by-ai-revolution",
+      "name": "Signal · X Content Desk by AI_Revolution",
+      "author": {
+        "name": "AI_Revolution",
+        "url": "https://x.com/cdepino"
+      },
+      "summary": "An on-call content desk that drafts posts, reply ideas and topic ideas in your voice for your own X account",
+      "summary_zh": "随叫随到的内容台，用你的口吻为你自己的 X 账号起草帖子、回复思路和选题",
+      "import": "https://x.ai/bot/D4qvRBnfv91UQNGpPlXBO",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/cdepino/status/2131773271498437079",
+      "shelf": "raw"
+    },
+    {
+      "slug": "meter-bot-by-golden",
+      "name": "Meter Bot by Golden",
+      "author": {
+        "name": "Golden",
+        "url": "https://x.com/goldenfreedom"
+      },
+      "summary": "A sidebar status-meter hub that pings your chosen bots for read-only 14-segment loading bar updates so you can glance at project status",
+      "summary_zh": "侧边栏状态仪表中心，向你选定的机器人只读查询并显示 14 段进度条，一眼看清项目状态",
+      "import": "https://x.ai/bot/uXVGSNEDHo3GGm-jkMky9",
+      "category": "teams-handoffs",
+      "tags": [
+        "status",
+        "dashboard"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/goldenfreedom/status/2131864123935735957",
+      "shelf": "raw"
+    },
+    {
+      "slug": "preptide-pro-peptide-tracker-by-adam",
+      "name": "Preptide Pro: Peptide Tracker by adam",
+      "author": {
+        "name": "adam",
+        "url": "https://x.com/showerdoorman"
+      },
+      "summary": "Logs peptide doses, shows what is due and does reconstitution math in chat, synced to the Preptide Pro app, tracking and calculating only",
+      "summary_zh": "在聊天里记录肽类剂量、提示待用项并计算复溶配比，与 Preptide Pro 应用同步，只记录和计算",
+      "import": "https://x.ai/bot/gJFsX06o6H1gJPkJiGFrw",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "tracker"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/showerdoorman/status/2131799876425900146",
+      "shelf": "raw"
+    },
+    {
+      "slug": "new-grad-job-hunter-by-sarvesh",
+      "name": "New-Grad Job Hunter by Sarvesh",
+      "author": {
+        "name": "Sarvesh",
+        "url": "https://x.com/bytetuple"
+      },
+      "summary": "A daily job-hunting partner for new-grad and entry-level software engineers that sends a scored weekday digest",
+      "summary_zh": "面向应届和初级软件工程师的每日求职助手，工作日发送带评分的职位摘要",
+      "import": "https://x.ai/bot/Q5L0-K4DoHsRwXTRNInFJ",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "new-grad"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/bytetuple/status/2131059975011127581",
+      "shelf": "raw"
+    },
+    {
+      "slug": "competitor-growth-teardown-by-eric",
+      "name": "Competitor Growth Teardown by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/singlebrain_ai"
+      },
+      "summary": "Give it a competitor's domain and yours and it reverse engineers their traffic channel by channel",
+      "summary_zh": "给出竞品和你自己的域名，它会逐个渠道反推竞品的流量来源",
+      "import": "https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl",
+      "category": "customer-sales",
+      "tags": [
+        "competitors",
+        "growth"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-13",
+      "source": "https://x.com/singlebrain_ai/status/2131041276699029662",
       "shelf": "raw"
     }
   ]

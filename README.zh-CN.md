@@ -13,7 +13,7 @@
 > 可预览、可导入的 Grok Bot 公开分享（`x.ai/bot`），附真人使用案例。
 
 <!-- generated:catalog-snapshot-start -->
-目录快照 · 2026-12-12 · **0 条已核验 / 8591 条已收录**
+目录快照 · 2026-12-13 · **0 条已核验 / 8605 条已收录**
 <!-- generated:catalog-snapshot-end -->
 
 **本周新进：** 目录几乎每天都在涨；看 [最近提交](https://github.com/majiayu000/awesome-grok-bot/commits/main) 或 [可搜索站点](https://majiayu000.github.io/awesome-grok-bot/) 就知道刚进来了什么。
@@ -115,14 +115,14 @@ Bot 共用一台云上的 Linux 电脑（上限 50 个）。那不是你桌上�
 | 分类 | 收录数 |
 | --- | ---: |
 | [Coding & shipping](#coding--shipping) | 1004 |
-| [Inbox & calendar](#inbox--calendar) | 333 |
-| [Research & briefings](#research--briefings) | 970 |
-| [Customer & sales](#customer--sales) | 668 |
-| [Finance & ops](#finance--ops) | 815 |
-| [Content & publishing](#content--publishing) | 1165 |
-| [Personal admin](#personal-admin) | 2683 |
-| [Teams & handoffs](#teams--handoffs) | 953 |
-| **合计** | **8591** |
+| [Inbox & calendar](#inbox--calendar) | 334 |
+| [Research & briefings](#research--briefings) | 972 |
+| [Customer & sales](#customer--sales) | 669 |
+| [Finance & ops](#finance--ops) | 816 |
+| [Content & publishing](#content--publishing) | 1167 |
+| [Personal admin](#personal-admin) | 2686 |
+| [Teams & handoffs](#teams--handoffs) | 957 |
+| **合计** | **8605** |
 
 2026 年 10 月 27 日检查时，6688 个分享页中 6649 个返回 HTTP 200（39 个旧分享已变 404）；2026 年 11 月 2 日新候选 726 个中 711 个返回 200（15 个 404 已跳过）；2026 年 11 月 3 日新增 66 个分享均返回 200；2026 年 11 月 4 日又新增 52 个，均返回 200；2026 年 11 月 6 日又新增 108 个，均返回 200；同日下午增量又新增 15 个，均返回 200；同日晚间增量又新增 14 个，均返回 200。2026-11-07 又有 32 个新分享返回 200 并已收录；同日下午增量新增 5 个，晚间增量又新增 2 个，11 月 14 日上午全量再新增 26 个，下午增量再新增 4 个，均返回 200。2026 年 11 月 8 日又新增 21 个，均返回 200；11 月 9 日下午增量又新增 8 个，均返回 200；11 月 10 日上午全量又新增 24 个、下午增量又新增 7 个、晚间增量又新增 1 个，均返回 200；11 月 11 日上午全量又新增 33 个，下午增量又新增 15 个、晚间增量又新增 4 个；2026 年 11 月 12 日上午全量又新增 33 个，下午增量又新增 8 个，晚间增量又新增 1 个，均返回 200；2026 年 11 月 13 日上午全量又新增 22 个，下午增量新增 5 个，晚间增量又新增 2 个，11 月 14 日上午全量再新增 26 个，下午增量再新增 4 个，晚间增量再新增 5 个，15 日早间全量再新增 10 个，下午增量再新增 5 个，晚间增量再新增 3 个，11 月 16 日早间全量新增 11 个，下午增量再新增 8 个，晚间增量再新增 2 个，11 月 17 日早间全量新增 14 个，下午增量新增 10 个，晚间增量新增 1 个，11 月 18 日早间全量新增 19 个，午后增量新增 3 个，晚间增量新增 10 个，11 月 19 日早间全量新增 23 个，午后增量新增 9 个，晚间增量新增 5 个，11 月 20 日早间全量新增 29 个，午后增量新增 11 个，晚间增量新增 1 个，11 月 21 日早间全量新增 12 个，下午增量再新增 1 个，晚间增量新增 4 个，11 月 22 日早间全量新增 15 个，午后补漏新增 1 个，11 月 23 日早间全量新增 17 个，午后增量新增 3 个，11 月 24 日早间全量新增 28 个，午后增量新增 11 个，晚间增量新增 25 个，11 月 25 日早间全量新增 34 个，晚间增量新增 19 个，11 月 26 日午后增量新增 4 个，晚间增量新增 9 个，11 月 27 日早间全量新增 55 个，11 月 28 日早间全量新增 33 个，11 月 29 日早间全量新增 15 个，11 月 30 日早间全量新增 19 个，午后增量新增 7 个，晚间增量新增 3 个，12 月 1 日早间全量新增 27 个，晚间增量新增 12 个，12 月 2 日早间全量新增 10 个，午后增量再新增 11 个，晚间增量新增 1 个，12 月 3 日早间全量新增 22 个，下午增量新增 5 个，晚间增量新增 2 个，均返回 200。 12 月 4 日早间全量新增 8 个，午后增量新增 4 个，晚间增量新增 3 个，12 月 5 日早间全量新增 28 个，午后增量新增 4 个，晚间增量新增 1 个，12 月 6 日早间全量新增 21 个，12 月 11 日早间全量新增 7 个，午后增量新增 11 个，晚间增量新增 7 个，12 月 12 日早间全量新增 23 个，均返回 200。能打开不等于安全或好用。核验所需证据见[维护者检查步骤](docs/vetting.md#run-a-documented-first-task)。
 
@@ -268,31 +268,31 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 
 ## Inbox & calendar
 
-完整列表（333 条）：[catalog/zh-CN/inbox-calendar.md](catalog/zh-CN/inbox-calendar.md)
+完整列表（334 条）：[catalog/zh-CN/inbox-calendar.md](catalog/zh-CN/inbox-calendar.md)
 
 ## Research & briefings
 
-完整列表（970 条）：[catalog/zh-CN/research-briefings.md](catalog/zh-CN/research-briefings.md)
+完整列表（972 条）：[catalog/zh-CN/research-briefings.md](catalog/zh-CN/research-briefings.md)
 
 ## Customer & sales
 
-完整列表（668 条）：[catalog/zh-CN/customer-sales.md](catalog/zh-CN/customer-sales.md)
+完整列表（669 条）：[catalog/zh-CN/customer-sales.md](catalog/zh-CN/customer-sales.md)
 
 ## Finance & ops
 
-完整列表（815 条）：[catalog/zh-CN/finance-ops.md](catalog/zh-CN/finance-ops.md)
+完整列表（816 条）：[catalog/zh-CN/finance-ops.md](catalog/zh-CN/finance-ops.md)
 
 ## Content & publishing
 
-完整列表（1165 条）：[catalog/zh-CN/content-publishing.md](catalog/zh-CN/content-publishing.md)
+完整列表（1167 条）：[catalog/zh-CN/content-publishing.md](catalog/zh-CN/content-publishing.md)
 
 ## Personal admin
 
-完整列表（2683 条）：[catalog/zh-CN/personal-admin.md](catalog/zh-CN/personal-admin.md)、[catalog/zh-CN/personal-admin-2.md](catalog/zh-CN/personal-admin-2.md)
+完整列表（2686 条）：[catalog/zh-CN/personal-admin.md](catalog/zh-CN/personal-admin.md)、[catalog/zh-CN/personal-admin-2.md](catalog/zh-CN/personal-admin-2.md)
 
 ## Teams & handoffs
 
-完整列表（953 条）：[catalog/zh-CN/teams-handoffs.md](catalog/zh-CN/teams-handoffs.md)
+完整列表（957 条）：[catalog/zh-CN/teams-handoffs.md](catalog/zh-CN/teams-handoffs.md)
 
 ## 技能和工具
 
