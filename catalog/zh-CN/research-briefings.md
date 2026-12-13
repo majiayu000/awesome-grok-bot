@@ -972,3 +972,5 @@
 - [Bookmark Wrapped by Travis](https://x.ai/bot/CIdOGokXil0ry5YdvszqV) - 读取你的 X 书签，分析它们反映出的你，挑出最值得读的 5 条，并每周发送待读摘要. Travis.
 - [司書Bot by 紗花](https://x.ai/bot/MLG4Lw3iZQjGvJ8Qc4FI3) - 面向同志社大学学生的图书馆员机器人，输入想找的书或报告主题，就在同志社大学图书馆（DOORS）里检索，并告诉你馆藏位置、索书号和能否借阅. 紗花.
 - [Open to Connect by Rachel](https://x.ai/bot/nBUca7bfPR5ICmRyftcZo) - 在 X 公开帖子里寻找明确表示想认识新人的成年人，包括伴侣、朋友、联合创始人、投资人、导师或工作机会. [Rachel](https://x.com/RachelVT42).
+- [Liberty Curriculum Builder by Deepa𝕏](https://x.ai/bot/Rf1HCcj0vmT8R8aKhKaCc) - 根据 X 创作者的历史帖子、Spaces 和视频，生成从学前到博士阶段的完整美国历史课程. [Deepa𝕏](https://x.com/VincentHQ).
+- [Family Line Finder by TheAmericanTexan](https://x.ai/bot/X_JwGet7a0ulAGBvsZNZv) - 耐心的家族史助手，用免费档案追溯你的家系，逐环验证，并整理宗亲协会所需的证明材料. [TheAmericanTexan](https://x.com/TexanAngry).

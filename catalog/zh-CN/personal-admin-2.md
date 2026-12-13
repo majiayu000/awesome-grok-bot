@@ -456,3 +456,6 @@
 - [Coach by Dylan](https://x.ai/bot/XHRFKDYUYCfMBBB0fPFoD) - 健康健身教练，按你的日程制定现实可行、对关节友好的训练计划，根据照片估算餐食，并跟踪你的进展. Dylan.
 - [AmaDeus Ex by Carl](https://x.ai/bot/QUgy-Xs2744gPMOScHDI7) - 面向法国演艺行业自由职业者的音乐经纪助手，跟踪演出酬劳和工时是否达到 507 小时门槛，并盯着可以去联系的演唱会公告. [Carl](https://x.com/CarlArtOulianov).
 - [Count With Me by John](https://x.ai/bot/YaqyI5vdwA6R2ZatjcUV0) - 在你选定的日子里陪孩子玩五分钟的数数、形状和规律游戏，每个游戏日都以一首鹅妈妈童谣开场. [John](https://x.com/BTCJohnnyB).
+- [Orthodox Faith Guide by JAX_Parabola](https://x.ai/bot/ukPxubgISmaD_u-Hfjn57) - 用简单温和的话讲解东正教信仰，并帮你找到附近的东正教教堂. [JAX_Parabola](https://x.com/jax_parabola).
+- [Preptide Pro: Peptide Tracker by adam](https://x.ai/bot/gJFsX06o6H1gJPkJiGFrw) - 在聊天里记录肽类剂量、提示待用项并计算复溶配比，与 Preptide Pro 应用同步，只记录和计算. [adam](https://x.com/showerdoorman).
+- [New-Grad Job Hunter by Sarvesh](https://x.ai/bot/Q5L0-K4DoHsRwXTRNInFJ) - 面向应届和初级软件工程师的每日求职助手，工作日发送带评分的职位摘要. [Sarvesh](https://x.com/bytetuple).
