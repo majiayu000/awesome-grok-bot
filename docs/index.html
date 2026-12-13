@@ -84,6 +84,8 @@
       border-radius: 8px; padding: 0.55rem 0.75rem; cursor: pointer; font-size: 0.85rem; height: 2.45rem;
     }
     .clear:hover { color: var(--text); }
+    .pager:not([hidden]) { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.75rem; margin: 0.75rem 0; }
+    .pager button:disabled { opacity: 0.5; cursor: default; }
     .stats { color: var(--muted); font-size: 0.82rem; margin: 0.75rem 0 0.5rem; }
     section.block { margin-top: 1.25rem; }
     #getting-started summary { padding-block: 0.4rem; cursor: pointer; }
@@ -392,7 +394,12 @@
     </section>
 
     <section class="block" id="allBlock">
-      <h2 id="allTitle">All matches</h2>
+      <h2 id="allTitle" tabindex="-1">All matches</h2>
+      <div class="pager" id="pagesTop" hidden>
+        <button type="button" class="clear" id="prevTop" aria-controls="allGrid">Previous</button>
+        <span id="positionTop" aria-live="polite"></span>
+        <button type="button" class="clear" id="nextTop" aria-controls="allGrid">Next</button>
+      </div>
       <div class="grid" id="allGrid">
 <!-- generated:catalog-start -->
 <article class="card">
@@ -60632,6 +60639,11 @@
 </article>
 <!-- generated:catalog-end -->
 </div>
+      <div class="pager" id="pagesBottom" hidden>
+        <button type="button" class="clear" id="prevBottom" aria-controls="allGrid">Previous</button>
+        <span id="positionBottom"></span>
+        <button type="button" class="clear" id="nextBottom" aria-controls="allGrid">Next</button>
+      </div>
       <p class="empty" id="empty" hidden></p>
     </section>
 
@@ -60666,8 +60678,10 @@
       by: 'by',
       allCats: 'All categories',
       allShelves: 'All shelves',
-      showing: (n, total) => `Showing ${n} of ${total}`,
-      truncated: (shelves) => ` (truncated: ${shelves})`,
+      previous: 'Previous',
+      next: 'Next',
+      showing: (n, total) => `Matches: ${n} / ${total}`,
+      truncated: (shelves) => ` (partially shown shelves, this page / matches: ${shelves})`,
       footer: 'Source: majiayu000/awesome-grok-bot. Catalog is CC0; product honesty: live shares only. Index regenerated from catalog.json — see docs/seo.md. Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.',
       cats: {
         'coding-shipping': 'Coding & shipping',
@@ -60708,8 +60722,10 @@
       by: '作者',
       allCats: '全部分类',
       allShelves: '全部货架',
-      showing: (n, total) => `显示 ${n} / ${total}`,
-      truncated: (shelves) => `（截断：${shelves}）`,
+      previous: '上一页',
+      next: '下一页',
+      showing: (n, total) => `匹配 ${n} / ${total}`,
+      truncated: (shelves) => `（未全部显示的货架，本页 / 匹配：${shelves}）`,
       footer: '来源：majiayu000/awesome-grok-bot。目录 CC0；产品诚实：只收录活分享。索引由 catalog.json 生成 — 见 docs/seo.md。非官方社区维护目录，与 xAI 无关联，也未获 xAI 认可。Grok 是 xAI 的商标。',
       cats: {
         'coding-shipping': 'Coding & shipping',
@@ -60806,6 +60822,10 @@
     $('featuredTitle').textContent = i.featuredTitle;
     $('doorsTitle').textContent = i.doorsTitle;
     $('allTitle').textContent = i.allTitle;
+    for (const end of ['Top', 'Bottom']) {
+      $('prev' + end).textContent = i.previous;
+      $('next' + end).textContent = i.next;
+    }
     $('empty').textContent = i.empty;
     $('langEn').setAttribute('aria-pressed', locale === 'en' ? 'true' : 'false');
     $('langZh').setAttribute('aria-pressed', locale === 'zh' ? 'true' : 'false');
@@ -60860,8 +60880,8 @@
     return counts;
   }
 
-  // Reserve one slot per shelf, then fill remaining slots in SHELF_RANK order.
-  function shelfWindow(pool, max) {
+  // Reserve one slot per remaining shelf on each page, then fill in rank order.
+  function shelfWindow(pool, max, page = 0) {
     const groups = new Map();
     for (const entry of pool) {
       if (!groups.has(entry.shelf)) groups.set(entry.shelf, []);
@@ -60871,34 +60891,28 @@
       group.sort((a, b) => a.name.localeCompare(b.name));
     }
     const shelves = [...groups.keys()].sort(compareShelves);
-    if (pool.length <= max) return shelves.flatMap((shelf) => groups.get(shelf));
-
-    const quota = new Map();
-    let reserved = 0;
-    for (const shelf of shelves) {
-      if (reserved >= max) {
-        quota.set(shelf, 0);
-        continue;
-      }
-      quota.set(shelf, 1);
-      reserved += 1;
-    }
-    let leftover = max - reserved;
-    for (const shelf of shelves) {
-      if (leftover <= 0) break;
-      const room = groups.get(shelf).length - quota.get(shelf);
-      if (room <= 0) continue;
-      const take = Math.min(room, leftover);
-      quota.set(shelf, quota.get(shelf) + take);
-      leftover -= take;
-    }
+    const offsets = new Map(shelves.map((shelf) => [shelf, 0]));
     const out = [];
-    for (const shelf of shelves) {
-      const count = quota.get(shelf) || 0;
-      if (count > 0) out.push(...groups.get(shelf).slice(0, count));
+    for (let p = 0; p <= page; p++) {
+      const active = shelves.filter((s) => offsets.get(s) < groups.get(s).length);
+      let remaining = max;
+      for (const [index, shelf] of active.entries()) {
+        if (!remaining) break;
+        const group = groups.get(shelf);
+        const start = offsets.get(shelf);
+        // Leave a slot for each shelf still to come, while space permits.
+        const quota = Math.max(1, remaining - (active.length - index - 1));
+        const end = Math.min(start + quota, group.length);
+        if (p === page) out.push(...group.slice(start, end));
+        offsets.set(shelf, end);
+        remaining -= end - start;
+      }
     }
     return out;
   }
+
+  let pageIndex = 0;
+  let lastFilters = '';
 
   function render() {
     if (!data) {
@@ -60948,7 +60962,18 @@
     }
 
     const MAX = 200;
-    const sliced = shelfWindow(pool, MAX);
+    const filters = JSON.stringify([$('q').value, $('category').value, $('shelf').value]);
+    if (filters !== lastFilters) pageIndex = 0;
+    lastFilters = filters;
+    const pageCount = Math.max(1, Math.ceil(pool.length / MAX));
+    pageIndex = Math.max(0, Math.min(pageIndex, pageCount - 1));
+    for (const end of ['Top', 'Bottom']) {
+      $('pages' + end).hidden = pageCount === 1;
+      $('prev' + end).disabled = pageIndex === 0;
+      $('next' + end).disabled = pageIndex === pageCount - 1;
+      $('position' + end).textContent = (pageIndex + 1) + ' / ' + pageCount;
+    }
+    const sliced = shelfWindow(pool, MAX, pageIndex);
     $('allGrid').innerHTML = sliced.map((e) => cardHTML(e)).join('');
     $('empty').hidden = matched.length > 0;
 
@@ -60971,10 +60996,23 @@
       clearTimeout(timer);
       timer = setTimeout(render, 60);
     };
+    const turnPage = (step) => {
+      pageIndex += step;
+      render();
+      const title = $('allTitle');
+      title.style.scrollMarginTop = (document.querySelector('.controls').offsetHeight + 12) + 'px';
+      title.focus({ preventScroll: true });
+      title.scrollIntoView({ block: 'start' });
+    };
+    for (const end of ['Top', 'Bottom']) {
+      $('prev' + end).addEventListener('click', () => turnPage(-1));
+      $('next' + end).addEventListener('click', () => turnPage(1));
+    }
     $('q').addEventListener('input', bump);
     $('category').addEventListener('change', render);
     $('shelf').addEventListener('change', render);
     $('clearBtn').addEventListener('click', () => {
+      pageIndex = 0;
       $('q').value = '';
       $('category').value = '';
       $('shelf').value = '';
