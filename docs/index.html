@@ -150,7 +150,7 @@
     <div class="controls" role="search" hidden>
       <div>
         <label for="q" id="labelQ">Search</label>
-        <input type="search" id="q" placeholder="name, summary, tags…" autocomplete="off" spellcheck="false">
+        <input type="search" id="q" placeholder="name, share link, tags…" autocomplete="off" spellcheck="false">
       </div>
       <div>
         <label for="category" id="labelCat">Category</label>
@@ -60654,7 +60654,7 @@
       labelQ: 'Search',
       labelCat: 'Category',
       labelShelf: 'Shelf',
-      placeholder: 'name, summary, tags…',
+      placeholder: 'name, share link, tags…',
       clear: 'Clear',
       featuredTitle: 'Featured',
       doorsTitle: 'Studio doors',
@@ -60696,7 +60696,7 @@
       labelQ: '搜索',
       labelCat: '分类',
       labelShelf: '货架',
-      placeholder: '名称、简介、标签…',
+      placeholder: '名称、分享链接、标签…',
       clear: '清空',
       featuredTitle: '精选',
       doorsTitle: '工作室门',
@@ -60829,13 +60829,20 @@
   }
 
   function filterEntries() {
-    const q = ($('q').value || '').trim().toLowerCase();
+    const query = ($('q').value || '').trim();
+    const q = query.toLowerCase();
+    // Share IDs are case-sensitive. Match a pasted link locally without
+    // navigating to it, and ignore its optional tracking query or fragment.
+    const link = query.match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#].*)?$/i);
+    const shareUrl = 'https://x.ai/bot/' + (link ? link[1] : query);
     const cat = $('category').value;
     const shelf = $('shelf').value;
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
       if (!q) return true;
+      if (e.import === shareUrl) return true;
+      if (link) return false;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         ...(e.tags || []),
