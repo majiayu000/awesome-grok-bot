@@ -69,6 +69,50 @@ test("lint accepts literal summaries with links, HTML, backticks, backslashes an
   assert.ok(result.stdout.includes(`OK ${f.catalog.entries.length} entries`));
 });
 
+test("lint counts summary limits in Unicode code points in both languages", (t) => {
+  const f = fixture(t);
+  const en = "a".repeat(158) + "🙂.";
+  const zh = "文".repeat(158) + "𠮷。";
+  f.summary("summary", en);
+  f.summary("summary_zh", zh);
+  f.readme("README.md", en);
+  f.readme("README.zh-CN.md", zh);
+  const valid = f.run("lint.mjs");
+  assert.equal(valid.status, 0, valid.stderr);
+
+  for (const [field, text] of [["summary", en], ["summary_zh", zh]]) {
+    f.summary(field, "x" + text);
+    const invalid = f.run("lint.mjs");
+    assert.equal(invalid.status, 1, invalid.stderr);
+    assert.ok(invalid.stderr.includes(`${f.entry.slug}.${field}: too long (161 characters, maximum 160)`), invalid.stderr);
+    f.summary(field, text);
+  }
+});
+
+test("lint compares template objects by value while preserving array order", (t) => {
+  const f = fixture(t);
+  const path = join(f.dir, "templates", "work", "entry.json");
+  const reverseKeys = (obj) => Object.fromEntries(Object.entries(obj).reverse());
+  const original = f.catalog.entries.find((item) => item.slug === "work");
+  original.tags = ["first", "second"];
+  writeFileSync(join(f.dir, "catalog.json"), JSON.stringify(f.catalog));
+  const entry = reverseKeys(original);
+  entry.author = reverseKeys(entry.author);
+  writeFileSync(path, JSON.stringify(entry));
+  const valid = f.run("lint.mjs");
+  assert.equal(valid.status, 0, valid.stderr);
+
+  for (const changed of [
+    { ...entry, author: { ...entry.author, name: entry.author.name + " (changed)" } },
+    { ...entry, tags: [...entry.tags].reverse() },
+  ]) {
+    writeFileSync(path, JSON.stringify(changed));
+    const invalid = f.run("lint.mjs");
+    assert.equal(invalid.status, 1, invalid.stderr);
+    assert.match(invalid.stderr, /work\/entry\.json does not match catalog\.json entry/);
+  }
+});
+
 test("studio-door generation escapes summaries and preserves catalog text across reruns", (t) => {
   const f = fixture(t);
   f.summary("summary", payload);
