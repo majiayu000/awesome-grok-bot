@@ -465,7 +465,7 @@ See also [Grok Bot 橙皮书](https://github.com/KinGao294/grok-bot-orange-book)
 
 ## Contributing
 
-PR a live `https://x.ai/bot/…` URL, a field case, or a GitHub tool. One sentence. Run `node scripts/lint.mjs` if you touch the catalog. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
+PR a live `https://x.ai/bot/…` URL, a field case, or a GitHub tool. One sentence. For catalog changes, run `npm run build:pages` first, then `npm test`. Details in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Do not invent share URLs. Do not paste another person's full standing instructions. Do not send meetup or Luma links.
 

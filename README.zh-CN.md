@@ -464,7 +464,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 
 ## 贡献
 
-PR 一条活的 `https://x.ai/bot/…` 链接、一条真人案例、或一个 GitHub 工具。一句话。动到目录就跑 `node scripts/lint.mjs`。细节见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+PR 一条活的 `https://x.ai/bot/…` 链接、一条真人案例、或一个 GitHub 工具。一句话。改动目录后，先运行 `npm run build:pages`，再运行 `npm test`。细节见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 不要编造分享链接。不要整段粘贴别人的 standing instructions。不要投稿线下活动或 Luma。
 
