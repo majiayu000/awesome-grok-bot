@@ -459,3 +459,4 @@
 - [Orthodox Faith Guide by JAX_Parabola](https://x.ai/bot/ukPxubgISmaD_u-Hfjn57) - 用简单温和的话讲解东正教信仰，并帮你找到附近的东正教教堂. [JAX_Parabola](https://x.com/jax_parabola).
 - [Preptide Pro: Peptide Tracker by adam](https://x.ai/bot/gJFsX06o6H1gJPkJiGFrw) - 在聊天里记录肽类剂量、提示待用项并计算复溶配比，与 Preptide Pro 应用同步，只记录和计算. [adam](https://x.com/showerdoorman).
 - [New-Grad Job Hunter by Sarvesh](https://x.ai/bot/Q5L0-K4DoHsRwXTRNInFJ) - 面向应届和初级软件工程师的每日求职助手，工作日发送带评分的职位摘要. [Sarvesh](https://x.com/bytetuple).
+- [Life Reset by Mark](https://x.ai/bot/1kBKEB-MzBgKjEH4Uki_l) - 基于 Dan Koe 一日重置法的人生教练，从痛点审视和反愿景出发，生成带每日任务的游戏化行动板. [Mark](https://x.com/himarkyi).
