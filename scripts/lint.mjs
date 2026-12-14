@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
@@ -37,8 +38,12 @@ function validateSchema(value, schema, label) {
     fail(`${label}: must be one of ${schema.enum.join(", ")}`);
   }
   if (typeof value === "string") {
-    if (schema.minLength != null && value.length < schema.minLength) fail(`${label}: too short`);
-    if (schema.maxLength != null && value.length > schema.maxLength) fail(`${label}: too long`);
+    if (schema.minLength != null || schema.maxLength != null) {
+      // JSON Schema counts Unicode code points, not UTF-16 code units.
+      const length = [...value].length;
+      if (schema.minLength != null && length < schema.minLength) fail(`${label}: too short (${length} characters, minimum ${schema.minLength})`);
+      if (schema.maxLength != null && length > schema.maxLength) fail(`${label}: too long (${length} characters, maximum ${schema.maxLength})`);
+    }
     if (schema.pattern && !new RegExp(schema.pattern).test(value)) fail(`${label}: bad format`);
   }
   if (Array.isArray(value)) {
@@ -185,7 +190,7 @@ for (const entry of catalog.entries) {
       fail(`${entry.slug}/entry.json: templates/${entry.slug}/ requires non-empty ${field}`);
     }
   }
-  if (JSON.stringify(fileEntry) !== JSON.stringify(entry)) {
+  if (!isDeepStrictEqual(fileEntry, entry)) {
     fail(`${entry.slug}/entry.json does not match catalog.json entry`);
   }
 }
