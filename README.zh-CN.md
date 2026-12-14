@@ -375,6 +375,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) - 把规格、实现、验收拆开，Bot 不能审自己的活。
 - [Runway plugin](https://github.com/runwayml/runway-mcp-plugin) - Runway 官方插件，在 Grok Bot 里生成图、视频和音频。
 - [TellTell connector](https://github.com/TellTellApp/telltell-connector) - TellTell 官方通讯录插件，经 OAuth MCP 接进 Grok Bot。
+- [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - 带版本锁定的远程 Streamable HTTP MCP 组织大脑（支持 OAuth 2.1 与 Bearer），含 14 套模板并在遇到未审草稿或过期活动时自动返回 HOLD（[控制台](https://app.teleionlabs.com/grokbot)）。
 - [parallel-ai-mcp](https://github.com/Parallel-AI-Labs/parallel-ai-mcp) - Parallel AI 官方 MCP 插件，可接 Cursor 和 Grok Bot。
 - [root-agent-skill-framework](https://github.com/MrBekoX/root-agent-skill-framework) - Root Agent 技能包，按需求组队、建 Bot，并把日常交给 Lead。
 - [thin-grok-bot-deep-work-on-cli](https://github.com/Luca-Blight/thin-grok-bot-deep-work-on-cli) - Bot 编制保持薄，重活交给 Cursor CLI 或 cloud agent。

@@ -375,6 +375,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [grok-bot-profiles](https://github.com/HAEGONG/grok-bot-profiles) - Splits spec, implementation, and verification so a Bot never approves its own work.
 - [Runway plugin](https://github.com/runwayml/runway-mcp-plugin) - Official Runway marketplace plugin for image, video, and audio generation from Grok Bot.
 - [TellTell connector](https://github.com/TellTellApp/telltell-connector) - Official TellTell people-directory plugin with OAuth MCP for Grok Bot.
+- [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - Revision-locked Org Brain over Streamable HTTP MCP (OAuth 2.1 + Bearer) with 14 starter kits and automatic HOLD verdicts on unapproved drafts or expired promos ([console](https://app.teleionlabs.com/grokbot)).
 - [parallel-ai-mcp](https://github.com/Parallel-AI-Labs/parallel-ai-mcp) - Official Parallel AI MCP plugin for Cursor and Grok Bot.
 - [root-agent-skill-framework](https://github.com/MrBekoX/root-agent-skill-framework) - Root Agent skill pack that sizes a team, creates Bots, and hands day-to-day to Leads.
 - [thin-grok-bot-deep-work-on-cli](https://github.com/Luca-Blight/thin-grok-bot-deep-work-on-cli) - Keeps the Bot mesh thin and hands deep builds to Cursor CLI or cloud agents.
