@@ -60712,6 +60712,8 @@
       lead: 'Searchable catalog of live x.ai/bot shares you can preview and Add. Not prompt dumps.',
       countLabel: 'listed',
       verifiedLabel: 'verified',
+      unverifiedLabel: 'unverified',
+      verificationUnknown: 'verification unknown',
       snapshotLabel: 'Snapshot',
       notice: 'Community shares come from third parties. Read the profile and try a read-only task before connecting services. The verified count reflects documented maintainer runs.',
       labelQ: 'Search',
@@ -60754,6 +60756,8 @@
       lead: '可搜索的 Grok Bot 活分享目录（x.ai/bot），预览后一键 Add。不是提示词合集。',
       countLabel: '已收录',
       verifiedLabel: '已核验',
+      unverifiedLabel: '未核验',
+      verificationUnknown: '核验状态未知',
       snapshotLabel: '快照',
       notice: '社区分享来自第三方。先读简介并运行只读任务，再连接服务。已核验数量根据维护者留下的运行记录统计。',
       labelQ: '搜索',
@@ -60822,8 +60826,21 @@
     return 'shelf-raw';
   }
 
+  // Only a complete index can establish the catalog-wide verification count.
+  function verifiedCount(index) {
+    if (!Array.isArray(index.entries) || index.entries.length !== index.count) return '—';
+    let total = 0;
+    for (const entry of index.entries) {
+      if (typeof entry?.verified !== 'boolean') return '—';
+      if (entry.verified) total++;
+    }
+    return String(total);
+  }
+
   function cardHTML(e, highlight) {
     const i = t();
+    const verified = e.verified === true;
+    const status = verified ? i.verifiedLabel : e.verified === false ? i.unverifiedLabel : i.verificationUnknown;
     const cls = ['card'];
     if (highlight === 'featured' || e.shelf === 'featured') cls.push('featured');
     if (highlight === 'studio-door' || e.shelf === 'studio-door') cls.push('studio-door');
@@ -60836,7 +60853,7 @@
       <p class="summary">${escapeHtml(summaryOf(e))}</p>
       <div class="row">
         <span class="tag">${escapeHtml(i.cats[e.category] || e.category)}</span>
-        <span class="tag ${e.verified ? 'verified-yes' : 'verified-no'}">${e.verified ? 'verified' : 'unverified'}</span>
+        <span class="tag ${verified ? 'verified-yes' : 'verified-no'}">${escapeHtml(status)}</span>
         ${tags}
       </div>
       <div class="row" style="color:var(--muted);font-size:0.78rem">${escapeHtml(i.by)} ${escapeHtml(e.author || '—')}</div>
@@ -61059,7 +61076,7 @@
       entries = data.entries || [];
       document.querySelector('.controls').hidden = false;
       $('count').textContent = String(data.count ?? entries.length);
-      $('verified').textContent = String(data.verified ?? 0);
+      $('verified').textContent = verifiedCount(data);
       $('snapshotDate').textContent = /^\d{4}-\d{2}-\d{2}$/.test(data.generated) ? data.generated : '—';
       render();
     } catch (err) {
