@@ -31,6 +31,7 @@ Catalog snapshot · 2026-12-14 · **0 verified / 8618 listed**
   - [Searchable site](https://majiayu000.github.io/awesome-grok-bot/)
   - [How to add a share and try a first task](https://majiayu000.github.io/awesome-grok-bot/#getting-started)
   - [Featured first-task checks](docs/vetting.md#run-a-documented-first-task)
+  - [Which Featured bots have a first task?](catalog/README.md)
 - [SEO notes](docs/seo.md)
 - [Contributing](CONTRIBUTING.md)
 - [Field cases](#field-cases)
