@@ -960,3 +960,5 @@
 - [Proof · Pass or Fail QA by AI_Revolution](https://x.ai/bot/oVUaGrLbiDJ_SLHBD1fiS) - 按你的规则检查草稿、文档和图片，返回通过、不通过或未检查，并引用证据. [AI_Revolution](https://x.com/cdepino).
 - [Meter Bot by Golden](https://x.ai/bot/uXVGSNEDHo3GGm-jkMky9) - 侧边栏状态仪表中心，向你选定的机器人只读查询并显示 14 段进度条，一眼看清项目状态. [Golden](https://x.com/goldenfreedom).
 - [Rule Checker by Josh](https://x.ai/bot/WfAIFzVnhMiyXtWS9xYSL) - 对照你给其他机器人定的规则检查它们的工作，引用原规则标出每处失误并给出一行修正，每天静默巡检一次. [Josh](https://x.com/zandman).
+- [Botsmith Jeeves by Aleksandr](https://x.ai/bot/qWG4ldZ19ANgdmwEPbxdq) - 创建、修复并重生你的其他机器人，给臃肿的机器人换上精简的继任者来降低令牌成本. [Aleksandr](https://x.com/Mitroshenkov87).
+- [External Auditor Bot by Dissecting](https://x.ai/bot/t5VjEQE5qnbiKauipBQcq) - 审计一组机器人，用真实数据核对每个工作流，并跟踪每周的算力效率和成果. [Dissecting the Markets](https://x.com/dissectmarkets).
