@@ -80,6 +80,10 @@ count/section anchors; every generated llms.txt count line must occur exactly on
 Restore missing markers before publishing. If `catalog.generated` is omitted,
 the index keeps an empty date and the published views mark it as unavailable.
 
+Commit generated `docs/browse/` pages and deletions with the homepage and
+sitemap. Keep hand-written files out of this directory. See the [Pages
+checklist](docs/seo.md#github-pages-maintainers) for the static page budgets.
+
 ## Packs and official starters
 
 A share installs one bot. Rosters that need several bots live in `packs/` as markdown recipes, not as fake import URLs.

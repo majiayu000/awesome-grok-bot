@@ -3,7 +3,8 @@
  * Build a slim search index for GitHub Pages (docs/).
  * Run after catalog.json changes: node scripts/build-pages-index.mjs
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
+import { browsePages, managedPage, MAX_HTML_BYTES, PAGE_HEADER, SITE } from "./browse-pages.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -57,17 +58,13 @@ const snapshotDate = /^\d{4}-\d{2}-\d{2}$/.test(index.generated) ? index.generat
 const out = join(root, "docs", "catalog-index.json");
 emit(out, JSON.stringify(index));
 
-// Publish the same catalog as HTML so it remains readable before JavaScript loads.
+// Keep the search index global; the no-script catalog uses ordinary HTML links.
+const browseDir = join(root, "docs", "browse");
+const { links, pages } = browsePages(entries);
+for (const [name, content] of pages) emit(join(browseDir, name), content);
 const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
 }[character]));
-const cards = entries.map((entry) => `<article class="card">
-  <div class="card-top"><h3 class="name"><a href="${escapeHtml(entry.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(entry.name)}</a></h3><span class="tag">${escapeHtml(entry.shelf)}</span></div>
-  <p class="summary">${escapeHtml(entry.summary)}</p>
-  ${entry.summary_zh ? `<p class="summary" lang="zh-CN">${escapeHtml(entry.summary_zh)}</p>` : ""}
-  <div class="row"><span class="tag">${escapeHtml(entry.category)}</span><span class="tag">${entry.verified ? "verified" : "unverified"}</span></div>
-  <div class="actions"><a class="btn" href="${escapeHtml(entry.import)}" target="_blank" rel="noopener noreferrer">Preview / Add</a></div>
-</article>`).join("\n");
 // Initial highlights occupy the same space before the asynchronous index arrives.
 const categoriesEn = { "coding-shipping": "Coding & shipping", "inbox-calendar": "Inbox & calendar", "research-briefings": "Research & briefings", "customer-sales": "Customer & sales", "finance-ops": "Finance & ops", "content-publishing": "Content & publishing", "personal-admin": "Personal admin", "teams-handoffs": "Teams & handoffs" };
 const highlightCard = (entry) => `<article class="card ${entry.shelf}">
@@ -129,7 +126,7 @@ for (const section of ["featuredBlock", "doorsBlock"]) {
   validateAnchor(new RegExp(`(<section class="block" id="${section}")(?: hidden)?(>)`),
     `${section} section anchor`);
 }
-let page = replaceRegion(originalPage, "catalog", cards);
+let page = replaceRegion(originalPage, "catalog", links);
 for (const [pattern, value, label] of snapshotFields) {
   page = replaceRequired(page, pattern, (_, start, end) => `${start}${value}${end}`, label);
 }
@@ -138,6 +135,7 @@ for (const [region, section, list] of [["featured", "featuredBlock", featured], 
   page = replaceRequired(page, new RegExp(`(<section class="block" id="${section}")(?: hidden)?(>)`),
     (_, start, end) => `${start}${list.length ? "" : " hidden"}${end}`, `${section} section anchor`);
 }
+if (Buffer.byteLength(page) > MAX_HTML_BYTES) throw new Error("docs/index.html exceeds byte budget");
 emit(pagePath, page);
 const readmeSnapshots = [
   ["README.md", `Catalog snapshot · ${snapshotDate || "date unavailable"} · **${verified} verified / ${entries.length} listed**`],
@@ -149,7 +147,7 @@ for (const [file, summary] of readmeSnapshots) {
 }
 emit(join(root, "docs", "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://majiayu000.github.io/awesome-grok-bot/</loc></url>
+${[SITE, ...[...pages.keys()].map((file) => SITE + "browse/" + file)].map((url) => `  <url><loc>${url}</loc></url>`).join("\n")}
 </urlset>
 `);
 emit(
@@ -173,7 +171,22 @@ for (const [pattern, replacement] of [
 }
 emit(llmsPath, llms);
 
+// Check ownership before writing anything. Never follow a symlink or remove
+// an unrelated file when a category shrinks or disappears.
+const dir = readdirSync(join(root, "docs"), { withFileTypes: true }).find((item) => item.name === "browse");
+if (dir && !dir.isDirectory()) throw new Error("docs/browse must be a real directory");
+const obsolete = [];
+for (const item of dir ? readdirSync(browseDir, { withFileTypes: true }) : []) {
+  if (!item.name.endsWith(".html")) continue;
+  const path = join(browseDir, item.name);
+  if (!item.isFile() || !managedPage(item.name) || !readFileSync(path, "utf8").startsWith(PAGE_HEADER)) {
+    throw new Error(`Refusing to manage unrecognized docs/browse/${item.name}`);
+  }
+  if (!outputs.has(path)) obsolete.push(path);
+}
+
 let stale = false;
+if (!check && !dir && pages.size) mkdirSync(browseDir);
 for (const [path, content] of outputs) {
   if (check) {
     let current;
@@ -184,6 +197,14 @@ for (const [path, content] of outputs) {
     }
   } else {
     writeFileSync(path, content);
+  }
+}
+for (const path of obsolete) {
+  if (check) {
+    console.error(`${path.slice(root.length + 1)}: obsolete generated page; run npm run build:pages`);
+    stale = true;
+  } else {
+    unlinkSync(path);
   }
 }
 if (stale) process.exitCode = 1;
