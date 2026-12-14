@@ -31,14 +31,15 @@ Raw catalog rows may stay link + summary only. Do not mass-edit all entries to a
 
 ## Add a bot
 
-PR a live `https://x.ai/bot/…` URL, a one-sentence summary, and a category.
+PR a live `https://x.ai/bot/…` URL, a category, and one sentence in each language.
 
 1. Fork the repo.
-2. Append a matching object to `catalog.json` `entries`.
-3. Add one line to `catalog/en/<category>.md` and `catalog/zh-CN/<category>.md`, and bump that category's count in both READMEs (the `| Category | N |` row and the `Full list (N shares)` / `完整列表（N 条）` line). Catalog lines do not go in the READMEs: GitHub stops rendering a Markdown file after 512,000 bytes, and lint caps each file at 480,000.
-4. PROFILE.md / SETUP.md only if you have extra setup notes (featured style). Then also add `templates/<kebab-slug>/entry.json` that deep-equals the catalog object. Template dirs must include non-empty `first_safe_task` and `approval_boundary`. Follow [docs/entry-spec.md](docs/entry-spec.md).
-5. Run `node scripts/lint.mjs`. It checks the schema and the exact English/Chinese catalog projection, and must print `OK N entries`.
-6. Open a PR.
+2. In `catalog.json`, append to `entries` with both `summary` (English) and `summary_zh` (Chinese). Leave `shelf` as `raw` and `verified` as `false`. Set the top-level `generated` field to the source snapshot date (`YYYY-MM-DD`).
+3. Follow the category's **last** full-list link in each README. Append the matching row in that language. Personal admin currently ends in [English part 2](catalog/en/personal-admin-2.md) and [Chinese part 2](catalog/zh-CN/personal-admin-2.md). Lint caps each file at 480,000 bytes.
+4. Update the category total in both READMEs: the table row and the `Full list (N shares)` / `完整列表（N 条）` line. Leave the generated snapshots to the build.
+5. PROFILE.md / SETUP.md only if you have extra setup notes (featured style). Then also add `templates/<kebab-slug>/entry.json` that deep-equals the catalog object. Template dirs must include non-empty `first_safe_task` and `approval_boundary`. Follow [docs/entry-spec.md](docs/entry-spec.md).
+6. Run `npm run build:pages` **before** `npm test`. The build refreshes both README snapshots and the other [generated files](#categories). It does not split Markdown files or update category totals. The test command runs the same checks as CI, including catalog lint and the generated-file check.
+7. Review the diff, commit the catalog changes and generated files together, then open a PR.
 
 PR title format: Add BotName. Do not start the title with Add Awesome.
 
@@ -101,4 +102,4 @@ PR title format: Add field case Name, or Add tool RepoName.
 
 ## Daily ingest
 
-Maintainers sweep X, GitHub, grokbot.dev, and public writeups daily and fold in new live shares, field cases, official docs, gotchas, and tools. A human or agent does that sweep. There is no Action that posts. The only GitHub Action here is lint (`node scripts/lint.mjs` on push and PR).
+Maintainers sweep X, GitHub, grokbot.dev, and public writeups daily and fold in new live shares, field cases, official docs, gotchas, and tools. A human or agent does that sweep. There is no Action that posts. The lint workflow runs `npm test` on pushes to `main` and PRs targeting `main`.
