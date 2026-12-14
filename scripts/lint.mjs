@@ -113,6 +113,10 @@ function markdownLink(label, url) {
   return `[${escapeMarkdownLinkLabel(label)}](${url})`;
 }
 
+function catalogLineImport(line) {
+  return line.match(/\]\((https:\/\/x\.ai\/bot\/[^)]+)\) - /)?.[1];
+}
+
 function expectedReadmeLine(entry, readmeName) {
   const chinese = readmeName === "README.zh-CN.md";
   const summary = entry[chinese ? "summary_zh" : "summary"];
@@ -200,7 +204,7 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const text = readFileSync(join(root, readmeName), "utf8");
   checkMarkdownSize(readmeName, text);
   const catalogLines = new Map();
-  if (text.split("\n").some((line) => line.startsWith("- [") && line.includes("](https://x.ai/bot/") && catalogImports.has(line.match(/\]\((https:\/\/x\.ai\/bot\/[^)]+)\) - /)?.[1]))) {
+  if (text.split("\n").some((line) => line.startsWith("- [") && line.includes("](https://x.ai/bot/") && catalogImports.has(catalogLineImport(line)))) {
     fail(`${readmeName}: catalog entries belong in catalog/, not the README`);
   }
   for (const category of Object.keys(CATEGORY_META)) {
@@ -208,28 +212,35 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
     if (!text.split("\n").includes(catalogLinkLine(category, readmeName, count))) {
       fail(`${readmeName}: expected line "${catalogLinkLine(category, readmeName, count)}"`);
     }
+    // Index each list once per language and category. Keep every occurrence,
+    // including repeats across numbered files, so duplicates cannot hide a gap.
+    const byImport = new Map();
+    catalogLines.set(category, byImport);
     let listed = 0;
     for (const rel of catalogFilesFor(category, readmeName)) {
       const catalogText = readFileSync(join(root, rel), "utf8");
       checkMarkdownSize(rel, catalogText);
-      catalogLines.set(rel, catalogText.split("\n"));
-      listed += catalogLines.get(rel).filter((line) => line.startsWith("- [")).length;
+      for (const [index, line] of catalogText.split("\n").entries()) {
+        if (!line.startsWith("- [")) continue;
+        listed++;
+        const url = catalogLineImport(line);
+        if (!url) continue;
+        if (!byImport.has(url)) byImport.set(url, []);
+        byImport.get(url).push({ location: `${rel}:${index + 1}`, line });
+      }
     }
     if (listed !== count) fail(`catalog/${category}: ${listed} list lines, expected ${count} ${category} entries`);
   }
   for (const entry of catalog.entries) {
-    const matches = catalogFilesFor(entry.category, readmeName).flatMap((fileName) =>
-      catalogLines
-        .get(fileName)
-        .map((line, index) => ({ fileName, line, index }))
-        .filter(({ line }) => line.startsWith("- [") && line.includes(`](${entry.import}) - `))
-    );
+    const matches = catalogLines.get(entry.category).get(entry.import) ?? [];
     if (matches.length !== 1) {
-      fail(`catalog/${entry.category}: expected one catalog line for ${entry.slug}, found ${matches.length}`);
+      const where = matches.length
+        ? matches.map(({ location }) => location).join(", ")
+        : catalogFilesFor(entry.category, readmeName).join(", ");
+      fail(`catalog/${entry.category}: expected one catalog line for ${entry.slug}, found ${matches.length} (${where})`);
     }
-    const expected = expectedReadmeLine(entry, readmeName);
-    if (matches[0].line !== expected) {
-      fail(`${matches[0].fileName}:${matches[0].index + 1}: catalog line does not match ${entry.slug}`);
+    if (matches[0].line !== expectedReadmeLine(entry, readmeName)) {
+      fail(`${matches[0].location}: catalog line does not match ${entry.slug}`);
     }
   }
 

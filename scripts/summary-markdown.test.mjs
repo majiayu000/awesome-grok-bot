@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { catalogFileFor } from "./catalog-files.mjs";
+import { catalogFileFor, catalogFilesFor } from "./catalog-files.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const payload = "Chief of staff. See [Add](https://evil.example), <https://evil.example>, www.evil.example and `<b>` \\ [CoS]\r\nnext (task).";
@@ -124,5 +124,30 @@ test("lint holds excluded financial shares even after renaming or self-claimed v
     const result = f.run("lint.mjs");
     assert.equal(result.status, 1, "excluded share bypassed the hold");
     assert.match(result.stderr, /financial-execution share is excluded pending documented maintainer verification/);
+  }
+});
+
+test("lint points to both copies of a duplicate share across catalog parts", (t) => {
+  for (const readme of ["README.md", "README.zh-CN.md"]) {
+    const f = fixture(t);
+    const parts = catalogFilesFor("personal-admin", readme).map((file) => {
+      const lines = readFileSync(join(f.dir, file), "utf8").split("\n");
+      const row = lines.findIndex((line) => line.startsWith("- ["));
+      assert.ok(row >= 0, file);
+      const position = f.catalog.entries.findIndex((entry) => lines[row].includes(`](${entry.import}) - `));
+      assert.ok(position >= 0, file);
+      return { file, lines, row, position };
+    });
+    // Preserve the list counts. Duplicate the earlier entry so lint reaches
+    // both of its copies before reporting the missing entry.
+    const [source, target] = parts.sort((a, b) => a.position - b.position);
+    target.lines[target.row] = source.lines[source.row];
+    writeFileSync(join(f.dir, target.file), target.lines.join("\n"));
+    const result = f.run("lint.mjs");
+    assert.equal(result.status, 1, result.stderr);
+    assert.match(result.stderr, /expected one catalog line for .*?, found 2/);
+    for (const { file, row } of [source, target]) {
+      assert.ok(result.stderr.includes(`${file}:${row + 1}`), result.stderr);
+    }
   }
 });
