@@ -185,6 +185,8 @@
 
     <p class="stats" id="stats">Browse the shares below. Enable JavaScript to search and filter.</p>
 
+    <button type="button" class="clear" id="retryBtn" hidden>Retry search</button>
+
     <section class="block" id="featuredBlock">
       <h2><span id="featuredTitle">Featured</span> <span class="tag shelf-feat" id="featuredBadge">featured</span></h2>
       <div class="grid" id="featuredGrid"><!-- generated:featured-start -->
@@ -60764,7 +60766,8 @@
       allTitle: 'All matches',
       empty: 'No matches. Try another query or clear filters.',
       loading: 'Loading catalog…',
-      err: 'Failed to load catalog-index.json',
+      err: 'Failed to load search. You can still browse the catalog.',
+      retry: 'Retry search',
       add: 'Open share',
       by: 'by',
       allCats: 'All categories',
@@ -60808,7 +60811,8 @@
       allTitle: '全部匹配',
       empty: '没有匹配。换个关键词或清空筛选。',
       loading: '正在加载目录…',
-      err: '无法加载 catalog-index.json',
+      err: '无法加载搜索索引，仍可浏览目录。',
+      retry: '重试加载',
       add: '打开分享',
       by: '作者',
       allCats: '全部分类',
@@ -60848,6 +60852,7 @@
 
   let locale = (navigator.language || 'en').toLowerCase().startsWith('zh') ? 'zh' : 'en';
   let data = null;
+  let loadFailed = false;
   let entries = [];
 
   const $ = (id) => document.getElementById(id);
@@ -61014,7 +61019,13 @@
 
   function render() {
     if (!data) {
-      $('stats').textContent = t().loading;
+      $('retryBtn').hidden = !loadFailed;
+      $('retryBtn').textContent = t().retry;
+      if (loadFailed) {
+        $('stats').innerHTML = `<span class="err">${escapeHtml(t().err)}</span>`;
+      } else {
+        $('stats').textContent = t().loading;
+      }
       return;
     }
     const matched = filterEntries();
@@ -61094,30 +61105,41 @@
       render();
       $('q').focus();
     });
+    $('stats').setAttribute('role', 'status');
+    $('retryBtn').addEventListener('click', () => {
+      if (loadFailed) boot();
+    });
     $('langEn').addEventListener('click', () => { locale = 'en'; applyI18n(); });
     $('langZh').addEventListener('click', () => { locale = 'zh'; applyI18n(); });
   }
 
   async function boot() {
-    $('stats').textContent = t().loading;
-    wire();
+    loadFailed = false;
     applyI18n();
     try {
       const res = await fetch('catalog-index.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(String(res.status));
-      data = await res.json();
-      entries = data.entries || [];
+      const index = await res.json();
+      // Missing entries must not replace the static catalog with a false empty result.
+      if (!Array.isArray(index?.entries)) throw new Error('Invalid catalog entries');
+      data = index;
+      entries = data.entries;
       document.querySelector('.controls').hidden = false;
       $('count').textContent = String(data.count ?? entries.length);
       $('verified').textContent = String(data.verified ?? 0);
       $('snapshotDate').textContent = /^\d{4}-\d{2}-\d{2}$/.test(data.generated) ? data.generated : '—';
       render();
     } catch (err) {
-      $('stats').innerHTML = `<span class="err">${escapeHtml(t().err)}</span>`;
+      data = null;
+      entries = [];
+      document.querySelector('.controls').hidden = true;
+      loadFailed = true;
+      render();
       console.error(err);
     }
   }
 
+  wire();
   boot();
 })();
   </script>
