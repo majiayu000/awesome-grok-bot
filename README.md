@@ -477,3 +477,13 @@ Do not invent share URLs. Do not paste another person's full standing instructio
 Community galleries of live shares: [somi.ai/grok-bots](https://somi.ai/grok-bots) · [grokbot.dev](https://grokbot.dev) · [grokyard.com](https://www.grokyard.com) · [agentcookbook.dev](https://agentcookbook.dev/grok-bot-use-cases)
 
 Catalog and recipes (`catalog.json`, `catalog/`, `templates/`, `packs/`) are CC0-1.0 ([LICENSE](LICENSE)). Scripts (`scripts/`) are MIT ([LICENSE-MIT](LICENSE-MIT)). Chinese: [README.zh-CN.md](README.zh-CN.md).
+
+---
+
+## Related Tools from the Same Stack
+
+If you run coding agents every day, these companion tools are maintained in the same ecosystem:
+
+- **[Fibo](https://fibo.page/?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bot)** — Native macOS workbench for running parallel Claude Code & Codex sessions without losing context.
+- **[Remem](https://github.com/majiayu000/remem?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bot)** — Local-first encrypted persistent memory across Claude Code and Codex sessions.
+- **[ccstats](https://github.com/majiayu000/ccstats?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bot)** — Local-first CLI & desktop analytics for token usage and costs.
