@@ -402,7 +402,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [pigeon-mcp](https://github.com/iXanadu/pigeon-mcp) - 自托管多账号 Gmail MCP 可真正组 MIME 发信与附件。
 - [multiBot](https://github.com/simo255/multiBot) - 工厂包。用 CreateAgent 拉起把重活交给 CLI 的队友。
 - [GojiberryAI Sales OS](https://github.com/romangojiberryAI/gojiberryai-sales-os) - 挂在 GojiberryAI MCP 上的开源外销销售小队。
-- [deed-page-skill](https://github.com/f-o-x11/deed-page-skill) - 技能包加 `.grok-plugin` 和远程 MCP，让 Bot 把 HTML 或整个文件夹发布成永久的 `<slug>.deed.page` 网址，无需注册账号。
+- [deed-page-skill](https://github.com/f-o-x11/deed-page-skill) - 这个技能支持 `.grok-plugin` 和远程 MCP，发布时会把选定的 HTML 文件或静态网站目录上传到 deed.page，生成任何人都能访问的永久网址 `<slug>.deed.page`，无需注册。
 
 ### 开源替代
 
@@ -445,6 +445,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 橙皮书见上面的 [Grok Bot 橙皮书](https://github.com/KinGao294/grok-bot-orange-book)。
 - [面向小企业的 Grok Bot 设置指南](https://whatshouldmybotdo.com/guides/grok-bot-setup-guide) - WhatShouldMyBotDo。首个 Bot、连接器权限、“草稿需你批准”规则，然后是第一个例行任务。
 - [grokguide.si 中文教程站](https://grokguide.si/) - 非官方中文教程站。从 0 到 1 课程，加上安装、例行任务、技能和 Linux 版的分步实操。
+- [The Grok Bot Guide（英文）](https://thegrokbotguide.com/how-to-use-grok-bot/) - 非官方指南，介绍如何设置首个任务、管理连接器权限、使用技能和安排例行任务，附原始资料链接。
 
 ## 评测
 
