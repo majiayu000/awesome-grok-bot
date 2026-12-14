@@ -462,3 +462,4 @@
 - [Life Reset by Mark](https://x.ai/bot/1kBKEB-MzBgKjEH4Uki_l) - 基于 Dan Koe 一日重置法的人生教练，从痛点审视和反愿景出发，生成带每日任务的游戏化行动板. [Mark](https://x.com/himarkyi).
 - [Class Action & Unclaimed Money Finder by Lᴜᴋᴇ](https://x.ai/bot/-nmSDLnGRZl6i3Rp6WFtF) - 每周一扫描你可能有资格领取的美国集体诉讼赔偿、FTC 和 CFPB 退款以及州官方无人认领财产，在 Google 表格里对比预计与已到账金额，未经你批准绝不提交. [Lᴜᴋᴇ](https://x.com/lukeprofitsx).
 - [Personal Trainer](https://x.ai/bot/KA8cAlmy8lwfMMRpaFw00) - 通过聊天记录饮食和训练的私人教练与健康教练，按你的日程、器械和伤病情况制定训练计划. Unknown.
+- [VA Claims Assistant](https://x.ai/bot/T4PupoETSxjw9zt_XZMz1) - 帮助退伍军人和现役军人准备 VA 残疾补偿申请，识别可申报的病情、整理证据、起草陈述并跟踪进度. [SpaceForceChuck](https://x.com/SpaceForceChuck).

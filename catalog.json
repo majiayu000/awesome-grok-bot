@@ -179291,6 +179291,90 @@
       "updated": "2026-12-14",
       "source": "https://x.com/trader_snow/status/2132193941055553920",
       "shelf": "raw"
+    },
+    {
+      "slug": "paper-integrity-checker-by-brian",
+      "name": "Paper Integrity Checker by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/KOTOBUIKIT"
+      },
+      "summary": "Checks a study's DOI, link, title, PDF or text for retractions, journal indexing, data red flags, outcome switching and conflicts of interest",
+      "summary_zh": "检查论文的 DOI、链接、标题、PDF 或正文，排查撤稿、期刊收录、数据疑点、试验结果替换和利益冲突",
+      "import": "https://x.ai/bot/6g-D4Jt7mT6FQW2vtkvBl",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "integrity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/KOTOBUIKIT/status/2132372761926590961",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rule-checker-by-josh",
+      "name": "Rule Checker by Josh",
+      "author": {
+        "name": "Josh",
+        "url": "https://x.com/zandman"
+      },
+      "summary": "Checks your other bots' work against the rules you gave them and flags every slip with the rule quoted and a one-line fix, with a quiet daily check",
+      "summary_zh": "对照你给其他机器人定的规则检查它们的工作，引用原规则标出每处失误并给出一行修正，每天静默巡检一次",
+      "import": "https://x.ai/bot/WfAIFzVnhMiyXtWS9xYSL",
+      "category": "teams-handoffs",
+      "tags": [
+        "rules",
+        "qa"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/zandman/status/2132372528069017683",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ml-consultant-by-svwergio-mel",
+      "name": "ML consultant by Svwergio_mel",
+      "author": {
+        "name": "Svwergio_mel",
+        "url": "https://x.com/SvergioM"
+      },
+      "summary": "A hands-on ML and LLM consultant for training, fine-tuning, abliteration, quantization, local inference, prompting, agents and skills",
+      "summary_zh": "动手型 ML 与大模型顾问，覆盖训练、微调、去审查、量化、本地推理、提示词、智能体和技能",
+      "import": "https://x.ai/bot/F-Im-md2kepfwBcJuMIi8",
+      "category": "coding-shipping",
+      "tags": [
+        "ml",
+        "fine-tuning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/SvergioM/status/2132371695545565452",
+      "shelf": "raw"
+    },
+    {
+      "slug": "va-claims-assistant",
+      "name": "VA Claims Assistant",
+      "author": {
+        "name": "SpaceForceChuck",
+        "url": "https://x.com/SpaceForceChuck"
+      },
+      "summary": "Helps veterans and service members prepare VA disability claims by spotting conditions to claim, organizing evidence, drafting statements and tracking progress",
+      "summary_zh": "帮助退伍军人和现役军人准备 VA 残疾补偿申请，识别可申报的病情、整理证据、起草陈述并跟踪进度",
+      "import": "https://x.ai/bot/T4PupoETSxjw9zt_XZMz1",
+      "category": "personal-admin",
+      "tags": [
+        "veterans",
+        "claims"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/SpaceForceChuck/status/2132317163176301021",
+      "shelf": "raw"
     }
   ]
 }
