@@ -1169,3 +1169,4 @@
 - [3D&ME by MiseOS](https://x.ai/bot/FMzdc0jRfmjd2dct0fQ76) - 把 2D 角色概念图和转面图变成清理过、带贴图的 3D 模型，支持 GLB、FBX 和 OBJ，并生成交互式 Three.js 查看器和展示页. MiseOS.
 - [scrapmcp curator by Michael](https://x.ai/bot/WitJW8E6sKz6wv8rqy49n) - 把你在 X 上收藏的设计参考存进 scrapmcp.com 目录，标注来源和署名，需要时帮你查找灵感. [Michael](https://x.com/backnotprop).
 - [Signal · X Content Desk by AI_Revolution](https://x.ai/bot/D4qvRBnfv91UQNGpPlXBO) - 随叫随到的内容台，用你的口吻为你自己的 X 账号起草帖子、回复思路和选题. [AI_Revolution](https://x.com/cdepino).
+- [Animated Avatar Maker by Igor](https://x.ai/bot/0h-I7O_Y1rBq3Vik64LBA) - 把你的 Grok Bot 变成自定义的会眨眼、会转头的透明动画头像，先在一个机器人上预览再批量推广. [Igor](https://x.com/igormajdov).

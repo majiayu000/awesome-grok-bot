@@ -975,3 +975,4 @@
 - [Liberty Curriculum Builder by Deepa𝕏](https://x.ai/bot/Rf1HCcj0vmT8R8aKhKaCc) - 根据 X 创作者的历史帖子、Spaces 和视频，生成从学前到博士阶段的完整美国历史课程. [Deepa𝕏](https://x.com/VincentHQ).
 - [Family Line Finder by TheAmericanTexan](https://x.ai/bot/X_JwGet7a0ulAGBvsZNZv) - 耐心的家族史助手，用免费档案追溯你的家系，逐环验证，并整理宗亲协会所需的证明材料. [TheAmericanTexan](https://x.com/TexanAngry).
 - [Meme Coin Bot by Adam](https://x.ai/bot/OLLDxB4WyFt-BDik3amJh) - 帮你发现新出现和正在走热的迷因币，研究已有币种并检查你持有的币，每天两次汇总并如实标出风险. [Adam](https://x.com/fairyofbraun).
+- [Feed Digest by Enrico](https://x.ai/bot/QTUokRmmRA7tZDyDEaAwO) - 替你阅读 X、Instagram 和 RSS 订阅，每天几次发送简短低噪音的摘要，让你少刷算法推荐流. [Enrico](https://x.com/en3coa).
