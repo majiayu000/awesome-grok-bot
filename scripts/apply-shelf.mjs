@@ -136,28 +136,30 @@ for (const group of byName.values()) {
   }
 }
 
-writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
-
-// Sync templates entry.json (deep-equal with catalog)
-let synced = 0;
-try {
-  for (const name of readdirSync(templatesDir)) {
-    const dir = join(templatesDir, name);
-    if (!statSync(dir).isDirectory()) continue;
-    const path = join(dir, "entry.json");
-    let fileEntry;
-    try {
-      fileEntry = JSON.parse(readFileSync(path, "utf8"));
-    } catch {
-      continue;
-    }
-    const cat = catalog.entries.find((e) => e.slug === fileEntry.slug || e.slug === name);
-    if (!cat) continue;
-    writeFileSync(path, JSON.stringify(cat, null, 2) + "\n");
-    synced++;
+// Match by directory slug, not whichever row happens to come first when
+// someone copies a template. Validate every target before the first write.
+const templates = new Map();
+for (const row of catalog.entries) {
+  if (!templateSlugs.has(row.slug)) continue;
+  const file = `templates/${row.slug}/entry.json`;
+  if (templates.has(file)) throw new Error(`${file}: duplicate catalog slug ${row.slug}`);
+  templates.set(file, row);
+}
+for (const slug of templateSlugs) {
+  const file = `templates/${slug}/entry.json`;
+  if (!templates.has(file)) throw new Error(`${file}: no catalog entry for ${slug}`);
+  let entry;
+  try {
+    entry = JSON.parse(readFileSync(join(root, file), "utf8"));
+  } catch {
+    throw new Error(`${file}: cannot read template JSON`);
   }
-} catch {
-  // no templates dir
+  if (entry?.slug !== slug) throw new Error(`${file}: expected slug ${slug}`);
+}
+
+writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
+for (const [file, entry] of templates) {
+  writeFileSync(join(root, file), JSON.stringify(entry, null, 2) + "\n");
 }
 
 const counts = { featured: 0, solid: 0, "studio-door": 0, aka: 0, raw: 0 };
@@ -200,7 +202,7 @@ console.log(
     {
       total: catalog.entries.length,
       counts,
-      templatesSynced: synced,
+      templatesSynced: templates.size,
       studioDoorsDoc: studioEntries.length > 80,
       missingFeatured,
     },

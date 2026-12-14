@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -45,6 +45,51 @@ test("tracked Life keeps its own shelf beside a different same-name studio door"
   assert.equal(synced.first_safe_task, life.first_safe_task);
   assert.equal(synced.approval_boundary, life.approval_boundary);
   assert.deepEqual(f.run(), result);
+});
+
+function templateRow(slug, category) {
+  return { slug, category, name: "Desk", import: `https://example.invalid/bot/${slug}`, summary: "Chief of staff", shelf: "raw" };
+}
+
+test("shelf sync checks template identities before writing any output", (t) => {
+  const first = templateRow("first", "coding-shipping");
+  const last = templateRow("last", "personal-admin");
+  const copied = JSON.stringify({ ...first, summary: "Unfinished edits" });
+  for (const [entries, input, reason] of [
+    [[first, last], copied, "expected slug last"],
+    [[last, first], copied, "expected slug last"],
+    [[first, last], "{", "cannot read template JSON"],
+    [[first, last], "null", "expected slug last"],
+    [[first, last], undefined, "cannot read template JSON"],
+    [[first], JSON.stringify(last), "no catalog entry for last"],
+    [[first, last, { ...last, category: first.category }], JSON.stringify(last), "duplicate catalog slug last"],
+  ]) {
+    const f = fixture(t, entries, [first, last]);
+    const path = join(f.dir, "templates", "last", "entry.json");
+    if (input === undefined) rmSync(path);
+    else writeFileSync(path, input);
+    writeFileSync(join(f.dir, "docs", "studio-doors.md"), "Previous guide");
+    const snapshot = () => ["catalog.json", "templates/first/entry.json", "templates/last/entry.json", "docs/studio-doors.md"]
+      .map((name) => existsSync(join(f.dir, name)) ? readFileSync(join(f.dir, name), "utf8") : null);
+    const before = snapshot();
+    assert.throws(() => f.run(), (err) => {
+      assert.equal(err.status, 1);
+      assert.ok(err.stderr.toString().includes(`templates/last/entry.json: ${reason}`), err.message);
+      return true;
+    });
+    assert.deepEqual(snapshot(), before);
+  }
+});
+
+test("same-name templates in different categories still sync by slug", (t) => {
+  const rows = [templateRow("first", "coding-shipping"), templateRow("last", "personal-admin")];
+  const f = fixture(t, rows, rows.map((row) => ({ ...row, summary: "Old text" })));
+  const synced = f.run();
+  assert.deepEqual(synced, rows.map((row) => ({ ...row, shelf: "studio-door" })));
+  for (const row of synced) {
+    assert.deepEqual(JSON.parse(readFileSync(join(f.dir, "templates", row.slug, "entry.json"), "utf8")), row);
+  }
+  assert.deepEqual(f.run(), synced);
 });
 
 test("pack-linked imports are protected without a template directory", (t) => {
