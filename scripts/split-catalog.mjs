@@ -1,19 +1,23 @@
 #!/usr/bin/env node
 // Move per-category catalog lines out of README.md / README.zh-CN.md into
 // catalog/<lang>/<category>.md so each README stays under GitHub's 512,000-byte
-// render cap. Idempotent: sections that already link out are left alone.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+// render cap. One-time migration: only complete, inline, single-file lists.
+// Preflight both languages before writing; leave already-split sections alone.
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { CATEGORY_META, catalogFileFor, catalogLinkLine } from "./catalog-files.mjs";
+import { CATEGORY_META, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
 const headings = new Map(Object.entries(CATEGORY_META).map(([cat, meta]) => [`## ${meta.heading}`, cat]));
 
+const files = new Map();
+const readmes = new Map();
 for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const zh = readmeName === "README.zh-CN.md";
-  const lines = readFileSync(join(root, readmeName), "utf8").split("\n");
+  const original = readFileSync(join(root, readmeName), "utf8");
+  const lines = original.split("\n");
   const out = [];
   for (let i = 0; i < lines.length; i++) {
     out.push(lines[i]);
@@ -24,15 +28,34 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
     const body = lines.slice(i + 1, j);
     const entries = body.filter((l) => l.startsWith("- ["));
     if (entries.length === 0) continue; // already split
-    const rel = catalogFileFor(category, readmeName);
     const heading = CATEGORY_META[category].heading;
-    mkdirSync(dirname(join(root, rel)), { recursive: true });
+    const label = `${readmeName}: ${heading}`;
+    const [rel, ...parts] = catalogFilesFor(category, readmeName);
+    if (parts.length) throw new Error(`${label}: cannot migrate a multi-part category`);
+    if (files.has(rel) || existsSync(join(root, rel))) {
+      throw new Error(`${label}: refusing to overwrite ${rel}`);
+    }
+    if (body.some((line) => line.trim() && !line.startsWith("- ["))) {
+      throw new Error(`${label}: cannot replace mixed content with a catalog link`);
+    }
+    const members = catalog.entries.filter((e) => e.category === category);
+    const links = new Set(entries.map((line) => line.match(/^- \[[^\]]+\]\((https:\/\/x\.ai\/bot\/[\w-]+)\) - /)?.[1]));
+    if (entries.length !== members.length || links.size !== members.length || !members.every((e) => links.has(e.import))) {
+      throw new Error(`${label}: expected the complete set of catalog shares`);
+    }
     const back = zh ? "返回 [README](../../README.zh-CN.md)" : "Back to [README](../../README.md)";
-    writeFileSync(join(root, rel), `# ${heading}\n\n${back}\n\n${entries.join("\n").replaceAll("](templates/", "](../../templates/")}\n`);
-    const count = catalog.entries.filter((e) => e.category === category).length;
-    const link = catalogLinkLine(category, readmeName, count);
+    files.set(rel, `# ${heading}\n\n${back}\n\n${entries.join("\n").replaceAll("](templates/", "](../../templates/")}\n`);
+    const link = catalogLinkLine(category, readmeName, members.length);
     out.push("", link, "");
     i = j - 1;
   }
-  writeFileSync(join(root, readmeName), out.join("\n"));
+  const updated = out.join("\n");
+  if (updated !== original) readmes.set(readmeName, updated);
 }
+
+for (const [rel, content] of files) {
+  const path = join(root, rel);
+  mkdirSync(dirname(path), { recursive: true });
+  writeFileSync(path, content, { flag: "wx" });
+}
+for (const [name, content] of readmes) writeFileSync(join(root, name), content);
