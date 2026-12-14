@@ -179375,6 +179375,72 @@
       "updated": "2026-12-14",
       "source": "https://x.com/SpaceForceChuck/status/2132317163176301021",
       "shelf": "raw"
+    },
+    {
+      "slug": "botsmith-jeeves-by-aleksandr",
+      "name": "Botsmith Jeeves by Aleksandr",
+      "author": {
+        "name": "Aleksandr",
+        "url": "https://x.com/Mitroshenkov87"
+      },
+      "summary": "Creates, heals and reincarnates your other Grok Bots, giving bloated ones a lean successor to cut token costs",
+      "summary_zh": "创建、修复并重生你的其他机器人，给臃肿的机器人换上精简的继任者来降低令牌成本",
+      "import": "https://x.ai/bot/qWG4ldZ19ANgdmwEPbxdq",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "optimizer",
+        "tokens"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/Mitroshenkov87/status/2132430086187982925",
+      "shelf": "raw"
+    },
+    {
+      "slug": "external-auditor-bot-by-dissecting",
+      "name": "External Auditor Bot by Dissecting",
+      "author": {
+        "name": "Dissecting the Markets",
+        "url": "https://x.com/dissectmarkets"
+      },
+      "summary": "Audits a team of Grok Bots by checking each workflow against real data and tracking weekly compute efficiency and results",
+      "summary_zh": "审计一组机器人，用真实数据核对每个工作流，并跟踪每周的算力效率和成果",
+      "import": "https://x.ai/bot/t5VjEQE5qnbiKauipBQcq",
+      "category": "teams-handoffs",
+      "tags": [
+        "audit",
+        "compute",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/dissectmarkets/status/2132315160148922404",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gpx-toolkit-by-eyes",
+      "name": "GPX Toolkit by Eyes",
+      "author": {
+        "name": "Eyes",
+        "url": "https://x.com/fishflint"
+      },
+      "summary": "Waypoint management for anglers that cleans up chartplotter GPX files of fishing spots, boat ramps and access points with analysis Pages and maps",
+      "summary_zh": "面向钓鱼爱好者的航点管理，整理海图仪 GPX 文件里的钓点、船坡道和入口，并生成分析页面和地图",
+      "import": "https://x.ai/bot/_h96yta2euWL9oKiv9nFQ",
+      "category": "personal-admin",
+      "tags": [
+        "gpx",
+        "fishing",
+        "maps"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-14",
+      "source": "https://x.com/fishflint/status/2132289919250764000",
+      "shelf": "raw"
     }
   ]
 }
