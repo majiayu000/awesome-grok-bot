@@ -60953,6 +60953,12 @@
     const shareUrl = 'https://x.ai/bot/' + (link ? link[1] : query);
     const cat = $('category').value;
     const shelf = $('shelf').value;
+    // The cards show labels like “Inbox & calendar”, not the category slug.
+    // Add whole-label matches only, leaving partial and free-text search intact.
+    const labelQuery = q.replace(/\s+/g, ' ');
+    const labelCategory = Array.from($('category').options ?? []).find(
+      (option) => option.value && option.text.toLowerCase() === labelQuery
+    )?.value;
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
@@ -60963,6 +60969,7 @@
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         ...(e.tags || []),
       ].join(' ').toLowerCase();
+      if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
       return hay.includes(q);
     });
   }
