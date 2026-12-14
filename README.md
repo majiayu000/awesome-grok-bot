@@ -83,6 +83,8 @@ These are `shelf=featured` in [catalog.json](catalog.json). Start with one share
 
 **[Compare 10 starters by account requirements and first task](docs/first-ten-bots.md)** — public descriptions checked on 16 Nov 2026; import and run results are explicitly marked untested.
 
+Already tried one? [Report a pass, failure, or blocker](https://github.com/majiayu000/awesome-grok-bot/issues/new?template=first-task.yml). Community reports do not change the maintainer's `verified` flag.
+
 - **[下载专家](https://x.ai/bot/z7xup0Ax1SBl2K84PELqF)** · Turns long videos and podcasts into searchable Chinese transcripts.
 - **[Online Identity Bot](https://x.ai/bot/4VEl6mp1QrsvvjTFR-qE_)** · Daily search-engine check for what is newly public about you.
 - **[AI 视频专家](https://x.ai/bot/ES3LVns98INeXAoYwef_f)** · Turns one photograph into a short, moody film clip.

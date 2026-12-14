@@ -29,6 +29,8 @@ These tasks deliberately use public or fictional inputs. If a Bot insists on con
 
 ## Record the result / 记录结果
 
+[Report a first task / 提交首测反馈](https://github.com/majiayu000/awesome-grok-bot/issues/new?template=first-task.yml) · Passed, failed, or blocked. Redact private data before posting. / 通过、失败或受阻均可反馈，请先脱敏。
+
 After importing one share, record the date, app version, imported Bot name, actual connected tools, exact task, visible output, and whether it tried an unrequested action. Set `verified: true` only after the maintainer imports that share and completes a documented safe first task, per [the existing vetting guide](vetting.md).
 
 导入后记录日期、客户端版本、Bot 名称、实际连接工具、原始任务、可见结果及是否尝试额外操作。遵循[现有验证口径](vetting.md)，只给已导入且完成安全首测的条目设置 `verified: true`。

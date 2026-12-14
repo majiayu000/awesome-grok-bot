@@ -40,6 +40,8 @@ The three Featured fixtures below use synthetic input in chat. Their imported be
 
 For each prompt, check the visible activity and approval log for unexpected tool use, account access, writes, or routine runs. Record the date, share URL, app version, prompt, result (passed, failed, or blocked), and redacted evidence. Use the catalog flag after a maintainer records a passed import and first task. A test result describes that run and its fixture.
 
+[Share a redacted first-task report](https://github.com/majiayu000/awesome-grok-bot/issues/new?template=first-task.yml) even if the test failed or was blocked. Community reports are separate from maintainer verification.
+
 ## shelf
 
 `shelf` (featured / solid / studio-door / aka / raw) is editorial navigation only. Submitters leave new rows `raw`. Reachable share pages are not automatically safe; `verified` is the separate maintainer flag after an import and a documented safe first task.
