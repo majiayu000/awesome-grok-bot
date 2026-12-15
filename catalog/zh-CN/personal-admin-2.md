@@ -464,3 +464,4 @@
 - [Personal Trainer](https://x.ai/bot/KA8cAlmy8lwfMMRpaFw00) - 通过聊天记录饮食和训练的私人教练与健康教练，按你的日程、器械和伤病情况制定训练计划. Unknown.
 - [VA Claims Assistant](https://x.ai/bot/T4PupoETSxjw9zt_XZMz1) - 帮助退伍军人和现役军人准备 VA 残疾补偿申请，识别可申报的病情、整理证据、起草陈述并跟踪进度. [SpaceForceChuck](https://x.com/SpaceForceChuck).
 - [GPX Toolkit by Eyes](https://x.ai/bot/_h96yta2euWL9oKiv9nFQ) - 面向钓鱼爱好者的航点管理，整理海图仪 GPX 文件里的钓点、船坡道和入口，并生成分析页面和地图. [Eyes](https://x.com/fishflint).
+- [Dear Ed, Fix the Wi-Fi by David](https://x.ai/bot/-SMeeJqZGgW_wg3Ba_IPw) - 写给受够了机上 Wi-Fi 的达美乘客，每次飞行后的早晨起草一封请达美 CEO 改用 Starlink 的短信. [David](https://x.com/davidhuey).

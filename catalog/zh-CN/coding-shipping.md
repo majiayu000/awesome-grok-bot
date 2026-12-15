@@ -1009,3 +1009,4 @@
 - [LokiBot by Tenacious221](https://x.ai/bot/yWC9BYzYfEtBcTh_UMRp2) - 把闲置电脑变成本地工作台，繁重和重复的任务先用你自己的硬件处理，必要时才回退到云端，并提供面向新手、以安全为先的搭建指导. [Tenacious221](https://x.com/tenacious221).
 - [Quota Orchestrator](https://x.ai/bot/ArN-jw8hEd_MVOEwqao1v) - 追踪你的 Claude、ChatGPT、OpenCode、Google AI 和 Grok Bot 订阅剩余额度，把繁重任务交给仍有余量的那一个. [Refik Berkol](https://x.com/refikberkol).
 - [ML consultant by Svwergio_mel](https://x.ai/bot/F-Im-md2kepfwBcJuMIi8) - 动手型 ML 与大模型顾问，覆盖训练、微调、去审查、量化、本地推理、提示词、智能体和技能. [Svwergio_mel](https://x.com/SvergioM).
+- [Bender by William](https://x.ai/bot/fpa7ix9-P0D3_tOWDCY9T) - 机械工程和金属加工搭档，负责螺栓与焊缝选型、公差叠加、GD&T 图纸审查、可制造性检查和 CAD 零件. [William](https://x.com/BaileyWilliamA).

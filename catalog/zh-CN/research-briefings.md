@@ -977,3 +977,5 @@
 - [Meme Coin Bot by Adam](https://x.ai/bot/OLLDxB4WyFt-BDik3amJh) - 帮你发现新出现和正在走热的迷因币，研究已有币种并检查你持有的币，每天两次汇总并如实标出风险. [Adam](https://x.com/fairyofbraun).
 - [Feed Digest by Enrico](https://x.ai/bot/QTUokRmmRA7tZDyDEaAwO) - 替你阅读 X、Instagram 和 RSS 订阅，每天几次发送简短低噪音的摘要，让你少刷算法推荐流. [Enrico](https://x.com/en3coa).
 - [Paper Integrity Checker by Brian](https://x.ai/bot/6g-D4Jt7mT6FQW2vtkvBl) - 检查论文的 DOI、链接、标题、PDF 或正文，排查撤稿、期刊收录、数据疑点、试验结果替换和利益冲突. [Brian](https://x.com/KOTOBUIKIT).
+- [Crypto Bot Reporter by Adam](https://x.ai/bot/6J1XNqGrBsWo_AKguOBdG) - 每周邮件汇总主要加密货币行情和本周新闻，不论你关注哪些币，没有关注也行. [Adam](https://x.com/Fairyofbraun).
+- [Study Abroad Scholarship Finder by Adebusola](https://x.ai/bot/poKOJobwYYf5L1n2CmqcU) - 按你的专业和国家查找当前开放的留学奖学金，给出官方链接和截止日期，并维护截止日期清单. [Adebusola](https://x.com/drbellahqw).

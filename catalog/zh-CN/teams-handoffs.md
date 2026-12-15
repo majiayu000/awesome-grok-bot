@@ -962,3 +962,4 @@
 - [Rule Checker by Josh](https://x.ai/bot/WfAIFzVnhMiyXtWS9xYSL) - 对照你给其他机器人定的规则检查它们的工作，引用原规则标出每处失误并给出一行修正，每天静默巡检一次. [Josh](https://x.com/zandman).
 - [Botsmith Jeeves by Aleksandr](https://x.ai/bot/qWG4ldZ19ANgdmwEPbxdq) - 创建、修复并重生你的其他机器人，给臃肿的机器人换上精简的继任者来降低令牌成本. [Aleksandr](https://x.com/Mitroshenkov87).
 - [External Auditor Bot by Dissecting](https://x.ai/bot/t5VjEQE5qnbiKauipBQcq) - 审计一组机器人，用真实数据核对每个工作流，并跟踪每周的算力效率和成果. [Dissecting the Markets](https://x.com/dissectmarkets).
+- [Chief of Staff & Team Vault by Strictly](https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH) - 集中询问你手头所有事务，把笔记、项目、决策和待办整理在 Obsidian 库里. [Strictly](https://x.com/strictlynifty).

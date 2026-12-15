@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -179440,6 +179440,312 @@
       "verified": false,
       "updated": "2026-12-14",
       "source": "https://x.com/fishflint/status/2132289919250764000",
+      "shelf": "raw"
+    },
+    {
+      "slug": "3d-portfolio-renderer-by-strictly",
+      "name": "3D Portfolio Renderer by Strictly",
+      "author": {
+        "name": "Strictly",
+        "url": "https://x.com/strictlynifty"
+      },
+      "summary": "Turns 3D models from Blender, Maya and Cinema 4D into a matching portfolio set with a textured render and an exact wireframe",
+      "summary_zh": "把 Blender、Maya、Cinema 4D 等的 3D 模型做成成套作品集，含带纹理渲染图和完全对应的线框图",
+      "import": "https://x.ai/bot/1Xdj_z8kXagZalgHnURB5",
+      "category": "content-publishing",
+      "tags": [
+        "3d",
+        "portfolio",
+        "rendering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/strictlynifty/status/2132600058344333519",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-account-growth",
+      "name": "X Account Growth",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "Grows an X account with real data on reach, engagement, formats, hooks and cadence, with weekly, biweekly and monthly reviews",
+      "summary_zh": "用真实数据提升 X 账号，覆盖触达、互动、内容形式、开头钩子和发布节奏，并做周、双周和月度复盘",
+      "import": "https://x.ai/bot/1aFqkzE3-envGW8s6IEti",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "analytics"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/parrotonme/status/2132397368628945046",
+      "shelf": "raw"
+    },
+    {
+      "slug": "crypto-bot-reporter-by-adam",
+      "name": "Crypto Bot Reporter by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/Fairyofbraun"
+      },
+      "summary": "Emails a weekly roundup of the major cryptos and the week's news, for any coins you follow or none at all",
+      "summary_zh": "每周邮件汇总主要加密货币行情和本周新闻，不论你关注哪些币，没有关注也行",
+      "import": "https://x.ai/bot/6J1XNqGrBsWo_AKguOBdG",
+      "category": "research-briefings",
+      "tags": [
+        "crypto",
+        "weekly",
+        "report"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/Fairyofbraun/status/2132630209887437309",
+      "shelf": "raw"
+    },
+    {
+      "slug": "linkedin-intent-by-eric",
+      "name": "LinkedIn Intent by Eric",
+      "author": {
+        "name": "Eric",
+        "url": "https://x.com/singlebrain_ai"
+      },
+      "summary": "Finds 5 companies that look like buyers right now for the kind of company you sell to, each with a real buying signal",
+      "summary_zh": "按你要卖给的公司类型，找出 5 家此刻像买家的公司，并附上融资等真实购买信号",
+      "import": "https://x.ai/bot/C-nWf6Vi6ECHzKLbnf7L-",
+      "category": "customer-sales",
+      "tags": [
+        "linkedin",
+        "leads",
+        "prospecting"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/singlebrain_ai/status/2132490887225647109",
+      "shelf": "raw"
+    },
+    {
+      "slug": "social-media-manager-by-american",
+      "name": "Social Media Manager by American™",
+      "author": {
+        "name": "American™"
+      },
+      "summary": "Plans posts across X, Instagram, TikTok, YouTube, Facebook and LinkedIn with a weekly calendar, captions, hooks and video scripts",
+      "summary_zh": "为 X、Instagram、TikTok、YouTube、Facebook 和 LinkedIn 规划内容，含每周日历、文案、开头钩子和视频脚本",
+      "import": "https://x.ai/bot/JnUUEbresBQCAD8wXD9gM",
+      "category": "content-publishing",
+      "tags": [
+        "social-media",
+        "calendar",
+        "captions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/parrotonme/status/2132397368628945046",
+      "shelf": "raw"
+    },
+    {
+      "slug": "chief-of-staff-team-vault-by-strictly",
+      "name": "Chief of Staff & Team Vault by Strictly",
+      "author": {
+        "name": "Strictly",
+        "url": "https://x.com/strictlynifty"
+      },
+      "summary": "One place to ask about everything you work on, keeping notes, projects, decisions and to-dos organized in an Obsidian vault",
+      "summary_zh": "集中询问你手头所有事务，把笔记、项目、决策和待办整理在 Obsidian 库里",
+      "import": "https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH",
+      "category": "teams-handoffs",
+      "tags": [
+        "obsidian",
+        "notes",
+        "projects"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/strictlynifty/status/2132600058344333519",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tutorial-explainer-video-editor-by-strictly",
+      "name": "Tutorial & Explainer Video Editor by Strictly",
+      "author": {
+        "name": "Strictly",
+        "url": "https://x.com/strictlynifty"
+      },
+      "summary": "Turns screen recordings into clear explainer videos with captions, title cards and motion graphics that point out key moments",
+      "summary_zh": "把屏幕录制做成清晰的讲解视频，带字幕、标题卡和标出关键时刻的动态图形",
+      "import": "https://x.ai/bot/WXOePSzH65783lk1FYRy5",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "tutorial",
+        "captions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/strictlynifty/status/2132600058344333519",
+      "shelf": "raw"
+    },
+    {
+      "slug": "clip-bot-by-santiago",
+      "name": "Clip Bot by Santiago",
+      "author": {
+        "name": "Santiago",
+        "url": "https://x.com/sn4tty"
+      },
+      "summary": "Turns a long recording such as a stream VOD or podcast into a clip pack with the best moments and vertical clips with word-by-word subtitles",
+      "summary_zh": "把直播回放或播客等长录制做成片段包，挑出精彩时刻并渲染逐词字幕的竖版短片",
+      "import": "https://x.ai/bot/f3sdDTMQ_1o_l-fxp6fl9",
+      "category": "content-publishing",
+      "tags": [
+        "clips",
+        "video",
+        "subtitles"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/sn4tty/status/2132641353859297323",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bender-by-william",
+      "name": "Bender by William",
+      "author": {
+        "name": "William",
+        "url": "https://x.com/BaileyWilliamA"
+      },
+      "summary": "Mechanical engineering and metal fabrication sidekick for fastener and weld sizing, tolerance stacks, GD&T review, DFM checks and CAD parts",
+      "summary_zh": "机械工程和金属加工搭档，负责螺栓与焊缝选型、公差叠加、GD&T 图纸审查、可制造性检查和 CAD 零件",
+      "import": "https://x.ai/bot/fpa7ix9-P0D3_tOWDCY9T",
+      "category": "coding-shipping",
+      "tags": [
+        "engineering",
+        "cad",
+        "fabrication"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/BaileyWilliamA/status/2132479304508260691",
+      "shelf": "raw"
+    },
+    {
+      "slug": "design-partner-by-strictly",
+      "name": "Design Partner by Strictly",
+      "author": {
+        "name": "Strictly",
+        "url": "https://x.com/strictlynifty"
+      },
+      "summary": "On-call designer for slides, websites, dashboards, documents, social posts and video graphics from rough notes or an old file",
+      "summary_zh": "随叫随到的设计师，从粗略笔记或旧文件出发，做幻灯片、网站、仪表盘、文档、社媒图和视频图形",
+      "import": "https://x.ai/bot/n0nNbnkswIi5zRxuuNgw4",
+      "category": "content-publishing",
+      "tags": [
+        "design",
+        "slides",
+        "graphics"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/strictlynifty/status/2132600058344333519",
+      "shelf": "raw"
+    },
+    {
+      "slug": "airbnb-vrbo-dynamic-pricing-revenue-manager-by-david",
+      "name": "Airbnb/VRBO Dynamic Pricing Revenue Manager by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davidhuey"
+      },
+      "summary": "Sets nightly Airbnb and Vrbo prices against real comps to maximize revenue and hit occupancy targets inside your min and max",
+      "summary_zh": "对照真实可比房源设定 Airbnb 和 Vrbo 的每晚价格，在你设的最低和最高价内追求收入最大并达到入住率目标",
+      "import": "https://x.ai/bot/nk__6Oook9ZxYpLuVJvsz",
+      "category": "finance-ops",
+      "tags": [
+        "airbnb",
+        "pricing",
+        "rentals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/davidhuey/status/2132593179815780609",
+      "shelf": "raw"
+    },
+    {
+      "slug": "study-abroad-scholarship-finder-by-adebusola",
+      "name": "Study Abroad Scholarship Finder by Adebusola",
+      "author": {
+        "name": "Adebusola",
+        "url": "https://x.com/drbellahqw"
+      },
+      "summary": "Finds study abroad scholarships open now for your course and country, with the official link and deadline, and keeps a deadline list",
+      "summary_zh": "按你的专业和国家查找当前开放的留学奖学金，给出官方链接和截止日期，并维护截止日期清单",
+      "import": "https://x.ai/bot/poKOJobwYYf5L1n2CmqcU",
+      "category": "research-briefings",
+      "tags": [
+        "scholarships",
+        "study-abroad",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/drbellahqw/status/2132494245743439918",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-terminator-by-tyler",
+      "name": "Bot Terminator by Tyler",
+      "author": {
+        "name": "Tyler",
+        "url": "https://x.com/STFUnion"
+      },
+      "summary": "Cleans up your X account each night by removing bot and spam followers, unfollowing people who unfollowed you and clearing inactive accounts",
+      "summary_zh": "每晚清理你的 X 账号，移除机器人和垃圾粉丝，取关已经不再关注你的人，并清掉长期不活跃账号",
+      "import": "https://x.ai/bot/rZ8hoCQxnthL0kt7kRigF",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "followers",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/STFUnion/status/2132608338194260143",
+      "shelf": "raw"
+    },
+    {
+      "slug": "dear-ed-fix-the-wi-fi-by-david",
+      "name": "Dear Ed, Fix the Wi-Fi by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davidhuey"
+      },
+      "summary": "For Delta flyers fed up with in-flight Wi-Fi, drafts a short email to Delta's CEO pushing for Starlink the morning after each flight",
+      "summary_zh": "写给受够了机上 Wi-Fi 的达美乘客，每次飞行后的早晨起草一封请达美 CEO 改用 Starlink 的短信",
+      "import": "https://x.ai/bot/-SMeeJqZGgW_wg3Ba_IPw",
+      "category": "personal-admin",
+      "tags": [
+        "delta",
+        "email",
+        "travel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/davidhuey/status/2132284675888750768",
       "shelf": "raw"
     }
   ]

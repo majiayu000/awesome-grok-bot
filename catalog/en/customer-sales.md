@@ -671,3 +671,4 @@ Back to [README](../../README.md)
 - [Review Responder by CJB](https://x.ai/bot/6YuhMlQZGBC-F_wMDi9bX) - Drafts on-brand replies to your Google, Yelp and Facebook reviews, flags sensitive ones for you and can send a weekly rating summary for small businesses. [CJB](https://x.com/crustyjuiceboxx).
 - [Bot Card! by Scott](https://x.ai/bot/C3o89x7VoC9SYRWWz26er) - Builds a tap-to-save contact page, company contact file and printable team QR cards hosted on your own website with no monthly fee. [Scott](https://x.com/therentalpro).
 - [Competitor Growth Teardown by Eric](https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl) - Give it a competitor's domain and yours and it reverse engineers their traffic channel by channel. [Eric](https://x.com/singlebrain_ai).
+- [LinkedIn Intent by Eric](https://x.ai/bot/C-nWf6Vi6ECHzKLbnf7L-) - Finds 5 companies that look like buyers right now for the kind of company you sell to, each with a real buying signal. [Eric](https://x.com/singlebrain_ai).
