@@ -180011,6 +180011,50 @@
       "updated": "2026-12-15",
       "source": "https://x.com/AndrewSchaefer/status/2132710950645923870",
       "shelf": "raw"
+    },
+    {
+      "slug": "task-master-by-toa",
+      "name": "Task Master by Toa",
+      "author": {
+        "name": "Toa",
+        "url": "https://x.com/DannyGrok"
+      },
+      "summary": "Free boss bot for small business owners that keeps one task list, hands jobs to helper bots, sends a short morning brief and asks before anything goes out",
+      "summary_zh": "给不会写代码的小企业主用的免费总管机器人，维护一份任务清单，把工作交给助手机器人，每天早上发简短简报，内容发出前先问你",
+      "import": "https://x.ai/bot/CPKiimBBlAChD9imDpa-X",
+      "category": "teams-handoffs",
+      "tags": [
+        "tasks",
+        "delegation",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/DannyGrok/status/2132808259585167816",
+      "shelf": "raw"
+    },
+    {
+      "slug": "iphone-home-screen-organizer-by-tayyare79",
+      "name": "iPhone Home Screen Organizer by tayyare79",
+      "author": {
+        "name": "tayyare79",
+        "url": "https://x.com/tayyare1"
+      },
+      "summary": "Sorts your iPhone Home Screen into tidy category folders from your Mac over USB, with no jailbreak, a backup and a preview before every change",
+      "summary_zh": "通过 USB 从 Mac 把 iPhone 主屏幕整理成清晰的分类文件夹，无需越狱，改动前先备份并给出预览",
+      "import": "https://x.ai/bot/L42Ju5Att_t_SrMXykIHT",
+      "category": "personal-admin",
+      "tags": [
+        "iphone",
+        "organizer",
+        "mac"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/tayyare1/status/2132786117846143105",
+      "shelf": "raw"
     }
   ]
 }

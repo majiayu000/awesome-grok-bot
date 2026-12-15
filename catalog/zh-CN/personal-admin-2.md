@@ -469,3 +469,4 @@
 - [Freebie Scout by Anurag](https://x.ai/bot/BUTEZEbRscsXwt8lYrgwc) - 找出值得领的免费 AI 额度、优惠码和工具福利，按价值排序、检查是否有骗局，并在到期前提醒你. [Anurag](https://x.com/atldesipm).
 - [Road Trip Ranger by Anurag](https://x.ai/bot/lhkOXkB7u0BdgELyVwNOE) - 面向美国家庭的自驾副驾，按孩子节奏安排行车日，找干净的洗手间、餐饮和加油或充电点，路上随时帮忙. [Anurag](https://x.com/atldesipm).
 - [Publix Deal Goblin by Andrew](https://x.ai/bot/-yyrQk6QlJiqPVJsUM7d0) - 每周帮你找 Publix 优惠，自动领电子券，并把买一送一、特价和补货券对上你真正会买的东西. [Andrew](https://x.com/AndrewSchaefer).
+- [iPhone Home Screen Organizer by tayyare79](https://x.ai/bot/L42Ju5Att_t_SrMXykIHT) - 通过 USB 从 Mac 把 iPhone 主屏幕整理成清晰的分类文件夹，无需越狱，改动前先备份并给出预览. [tayyare79](https://x.com/tayyare1).

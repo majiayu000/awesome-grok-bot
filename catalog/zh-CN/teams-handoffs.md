@@ -963,3 +963,4 @@
 - [Botsmith Jeeves by Aleksandr](https://x.ai/bot/qWG4ldZ19ANgdmwEPbxdq) - 创建、修复并重生你的其他机器人，给臃肿的机器人换上精简的继任者来降低令牌成本. [Aleksandr](https://x.com/Mitroshenkov87).
 - [External Auditor Bot by Dissecting](https://x.ai/bot/t5VjEQE5qnbiKauipBQcq) - 审计一组机器人，用真实数据核对每个工作流，并跟踪每周的算力效率和成果. [Dissecting the Markets](https://x.com/dissectmarkets).
 - [Chief of Staff & Team Vault by Strictly](https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH) - 集中询问你手头所有事务，把笔记、项目、决策和待办整理在 Obsidian 库里. [Strictly](https://x.com/strictlynifty).
+- [Task Master by Toa](https://x.ai/bot/CPKiimBBlAChD9imDpa-X) - 给不会写代码的小企业主用的免费总管机器人，维护一份任务清单，把工作交给助手机器人，每天早上发简短简报，内容发出前先问你. [Toa](https://x.com/DannyGrok).
