@@ -672,3 +672,4 @@ Back to [README](../../README.md)
 - [Bot Card! by Scott](https://x.ai/bot/C3o89x7VoC9SYRWWz26er) - Builds a tap-to-save contact page, company contact file and printable team QR cards hosted on your own website with no monthly fee. [Scott](https://x.com/therentalpro).
 - [Competitor Growth Teardown by Eric](https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl) - Give it a competitor's domain and yours and it reverse engineers their traffic channel by channel. [Eric](https://x.com/singlebrain_ai).
 - [LinkedIn Intent by Eric](https://x.ai/bot/C-nWf6Vi6ECHzKLbnf7L-) - Finds 5 companies that look like buyers right now for the kind of company you sell to, each with a real buying signal. [Eric](https://x.com/singlebrain_ai).
+- [Curb Appeal Quote Desk by Pablo](https://x.ai/bot/xxW_4id_IIbnjKv4sEEDQ) - Turns a homeowner's photo or address into a before-and-after concept, a priced estimate from your own price book and a one-page proposal you approve. [Pablo](https://x.com/KonectEaze).

@@ -820,3 +820,4 @@
 - [Tally · Bills and Renewals Watcher by AI_Revolution](https://x.ai/bot/PuVzgeYMgYA4_JVCUDila) - 维护只读的账单和订阅清单，提醒即将到来的续费、重复扣款、异常金额和试用期. [AI_Revolution](https://x.com/cdepino).
 - [Enterprise Vendor Management by Matt](https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ) - 购买前先判断 Grok Bot 能否胜任，按风险等级引入供应商，审计续约并核实退场流程. [Matt](https://x.com/trader_snow).
 - [Airbnb/VRBO Dynamic Pricing Revenue Manager by David](https://x.ai/bot/nk__6Oook9ZxYpLuVJvsz) - 对照真实可比房源设定 Airbnb 和 Vrbo 的每晚价格，在你设的最低和最高价内追求收入最大并达到入住率目标. [David](https://x.com/davidhuey).
+- [Covered: Subcontractor COI & Lien Waiver Tracker by Evan](https://x.ai/bot/CTIabIndGgAS3Y9-LoUz4) - 给承包商和物业经理用的分包商合规跟踪，按你的要求核对每家分包的保险证明，并标出缺口. [Evan](https://x.com/EvanTheBuilder).

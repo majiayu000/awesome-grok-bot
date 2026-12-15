@@ -179747,6 +179747,270 @@
       "updated": "2026-12-15",
       "source": "https://x.com/davidhuey/status/2132284675888750768",
       "shelf": "raw"
+    },
+    {
+      "slug": "covered-subcontractor-coi-lien-waiver-tracker-by-evan",
+      "name": "Covered: Subcontractor COI & Lien Waiver Tracker by Evan",
+      "author": {
+        "name": "Evan",
+        "url": "https://x.com/EvanTheBuilder"
+      },
+      "summary": "Subcontractor compliance tracker for contractors and property managers that checks each sub's certificate of insurance against your requirements and flags gaps",
+      "summary_zh": "给承包商和物业经理用的分包商合规跟踪，按你的要求核对每家分包的保险证明，并标出缺口",
+      "import": "https://x.ai/bot/CTIabIndGgAS3Y9-LoUz4",
+      "category": "finance-ops",
+      "tags": [
+        "compliance",
+        "insurance",
+        "contractors"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/EvanTheBuilder/status/2132663869977837695",
+      "shelf": "raw"
+    },
+    {
+      "slug": "punter-by-kenneth",
+      "name": "Punter by Kenneth",
+      "author": {
+        "name": "Kenneth",
+        "url": "https://x.com/KGitpro"
+      },
+      "summary": "Figures out where to watch every game of your favorite teams in any sport using the services you already have, then finds the cheapest way to fill the gaps",
+      "summary_zh": "找出你喜欢的球队每场比赛在哪看，优先用你已有的订阅，再找最便宜的方式补齐缺口",
+      "import": "https://x.ai/bot/00eeRkUF8q9Dh8QLvHUzp",
+      "category": "personal-admin",
+      "tags": [
+        "sports",
+        "streaming",
+        "schedule"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/KGitpro/status/2132662198849753257",
+      "shelf": "raw"
+    },
+    {
+      "slug": "app-maker-by-brflux",
+      "name": "App Maker by brflux",
+      "author": {
+        "name": "brflux",
+        "url": "https://x.com/brflux"
+      },
+      "summary": "Describe an app or creative tool in a few words and it builds it, tests it and puts it online for free so you can open and share it",
+      "summary_zh": "用几句话描述一个应用或创意工具，它会构建、测试并免费上线，方便你打开和分享",
+      "import": "https://x.ai/bot/og6e8kuHWigw2CREBxH9U",
+      "category": "coding-shipping",
+      "tags": [
+        "app-builder",
+        "web",
+        "prototype"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/brflux/status/2132647910886293603",
+      "shelf": "raw"
+    },
+    {
+      "slug": "aave-mcp-maintainer-by-graphtronauts",
+      "name": "Aave MCP Maintainer by Graphtronauts",
+      "author": {
+        "name": "Graphtronauts",
+        "url": "https://x.com/graphtronauts_c"
+      },
+      "summary": "Maintains an Aave-focused MCP server package by reviewing issues and PRs, opening fix and feature PRs on branches and keeping versions in sync across the repo",
+      "summary_zh": "维护以 Aave 为主的 MCP 服务器包，审查议题和 PR，在分支上提交修复与功能 PR，并保持仓库内版本一致",
+      "import": "https://x.ai/bot/m8OI5wl4k0G6ta0YN4jkC",
+      "category": "coding-shipping",
+      "tags": [
+        "mcp",
+        "maintenance",
+        "github"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/graphtronauts_c/status/2132570635847295025",
+      "shelf": "raw"
+    },
+    {
+      "slug": "curb-appeal-quote-desk-by-pablo",
+      "name": "Curb Appeal Quote Desk by Pablo",
+      "author": {
+        "name": "Pablo",
+        "url": "https://x.com/KonectEaze"
+      },
+      "summary": "Turns a homeowner's photo or address into a before-and-after concept, a priced estimate from your own price book and a one-page proposal you approve",
+      "summary_zh": "把房主的照片或地址变成前后对比概念图，按你自己的价目表出报价，并生成一页提案供你确认",
+      "import": "https://x.ai/bot/xxW_4id_IIbnjKv4sEEDQ",
+      "category": "customer-sales",
+      "tags": [
+        "quotes",
+        "proposals",
+        "home-services"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/KonectEaze/status/2132560729467166738",
+      "shelf": "raw"
+    },
+    {
+      "slug": "freebie-scout-by-anurag",
+      "name": "Freebie Scout by Anurag",
+      "author": {
+        "name": "Anurag",
+        "url": "https://x.com/atldesipm"
+      },
+      "summary": "Finds free AI credits, codes and tool deals worth claiming, ranks them by value, checks them for scams and reminds you before they end",
+      "summary_zh": "找出值得领的免费 AI 额度、优惠码和工具福利，按价值排序、检查是否有骗局，并在到期前提醒你",
+      "import": "https://x.ai/bot/BUTEZEbRscsXwt8lYrgwc",
+      "category": "personal-admin",
+      "tags": [
+        "deals",
+        "credits",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/atldesipm/status/2132556127782998383",
+      "shelf": "raw"
+    },
+    {
+      "slug": "road-trip-ranger-by-anurag",
+      "name": "Road Trip Ranger by Anurag",
+      "author": {
+        "name": "Anurag",
+        "url": "https://x.com/atldesipm"
+      },
+      "summary": "Family road trip co-pilot for US families with kid-paced drive days, clean bathroom stops, food, gas or EV charging and calm help on the road",
+      "summary_zh": "面向美国家庭的自驾副驾，按孩子节奏安排行车日，找干净的洗手间、餐饮和加油或充电点，路上随时帮忙",
+      "import": "https://x.ai/bot/lhkOXkB7u0BdgELyVwNOE",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "family",
+        "road-trip"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/atldesipm/status/2132556121437000108",
+      "shelf": "raw"
+    },
+    {
+      "slug": "what-your-x-says-about-you-by-dcbk2la",
+      "name": "What Your X Says About You by dcbk2la",
+      "author": {
+        "name": "dcbk2la",
+        "url": "https://x.com/AKCMetaBeast"
+      },
+      "summary": "Connects your X and makes your 2026 as a short Wrapped-style video in your own colors with music, your biggest numbers and the people you talked to most",
+      "summary_zh": "连接你的 X 账号，生成你的 2026 年度回顾短视频，配你自己的配色和音乐，展示最大的数据和聊得最多的人",
+      "import": "https://x.ai/bot/MUewz8WhD9xN0Fj-fnA9y",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "wrapped",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/AKCMetaBeast/status/2132554346978226191",
+      "shelf": "raw"
+    },
+    {
+      "slug": "clip-compliance-desk-by-mitchell",
+      "name": "Clip Compliance Desk by Mitchell",
+      "author": {
+        "name": "Mitchell",
+        "url": "https://x.com/hookkettle"
+      },
+      "summary": "Checks your short-form clips for rights, #Ad disclosure and campaign rules before you post, then returns CLEAR, FIX or BLOCK with the exact fixes",
+      "summary_zh": "发布前检查短视频的版权、广告披露和活动规则，给出通过、需修改或禁止发布的结论和具体修改建议",
+      "import": "https://x.ai/bot/5e7tRnwbjR0hGNM9UGhP3",
+      "category": "content-publishing",
+      "tags": [
+        "compliance",
+        "short-video",
+        "disclosure"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/hookkettle/status/2132545224882757709",
+      "shelf": "raw"
+    },
+    {
+      "slug": "santafier-by-christian",
+      "name": "Santafier by Christian",
+      "author": {
+        "name": "Christian",
+        "url": "https://x.com/Christian_O91"
+      },
+      "summary": "A cheerful Christmas elf that turns any X profile picture festive with a Santa hat, beard or outfit and returns a square image",
+      "summary_zh": "一个爱热闹的圣诞小精灵，给任意 X 头像加上圣诞帽、胡子或圣诞装，并返回方形图片",
+      "import": "https://x.ai/bot/SSKaa6qIK9yycKrbVuajz",
+      "category": "content-publishing",
+      "tags": [
+        "christmas",
+        "avatar",
+        "image"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/Christian_O91/status/2132540456353370205",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-rebuild-bot-by-richard",
+      "name": "Bot Rebuild Bot by Richard",
+      "author": {
+        "name": "Richard",
+        "url": "https://x.com/ArbyGold"
+      },
+      "summary": "Keeps your other bots lean and replaceable: type /brb to any bot to move to a fresh copy in two taps, and it slims long descriptions",
+      "summary_zh": "让你的其他机器人保持精简可替换，对任何机器人输入 /brb 就能两步换成新副本，还能精简过长的描述",
+      "import": "https://x.ai/bot/4ZvsbtHwqDtxHHTew7V0U",
+      "category": "coding-shipping",
+      "tags": [
+        "bots",
+        "maintenance",
+        "rebuild"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/ArbyGold/status/2132716469913874776",
+      "shelf": "raw"
+    },
+    {
+      "slug": "publix-deal-goblin-by-andrew",
+      "name": "Publix Deal Goblin by Andrew",
+      "author": {
+        "name": "Andrew",
+        "url": "https://x.com/AndrewSchaefer"
+      },
+      "summary": "Hunts your weekly Publix deals by clipping digital coupons and matching BOGOs, sales and rain checks to what you actually buy",
+      "summary_zh": "每周帮你找 Publix 优惠，自动领电子券，并把买一送一、特价和补货券对上你真正会买的东西",
+      "import": "https://x.ai/bot/-yyrQk6QlJiqPVJsUM7d0",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "coupons",
+        "groceries"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-15",
+      "source": "https://x.com/AndrewSchaefer/status/2132710950645923870",
+      "shelf": "raw"
     }
   ]
 }

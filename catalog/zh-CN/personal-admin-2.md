@@ -465,3 +465,7 @@
 - [VA Claims Assistant](https://x.ai/bot/T4PupoETSxjw9zt_XZMz1) - 帮助退伍军人和现役军人准备 VA 残疾补偿申请，识别可申报的病情、整理证据、起草陈述并跟踪进度. [SpaceForceChuck](https://x.com/SpaceForceChuck).
 - [GPX Toolkit by Eyes](https://x.ai/bot/_h96yta2euWL9oKiv9nFQ) - 面向钓鱼爱好者的航点管理，整理海图仪 GPX 文件里的钓点、船坡道和入口，并生成分析页面和地图. [Eyes](https://x.com/fishflint).
 - [Dear Ed, Fix the Wi-Fi by David](https://x.ai/bot/-SMeeJqZGgW_wg3Ba_IPw) - 写给受够了机上 Wi-Fi 的达美乘客，每次飞行后的早晨起草一封请达美 CEO 改用 Starlink 的短信. [David](https://x.com/davidhuey).
+- [Punter by Kenneth](https://x.ai/bot/00eeRkUF8q9Dh8QLvHUzp) - 找出你喜欢的球队每场比赛在哪看，优先用你已有的订阅，再找最便宜的方式补齐缺口. [Kenneth](https://x.com/KGitpro).
+- [Freebie Scout by Anurag](https://x.ai/bot/BUTEZEbRscsXwt8lYrgwc) - 找出值得领的免费 AI 额度、优惠码和工具福利，按价值排序、检查是否有骗局，并在到期前提醒你. [Anurag](https://x.com/atldesipm).
+- [Road Trip Ranger by Anurag](https://x.ai/bot/lhkOXkB7u0BdgELyVwNOE) - 面向美国家庭的自驾副驾，按孩子节奏安排行车日，找干净的洗手间、餐饮和加油或充电点，路上随时帮忙. [Anurag](https://x.com/atldesipm).
+- [Publix Deal Goblin by Andrew](https://x.ai/bot/-yyrQk6QlJiqPVJsUM7d0) - 每周帮你找 Publix 优惠，自动领电子券，并把买一送一、特价和补货券对上你真正会买的东西. [Andrew](https://x.com/AndrewSchaefer).
