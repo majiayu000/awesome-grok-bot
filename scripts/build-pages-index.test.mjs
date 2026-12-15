@@ -181,6 +181,22 @@ test("missing or duplicate HTML count and section anchors fail without writes", 
   }
 });
 
+test("snapshot days must exist in the calendar before publication", (t) => {
+  const f = fixture(t);
+  for (const [generated, day] of [
+    ["2026-02-29", ""], ["2026-04-31", ""], ["1900-02-29", ""],
+    [["2024-02-29"], ""], ["2000-02-29", "2000-02-29"],
+  ]) {
+    f.write("catalog.json", JSON.stringify({ entries: [], generated }));
+    const run = f.run();
+    assert.equal(run.status, 0, run.stderr);
+    assert.equal(JSON.parse(f.read("docs/catalog-index.json")).generated, day);
+    assert.ok(f.read("docs/index.html").includes(`<span id="snapshotDate">${day || "—"}</span>`));
+    assert.ok(f.read("README.md").includes("Catalog snapshot · " + (day || "date unavailable")));
+    assert.ok(f.read("README.zh-CN.md").includes("目录快照 · " + (day || "日期未记录")));
+  }
+});
+
 test("an omitted catalog date builds and checks identically across UTC days", (t) => {
   const f = fixture(t);
   const catalog = JSON.parse(f.read("catalog.json"));
