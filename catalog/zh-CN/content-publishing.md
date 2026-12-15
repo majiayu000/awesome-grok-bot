@@ -1177,3 +1177,6 @@
 - [Clip Bot by Santiago](https://x.ai/bot/f3sdDTMQ_1o_l-fxp6fl9) - 把直播回放或播客等长录制做成片段包，挑出精彩时刻并渲染逐词字幕的竖版短片. [Santiago](https://x.com/sn4tty).
 - [Design Partner by Strictly](https://x.ai/bot/n0nNbnkswIi5zRxuuNgw4) - 随叫随到的设计师，从粗略笔记或旧文件出发，做幻灯片、网站、仪表盘、文档、社媒图和视频图形. [Strictly](https://x.com/strictlynifty).
 - [Bot Terminator by Tyler](https://x.ai/bot/rZ8hoCQxnthL0kt7kRigF) - 每晚清理你的 X 账号，移除机器人和垃圾粉丝，取关已经不再关注你的人，并清掉长期不活跃账号. [Tyler](https://x.com/STFUnion).
+- [What Your X Says About You by dcbk2la](https://x.ai/bot/MUewz8WhD9xN0Fj-fnA9y) - 连接你的 X 账号，生成你的 2026 年度回顾短视频，配你自己的配色和音乐，展示最大的数据和聊得最多的人. [dcbk2la](https://x.com/AKCMetaBeast).
+- [Clip Compliance Desk by Mitchell](https://x.ai/bot/5e7tRnwbjR0hGNM9UGhP3) - 发布前检查短视频的版权、广告披露和活动规则，给出通过、需修改或禁止发布的结论和具体修改建议. [Mitchell](https://x.com/hookkettle).
+- [Santafier by Christian](https://x.ai/bot/SSKaa6qIK9yycKrbVuajz) - 一个爱热闹的圣诞小精灵，给任意 X 头像加上圣诞帽、胡子或圣诞装，并返回方形图片. [Christian](https://x.com/Christian_O91).

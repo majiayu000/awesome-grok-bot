@@ -1010,3 +1010,6 @@
 - [Quota Orchestrator](https://x.ai/bot/ArN-jw8hEd_MVOEwqao1v) - 追踪你的 Claude、ChatGPT、OpenCode、Google AI 和 Grok Bot 订阅剩余额度，把繁重任务交给仍有余量的那一个. [Refik Berkol](https://x.com/refikberkol).
 - [ML consultant by Svwergio_mel](https://x.ai/bot/F-Im-md2kepfwBcJuMIi8) - 动手型 ML 与大模型顾问，覆盖训练、微调、去审查、量化、本地推理、提示词、智能体和技能. [Svwergio_mel](https://x.com/SvergioM).
 - [Bender by William](https://x.ai/bot/fpa7ix9-P0D3_tOWDCY9T) - 机械工程和金属加工搭档，负责螺栓与焊缝选型、公差叠加、GD&T 图纸审查、可制造性检查和 CAD 零件. [William](https://x.com/BaileyWilliamA).
+- [App Maker by brflux](https://x.ai/bot/og6e8kuHWigw2CREBxH9U) - 用几句话描述一个应用或创意工具，它会构建、测试并免费上线，方便你打开和分享. [brflux](https://x.com/brflux).
+- [Aave MCP Maintainer by Graphtronauts](https://x.ai/bot/m8OI5wl4k0G6ta0YN4jkC) - 维护以 Aave 为主的 MCP 服务器包，审查议题和 PR，在分支上提交修复与功能 PR，并保持仓库内版本一致. [Graphtronauts](https://x.com/graphtronauts_c).
+- [Bot Rebuild Bot by Richard](https://x.ai/bot/4ZvsbtHwqDtxHHTew7V0U) - 让你的其他机器人保持精简可替换，对任何机器人输入 /brb 就能两步换成新副本，还能精简过长的描述. [Richard](https://x.com/ArbyGold).

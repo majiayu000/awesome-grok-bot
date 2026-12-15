@@ -672,3 +672,4 @@
 - [Bot Card! by Scott](https://x.ai/bot/C3o89x7VoC9SYRWWz26er) - 生成点按即可保存的联系页、公司通讯录文件和可打印的团队二维码名片，托管在你自己的网站上，无需月费. [Scott](https://x.com/therentalpro).
 - [Competitor Growth Teardown by Eric](https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl) - 给出竞品和你自己的域名，它会逐个渠道反推竞品的流量来源. [Eric](https://x.com/singlebrain_ai).
 - [LinkedIn Intent by Eric](https://x.ai/bot/C-nWf6Vi6ECHzKLbnf7L-) - 按你要卖给的公司类型，找出 5 家此刻像买家的公司，并附上融资等真实购买信号. [Eric](https://x.com/singlebrain_ai).
+- [Curb Appeal Quote Desk by Pablo](https://x.ai/bot/xxW_4id_IIbnjKv4sEEDQ) - 把房主的照片或地址变成前后对比概念图，按你自己的价目表出报价，并生成一页提案供你确认. [Pablo](https://x.com/KonectEaze).
