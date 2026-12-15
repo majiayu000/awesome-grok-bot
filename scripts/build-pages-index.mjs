@@ -5,6 +5,7 @@
  */
 import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { browsePages, managedPage, MAX_HTML_BYTES, PAGE_HEADER, SITE } from "./browse-pages.mjs";
+import { CATEGORY_META, catalogFilesFor } from "./catalog-files.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -159,7 +160,11 @@ emit(
 // Keep discovery metadata in sync without changing its hand-written links/prose.
 const llmsPath = join(root, "llms.txt");
 let llms = readFileSync(llmsPath, "utf8");
+// Point directly at every Markdown volume, including numbered continuations.
+const catalogPaths = ["README.md", "README.zh-CN.md"].flatMap((readme) =>
+  Object.keys(CATEGORY_META).flatMap((category) => catalogFilesFor(category, readme)));
 for (const [pattern, replacement] of [
+  [/^Per-category share lists \(Markdown\):.*$/m, `Per-category share lists (Markdown): ${catalogPaths.join(", ")}`],
   [/^> \d+ live x\.ai\/bot shares/m, `> ${entries.length} live x.ai/bot shares`],
   [/^\d+ live shares in catalog\.json:/m, `${entries.length} live shares in catalog.json:`],
   [/^Verification:.*$/m,
