@@ -84,6 +84,12 @@
       border-radius: 8px; padding: 0.55rem 0.75rem; cursor: pointer; font-size: 0.85rem; height: 2.45rem;
     }
     .clear:hover { color: var(--text); }
+    .controls > div { min-width: 0; }
+    .filter-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .filter-actions .clear { min-height: 2.45rem; height: auto; max-width: 100%; overflow-wrap: anywhere; }
+    @media (min-width: 720px) and (max-width: 58rem) {
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     .pager:not([hidden]) { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.75rem; margin: 0.75rem 0; }
     .pager button:disabled { opacity: 0.5; cursor: default; }
     .stats { color: var(--muted); font-size: 0.82rem; margin: 0.75rem 0 0.5rem; }
@@ -162,9 +168,9 @@
         <label for="shelf" id="labelShelf">Shelf</label>
         <select id="shelf"></select>
       </div>
-      <div>
-        <label>&nbsp;</label>
+      <div class="filter-actions">
         <button type="button" class="clear" id="clearBtn">Clear</button>
+        <button type="button" class="clear" id="jumpResults" aria-controls="stats">Jump to results</button>
       </div>
     </div>
 
@@ -445,6 +451,7 @@
       labelShelf: 'Shelf',
       placeholder: 'name, share link, tags…',
       clear: 'Clear',
+      jumpResults: 'Jump to results',
       featuredTitle: 'Featured',
       doorsTitle: 'Studio doors',
       allTitle: 'All matches',
@@ -492,6 +499,7 @@
       labelShelf: '货架',
       placeholder: '名称、分享链接、标签…',
       clear: '清空',
+      jumpResults: '跳到结果',
       featuredTitle: '精选',
       doorsTitle: '工作室门',
       allTitle: '全部匹配',
@@ -614,6 +622,7 @@
     $('labelShelf').textContent = i.labelShelf;
     $('q').placeholder = i.placeholder;
     $('clearBtn').textContent = i.clear;
+    $('jumpResults').textContent = i.jumpResults;
     $('featuredTitle').textContent = i.featuredTitle;
     $('doorsTitle').textContent = i.doorsTitle;
     $('allTitle').textContent = i.allTitle;
@@ -786,16 +795,28 @@
     let timer = null;
     const bump = () => {
       clearTimeout(timer);
-      timer = setTimeout(render, 60);
+      timer = setTimeout(() => { timer = null; render(); }, 60);
+    };
+    const jumpTo = (target) => {
+      target.style.scrollMarginTop = (document.querySelector('.controls').offsetHeight + 12) + 'px';
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ block: 'start' });
     };
     const turnPage = (step) => {
       pageIndex += step;
       render();
-      const title = $('allTitle');
-      title.style.scrollMarginTop = (document.querySelector('.controls').offsetHeight + 12) + 'px';
-      title.focus({ preventScroll: true });
-      title.scrollIntoView({ block: 'start' });
+      jumpTo($('allTitle'));
     };
+    $('jumpResults').addEventListener('click', () => {
+      if (!data) return;
+      // Announce the current input, not the last completed search.
+      if (timer !== null) {
+        clearTimeout(timer);
+        timer = null;
+        render();
+      }
+      jumpTo($('stats'));
+    });
     for (const end of ['Top', 'Bottom']) {
       $('prev' + end).addEventListener('click', () => turnPage(-1));
       $('next' + end).addEventListener('click', () => turnPage(1));
@@ -812,6 +833,7 @@
       $('q').focus();
     });
     $('stats').setAttribute('role', 'status');
+    $('stats').setAttribute('tabindex', '-1');
     $('retryBtn').addEventListener('click', () => {
       if (loadFailed) boot();
     });
