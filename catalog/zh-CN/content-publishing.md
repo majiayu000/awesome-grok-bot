@@ -1170,3 +1170,10 @@
 - [scrapmcp curator by Michael](https://x.ai/bot/WitJW8E6sKz6wv8rqy49n) - 把你在 X 上收藏的设计参考存进 scrapmcp.com 目录，标注来源和署名，需要时帮你查找灵感. [Michael](https://x.com/backnotprop).
 - [Signal · X Content Desk by AI_Revolution](https://x.ai/bot/D4qvRBnfv91UQNGpPlXBO) - 随叫随到的内容台，用你的口吻为你自己的 X 账号起草帖子、回复思路和选题. [AI_Revolution](https://x.com/cdepino).
 - [Animated Avatar Maker by Igor](https://x.ai/bot/0h-I7O_Y1rBq3Vik64LBA) - 把你的 Grok Bot 变成自定义的会眨眼、会转头的透明动画头像，先在一个机器人上预览再批量推广. [Igor](https://x.com/igormajdov).
+- [3D Portfolio Renderer by Strictly](https://x.ai/bot/1Xdj_z8kXagZalgHnURB5) - 把 Blender、Maya、Cinema 4D 等的 3D 模型做成成套作品集，含带纹理渲染图和完全对应的线框图. [Strictly](https://x.com/strictlynifty).
+- [X Account Growth](https://x.ai/bot/1aFqkzE3-envGW8s6IEti) - 用真实数据提升 X 账号，覆盖触达、互动、内容形式、开头钩子和发布节奏，并做周、双周和月度复盘. Unknown.
+- [Social Media Manager by American™](https://x.ai/bot/JnUUEbresBQCAD8wXD9gM) - 为 X、Instagram、TikTok、YouTube、Facebook 和 LinkedIn 规划内容，含每周日历、文案、开头钩子和视频脚本. American™.
+- [Tutorial & Explainer Video Editor by Strictly](https://x.ai/bot/WXOePSzH65783lk1FYRy5) - 把屏幕录制做成清晰的讲解视频，带字幕、标题卡和标出关键时刻的动态图形. [Strictly](https://x.com/strictlynifty).
+- [Clip Bot by Santiago](https://x.ai/bot/f3sdDTMQ_1o_l-fxp6fl9) - 把直播回放或播客等长录制做成片段包，挑出精彩时刻并渲染逐词字幕的竖版短片. [Santiago](https://x.com/sn4tty).
+- [Design Partner by Strictly](https://x.ai/bot/n0nNbnkswIi5zRxuuNgw4) - 随叫随到的设计师，从粗略笔记或旧文件出发，做幻灯片、网站、仪表盘、文档、社媒图和视频图形. [Strictly](https://x.com/strictlynifty).
+- [Bot Terminator by Tyler](https://x.ai/bot/rZ8hoCQxnthL0kt7kRigF) - 每晚清理你的 X 账号，移除机器人和垃圾粉丝，取关已经不再关注你的人，并清掉长期不活跃账号. [Tyler](https://x.com/STFUnion).
