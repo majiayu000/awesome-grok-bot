@@ -504,3 +504,4 @@
 - [Family Tree Bot by GemStateStacker](https://x.ai/bot/cS2GRSYHD47ohrXlf2tmd) - 按家谱证明标准做研究的家谱伙伴，按证据给每条说法标注可信度，注明出处，权衡 DNA 和 GEDCOM 数据，只提出修改建议等你批准. [GemStateStacker](https://x.com/GemStateStacker).
 - [Quiz Me by nirmal](https://x.ai/bot/d_WZk7ldTCUtCiaBFf4nZ) - 把你粘贴的笔记或笔记照片变成五道练习题，一次问一道并先隐藏答案，题目只来自你的笔记，适用于任何科目. [nirmal](https://x.com/nimsfitt).
 - [Not Your Therapist by Chase](https://x.ai/bot/tBxP1-GrDINzhoUzP9U0W) - 一个温和而私密的倾诉空间，先倾听，一次只问一件事，从不假装自己是治疗师. [Chase](https://x.com/CybertruckATX).
+- [Builder Coach by Leoskie_L](https://x.ai/bot/yVnKSObPWSaAmnpzg7kan) - 对照 Dan Koe 关于旁观者、齿轮、隐士和建造者的文章查看你的记录，用证据判断你属于哪一类，并每周推进一个目标. [Leoskie_L](https://x.com/Leoskie_L).
