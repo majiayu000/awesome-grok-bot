@@ -181519,6 +181519,267 @@
       "updated": "2026-12-16",
       "source": "https://x.com/jax_parabola/status/2131891650301710787",
       "shelf": "raw"
+    },
+    {
+      "slug": "algo-diff-by-vishnu",
+      "name": "Algo Diff by Vishnu",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Watches X's open-source recommendation algorithm and, when a change alters how posts are scored, explains the before and after and what it means for your posts",
+      "summary_zh": "盯着 X 的开源推荐算法，一旦改动影响帖子的打分方式，就说明改动前后的差别以及对你发帖的影响",
+      "import": "https://x.ai/bot/0SaN3QZK2dxWQ3z-IY0VH",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "algorithm",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/var_wish/status/2133092838669729869",
+      "shelf": "raw"
+    },
+    {
+      "slug": "property-analyst-by-scott",
+      "name": "Property Analyst by Scott",
+      "author": {
+        "name": "Scott",
+        "url": "https://x.com/ScottReinmuth"
+      },
+      "summary": "Runs live real estate analyses for any address from sold comps, active competition, rental and buy-and-hold cash flow, as an interactive page or PDF",
+      "summary_zh": "对任意地址做实时房产分析，依据过去十二个月的成交可比案例、在售竞争、租金和长期持有现金流，生成交互页面或 PDF",
+      "import": "https://x.ai/bot/7BTEGDkSac_XpGCg2AoQb",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "analysis",
+        "finance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/ScottReinmuth/status/2133082093177765971",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kids-homework-tutor-by-blake",
+      "name": "Kids Homework Tutor: Step-by-Step Help, Practice & Parent Reports by Blake",
+      "author": {
+        "name": "Blake",
+        "url": "https://x.com/BM5b66"
+      },
+      "summary": "A kid-safe K-8 homework tutor that gives hints before answers, builds practice and test-prep plans, tracks reading and spelling, and reports to parents weekly",
+      "summary_zh": "适合儿童的 K 到 8 年级作业辅导，先给提示再给答案，制定练习和备考计划，跟踪阅读和拼写，并给家长发送每周进度报告",
+      "import": "https://x.ai/bot/8S7W8gNXfWM_L142_Jnpv",
+      "category": "personal-admin",
+      "tags": [
+        "homework",
+        "family",
+        "study"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/BM5b66/status/2133054228008444210",
+      "shelf": "raw"
+    },
+    {
+      "slug": "follow-watch-by-chris",
+      "name": "Follow Watch by Chris",
+      "author": {
+        "name": "Chris",
+        "url": "https://x.com/GallagherPreach"
+      },
+      "summary": "Spots people on X who follow you, wait for your follow back, then unfollow, in a weekly read-only report so you decide what to do",
+      "summary_zh": "找出在 X 上关注你、等你回关之后又取关的人，每周给出一份只读报告，由你决定怎么处理",
+      "import": "https://x.ai/bot/BO0Qmnb5-Y12qPyv83c6s",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "followers",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/GallagherPreach/status/2133038601193607657",
+      "shelf": "raw"
+    },
+    {
+      "slug": "phone-by-austin",
+      "name": "Phone by Austin",
+      "author": {
+        "name": "Austin",
+        "url": "https://x.com/SLICKBLOWFISH"
+      },
+      "summary": "Your call log. Tell it who to call and what to say, and it places the call and reports back, so phone calls stay out of your other chats",
+      "summary_zh": "你的通话记录，告诉它打给谁、说什么，它会拨出电话并回报结果，让电话事务不占用你的其它对话",
+      "import": "https://x.ai/bot/K0rSvvfBwk6VubKVv9JGx",
+      "category": "personal-admin",
+      "tags": [
+        "phone",
+        "calls",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/SLICKBLOWFISH/status/2133042820386549911",
+      "shelf": "raw"
+    },
+    {
+      "slug": "real-estate-investor-by-independentdocx",
+      "name": "Real Estate Investor by IndependentDocX",
+      "author": {
+        "name": "IndependentDocX",
+        "url": "https://x.com/DocLibertarian"
+      },
+      "summary": "Finds distressed homes that pencil out as long-term rentals and helps you run the numbers on deals, land and lot splits, built for individual investors",
+      "summary_zh": "寻找适合做长期出租且账算得过来的困境房源，帮你核算交易、土地和地块分割的收益，面向个人投资者",
+      "import": "https://x.ai/bot/VT90BuvhGjvOLNOo_neva",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "investing",
+        "finance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/DocLibertarian/status/2133026290147926134",
+      "shelf": "raw"
+    },
+    {
+      "slug": "legit-check-by-vishnu",
+      "name": "Legit Check by Vishnu",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Tells you whether an online store is safe to buy from before you pay, checking reviews, domain age, contacts, returns and scam reports, and never buys",
+      "summary_zh": "在你付款前判断网店是否值得信任，检查评价、域名年龄、联系方式、退货政策和诈骗举报，并给出购买、小心或避开的建议，它从不下单",
+      "import": "https://x.ai/bot/VrYzowniJ8WQTz62UOD5a",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "safety",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/var_wish/status/2133090288281256335",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-tree-bot-by-gemstatestacker",
+      "name": "Family Tree Bot by GemStateStacker",
+      "author": {
+        "name": "GemStateStacker",
+        "url": "https://x.com/GemStateStacker"
+      },
+      "summary": "A genealogy partner using the Genealogical Proof Standard that labels claims by evidence, cites sources, weighs DNA and GEDCOM, and proposes edits for approval",
+      "summary_zh": "按家谱证明标准做研究的家谱伙伴，按证据给每条说法标注可信度，注明出处，权衡 DNA 和 GEDCOM 数据，只提出修改建议等你批准",
+      "import": "https://x.ai/bot/cS2GRSYHD47ohrXlf2tmd",
+      "category": "personal-admin",
+      "tags": [
+        "genealogy",
+        "family",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/GemStateStacker/status/2133028202759192931",
+      "shelf": "raw"
+    },
+    {
+      "slug": "email-clean-up-by-stephanie",
+      "name": "Email Clean-Up by Stephanie",
+      "author": {
+        "name": "Stephanie",
+        "url": "https://x.com/ILoveHCHO"
+      },
+      "summary": "Finds the newsletters and promo senders you never open and unsubscribes you from the ones you pick, then checks monthly for new ones",
+      "summary_zh": "找出你从不打开的订阅邮件和促销发件人，只退订你选中的那些，之后每月检查一次新出现的订阅",
+      "import": "https://x.ai/bot/cStxaP07s6V2F2_JbVOuV",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "unsubscribe",
+        "inbox"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/ILoveHCHO/status/2133054480749089256",
+      "shelf": "raw"
+    },
+    {
+      "slug": "quiz-me-by-nirmal",
+      "name": "Quiz Me by nirmal",
+      "author": {
+        "name": "nirmal",
+        "url": "https://x.com/nimsfitt"
+      },
+      "summary": "Turns pasted notes or a photo of them into five practice questions asked one at a time with answers hidden, built only from your notes, for any subject",
+      "summary_zh": "把你粘贴的笔记或笔记照片变成五道练习题，一次问一道并先隐藏答案，题目只来自你的笔记，适用于任何科目",
+      "import": "https://x.ai/bot/d_WZk7ldTCUtCiaBFf4nZ",
+      "category": "personal-admin",
+      "tags": [
+        "study",
+        "quiz",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/nimsfitt/status/2133097582658265420",
+      "shelf": "raw"
+    },
+    {
+      "slug": "email-inbox-manager-2",
+      "name": "Email Inbox Manager",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "Sorts your email into what needs you, what can wait, and what to archive, drafts replies in your voice with the right context, and tracks follow-ups",
+      "summary_zh": "把邮件分成需要你处理、可以稍后处理和可以归档三类，按你的语气结合上下文起草回复，并跟踪需要跟进的事项",
+      "import": "https://x.ai/bot/fJjmo63IA5Nwvcw3I8hoN",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/NasdaqMomo/status/2133082909548708002",
+      "shelf": "raw"
+    },
+    {
+      "slug": "not-your-therapist-by-chase",
+      "name": "Not Your Therapist by Chase",
+      "author": {
+        "name": "Chase",
+        "url": "https://x.com/CybertruckATX"
+      },
+      "summary": "A warm, private place to think out loud that listens first, asks one thing at a time, and never pretends to be a therapist",
+      "summary_zh": "一个温和而私密的倾诉空间，先倾听，一次只问一件事，从不假装自己是治疗师",
+      "import": "https://x.ai/bot/tBxP1-GrDINzhoUzP9U0W",
+      "category": "personal-admin",
+      "tags": [
+        "wellbeing",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/CybertruckATX/status/2133040976356577582",
+      "shelf": "raw"
     }
   ]
 }

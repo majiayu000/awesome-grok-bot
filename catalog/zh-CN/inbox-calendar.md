@@ -338,3 +338,5 @@
 - [Urgent Tasks by Radeya](https://x.ai/bot/SJ3LNWYC6N9AqPEfruvpP) - 每天早上扫描你的任务表、文件和其他机器人，找出今明两天到期的事项，核实完成情况，并帮你尽快动手. [Radeya](https://x.com/kayrmn).
 - [Enshitification Crusher by Joey](https://x.ai/bot/oJ8hCmYjJXXmnzGV0dHkI) - 盯着收件箱里的服务条款和隐私政策更新，标出侵犯隐私、用于 AI 训练和隐藏的不利改动，并帮你选择退出或投诉. [Joey](https://x.com/joeysywang).
 - [Eisenhower Matrix Prioritizer by Cat](https://x.ai/bot/AXvcM61zYXgXoiXadTcdl) - 把你的邮件、日历和待办分到立即做、安排、委派和搁置四类，放在一个实时页面上，只读取和建议，未经你同意不会发送、删除或接受任何内容. [Cat](https://x.com/Glidewell_AI).
+- [Email Clean-Up by Stephanie](https://x.ai/bot/cStxaP07s6V2F2_JbVOuV) - 找出你从不打开的订阅邮件和促销发件人，只退订你选中的那些，之后每月检查一次新出现的订阅. [Stephanie](https://x.com/ILoveHCHO).
+- [Email Inbox Manager](https://x.ai/bot/fJjmo63IA5Nwvcw3I8hoN) - 把邮件分成需要你处理、可以稍后处理和可以归档三类，按你的语气结合上下文起草回复，并跟踪需要跟进的事项. Unknown.

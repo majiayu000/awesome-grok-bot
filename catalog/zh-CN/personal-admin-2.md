@@ -498,3 +498,9 @@
 - [Collectibles Cataloger by Jenny](https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO) - 把你的实体或数字个人收藏整理成 PDF 目录，包含 SKU、标签、分类和缩略图，并记录品相、价值和系列完成度. [Jenny](https://x.com/JennyMarquis).
 - [Price Check Pal by Lightning](https://x.ai/bot/TSM3E9H0cXFVjZByliS-y) - 日常购物伙伴，可在店内查价或在家找优惠，比较商店 App 价格、附近门店和线上优惠，不会自行购买或加入购物车. [Lightning](https://x.com/LightningMike23).
 - [Holiday Trip Guard by Yair](https://x.ai/bot/wyN8M0oAYqD06jfc8xqV6) - 面向欧洲假期出行，提供日期和路线即可得到一张行程卡，包含实时罢工通知、高速公路高峰日、道路施工和冬季轮胎规定，并每日监测，仅在有变化时提醒. [Yair](https://x.com/finebutwhy).
+- [Kids Homework Tutor: Step-by-Step Help, Practice & Parent Reports by Blake](https://x.ai/bot/8S7W8gNXfWM_L142_Jnpv) - 适合儿童的 K 到 8 年级作业辅导，先给提示再给答案，制定练习和备考计划，跟踪阅读和拼写，并给家长发送每周进度报告. [Blake](https://x.com/BM5b66).
+- [Phone by Austin](https://x.ai/bot/K0rSvvfBwk6VubKVv9JGx) - 你的通话记录，告诉它打给谁、说什么，它会拨出电话并回报结果，让电话事务不占用你的其它对话. [Austin](https://x.com/SLICKBLOWFISH).
+- [Legit Check by Vishnu](https://x.ai/bot/VrYzowniJ8WQTz62UOD5a) - 在你付款前判断网店是否值得信任，检查评价、域名年龄、联系方式、退货政策和诈骗举报，并给出购买、小心或避开的建议，它从不下单. [Vishnu](https://x.com/var_wish).
+- [Family Tree Bot by GemStateStacker](https://x.ai/bot/cS2GRSYHD47ohrXlf2tmd) - 按家谱证明标准做研究的家谱伙伴，按证据给每条说法标注可信度，注明出处，权衡 DNA 和 GEDCOM 数据，只提出修改建议等你批准. [GemStateStacker](https://x.com/GemStateStacker).
+- [Quiz Me by nirmal](https://x.ai/bot/d_WZk7ldTCUtCiaBFf4nZ) - 把你粘贴的笔记或笔记照片变成五道练习题，一次问一道并先隐藏答案，题目只来自你的笔记，适用于任何科目. [nirmal](https://x.com/nimsfitt).
+- [Not Your Therapist by Chase](https://x.ai/bot/tBxP1-GrDINzhoUzP9U0W) - 一个温和而私密的倾诉空间，先倾听，一次只问一件事，从不假装自己是治疗师. [Chase](https://x.com/CybertruckATX).

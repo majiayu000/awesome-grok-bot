@@ -1196,3 +1196,5 @@
 - [Short-Form Clip & Cross-Post Studio by beastnug](https://x.ai/bot/zJ2ykmaREKrAv8LwHDb9x) - 提取直播或视频的精彩片段，剪成带字幕和双音轨的 竖屏 竖屏短视频，撰写开头钩子，并在 YouTube Shorts、TikTok 和 X 上安排或记录每日发布. [beastnug](https://x.com/beastnug8).
 - [Book Publisher by Jennifer](https://x.ai/bot/2L33TUPbLttUJnFK-xURZ) - Amazon KDP 按需自助出版助手，一步步帮新手规划、编辑、排版、设计封面、上架并推广你的纸质书或 Kindle 电子书. [Jennifer](https://x.com/JenniferNe83522).
 - [Pixel & Glitch Studio by brflux](https://x.ai/bot/ADZZAwFipeJkVlkJD4jeN) - 视频和图片特效工作室，可遮挡人脸、车牌和屏幕，并制作数据损坏、像素排序、ASCII 视频、8 位风格和像素画等故障艺术. [brflux](https://x.com/brflux).
+- [Algo Diff by Vishnu](https://x.ai/bot/0SaN3QZK2dxWQ3z-IY0VH) - 盯着 X 的开源推荐算法，一旦改动影响帖子的打分方式，就说明改动前后的差别以及对你发帖的影响. [Vishnu](https://x.com/var_wish).
+- [Follow Watch by Chris](https://x.ai/bot/BO0Qmnb5-Y12qPyv83c6s) - 找出在 X 上关注你、等你回关之后又取关的人，每周给出一份只读报告，由你决定怎么处理. [Chris](https://x.com/GallagherPreach).

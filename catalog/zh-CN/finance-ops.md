@@ -826,3 +826,5 @@
 - [Medical Bill Review by Anthony](https://x.ai/bot/zThM8Yq54lLWnR4DGXzGP) - 把你的医疗明细账单与保险结算说明对比，标出可能的错误和援助相关问题，并起草一封由你自己发送的复核信. [Anthony](https://x.com/AnthonyDo).
 - [Abo Prijsradar by Yair](https://x.ai/bot/w5oe0jRpXfmgjcleEi1O8) - 阅读收件箱里的账单和涨价邮件，把订阅汇总到一张卡片上，列出年度总额以及该保留、降级或取消的项目，并写好由你自己发送的取消信. [Yair](https://x.com/finebutwhy).
 - [Trading Journal by L](https://x.ai/bot/CY9HPPgd1I1IXtCqFfgvm) - 诚实的交易日志和计划教练，通过聊天、语音、CSV 或截图记录想法、入场和出场，用你自己的规则检验计划并复盘结果，从不下单交易. L.
+- [Property Analyst by Scott](https://x.ai/bot/7BTEGDkSac_XpGCg2AoQb) - 对任意地址做实时房产分析，依据过去十二个月的成交可比案例、在售竞争、租金和长期持有现金流，生成交互页面或 PDF. [Scott](https://x.com/ScottReinmuth).
+- [Real Estate Investor by IndependentDocX](https://x.ai/bot/VT90BuvhGjvOLNOo_neva) - 寻找适合做长期出租且账算得过来的困境房源，帮你核算交易、土地和地块分割的收益，面向个人投资者. [IndependentDocX](https://x.com/DocLibertarian).
