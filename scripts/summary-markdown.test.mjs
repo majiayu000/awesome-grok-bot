@@ -40,6 +40,15 @@ function fixture(t) {
       const author = entry.author.url ? `[${entry.author.name}](${entry.author.url})` : entry.author.name;
       lines[index] = `${prefix}${summary} ${author}.`;
       writeFileSync(path, lines.join("\n"));
+      // Studio doors also appear without an author in the English guide.
+      if (name === "README.md" && entry.shelf === "studio-door") {
+        const guide = join(dir, "docs", "studio-doors.md");
+        const rows = readFileSync(guide, "utf8").split("\n");
+        const row = rows.findIndex((line) => line.startsWith(prefix));
+        assert.ok(row >= 0);
+        rows[row] = prefix + summary;
+        writeFileSync(guide, rows.join("\n"));
+      }
     },
   };
 }
@@ -194,4 +203,28 @@ test("lint points to both copies of a duplicate share across catalog parts", (t)
       assert.ok(result.stderr.includes(`${file}:${row + 1}`), result.stderr);
     }
   }
+});
+
+test("lint rejects stale studio guides even when both README counts are right", (t) => {
+  const f = fixture(t);
+  const path = join(f.dir, "docs", "studio-doors.md");
+  const text = readFileSync(path, "utf8");
+  const [first, second] = text.split("\n").filter((line) => line.startsWith("- ["));
+  const another = f.catalog.entries.find((e) => e.shelf !== "studio-door");
+  assert.ok(first && second && another);
+  for (const edited of [
+    text.replace(/Count: \*\*\d+\*\*/, "Count: **0**"),
+    text.replace(first, () => second),
+    text.replace(first, () => first.replace(/\]\([^)]+\) - /, `](${another.import}) - `)),
+    text.replace(first, () => first + " (outdated)"),
+    "",
+  ]) {
+    writeFileSync(path, edited);
+    const result = f.run("lint.mjs");
+    assert.equal(result.status, 1, "stale studio guide passed lint");
+    assert.match(result.stderr, /docs\/studio-doors\.md:/);
+  }
+  writeFileSync(path, text);
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
 });
