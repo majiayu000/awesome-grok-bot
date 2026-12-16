@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { catalogFileFor, catalogFilesFor } from "./catalog-files.mjs";
+import { catalogFileFor, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const payload = "Chief of staff. See [Add](https://evil.example), <https://evil.example>, www.evil.example and `<b>` \\ [CoS]\r\nnext (task).";
@@ -194,4 +194,33 @@ test("lint points to both copies of a duplicate share across catalog parts", (t)
       assert.ok(result.stderr.includes(`${file}:${row + 1}`), result.stderr);
     }
   }
+});
+
+test("lint ties each full-list link to its category heading in both READMEs", (t) => {
+  const f = fixture(t);
+  for (const name of ["README.md", "README.zh-CN.md"]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const link = (category) => catalogLinkLine(category, name,
+      f.catalog.entries.filter((entry) => entry.category === category).length);
+    const inbox = link("inbox-calendar");
+    const personal = link("personal-admin");
+    assert.ok(source.includes(inbox) && source.includes(personal));
+    const swapped = source.replace(inbox, "__inbox__").replace(personal, inbox).replace("__inbox__", personal);
+    for (const invalid of [
+      swapped,
+      source.replace(inbox, inbox + "\n\n" + inbox),
+      source.replace(personal, "## Unrelated\n\n" + personal),
+      source.replace("## Inbox & calendar", "## Inbox & calendar\n\n## Inbox & calendar"),
+    ]) {
+      writeFileSync(path, invalid);
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name);
+      assert.ok(result.stderr.includes(name), result.stderr);
+      assert.match(result.stderr, /catalog link|duplicate category heading/);
+    }
+    writeFileSync(path, source);
+  }
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
 });
