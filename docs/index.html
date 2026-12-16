@@ -754,7 +754,8 @@
     }
 
     const MAX = 200;
-    const filters = JSON.stringify([$('q').value, $('category').value, $('shelf').value]);
+    // Use the same edge trim as search; keep case-sensitive IDs and inner spaces intact.
+    const filters = JSON.stringify([($('q').value || '').trim(), $('category').value, $('shelf').value]);
     if (filters !== lastFilters) pageIndex = 0;
     lastFilters = filters;
     const pageCount = Math.max(1, Math.ceil(pool.length / MAX));
