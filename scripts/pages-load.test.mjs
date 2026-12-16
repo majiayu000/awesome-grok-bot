@@ -108,3 +108,34 @@ test("invalid entries cannot erase the static fallback; a valid empty array can"
   assert.equal($("retryBtn").hidden, true);
   assert.equal($("allGrid").innerHTML, "");
 });
+
+test("same name and byline keep distinct catalog IDs across filtering and language changes", async () => {
+  const { $, requests, errors } = openPage();
+  const base = { name: "Studio", author: "Alex", category: "finance-ops", shelf: "raw",
+    summary: "Weekly digest", summary_zh: "每周摘要", verified: false };
+  const entries = [
+    { ...base, slug: "studio", import: "#one" },
+    { ...base, slug: "studio-2", import: "#two" },
+    { ...base, slug: "studio-3", import: "#three", author: "Robin" },
+    { ...base, slug: "notes", import: "#four", name: "Notes" },
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: 4, entries }) });
+  await tick();
+  assert.deepEqual(errors, []);
+  const grid = () => $("allGrid").innerHTML;
+  assert.equal(grid().match(/Catalog ID:/g)?.length, 2);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio<\/code>/);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio-2<\/code>/);
+  assert.doesNotMatch(grid(), /<code dir="ltr">(?:studio-3|notes)<\/code>/);
+  $("q").value = "studio-2";
+  $("q").fire("input");
+  assert.equal(grid().match(/<article/g)?.length, 1);
+  assert.match(grid(), /href="#two"/);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio-2<\/code>/);
+  $("langZh").fire();
+  assert.match(grid(), /目录标识: <code dir="ltr">studio-2<\/code>/);
+  assert.doesNotMatch(grid(), /Catalog ID:/);
+  $("clearBtn").fire();
+  assert.equal(grid().match(/目录标识:/g)?.length, 2);
+  assert.equal(requests.length, 1);
+});
