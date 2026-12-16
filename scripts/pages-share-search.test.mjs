@@ -16,10 +16,10 @@ const entries = [
     import: "https://x.ai/bot/fixture_X-7", category: "coding-shipping", shelf: "raw" },
 ];
 
-function search(q, category = "", shelf = "") {
+function search(q, category = "", shelf = "", pool = entries) {
   const fields = { q, category, shelf };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, $: (id) => ({ value: fields[id] }),
+    entries: pool, $: (id) => ({ value: fields[id] }),
   });
   return Array.from(matches, (e) => e.slug);
 }
@@ -40,6 +40,27 @@ test("bare share IDs and URLs respect both dropdown filters", () => {
   assert.deepEqual(search("Fixture_X-7", "coding-shipping"), []);
   assert.deepEqual(search(entries[0].import, "", "raw"), []);
   assert.deepEqual(search(entries[1].import, "research-briefings"), []);
+});
+
+test("exact tags can be searched together regardless of order without losing literal hits", () => {
+  const rows = [
+    { slug: "both", tags: ["Calendar", "updates", "email", "ops"], category: "inbox-calendar", shelf: "raw" },
+    { slug: "phrase", name: "Calendar email digest", category: "personal-admin", shelf: "featured" },
+    { slug: "partial", tags: ["calendar", "emailing"] },
+    { slug: "single", tags: ["email"] },
+    { slug: "missing" },
+  ];
+  const find = (q, category, shelf) => search(q, category, shelf, rows);
+  assert.deepEqual(find("calendar email"), ["both", "phrase", "partial"]);
+  assert.deepEqual(find("  EMAIL  calendar "), ["both"]);
+  assert.deepEqual(find("email ops calendar"), ["both"]);
+  assert.deepEqual(find("ops updates calendar email"), ["both"]);
+  assert.deepEqual(find("email calend"), []);
+  assert.deepEqual(find("email email"), []);
+  assert.deepEqual(find("email calendar", "personal-admin"), []);
+  assert.deepEqual(find("email calendar", "inbox-calendar", "featured"), []);
+  assert.deepEqual(find("email calendar", "inbox-calendar", "raw"), ["both"]);
+  assert.deepEqual(find("calendar email", "", "featured"), ["phrase"]);
 });
 
 test("ordinary search remains case-insensitive across existing fields", () => {

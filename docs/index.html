@@ -658,6 +658,11 @@
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
+    // The index has at most four tags per entry. An exact set of tags
+    // shouldn't depend on the order in which a contributor wrote them.
+    const words = labelQuery.split(' ');
+    const matchTags = !labelCategory && words.length >= 2 && words.length <= 4 &&
+      new Set(words).size === words.length;
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
@@ -669,7 +674,9 @@
         ...(e.tags || []),
       ].join(' ').toLowerCase();
       if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
-      return hay.includes(q);
+      if (hay.includes(q)) return true;
+      return matchTags && Array.isArray(e.tags) && e.tags.length >= words.length &&
+        words.every((word) => e.tags.some((tag) => String(tag).toLowerCase() === word));
     });
   }
 
