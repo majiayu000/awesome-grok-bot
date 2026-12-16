@@ -673,3 +673,6 @@
 - [Competitor Growth Teardown by Eric](https://x.ai/bot/mJH40jJ65WHJUdTuKfAYl) - 给出竞品和你自己的域名，它会逐个渠道反推竞品的流量来源. [Eric](https://x.com/singlebrain_ai).
 - [LinkedIn Intent by Eric](https://x.ai/bot/C-nWf6Vi6ECHzKLbnf7L-) - 按你要卖给的公司类型，找出 5 家此刻像买家的公司，并附上融资等真实购买信号. [Eric](https://x.com/singlebrain_ai).
 - [Curb Appeal Quote Desk by Pablo](https://x.ai/bot/xxW_4id_IIbnjKv4sEEDQ) - 把房主的照片或地址变成前后对比概念图，按你自己的价目表出报价，并生成一页提案供你确认. [Pablo](https://x.com/KonectEaze).
+- [QUANTUM FORGED OOI](https://x.ai/bot/E8NCcGOihXRT69_afOAXj) - Forged Blades USA 的定制订单向导，帮你设计独一无二的手工锻造刀具、剑或斧，然后帮你联系制作者. [FORGED BLADES USA](https://x.com/forgedusa1).
+- [eBay Seller Bot: Listings & Video Ads by Blake](https://x.ai/bot/Zp2WOmp3GEYuIn16Nw6g1) - 面向 eBay 卖家和小店，按成交记录定价、撰写商品页、跟踪订单和发货期限，并把照片做成短广告视频，每周只需确认一次. [Blake](https://x.com/BM5b66).
+- [Merch Store Bot by American™](https://x.ai/bot/sOhjx-mAwRK43PpD4AYf_) - 搭建并运营你的按需印刷周边品牌，寻找你所在细分领域卖得好的设计，开设店铺、撰写商品页、制作样机和发布帖，未经你同意不会花钱. [American™](https://x.com/1776_13).

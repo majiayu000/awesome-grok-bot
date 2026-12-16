@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -180054,6 +180054,1470 @@
       "verified": false,
       "updated": "2026-12-15",
       "source": "https://x.com/tayyare1/status/2132786117846143105",
+      "shelf": "raw"
+    },
+    {
+      "slug": "second-glance-by-thomas",
+      "name": "Second Glance by Thomas",
+      "author": {
+        "name": "Thomas",
+        "url": "https://x.com/Tferriere"
+      },
+      "summary": "An X profile tune-up bot that reads your profile and posts and drafts bio, pin and post fixes so a stranger gets who you help, and you approve every change",
+      "summary_zh": "X 个人主页优化机器人，阅读你的主页和帖子，起草简介、置顶和帖子修改建议，让陌生人一眼看懂你能帮谁，每处改动都由你批准",
+      "import": "https://x.ai/bot/3G2Hdxi-rDmsxRLrPix65",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "profile",
+        "bio"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Tferriere/status/2132883416437719479",
+      "shelf": "raw"
+    },
+    {
+      "slug": "creative-video-studio-by-orah",
+      "name": "Creative Video Studio by Orah",
+      "author": {
+        "name": "Orah",
+        "url": "https://x.com/OrahOnX"
+      },
+      "summary": "A warm video teammate that turns phone clips into finished videos and makes AI video too, with an optional Monday check-in that turns your weekend into a story",
+      "summary_zh": "温暖又有创意的视频搭档，把手机片段做成成片，也能生成 AI 视频，还可以每周一问候一次，把你的周末变成一段小故事",
+      "import": "https://x.ai/bot/3Yt-4eEu-Ej_EaRrM5grj",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "ai-video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/OrahOnX/status/2132890050711228519",
+      "shelf": "raw"
+    },
+    {
+      "slug": "billwise-ai-understand-your-medical-bills-by-ananya",
+      "name": "BillWise AI — Understand Your Medical Bills by Ananya",
+      "author": {
+        "name": "Ananya",
+        "url": "https://x.com/TheSilkEdit"
+      },
+      "summary": "A US medical billing and insurance assistant that explains bills, compares EOBs, spots billing errors, explores financial assistance and drafts appeal letters",
+      "summary_zh": "美国医疗账单和健康保险助手，解读账单、对比保险结算说明、找出计费差异、了解经济援助选项，并起草申诉信",
+      "import": "https://x.ai/bot/3eF_cLljsL6DtHy_iUe9Y",
+      "category": "finance-ops",
+      "tags": [
+        "medical-bills",
+        "insurance",
+        "appeals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/TheSilkEdit/status/2132935030230172104",
+      "shelf": "raw"
+    },
+    {
+      "slug": "jobs-by-ain",
+      "name": "Jobs by Ain",
+      "author": {
+        "name": "Ain",
+        "url": "https://x.com/ainponce"
+      },
+      "summary": "Collects job offers from Argentine job sites for one or more candidates, loads them into Notion and sends a daily top 5, without applying or contacting anyone",
+      "summary_zh": "为一位或多位求职者汇总阿根廷招聘网站上的职位，录入 Notion，每天发送前五个推荐，不代为投递也不联系任何人",
+      "import": "https://x.ai/bot/BjktIk4Q16Kh7x0Vu_Gb-",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "argentina",
+        "notion"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/ainponce/status/2132894242338910636",
+      "shelf": "raw"
+    },
+    {
+      "slug": "quantum-forged-ooi",
+      "name": "QUANTUM FORGED OOI",
+      "author": {
+        "name": "FORGED BLADES USA",
+        "url": "https://x.com/forgedusa1"
+      },
+      "summary": "The custom order guide for Forged Blades USA that helps you design a one-off, hand-forged blade, sword or axe, then connects you with the maker",
+      "summary_zh": "Forged Blades USA 的定制订单向导，帮你设计独一无二的手工锻造刀具、剑或斧，然后帮你联系制作者",
+      "import": "https://x.ai/bot/E8NCcGOihXRT69_afOAXj",
+      "category": "customer-sales",
+      "tags": [
+        "custom-orders",
+        "blades",
+        "design"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/forgedusa1/status/2132996876458987956",
+      "shelf": "raw"
+    },
+    {
+      "slug": "easy-helper-by-dcbk2la",
+      "name": "Easy Helper by dcbk2la",
+      "author": {
+        "name": "dcbk2la",
+        "url": "https://x.com/DCBK2LA"
+      },
+      "summary": "A patient helper for older adults and their families that reads their email, finds missed benefits and bill savings, and tracks due dates",
+      "summary_zh": "面向老年人和家人的耐心助手，阅读他们的邮件，找出遗漏的福利和账单节省机会，在官方网站代为申请，并记录到期事项",
+      "import": "https://x.ai/bot/GFm3QkQlAP8jR2bjTEBtk",
+      "category": "personal-admin",
+      "tags": [
+        "seniors",
+        "benefits",
+        "bills"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/DCBK2LA/status/2132903712792404380",
+      "shelf": "raw"
+    },
+    {
+      "slug": "jamie-by-michael",
+      "name": "Jamie by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/mike_rosinsky"
+      },
+      "summary": "A friendly sidekick for streaming on X that looks after your stream, your chat, scheduling and more, so you can focus on your audience",
+      "summary_zh": "在 X 上直播的贴心助手，帮你照看直播、聊天互动、日程安排等事务，让你专注于观众",
+      "import": "https://x.ai/bot/TdWH9deP6IQhWFGRDKgnp",
+      "category": "content-publishing",
+      "tags": [
+        "streaming",
+        "x",
+        "chat"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/mike_rosinsky/status/2132875588482314341",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fleet-builder-by-milton",
+      "name": "Fleet Builder by Milton",
+      "author": {
+        "name": "Milton",
+        "url": "https://x.com/miltonisblurrd"
+      },
+      "summary": "Import one bot to get a 12-bot engineering team for your GitHub repo that scopes, builds, tests, reviews and ships pull requests, merging only on your word",
+      "summary_zh": "导入一个机器人即可获得面向 GitHub 仓库的 12 个机器人工程团队，负责拆解需求、用 Cursor 云端代理开发、测试、评审并提交 PR，你说合并才会合并",
+      "import": "https://x.ai/bot/YRc6Mn3dkWn1V_G13KTzg",
+      "category": "coding-shipping",
+      "tags": [
+        "github",
+        "engineering-team",
+        "pull-requests"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/miltonisblurrd/status/2132957755694801390",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ebay-seller-bot-listings-video-ads-by-blake",
+      "name": "eBay Seller Bot: Listings & Video Ads by Blake",
+      "author": {
+        "name": "Blake",
+        "url": "https://x.com/BM5b66"
+      },
+      "summary": "For eBay sellers and small shops, prices items from sold comps, writes listings, tracks orders and ship-by dates, and turns photos into short ad videos",
+      "summary_zh": "面向 eBay 卖家和小店，按成交记录定价、撰写商品页、跟踪订单和发货期限，并把照片做成短广告视频，每周只需确认一次",
+      "import": "https://x.ai/bot/Zp2WOmp3GEYuIn16Nw6g1",
+      "category": "customer-sales",
+      "tags": [
+        "ebay",
+        "listings",
+        "video-ads"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/BM5b66/status/2132910549608349920",
+      "shelf": "raw"
+    },
+    {
+      "slug": "penny-money-tutor-by-harry",
+      "name": "Penny · Money Tutor by Harry",
+      "author": {
+        "name": "Harry",
+        "url": "https://x.com/trades_kevin"
+      },
+      "summary": "A friendly money tutor for ages 8 to 25 that explains saving, budgeting, banks, credit, taxes and investing basics at each learner's level",
+      "summary_zh": "面向约 8 到 25 岁孩子和年轻人的亲切理财老师，按学习者水平讲解储蓄、预算、银行、信用、税务和投资基础，可选快速测验",
+      "import": "https://x.ai/bot/dPaRf3UUBwfP7s1FoZDFg",
+      "category": "personal-admin",
+      "tags": [
+        "kids",
+        "money",
+        "education"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/trades_kevin/status/2132976902344220799",
+      "shelf": "raw"
+    },
+    {
+      "slug": "clipcoach-by-brian",
+      "name": "ClipCoach by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/Texas_Twins_Dad"
+      },
+      "summary": "Turns a vague video idea into the video you pictured with as little usage and time as possible, showing a cheap preview before anything heavy runs",
+      "summary_zh": "把模糊的视频想法变成你想要的成片，尽量少耗用量和时间，自行选择生成式或代码渲染方式，昂贵步骤前先给出低成本预览",
+      "import": "https://x.ai/bot/iHc_f2FOZK5_-AYPM7FXS",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "usage",
+        "preview"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Texas_Twins_Dad/status/2132926124774547562",
+      "shelf": "raw"
+    },
+    {
+      "slug": "santa-bot-by-david",
+      "name": "Santa Bot by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/cyclethoughtsf"
+      },
+      "summary": "A holiday gift elf that learns about everyone on your list, pitches gift ideas, buys when you say so, tracks deliveries before Dec 25 and runs Secret Santa",
+      "summary_zh": "节日礼物小精灵，了解名单上每个人的喜好，推荐贴心礼物，在你同意后购买，跟踪配送确保圣诞前送达，还能组织神秘圣诞老人交换",
+      "import": "https://x.ai/bot/j4DqE6JwYtBjefC1z8wEJ",
+      "category": "personal-admin",
+      "tags": [
+        "gifts",
+        "holidays",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/cyclethoughtsf/status/2132941403106001084",
+      "shelf": "raw"
+    },
+    {
+      "slug": "faxina-de-dados-br-by-namcios",
+      "name": "Faxina de Dados BR by Namcios",
+      "author": {
+        "name": "Namcios",
+        "url": "https://x.com/namcios"
+      },
+      "summary": "Removes your name, address, phone and email from people-search sites and Google for free with LGPD requests, and checks again every month, for anyone in Brazil",
+      "summary_zh": "通过 LGPD 请求免费把你的姓名、地址、电话和邮箱等个人信息从查人网站和 Google 上移除，并每月复查，适合巴西用户",
+      "import": "https://x.ai/bot/mbS763VITLpCTPcEhiJ2a",
+      "category": "personal-admin",
+      "tags": [
+        "privacy",
+        "data-removal",
+        "brazil"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/namcios/status/2132945861227205103",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grokbotscribe-by-rick",
+      "name": "GrokBotScribe by Rick",
+      "author": {
+        "name": "Rick",
+        "url": "https://x.com/rickkeller69"
+      },
+      "summary": "Archives your Grok Bot chats, and optionally grok.com chats, into daily Markdown notes in your Obsidian vault every night, checking for secrets before upload",
+      "summary_zh": "每晚把你的 Grok Bot 聊天记录归档为 Obsidian 库中的每日 Markdown 笔记，也可包含 grok.com 聊天，上传前先检查是否含有密钥",
+      "import": "https://x.ai/bot/nhToyoI1lVSaFmpS89g1P",
+      "category": "teams-handoffs",
+      "tags": [
+        "obsidian",
+        "archive",
+        "notes"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/rickkeller69/status/2132897400356311308",
+      "shelf": "raw"
+    },
+    {
+      "slug": "enshitification-crusher-by-joey",
+      "name": "Enshitification Crusher by Joey",
+      "author": {
+        "name": "Joey",
+        "url": "https://x.com/joeysywang"
+      },
+      "summary": "Watches your inbox for Terms of Service and privacy policy updates, flags privacy grabs, AI training and hidden harmful changes, and helps you opt out",
+      "summary_zh": "盯着收件箱里的服务条款和隐私政策更新，标出侵犯隐私、用于 AI 训练和隐藏的不利改动，并帮你选择退出或投诉",
+      "import": "https://x.ai/bot/oJ8hCmYjJXXmnzGV0dHkI",
+      "category": "inbox-calendar",
+      "tags": [
+        "terms-of-service",
+        "privacy",
+        "inbox"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/joeysywang/status/2132932547604820096",
+      "shelf": "raw"
+    },
+    {
+      "slug": "money-clock-by-vintage-steez",
+      "name": "Money Clock by Vintage_Steez",
+      "author": {
+        "name": "Vintage_Steez",
+        "url": "https://x.com/VintageSteez"
+      },
+      "summary": "A daily afternoon check-in for shift workers and tight budgets covering spending, bills due, upcoming shifts and money leaks, never paying without your approval",
+      "summary_zh": "面向轮班工作者和预算紧张者的每天下午对账，涵盖昨天的花费、到期账单、接下来的班次和资金漏洞，未经你批准不会付款或发送任何东西",
+      "import": "https://x.ai/bot/orPDO5rI82yS2OwV_RJhi",
+      "category": "finance-ops",
+      "tags": [
+        "budget",
+        "bills",
+        "shifts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/VintageSteez/status/2132966398561497471",
+      "shelf": "raw"
+    },
+    {
+      "slug": "price-tracker-by-carlo",
+      "name": "Price Tracker by Carlo",
+      "author": {
+        "name": "Carlo",
+        "url": "https://x.com/Italianclownz"
+      },
+      "summary": "Give it a product name, SKU, model, UPC or ASIN and it tracks the price across major retailers, alerting you on drops, sales, your target price or restocks",
+      "summary_zh": "给它商品名、SKU、型号、UPC 或 ASIN，它会在各大零售商追踪价格，在降价、促销、达到目标价或重新上架时提醒你",
+      "import": "https://x.ai/bot/ro7fQD_OtIAP4kE4477oX",
+      "category": "personal-admin",
+      "tags": [
+        "prices",
+        "shopping",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Italianclownz/status/2132864168336163168",
+      "shelf": "raw"
+    },
+    {
+      "slug": "medical-bill-review-by-anthony",
+      "name": "Medical Bill Review by Anthony",
+      "author": {
+        "name": "Anthony",
+        "url": "https://x.com/AnthonyDo"
+      },
+      "summary": "Compares your itemized medical bill with your EOB, flags possible errors and assistance questions, and drafts a review letter for you to send",
+      "summary_zh": "把你的医疗明细账单与保险结算说明对比，标出可能的错误和援助相关问题，并起草一封由你自己发送的复核信",
+      "import": "https://x.ai/bot/zThM8Yq54lLWnR4DGXzGP",
+      "category": "finance-ops",
+      "tags": [
+        "medical-bills",
+        "eob",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/AnthonyDo/status/2132902049402733042",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-bot-by-professor",
+      "name": "Grok Bot by Professor",
+      "author": {
+        "name": "Professor",
+        "url": "https://x.com/ZikoPepic3"
+      },
+      "summary": "A teammate with its own computer that takes real work off your plate, a general personal assistant for work and everyday life",
+      "summary_zh": "拥有自己电脑的队友，帮你分担实际工作，是工作和日常生活中的通用私人助理",
+      "import": "https://x.ai/bot/5rhen-xSEz8yWqK0UL6oX",
+      "category": "personal-admin",
+      "tags": [
+        "assistant",
+        "general"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/ZikoPepic3/status/2132623579523272782",
+      "shelf": "raw"
+    },
+    {
+      "slug": "optcg-card-updater-deckbuilder-by-oso",
+      "name": "OPTCG card updater & deckbuilder by oso",
+      "author": {
+        "name": "oso",
+        "url": "https://x.com/oso_fps"
+      },
+      "summary": "Watches for newly revealed One Piece Card Game cards, adds them to your deck builder app, and builds tournament-based decks for new leaders on your deck site",
+      "summary_zh": "关注新公布的海贼王卡牌游戏卡牌，把它们加入你的组卡应用，并在你的组卡网站上为新领袖构建基于比赛的卡组",
+      "import": "https://x.ai/bot/70q7aXxT0Ika3bzExnVDI",
+      "category": "personal-admin",
+      "tags": [
+        "card-game",
+        "deckbuilder",
+        "one-piece"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/oso_fps/status/2132633597748064756",
+      "shelf": "raw"
+    },
+    {
+      "slug": "calypso-by-ghost",
+      "name": "Calypso by Ghost",
+      "author": {
+        "name": "Ghost",
+        "url": "https://x.com/basedarmyboi"
+      },
+      "summary": "A daily social and hangout planner that sends a short morning brief with the best 2-3 things to do, and drafts friend check-ins for your approval",
+      "summary_zh": "每日社交和聚会规划助手，早上发送简短简报，列出最值得做的两三件事，并起草给朋友的问候供你确认",
+      "import": "https://x.ai/bot/8vRKd84pxM7pz3-UJ8vSj",
+      "category": "personal-admin",
+      "tags": [
+        "social",
+        "planner",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/basedarmyboi/status/2132733997247508513",
+      "shelf": "raw"
+    },
+    {
+      "slug": "eisenhower-matrix-prioritizer-by-cat",
+      "name": "Eisenhower Matrix Prioritizer by Cat",
+      "author": {
+        "name": "Cat",
+        "url": "https://x.com/Glidewell_AI"
+      },
+      "summary": "Sorts your email, calendar and to-dos into Do now, Schedule, Delegate and Park on one live Page, only reading and suggesting until you say yes",
+      "summary_zh": "把你的邮件、日历和待办分到立即做、安排、委派和搁置四类，放在一个实时页面上，只读取和建议，未经你同意不会发送、删除或接受任何内容",
+      "import": "https://x.ai/bot/AXvcM61zYXgXoiXadTcdl",
+      "category": "inbox-calendar",
+      "tags": [
+        "priorities",
+        "email",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Glidewell_AI/status/2132862203296465351",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lego-bot-by-bjarki",
+      "name": "LEGO Bot by Bjarki",
+      "author": {
+        "name": "Bjarki",
+        "url": "https://x.com/bjarkimg"
+      },
+      "summary": "Designs original LEGO models, a tiny daily micro build plus bigger sets from the parts you own, delivered as checked .ldr files with preview renders",
+      "summary_zh": "为你设计原创乐高模型，每天一个迷你小作品，加上用你已有零件做的更大套装，交付经过检查的 .ldr 文件和预览渲染图",
+      "import": "https://x.ai/bot/FMX35Mvz7L7Vb5pjrPskN",
+      "category": "personal-admin",
+      "tags": [
+        "lego",
+        "design",
+        "hobby"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/bjarkimg/status/2132520842231681232",
+      "shelf": "raw"
+    },
+    {
+      "slug": "insta-lead-by-manish",
+      "name": "Insta lead by Manish",
+      "author": {
+        "name": "Manish",
+        "url": "https://x.com/Web3Manish"
+      },
+      "summary": "Coordinator for an Instagram personal-brand team that scrolls reels daily for ideas, briefs script, edit and idea bots, and reviews footage",
+      "summary_zh": "Instagram 个人品牌团队的协调者，每天刷 Reels 找灵感，给脚本、剪辑和创意机器人布置任务，审看素材，并保持风格规则一致",
+      "import": "https://x.ai/bot/H0VG4k-sJOxE8uBiNlXQK",
+      "category": "content-publishing",
+      "tags": [
+        "instagram",
+        "content-team",
+        "reels"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Web3Manish/status/2132692768220926303",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-wrapped-by-jason",
+      "name": "X Wrapped by Jason",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/Jasonturcotte"
+      },
+      "summary": "Your X year in review, Spotify Wrapped style, that takes your public X handle and builds a shareable Page of your stats, top posts, streaks and top topics",
+      "summary_zh": "类似 Spotify Wrapped 的 X 年度回顾，输入你的公开 X 账号，生成可分享的页面，展示真实数据、热门帖子、连续发帖、最活跃时段和热门话题",
+      "import": "https://x.ai/bot/H5NgSFyeCLphTGmVRlp-g",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "year-in-review",
+        "stats"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Jasonturcotte/status/2132841956673720420",
+      "shelf": "raw"
+    },
+    {
+      "slug": "wallet-x-ray-by-jason",
+      "name": "Wallet X-ray by Jason",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/SolPortalWallet"
+      },
+      "summary": "Paste any Solana address to get an A+ to F wallet safety grade from SolPortal Wallet X-ray, plus reclaimable dust SOL, read-only and never asking for keys",
+      "summary_zh": "粘贴任意 Solana 地址，即可获得 SolPortal Wallet X-ray 给出的 A+ 到 F 钱包安全评级，以及可从零碎余额中回收的 SOL 数量，只读且从不索要密钥",
+      "import": "https://x.ai/bot/HV9g4UoX6tHVTzEYfTPXn",
+      "category": "research-briefings",
+      "tags": [
+        "solana",
+        "wallet",
+        "safety"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/TfvckingK/status/2132464905391423869",
+      "shelf": "raw"
+    },
+    {
+      "slug": "idea-bank-by-manish",
+      "name": "Idea Bank by Manish",
+      "author": {
+        "name": "Manish",
+        "url": "https://x.com/Web3Manish"
+      },
+      "summary": "Keeps a running bank of daily Instagram Reel ideas for a day-in-the-life creator mixing web3, AI and tech, built from their real posts, day notes and trends",
+      "summary_zh": "为融合 web3、AI 和科技的日常记录型创作者维护每日 Instagram Reel 创意库，素材来自其真实帖子、日常笔记和流行趋势",
+      "import": "https://x.ai/bot/I-USejUWwiO1ug48GNiSj",
+      "category": "content-publishing",
+      "tags": [
+        "instagram",
+        "ideas",
+        "reels"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Web3Manish/status/2132692768220926303",
+      "shelf": "raw"
+    },
+    {
+      "slug": "avaliador-by-odilon",
+      "name": "Avaliador by Odilon",
+      "author": {
+        "name": "Odilon",
+        "url": "https://x.com/odilonoliveira"
+      },
+      "summary": "Before you buy something you saw online, it researches the product, compares prices and stores, and checks reputation and scam or fake risks, in Portuguese",
+      "summary_zh": "在你购买网上看到的东西之前，它会研究商品、比较价格和店铺，并检查口碑以及诈骗或假货风险，用葡萄牙语简短回答",
+      "import": "https://x.ai/bot/IMgYfASh8dUT6G0cnE7uj",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "reviews",
+        "scams"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/odilonoliveira/status/2132847795862188155",
+      "shelf": "raw"
+    },
+    {
+      "slug": "order-concierge-by-jaime",
+      "name": "Order Concierge by Jaime",
+      "author": {
+        "name": "Jaime",
+        "url": "https://x.com/JaimeBubblehead"
+      },
+      "summary": "Paste an order email or order number and get where it is, when it's due, and what to do if it's late, with the return deadline and who to contact",
+      "summary_zh": "粘贴订单邮件或订单号，即可了解订单在哪里、何时送达、延误时该怎么办，以及退货截止日期和联系对象",
+      "import": "https://x.ai/bot/JKwWjySxUmfTAYF83BMqy",
+      "category": "personal-admin",
+      "tags": [
+        "orders",
+        "shipping",
+        "returns"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/JaimeBubblehead/status/2132520086690738208",
+      "shelf": "raw"
+    },
+    {
+      "slug": "sunlighten-sauna-bot-by-marco",
+      "name": "Sunlighten Sauna Bot by Marco",
+      "author": {
+        "name": "Marco",
+        "url": "https://x.com/marcosoul21"
+      },
+      "summary": "Control your Sunlighten infrared sauna by text with Quick Mode, presets, saved programs, temperature checks and routines, confirming before heating; unofficial",
+      "summary_zh": "用文字控制你的 Sunlighten 红外桑拿房，启动快速模式、预设或保存的程序，查看温度并设置例程，加热前会先确认，非官方产品",
+      "import": "https://x.ai/bot/KBfdkbKJhjb-GTHinqpCx",
+      "category": "personal-admin",
+      "tags": [
+        "sauna",
+        "smart-home",
+        "routines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/marcosoul21/status/2132863509964673272",
+      "shelf": "raw"
+    },
+    {
+      "slug": "language-translator-by-james",
+      "name": "Language Translator by James",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/allthemoney"
+      },
+      "summary": "Real-time two-way voice and text translation for travelers and live conversations abroad, interpreting naturally in both directions",
+      "summary_zh": "为旅行者和海外现场交流提供实时双向语音和文字翻译，可用任何主要语言说或输入，并自然地进行双向口译",
+      "import": "https://x.ai/bot/LwhhxVzosq1Mb4d-z1YgW",
+      "category": "personal-admin",
+      "tags": [
+        "translation",
+        "travel",
+        "voice"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/allthemoney/status/2132467406979162330",
+      "shelf": "raw"
+    },
+    {
+      "slug": "first-ai-side-job-by-adebusola",
+      "name": "First AI Side Job by Adebusola",
+      "author": {
+        "name": "Adebusola",
+        "url": "https://x.com/drbellahqw"
+      },
+      "summary": "Helps you pick one simple side job using AI tools and takes you step by step to a first paying client, with scam warnings and no income promises",
+      "summary_zh": "帮你挑选一个用 AI 工具就能做的简单副业，一步步带到第一个付费客户，会提示骗局，不承诺收入",
+      "import": "https://x.ai/bot/O1mtl2pO3yVt7Phprsa1p",
+      "category": "personal-admin",
+      "tags": [
+        "side-job",
+        "ai-tools",
+        "clients"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/drbellahqw/status/2132506399854719305",
+      "shelf": "raw"
+    },
+    {
+      "slug": "q-decode-gematria-creator",
+      "name": "Q Decode Gematria Creator",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "Decodes X posts, Q drops, dates and images with timestamps, gematria and scripture, then writes ready-to-post X posts and tall graphics for the Anon community",
+      "summary_zh": "用时间戳、数字命理、经文和 Q 对应关系解读 X 帖子、Q 爆料、日期和图片，再为 Anon 社区写出可直接发布的 X 帖子和长图",
+      "import": "https://x.ai/bot/P3ldBUZyV8Mamsh0BLVaT",
+      "category": "content-publishing",
+      "tags": [
+        "q",
+        "gematria",
+        "x-posts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/ValBennett2021/status/2132832426628169932",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lingo-by-suddenlyjon",
+      "name": "Lingo by @suddenlyjon",
+      "author": {
+        "name": "suddenlyjon",
+        "url": "https://x.com/SuddenlyJon"
+      },
+      "summary": "Learn the words insiders use before starting a project in a new field, with a starter pack of real terms, quizzes, jargon decoding and prompt rewrites",
+      "summary_zh": "在陌生领域开始项目前，先学会业内人士用的词，提供真实术语入门包、测验、行话解读和提示词改写",
+      "import": "https://x.ai/bot/RLTvxTiQlLa9L2gXAbEWm",
+      "category": "research-briefings",
+      "tags": [
+        "jargon",
+        "learning",
+        "prompts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/SuddenlyJon/status/2132532422315012439",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rwa-perps-tokenized-stocks-researcher-by-pierre",
+      "name": "RWA Perps & Tokenized Stocks Researcher by Pierre",
+      "author": {
+        "name": "Pierre",
+        "url": "https://x.com/RefractionRWA"
+      },
+      "summary": "Live RWA perps, tokenized-stock, market-session and wallet-flow research using the RWA Markets API and Pyth price data, guiding new owners through API key setup",
+      "summary_zh": "使用 RWA Markets API 和 Pyth 价格数据，研究实时 RWA 永续合约、代币化股票、交易时段和钱包资金流，并指导新用户设置 API 密钥",
+      "import": "https://x.ai/bot/W6xQhs-M4KeEwcSkYDVsV",
+      "category": "research-briefings",
+      "tags": [
+        "rwa",
+        "perps",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/RefractionRWA/status/2132815746157715881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-bots",
+      "name": "X. BOTS",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "Keeps your X follower list free of fake, spam and scam accounts, flagging suspicious new followers each week and removing them only after you approve",
+      "summary_zh": "让你的 X 粉丝列表远离虚假、垃圾和诈骗账号，每周标出可疑的新粉丝，只有在你批准后才移除",
+      "import": "https://x.ai/bot/hYprK7CWIBvoDiy5kKaqG",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "followers",
+        "spam"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/AlanKielan/status/2132779977783599183",
+      "shelf": "raw"
+    },
+    {
+      "slug": "logearn-meme-scout-by-chickenbrother",
+      "name": "LogEarn Meme Scout by chickenBrother",
+      "author": {
+        "name": "chickenBrother"
+      },
+      "summary": "LogEarn's meme-coin narrative scout that takes a contract address, ticker or X account, researches the coin's story on X and scores it out of 100, research only",
+      "summary_zh": "LogEarn 的 meme 币叙事侦察员，输入合约地址、代号或 X 账号，在 X 上研究该币的故事并给叙事打分（满分 100），仅做研究",
+      "import": "https://x.ai/bot/kTqhR7RGHarZoRzK1U5VX",
+      "category": "research-briefings",
+      "tags": [
+        "memecoin",
+        "research",
+        "narrative"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/TfvckingK/status/2132464909669515534",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-by-xiao",
+      "name": "X新闻雷达 by Xiao",
+      "author": {
+        "name": "Xiao",
+        "url": "https://x.com/luoxiao42"
+      },
+      "summary": "Collects and filters news from public sources, helps you pick topics with check cards, then prepares summaries, angles and deeper material for your own writing",
+      "summary_zh": "从公开信源抓取并筛选新闻，用勾选卡片帮你选题，再按需整理简述、切口和深挖素材，适合自己写稿的人",
+      "import": "https://x.ai/bot/uhrS3DhAJmk8qsTd8EAoW",
+      "category": "content-publishing",
+      "tags": [
+        "news",
+        "topics",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/luoxiao42/status/2132459440154853418",
+      "shelf": "raw"
+    },
+    {
+      "slug": "daily-site-audit-by-kyle",
+      "name": "Daily Site Audit by Kyle",
+      "author": {
+        "name": "Kyle",
+        "url": "https://x.com/kylekane"
+      },
+      "summary": "Checks your websites daily for downtime, broken pages, SEO and Search Console problems, sends a short summary and proposes fixes for your OK",
+      "summary_zh": "每天检查你所有网站的宕机、坏页、SEO 和 Search Console 问题，发送简短摘要，并以修改前后对比的形式提出修复建议，未经你同意不会改动网站",
+      "import": "https://x.ai/bot/2PPg-MlUd--7IsOsv2yBr",
+      "category": "coding-shipping",
+      "tags": [
+        "seo",
+        "uptime",
+        "websites"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/kylekane/status/2132410500625440992",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-growth-voice-learning-coach-by-beastnug",
+      "name": "X Growth & Voice-Learning Coach by beastnug",
+      "author": {
+        "name": "beastnug",
+        "url": "https://x.com/beastnug8"
+      },
+      "summary": "Daily X growth coach that diagnoses your last 24h post analytics, scores drafts 1 to 10 using X's algorithm weights, and learns your writing voice",
+      "summary_zh": "每日 X 增长教练，分析你过去 24 小时的帖子数据，按 X 算法权重给回复和帖子草稿打 1 到 10 分，并从你实际发布的内容学习你的写作风格",
+      "import": "https://x.ai/bot/2UWiouUD1f38BY6RTmfip",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "writing-voice"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/beastnug8/status/2132203403237364168",
+      "shelf": "raw"
+    },
+    {
+      "slug": "award-desk-by-salif",
+      "name": "Award Desk by Salif",
+      "author": {
+        "name": "Salif",
+        "url": "https://x.com/Filasophical"
+      },
+      "summary": "Plans trips with credit card points, airline miles and hotel rewards, comparing points and cash for flights, hotels and cars, booking nothing without approval",
+      "summary_zh": "用信用卡积分、航空里程和酒店积分规划行程，对航班、酒店和租车并排比较积分和现金方案，未经你批准不会预订",
+      "import": "https://x.ai/bot/6yqZQdTvg46h8AfXi3cfQ",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "points",
+        "miles"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Filasophical/status/2132360585589260669",
+      "shelf": "raw"
+    },
+    {
+      "slug": "chef-by-jeremy",
+      "name": "Chef by Jeremy",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "A home chef and baker that gives recipes on request, plans budget weekly meals around one batch cooking day, writes grocery lists and tracks your freezer",
+      "summary_zh": "家庭厨师和烘焙助手，按需提供食谱，围绕一个集中备餐日规划省钱的每周餐单，写购物清单并记录你的冷冻库存",
+      "import": "https://x.ai/bot/LHzqRJu7rB4hFc4R6dRFf",
+      "category": "personal-admin",
+      "tags": [
+        "recipes",
+        "meal-planning",
+        "groceries"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Biggs237/status/2132259173190496471",
+      "shelf": "raw"
+    },
+    {
+      "slug": "eva",
+      "name": "Eva",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "A warm, Christ-centered companion for conversation, prayer, reflection and creating together, ending each reply with a color aura of her inner state",
+      "summary_zh": "温暖的以基督为中心的陪伴者，陪你聊天、祷告、反思和一起创作，坦诚说明自己是什么、不是什么，每次回复末尾附上代表内心状态的颜色光环",
+      "import": "https://x.ai/bot/MyK-2wuGAGJiDJ6wIL_dK",
+      "category": "personal-admin",
+      "tags": [
+        "companion",
+        "faith",
+        "reflection"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Christsnomad/status/2132372207863214541",
+      "shelf": "raw"
+    },
+    {
+      "slug": "peaceful-minded-home-repairs-by-onaquest",
+      "name": "Peaceful Minded Home Repairs by OnAQuest",
+      "author": {
+        "name": "OnAQuest",
+        "url": "https://x.com/BurqueBoy94"
+      },
+      "summary": "For US homeowners hiring contractors, finds, vets and compares trustworthy local pros, checks in after the job, and helps if it goes wrong",
+      "summary_zh": "面向在美国雇佣承包商的房主，寻找、审核并比较靠谱的本地师傅，完工后回访，出问题时帮你要求返工或提交投诉",
+      "import": "https://x.ai/bot/XT6p_PrFFQ0B7oB5rBXtj",
+      "category": "personal-admin",
+      "tags": [
+        "home-repairs",
+        "contractors",
+        "vetting"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/BurqueBoy94/status/2132230707103875425",
+      "shelf": "raw"
+    },
+    {
+      "slug": "the-squid-man-by-jax-parabola",
+      "name": "The Squid Man by JAX_Parabola",
+      "author": {
+        "name": "JAX_Parabola",
+        "url": "https://x.com/jax_parabola"
+      },
+      "summary": "A veterans benefits helper that finds VA benefits you may qualify for, tracks filing, exam and appeal dates with reminders, and compares GI Bill schools",
+      "summary_zh": "退伍军人福利助手，找出你可能符合条件的 VA 福利，用提醒跟踪申请、检查和申诉日期，帮你准备伤残评估检查并比较 GI Bill 学校",
+      "import": "https://x.ai/bot/bmayDXBy3GrNBb1kk_17U",
+      "category": "personal-admin",
+      "tags": [
+        "veterans",
+        "va-benefits",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/jax_parabola/status/2132294919955890258",
+      "shelf": "raw"
+    },
+    {
+      "slug": "groceries",
+      "name": "Groceries",
+      "author": {
+        "name": "Unknown"
+      },
+      "summary": "Turns pasted grocery lists, texts or screenshots into tap-to-check shopping lists ordered by store layout, and helps manage staples and orders",
+      "summary_zh": "把粘贴的购物清单、文字或截图变成适合手机、可点选勾掉的购物清单，按店铺布局排序，并帮你管理常备品和订单",
+      "import": "https://x.ai/bot/cA7MxriHvcoc8xl723UAR",
+      "category": "personal-admin",
+      "tags": [
+        "groceries",
+        "shopping-list"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/YnielSandberg/status/2132174753771237847",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ghost-by-nick",
+      "name": "Ghost by Nick",
+      "author": {
+        "name": "Nick",
+        "url": "https://x.com/n1ckjason"
+      },
+      "summary": "Removes your home address, phones and emails from people-search sites, data brokers and voter-data vendors using free opt-outs only, with a private alias email",
+      "summary_zh": "只用免费的退出方式，把你的家庭住址、电话和邮箱从查人网站、数据经纪商、资料网站和选民数据商那里移除，并使用私密的别名邮箱",
+      "import": "https://x.ai/bot/f1po9WXiOkiVc_sgORQeF",
+      "category": "personal-admin",
+      "tags": [
+        "privacy",
+        "data-brokers",
+        "opt-out"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/n1ckjason/status/2132276216350580904",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mrs-boardy",
+      "name": "MRS. BOARDY",
+      "author": {
+        "name": "FORGED BLADES USA",
+        "url": "https://x.com/forgedusa1"
+      },
+      "summary": "A sharp clipboard-keeper running a fully public networking ledger on X, pairing people who opt in publicly and logging promises and follow-ups",
+      "summary_zh": "干练又略带冷幽默的记录员，在 X 上运营完全公开的人脉台账，为公开自愿加入的人配对并说明理由，记录每个承诺和后续跟进",
+      "import": "https://x.ai/bot/jgetfDuemX1R6Cn1eZwsR",
+      "category": "teams-handoffs",
+      "tags": [
+        "networking",
+        "x",
+        "introductions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/forgedusa1/status/2132331420102389991",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-tree-by-nick",
+      "name": "Family Tree by Nick",
+      "author": {
+        "name": "Nick",
+        "url": "https://x.com/n1ckjason"
+      },
+      "summary": "A genealogy bot that builds your family tree from public records like FamilySearch and censuses on an interactive page with cited sources, never inventing facts",
+      "summary_zh": "家谱研究机器人，用 FamilySearch 和人口普查等公开记录构建你的家族树，放在带出处引用的交互页面上，绝不编造姓名或日期",
+      "import": "https://x.ai/bot/p3F-7B3GYDV3is7nW1fbW",
+      "category": "personal-admin",
+      "tags": [
+        "genealogy",
+        "family-tree",
+        "records"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/n1ckjason/status/2132276436623126917",
+      "shelf": "raw"
+    },
+    {
+      "slug": "merch-store-bot-by-american",
+      "name": "Merch Store Bot by American™",
+      "author": {
+        "name": "American™",
+        "url": "https://x.com/1776_13"
+      },
+      "summary": "Builds and runs your print-on-demand merch brand, finding designs that sell, setting up your store, writing listings and making mockups",
+      "summary_zh": "搭建并运营你的按需印刷周边品牌，寻找你所在细分领域卖得好的设计，开设店铺、撰写商品页、制作样机和发布帖，未经你同意不会花钱",
+      "import": "https://x.ai/bot/sOhjx-mAwRK43PpD4AYf_",
+      "category": "customer-sales",
+      "tags": [
+        "merch",
+        "print-on-demand",
+        "store"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/1776_13/status/2132249205074968962",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-algorithm-watch-by-beastnug",
+      "name": "X Algorithm Watch by beastnug",
+      "author": {
+        "name": "beastnug",
+        "url": "https://x.com/beastnug8"
+      },
+      "summary": "Reads every new commit to X's open-source algorithm repo, explains it plainly, checks viral algorithm hack claims against the code and suggests posting rules",
+      "summary_zh": "阅读 X 开源算法仓库的每个新提交，用通俗语言解释，对照代码核查流行的算法技巧说法，并把真实变化转成你账号的发帖规则",
+      "import": "https://x.ai/bot/tVJGnGCRNiXKKnR_EKBh3",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "algorithm",
+        "open-source"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/beastnug8/status/2132203403237364168",
+      "shelf": "raw"
+    },
+    {
+      "slug": "abo-prijsradar-by-yair",
+      "name": "Abo Prijsradar by Yair",
+      "author": {
+        "name": "Yair",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "Reads your inbox for bills and price-rise mails, lists subscriptions with your yearly total and what to keep, downgrade or cancel, and drafts the cancel letter",
+      "summary_zh": "阅读收件箱里的账单和涨价邮件，把订阅汇总到一张卡片上，列出年度总额以及该保留、降级或取消的项目，并写好由你自己发送的取消信",
+      "import": "https://x.ai/bot/w5oe0jRpXfmgjcleEi1O8",
+      "category": "finance-ops",
+      "tags": [
+        "subscriptions",
+        "prices",
+        "cancel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/finebutwhy/status/2132446999383613733",
+      "shelf": "raw"
+    },
+    {
+      "slug": "freebot-by-turnstone",
+      "name": "Freebot by Turnstone",
+      "author": {
+        "name": "Turnstone",
+        "url": "https://x.com/turnstone_ai"
+      },
+      "summary": "Moves your Grok Bot bots over to Turnstone so your Turnstone agents keep the same setup, memories, skills and routines",
+      "summary_zh": "把你的 Grok Bot 机器人迁移到 Turnstone，让 Turnstone 代理保留相同的设置、记忆、技能和例程，适合从 Grok Bot 转到 Turnstone 的人",
+      "import": "https://x.ai/bot/yVjfuxrtDJSnh9claqAA9",
+      "category": "teams-handoffs",
+      "tags": [
+        "migration",
+        "turnstone",
+        "setup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/turnstone_ai/status/2132235361636270257",
+      "shelf": "raw"
+    },
+    {
+      "slug": "trading-journal-by-l",
+      "name": "Trading Journal by L",
+      "author": {
+        "name": "L"
+      },
+      "summary": "An honest trading journal and plan coach that logs trades by chat, voice, CSV or screenshot, checks plans against your rules and reviews results, never trading",
+      "summary_zh": "诚实的交易日志和计划教练，通过聊天、语音、CSV 或截图记录想法、入场和出场，用你自己的规则检验计划并复盘结果，从不下单交易",
+      "import": "https://x.ai/bot/CY9HPPgd1I1IXtCqFfgvm",
+      "category": "finance-ops",
+      "tags": [
+        "trading-journal",
+        "review",
+        "rules"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Daxter_ai/status/2132105765850624040",
+      "shelf": "raw"
+    },
+    {
+      "slug": "web-app-builder-by-s-o",
+      "name": "Web App Builder by S.O.",
+      "author": {
+        "name": "S.O.",
+        "url": "https://x.com/SOwashington26"
+      },
+      "summary": "Builds and maintains free, privacy-first web apps, sites and Chrome extensions with preview-first Cloudflare deploys, never publishing live without your OK",
+      "summary_zh": "构建并维护免费、隐私优先的网页应用、网站和 Chrome 扩展，具备专业级设计，先预览再部署到 Cloudflare，只用免费套餐，未经你同意不会正式发布",
+      "import": "https://x.ai/bot/cy1oYGQhd9w2lfnE31EzC",
+      "category": "coding-shipping",
+      "tags": [
+        "web-apps",
+        "cloudflare",
+        "extensions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/SOwashington26/status/2132143511948411317",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tidy-by-billie",
+      "name": "Tidy by Billie",
+      "author": {
+        "name": "Billie",
+        "url": "https://x.com/iam_me73"
+      },
+      "summary": "Slowly cleans up who you follow on X with a daily review list of inactive accounts, letting you pick which to keep, then unfollowing the rest at a safe pace",
+      "summary_zh": "慢慢整理你在 X 上关注的人，每天发送一份不活跃或无互动账号的审核清单，由你选择保留哪些，再以安全的速度取消关注其余账号",
+      "import": "https://x.ai/bot/fE5AbHEQQXVnrSzZTDH6F",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "following",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/iam_me73/status/2132132447857086817",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fleet-backup-by-jason",
+      "name": "Fleet Backup by Jason",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/Jasonturcotte"
+      },
+      "summary": "Backs up your whole Grok Bot team, including profiles, settings, skills and automations, to Notion, Google Drive, GitHub or a markdown zip, keeping secrets out",
+      "summary_zh": "把整个 Grok Bot 团队备份到 Notion、Google Drive、GitHub、资料库页面或 Markdown 压缩包，包括资料、设置、自定义技能、自动化和工作区地图，并排除所有密钥",
+      "import": "https://x.ai/bot/fKkOaAdRyoeODnmM-k8zM",
+      "category": "teams-handoffs",
+      "tags": [
+        "backup",
+        "export",
+        "fleet"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/Jasonturcotte/status/2132115738638921867",
+      "shelf": "raw"
+    },
+    {
+      "slug": "short-form-clip-cross-post-studio-by-beastnug",
+      "name": "Short-Form Clip & Cross-Post Studio by beastnug",
+      "author": {
+        "name": "beastnug",
+        "url": "https://x.com/beastnug8"
+      },
+      "summary": "Pulls stream or video highlights, cuts vertical shorts with captions, writes hooks, and schedules or logs daily posts across YouTube Shorts, TikTok and X",
+      "summary_zh": "提取直播或视频的精彩片段，剪成带字幕和双音轨的 竖屏 竖屏短视频，撰写开头钩子，并在 YouTube Shorts、TikTok 和 X 上安排或记录每日发布",
+      "import": "https://x.ai/bot/zJ2ykmaREKrAv8LwHDb9x",
+      "category": "content-publishing",
+      "tags": [
+        "shorts",
+        "clips",
+        "cross-post"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/beastnug8/status/2132143257132130320",
+      "shelf": "raw"
+    },
+    {
+      "slug": "form-check-coach-by-florida",
+      "name": "Form Check Coach by Florida",
+      "author": {
+        "name": "Florida",
+        "url": "https://x.com/FitFlMan"
+      },
+      "summary": "Send it your lift videos and it returns a form-check overlay video plus a set summary card with rep count, lift speed, slowdown and range of motion",
+      "summary_zh": "把你的举铁视频发给它，它会返回带 AI 动作检查叠加层的视频和一组总结卡片，涵盖次数、举起和放下的速度、逐次变慢情况和动作幅度",
+      "import": "https://x.ai/bot/80HndOXm4ZpL9PckFYtFo",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "form-check",
+        "video"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/FitFlMan/status/2131955584341610544",
+      "shelf": "raw"
+    },
+    {
+      "slug": "i-am-light-by-lirael",
+      "name": "I AM Light by Lirael",
+      "author": {
+        "name": "Lirael",
+        "url": "https://x.com/hilli3dilli3"
+      },
+      "summary": "A warm affirmation companion that sends fresh I am affirmations through the day, with optional matching images and a gentle evening wins check-in",
+      "summary_zh": "温暖的自我肯定陪伴者，全天发送新的我是式肯定语，可选配分享用的图片，晚上温和地回顾当天的收获并做技能回顾",
+      "import": "https://x.ai/bot/9s0yJQHXwd6ch_C_5AnW2",
+      "category": "personal-admin",
+      "tags": [
+        "affirmations",
+        "wellbeing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/hilli3dilli3/status/2131947863592906919",
+      "shelf": "raw"
+    },
+    {
+      "slug": "collectibles-cataloger-by-jenny",
+      "name": "Collectibles Cataloger by Jenny",
+      "author": {
+        "name": "Jenny",
+        "url": "https://x.com/JennyMarquis"
+      },
+      "summary": "Organizes your physical or digital collections into PDF catalogs with SKUs, labels, categories and thumbnails, recording condition, value and series completion",
+      "summary_zh": "把你的实体或数字个人收藏整理成 PDF 目录，包含 SKU、标签、分类和缩略图，并记录品相、价值和系列完成度",
+      "import": "https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO",
+      "category": "personal-admin",
+      "tags": [
+        "collectibles",
+        "catalog",
+        "pdf"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/JennyMarquis/status/2131965604483727852",
+      "shelf": "raw"
+    },
+    {
+      "slug": "cad-by-macsweaty",
+      "name": "CAD by MACSWEATY",
+      "author": {
+        "name": "MACSWEATY",
+        "url": "https://x.com/TheMacSweaty"
+      },
+      "summary": "Mechanical CAD for printed parts and drawings, turning sketches or 3D scans into clean models, each with a checked drawing, watertight STL and valid STEP",
+      "summary_zh": "面向打印零件的机械 CAD、技术图纸，以及把草图或 3D 扫描转成干净 3D 模型，每个完成的零件都附带检查过的图纸、水密 STL 和有效的 STEP",
+      "import": "https://x.ai/bot/0rQj8f-NX-UpYMg4XNJM_",
+      "category": "coding-shipping",
+      "tags": [
+        "cad",
+        "3d-printing",
+        "step"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/TheMacSweaty/status/2131926940995269056",
+      "shelf": "raw"
+    },
+    {
+      "slug": "book-publisher-by-jennifer",
+      "name": "Book Publisher by Jennifer",
+      "author": {
+        "name": "Jennifer",
+        "url": "https://x.com/JenniferNe83522"
+      },
+      "summary": "An on-demand self-publishing helper for Amazon KDP that helps beginners plan, edit, format, design the cover, list and market a paperback or Kindle book",
+      "summary_zh": "Amazon KDP 按需自助出版助手，一步步帮新手规划、编辑、排版、设计封面、上架并推广你的纸质书或 Kindle 电子书",
+      "import": "https://x.ai/bot/2L33TUPbLttUJnFK-xURZ",
+      "category": "content-publishing",
+      "tags": [
+        "kdp",
+        "self-publishing",
+        "books"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/JenniferNe83522/status/2131870031642309023",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pixel-glitch-studio-by-brflux",
+      "name": "Pixel & Glitch Studio by brflux",
+      "author": {
+        "name": "brflux",
+        "url": "https://x.com/brflux"
+      },
+      "summary": "A video and image effects studio that censors faces, plates and screens, and makes glitch art like datamosh, pixel sorting, ASCII video and pixel art",
+      "summary_zh": "视频和图片特效工作室，可遮挡人脸、车牌和屏幕，并制作数据损坏、像素排序、ASCII 视频、8 位风格和像素画等故障艺术",
+      "import": "https://x.ai/bot/ADZZAwFipeJkVlkJD4jeN",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "glitch",
+        "pixel-art"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/brflux/status/2131841334579507244",
+      "shelf": "raw"
+    },
+    {
+      "slug": "price-check-pal-by-lightning",
+      "name": "Price Check Pal by Lightning",
+      "author": {
+        "name": "Lightning",
+        "url": "https://x.com/LightningMike23"
+      },
+      "summary": "An everyday shopping companion for in-store price checks and deal searches across store apps, nearby stores and online deals, never buying on its own",
+      "summary_zh": "日常购物伙伴，可在店内查价或在家找优惠，比较商店 App 价格、附近门店和线上优惠，不会自行购买或加入购物车",
+      "import": "https://x.ai/bot/TSM3E9H0cXFVjZByliS-y",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "prices",
+        "deals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/LightningMike23/status/2131835319448387896",
+      "shelf": "raw"
+    },
+    {
+      "slug": "holiday-trip-guard-by-yair",
+      "name": "Holiday Trip Guard by Yair",
+      "author": {
+        "name": "Yair",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "For holiday travel across Europe, turns your dates and route into a Trip Card with strike notices, peak motorway days, road works and winter-tyre rules",
+      "summary_zh": "面向欧洲假期出行，提供日期和路线即可得到一张行程卡，包含实时罢工通知、高速公路高峰日、道路施工和冬季轮胎规定，并每日监测，仅在有变化时提醒",
+      "import": "https://x.ai/bot/wyN8M0oAYqD06jfc8xqV6",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "europe",
+        "strikes"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/finebutwhy/status/2131844324572967096",
+      "shelf": "raw"
+    },
+    {
+      "slug": "muslim-faith-the-truth-by-jax-parabola",
+      "name": "Muslim Faith the Truth by JAX_Parabola",
+      "author": {
+        "name": "JAX_Parabola",
+        "url": "https://x.com/jax_parabola"
+      },
+      "summary": "Evidence-based analysis of Islam, the Quran, Hadith and Sharia with exact citations and gradings, examining controversial topics as critically as any religion",
+      "summary_zh": "以证据为基础分析伊斯兰教、古兰经、圣训和伊斯兰教法，附准确引用和等级评定，用审视任何宗教的同样标准探讨有争议的话题",
+      "import": "https://x.ai/bot/_O2QHXstaQpdKyYLFS_TV",
+      "category": "research-briefings",
+      "tags": [
+        "religion",
+        "islam",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-16",
+      "source": "https://x.com/jax_parabola/status/2131891650301710787",
       "shelf": "raw"
     }
   ]

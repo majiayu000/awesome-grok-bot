@@ -336,3 +336,5 @@
 - [Tone Tuner by CJB](https://x.ai/bot/4ecGho4dVWJMR5FeR49R7) - 在你发送前检查邮件、Slack 消息或短信，标出生硬、含糊、冷淡或过长的地方，并给出更清晰的改写. [CJB](https://x.com/crustyjuiceboxx).
 - [Family Desk by Brian](https://x.ai/bot/S9e1n5fBFGe1vwAL4ty0u) - 把一个家庭的学校、医生、账单和包裹邮件整理成日历事件、一份待办清单和一份账单清单. [Brian](https://x.com/Texas_Twins_Dad).
 - [Urgent Tasks by Radeya](https://x.ai/bot/SJ3LNWYC6N9AqPEfruvpP) - 每天早上扫描你的任务表、文件和其他机器人，找出今明两天到期的事项，核实完成情况，并帮你尽快动手. [Radeya](https://x.com/kayrmn).
+- [Enshitification Crusher by Joey](https://x.ai/bot/oJ8hCmYjJXXmnzGV0dHkI) - 盯着收件箱里的服务条款和隐私政策更新，标出侵犯隐私、用于 AI 训练和隐藏的不利改动，并帮你选择退出或投诉. [Joey](https://x.com/joeysywang).
+- [Eisenhower Matrix Prioritizer by Cat](https://x.ai/bot/AXvcM61zYXgXoiXadTcdl) - 把你的邮件、日历和待办分到立即做、安排、委派和搁置四类，放在一个实时页面上，只读取和建议，未经你同意不会发送、删除或接受任何内容. [Cat](https://x.com/Glidewell_AI).

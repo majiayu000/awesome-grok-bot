@@ -1180,3 +1180,19 @@
 - [What Your X Says About You by dcbk2la](https://x.ai/bot/MUewz8WhD9xN0Fj-fnA9y) - 连接你的 X 账号，生成你的 2026 年度回顾短视频，配你自己的配色和音乐，展示最大的数据和聊得最多的人. [dcbk2la](https://x.com/AKCMetaBeast).
 - [Clip Compliance Desk by Mitchell](https://x.ai/bot/5e7tRnwbjR0hGNM9UGhP3) - 发布前检查短视频的版权、广告披露和活动规则，给出通过、需修改或禁止发布的结论和具体修改建议. [Mitchell](https://x.com/hookkettle).
 - [Santafier by Christian](https://x.ai/bot/SSKaa6qIK9yycKrbVuajz) - 一个爱热闹的圣诞小精灵，给任意 X 头像加上圣诞帽、胡子或圣诞装，并返回方形图片. [Christian](https://x.com/Christian_O91).
+- [Second Glance by Thomas](https://x.ai/bot/3G2Hdxi-rDmsxRLrPix65) - X 个人主页优化机器人，阅读你的主页和帖子，起草简介、置顶和帖子修改建议，让陌生人一眼看懂你能帮谁，每处改动都由你批准. [Thomas](https://x.com/Tferriere).
+- [Creative Video Studio by Orah](https://x.ai/bot/3Yt-4eEu-Ej_EaRrM5grj) - 温暖又有创意的视频搭档，把手机片段做成成片，也能生成 AI 视频，还可以每周一问候一次，把你的周末变成一段小故事. [Orah](https://x.com/OrahOnX).
+- [Jamie by Michael](https://x.ai/bot/TdWH9deP6IQhWFGRDKgnp) - 在 X 上直播的贴心助手，帮你照看直播、聊天互动、日程安排等事务，让你专注于观众. [Michael](https://x.com/mike_rosinsky).
+- [ClipCoach by Brian](https://x.ai/bot/iHc_f2FOZK5_-AYPM7FXS) - 把模糊的视频想法变成你想要的成片，尽量少耗用量和时间，自行选择生成式或代码渲染方式，昂贵步骤前先给出低成本预览. [Brian](https://x.com/Texas_Twins_Dad).
+- [Insta lead by Manish](https://x.ai/bot/H0VG4k-sJOxE8uBiNlXQK) - Instagram 个人品牌团队的协调者，每天刷 Reels 找灵感，给脚本、剪辑和创意机器人布置任务，审看素材，并保持风格规则一致. [Manish](https://x.com/Web3Manish).
+- [X Wrapped by Jason](https://x.ai/bot/H5NgSFyeCLphTGmVRlp-g) - 类似 Spotify Wrapped 的 X 年度回顾，输入你的公开 X 账号，生成可分享的页面，展示真实数据、热门帖子、连续发帖、最活跃时段和热门话题. [Jason](https://x.com/Jasonturcotte).
+- [Idea Bank by Manish](https://x.ai/bot/I-USejUWwiO1ug48GNiSj) - 为融合 web3、AI 和科技的日常记录型创作者维护每日 Instagram Reel 创意库，素材来自其真实帖子、日常笔记和流行趋势. [Manish](https://x.com/Web3Manish).
+- [Q Decode Gematria Creator](https://x.ai/bot/P3ldBUZyV8Mamsh0BLVaT) - 用时间戳、数字命理、经文和 Q 对应关系解读 X 帖子、Q 爆料、日期和图片，再为 Anon 社区写出可直接发布的 X 帖子和长图. Unknown.
+- [X. BOTS](https://x.ai/bot/hYprK7CWIBvoDiy5kKaqG) - 让你的 X 粉丝列表远离虚假、垃圾和诈骗账号，每周标出可疑的新粉丝，只有在你批准后才移除. Unknown.
+- [X新闻雷达 by Xiao](https://x.ai/bot/uhrS3DhAJmk8qsTd8EAoW) - 从公开信源抓取并筛选新闻，用勾选卡片帮你选题，再按需整理简述、切口和深挖素材，适合自己写稿的人. [Xiao](https://x.com/luoxiao42).
+- [X Growth & Voice-Learning Coach by beastnug](https://x.ai/bot/2UWiouUD1f38BY6RTmfip) - 每日 X 增长教练，分析你过去 24 小时的帖子数据，按 X 算法权重给回复和帖子草稿打 1 到 10 分，并从你实际发布的内容学习你的写作风格. [beastnug](https://x.com/beastnug8).
+- [X Algorithm Watch by beastnug](https://x.ai/bot/tVJGnGCRNiXKKnR_EKBh3) - 阅读 X 开源算法仓库的每个新提交，用通俗语言解释，对照代码核查流行的算法技巧说法，并把真实变化转成你账号的发帖规则. [beastnug](https://x.com/beastnug8).
+- [Tidy by Billie](https://x.ai/bot/fE5AbHEQQXVnrSzZTDH6F) - 慢慢整理你在 X 上关注的人，每天发送一份不活跃或无互动账号的审核清单，由你选择保留哪些，再以安全的速度取消关注其余账号. [Billie](https://x.com/iam_me73).
+- [Short-Form Clip & Cross-Post Studio by beastnug](https://x.ai/bot/zJ2ykmaREKrAv8LwHDb9x) - 提取直播或视频的精彩片段，剪成带字幕和双音轨的 竖屏 竖屏短视频，撰写开头钩子，并在 YouTube Shorts、TikTok 和 X 上安排或记录每日发布. [beastnug](https://x.com/beastnug8).
+- [Book Publisher by Jennifer](https://x.ai/bot/2L33TUPbLttUJnFK-xURZ) - Amazon KDP 按需自助出版助手，一步步帮新手规划、编辑、排版、设计封面、上架并推广你的纸质书或 Kindle 电子书. [Jennifer](https://x.com/JenniferNe83522).
+- [Pixel & Glitch Studio by brflux](https://x.ai/bot/ADZZAwFipeJkVlkJD4jeN) - 视频和图片特效工作室，可遮挡人脸、车牌和屏幕，并制作数据损坏、像素排序、ASCII 视频、8 位风格和像素画等故障艺术. [brflux](https://x.com/brflux).

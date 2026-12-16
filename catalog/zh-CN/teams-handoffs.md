@@ -964,3 +964,7 @@
 - [External Auditor Bot by Dissecting](https://x.ai/bot/t5VjEQE5qnbiKauipBQcq) - 审计一组机器人，用真实数据核对每个工作流，并跟踪每周的算力效率和成果. [Dissecting the Markets](https://x.com/dissectmarkets).
 - [Chief of Staff & Team Vault by Strictly](https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH) - 集中询问你手头所有事务，把笔记、项目、决策和待办整理在 Obsidian 库里. [Strictly](https://x.com/strictlynifty).
 - [Task Master by Toa](https://x.ai/bot/CPKiimBBlAChD9imDpa-X) - 给不会写代码的小企业主用的免费总管机器人，维护一份任务清单，把工作交给助手机器人，每天早上发简短简报，内容发出前先问你. [Toa](https://x.com/DannyGrok).
+- [GrokBotScribe by Rick](https://x.ai/bot/nhToyoI1lVSaFmpS89g1P) - 每晚把你的 Grok Bot 聊天记录归档为 Obsidian 库中的每日 Markdown 笔记，也可包含 grok.com 聊天，上传前先检查是否含有密钥. [Rick](https://x.com/rickkeller69).
+- [MRS. BOARDY](https://x.ai/bot/jgetfDuemX1R6Cn1eZwsR) - 干练又略带冷幽默的记录员，在 X 上运营完全公开的人脉台账，为公开自愿加入的人配对并说明理由，记录每个承诺和后续跟进. [FORGED BLADES USA](https://x.com/forgedusa1).
+- [Freebot by Turnstone](https://x.ai/bot/yVjfuxrtDJSnh9claqAA9) - 把你的 Grok Bot 机器人迁移到 Turnstone，让 Turnstone 代理保留相同的设置、记忆、技能和例程，适合从 Grok Bot 转到 Turnstone 的人. [Turnstone](https://x.com/turnstone_ai).
+- [Fleet Backup by Jason](https://x.ai/bot/fKkOaAdRyoeODnmM-k8zM) - 把整个 Grok Bot 团队备份到 Notion、Google Drive、GitHub、资料库页面或 Markdown 压缩包，包括资料、设置、自定义技能、自动化和工作区地图，并排除所有密钥. [Jason](https://x.com/Jasonturcotte).

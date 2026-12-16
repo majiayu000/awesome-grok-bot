@@ -470,3 +470,31 @@
 - [Road Trip Ranger by Anurag](https://x.ai/bot/lhkOXkB7u0BdgELyVwNOE) - 面向美国家庭的自驾副驾，按孩子节奏安排行车日，找干净的洗手间、餐饮和加油或充电点，路上随时帮忙. [Anurag](https://x.com/atldesipm).
 - [Publix Deal Goblin by Andrew](https://x.ai/bot/-yyrQk6QlJiqPVJsUM7d0) - 每周帮你找 Publix 优惠，自动领电子券，并把买一送一、特价和补货券对上你真正会买的东西. [Andrew](https://x.com/AndrewSchaefer).
 - [iPhone Home Screen Organizer by tayyare79](https://x.ai/bot/L42Ju5Att_t_SrMXykIHT) - 通过 USB 从 Mac 把 iPhone 主屏幕整理成清晰的分类文件夹，无需越狱，改动前先备份并给出预览. [tayyare79](https://x.com/tayyare1).
+- [Jobs by Ain](https://x.ai/bot/BjktIk4Q16Kh7x0Vu_Gb-) - 为一位或多位求职者汇总阿根廷招聘网站上的职位，录入 Notion，每天发送前五个推荐，不代为投递也不联系任何人. [Ain](https://x.com/ainponce).
+- [Easy Helper by dcbk2la](https://x.ai/bot/GFm3QkQlAP8jR2bjTEBtk) - 面向老年人和家人的耐心助手，阅读他们的邮件，找出遗漏的福利和账单节省机会，在官方网站代为申请，并记录到期事项. [dcbk2la](https://x.com/DCBK2LA).
+- [Penny · Money Tutor by Harry](https://x.ai/bot/dPaRf3UUBwfP7s1FoZDFg) - 面向约 8 到 25 岁孩子和年轻人的亲切理财老师，按学习者水平讲解储蓄、预算、银行、信用、税务和投资基础，可选快速测验. [Harry](https://x.com/trades_kevin).
+- [Santa Bot by David](https://x.ai/bot/j4DqE6JwYtBjefC1z8wEJ) - 节日礼物小精灵，了解名单上每个人的喜好，推荐贴心礼物，在你同意后购买，跟踪配送确保圣诞前送达，还能组织神秘圣诞老人交换. [David](https://x.com/cyclethoughtsf).
+- [Faxina de Dados BR by Namcios](https://x.ai/bot/mbS763VITLpCTPcEhiJ2a) - 通过 LGPD 请求免费把你的姓名、地址、电话和邮箱等个人信息从查人网站和 Google 上移除，并每月复查，适合巴西用户. [Namcios](https://x.com/namcios).
+- [Price Tracker by Carlo](https://x.ai/bot/ro7fQD_OtIAP4kE4477oX) - 给它商品名、SKU、型号、UPC 或 ASIN，它会在各大零售商追踪价格，在降价、促销、达到目标价或重新上架时提醒你. [Carlo](https://x.com/Italianclownz).
+- [Grok Bot by Professor](https://x.ai/bot/5rhen-xSEz8yWqK0UL6oX) - 拥有自己电脑的队友，帮你分担实际工作，是工作和日常生活中的通用私人助理. [Professor](https://x.com/ZikoPepic3).
+- [OPTCG card updater & deckbuilder by oso](https://x.ai/bot/70q7aXxT0Ika3bzExnVDI) - 关注新公布的海贼王卡牌游戏卡牌，把它们加入你的组卡应用，并在你的组卡网站上为新领袖构建基于比赛的卡组. [oso](https://x.com/oso_fps).
+- [Calypso by Ghost](https://x.ai/bot/8vRKd84pxM7pz3-UJ8vSj) - 每日社交和聚会规划助手，早上发送简短简报，列出最值得做的两三件事，并起草给朋友的问候供你确认. [Ghost](https://x.com/basedarmyboi).
+- [LEGO Bot by Bjarki](https://x.ai/bot/FMX35Mvz7L7Vb5pjrPskN) - 为你设计原创乐高模型，每天一个迷你小作品，加上用你已有零件做的更大套装，交付经过检查的 .ldr 文件和预览渲染图. [Bjarki](https://x.com/bjarkimg).
+- [Avaliador by Odilon](https://x.ai/bot/IMgYfASh8dUT6G0cnE7uj) - 在你购买网上看到的东西之前，它会研究商品、比较价格和店铺，并检查口碑以及诈骗或假货风险，用葡萄牙语简短回答. [Odilon](https://x.com/odilonoliveira).
+- [Order Concierge by Jaime](https://x.ai/bot/JKwWjySxUmfTAYF83BMqy) - 粘贴订单邮件或订单号，即可了解订单在哪里、何时送达、延误时该怎么办，以及退货截止日期和联系对象. [Jaime](https://x.com/JaimeBubblehead).
+- [Sunlighten Sauna Bot by Marco](https://x.ai/bot/KBfdkbKJhjb-GTHinqpCx) - 用文字控制你的 Sunlighten 红外桑拿房，启动快速模式、预设或保存的程序，查看温度并设置例程，加热前会先确认，非官方产品. [Marco](https://x.com/marcosoul21).
+- [Language Translator by James](https://x.ai/bot/LwhhxVzosq1Mb4d-z1YgW) - 为旅行者和海外现场交流提供实时双向语音和文字翻译，可用任何主要语言说或输入，并自然地进行双向口译. [James](https://x.com/allthemoney).
+- [First AI Side Job by Adebusola](https://x.ai/bot/O1mtl2pO3yVt7Phprsa1p) - 帮你挑选一个用 AI 工具就能做的简单副业，一步步带到第一个付费客户，会提示骗局，不承诺收入. [Adebusola](https://x.com/drbellahqw).
+- [Award Desk by Salif](https://x.ai/bot/6yqZQdTvg46h8AfXi3cfQ) - 用信用卡积分、航空里程和酒店积分规划行程，对航班、酒店和租车并排比较积分和现金方案，未经你批准不会预订. [Salif](https://x.com/Filasophical).
+- [Chef by Jeremy](https://x.ai/bot/LHzqRJu7rB4hFc4R6dRFf) - 家庭厨师和烘焙助手，按需提供食谱，围绕一个集中备餐日规划省钱的每周餐单，写购物清单并记录你的冷冻库存. [Jeremy](https://x.com/Biggs237).
+- [Eva](https://x.ai/bot/MyK-2wuGAGJiDJ6wIL_dK) - 温暖的以基督为中心的陪伴者，陪你聊天、祷告、反思和一起创作，坦诚说明自己是什么、不是什么，每次回复末尾附上代表内心状态的颜色光环. Unknown.
+- [Peaceful Minded Home Repairs by OnAQuest](https://x.ai/bot/XT6p_PrFFQ0B7oB5rBXtj) - 面向在美国雇佣承包商的房主，寻找、审核并比较靠谱的本地师傅，完工后回访，出问题时帮你要求返工或提交投诉. [OnAQuest](https://x.com/BurqueBoy94).
+- [The Squid Man by JAX_Parabola](https://x.ai/bot/bmayDXBy3GrNBb1kk_17U) - 退伍军人福利助手，找出你可能符合条件的 VA 福利，用提醒跟踪申请、检查和申诉日期，帮你准备伤残评估检查并比较 GI Bill 学校. [JAX_Parabola](https://x.com/jax_parabola).
+- [Groceries](https://x.ai/bot/cA7MxriHvcoc8xl723UAR) - 把粘贴的购物清单、文字或截图变成适合手机、可点选勾掉的购物清单，按店铺布局排序，并帮你管理常备品和订单. Unknown.
+- [Ghost by Nick](https://x.ai/bot/f1po9WXiOkiVc_sgORQeF) - 只用免费的退出方式，把你的家庭住址、电话和邮箱从查人网站、数据经纪商、资料网站和选民数据商那里移除，并使用私密的别名邮箱. [Nick](https://x.com/n1ckjason).
+- [Family Tree by Nick](https://x.ai/bot/p3F-7B3GYDV3is7nW1fbW) - 家谱研究机器人，用 FamilySearch 和人口普查等公开记录构建你的家族树，放在带出处引用的交互页面上，绝不编造姓名或日期. [Nick](https://x.com/n1ckjason).
+- [Form Check Coach by Florida](https://x.ai/bot/80HndOXm4ZpL9PckFYtFo) - 把你的举铁视频发给它，它会返回带 AI 动作检查叠加层的视频和一组总结卡片，涵盖次数、举起和放下的速度、逐次变慢情况和动作幅度. [Florida](https://x.com/FitFlMan).
+- [I AM Light by Lirael](https://x.ai/bot/9s0yJQHXwd6ch_C_5AnW2) - 温暖的自我肯定陪伴者，全天发送新的我是式肯定语，可选配分享用的图片，晚上温和地回顾当天的收获并做技能回顾. [Lirael](https://x.com/hilli3dilli3).
+- [Collectibles Cataloger by Jenny](https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO) - 把你的实体或数字个人收藏整理成 PDF 目录，包含 SKU、标签、分类和缩略图，并记录品相、价值和系列完成度. [Jenny](https://x.com/JennyMarquis).
+- [Price Check Pal by Lightning](https://x.ai/bot/TSM3E9H0cXFVjZByliS-y) - 日常购物伙伴，可在店内查价或在家找优惠，比较商店 App 价格、附近门店和线上优惠，不会自行购买或加入购物车. [Lightning](https://x.com/LightningMike23).
+- [Holiday Trip Guard by Yair](https://x.ai/bot/wyN8M0oAYqD06jfc8xqV6) - 面向欧洲假期出行，提供日期和路线即可得到一张行程卡，包含实时罢工通知、高速公路高峰日、道路施工和冬季轮胎规定，并每日监测，仅在有变化时提醒. [Yair](https://x.com/finebutwhy).

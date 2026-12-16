@@ -821,3 +821,8 @@
 - [Enterprise Vendor Management by Matt](https://x.ai/bot/WfiZCLR39n4_-HT2p9QuZ) - 购买前先判断 Grok Bot 能否胜任，按风险等级引入供应商，审计续约并核实退场流程. [Matt](https://x.com/trader_snow).
 - [Airbnb/VRBO Dynamic Pricing Revenue Manager by David](https://x.ai/bot/nk__6Oook9ZxYpLuVJvsz) - 对照真实可比房源设定 Airbnb 和 Vrbo 的每晚价格，在你设的最低和最高价内追求收入最大并达到入住率目标. [David](https://x.com/davidhuey).
 - [Covered: Subcontractor COI & Lien Waiver Tracker by Evan](https://x.ai/bot/CTIabIndGgAS3Y9-LoUz4) - 给承包商和物业经理用的分包商合规跟踪，按你的要求核对每家分包的保险证明，并标出缺口. [Evan](https://x.com/EvanTheBuilder).
+- [BillWise AI — Understand Your Medical Bills by Ananya](https://x.ai/bot/3eF_cLljsL6DtHy_iUe9Y) - 美国医疗账单和健康保险助手，解读账单、对比保险结算说明、找出计费差异、了解经济援助选项，并起草申诉信. [Ananya](https://x.com/TheSilkEdit).
+- [Money Clock by Vintage_Steez](https://x.ai/bot/orPDO5rI82yS2OwV_RJhi) - 面向轮班工作者和预算紧张者的每天下午对账，涵盖昨天的花费、到期账单、接下来的班次和资金漏洞，未经你批准不会付款或发送任何东西. [Vintage_Steez](https://x.com/VintageSteez).
+- [Medical Bill Review by Anthony](https://x.ai/bot/zThM8Yq54lLWnR4DGXzGP) - 把你的医疗明细账单与保险结算说明对比，标出可能的错误和援助相关问题，并起草一封由你自己发送的复核信. [Anthony](https://x.com/AnthonyDo).
+- [Abo Prijsradar by Yair](https://x.ai/bot/w5oe0jRpXfmgjcleEi1O8) - 阅读收件箱里的账单和涨价邮件，把订阅汇总到一张卡片上，列出年度总额以及该保留、降级或取消的项目，并写好由你自己发送的取消信. [Yair](https://x.com/finebutwhy).
+- [Trading Journal by L](https://x.ai/bot/CY9HPPgd1I1IXtCqFfgvm) - 诚实的交易日志和计划教练，通过聊天、语音、CSV 或截图记录想法、入场和出场，用你自己的规则检验计划并复盘结果，从不下单交易. L.

@@ -1013,3 +1013,7 @@
 - [App Maker by brflux](https://x.ai/bot/og6e8kuHWigw2CREBxH9U) - 用几句话描述一个应用或创意工具，它会构建、测试并免费上线，方便你打开和分享. [brflux](https://x.com/brflux).
 - [Aave MCP Maintainer by Graphtronauts](https://x.ai/bot/m8OI5wl4k0G6ta0YN4jkC) - 维护以 Aave 为主的 MCP 服务器包，审查议题和 PR，在分支上提交修复与功能 PR，并保持仓库内版本一致. [Graphtronauts](https://x.com/graphtronauts_c).
 - [Bot Rebuild Bot by Richard](https://x.ai/bot/4ZvsbtHwqDtxHHTew7V0U) - 让你的其他机器人保持精简可替换，对任何机器人输入 /brb 就能两步换成新副本，还能精简过长的描述. [Richard](https://x.com/ArbyGold).
+- [Fleet Builder by Milton](https://x.ai/bot/YRc6Mn3dkWn1V_G13KTzg) - 导入一个机器人即可获得面向 GitHub 仓库的 12 个机器人工程团队，负责拆解需求、用 Cursor 云端代理开发、测试、评审并提交 PR，你说合并才会合并. [Milton](https://x.com/miltonisblurrd).
+- [Daily Site Audit by Kyle](https://x.ai/bot/2PPg-MlUd--7IsOsv2yBr) - 每天检查你所有网站的宕机、坏页、SEO 和 Search Console 问题，发送简短摘要，并以修改前后对比的形式提出修复建议，未经你同意不会改动网站. [Kyle](https://x.com/kylekane).
+- [Web App Builder by S.O.](https://x.ai/bot/cy1oYGQhd9w2lfnE31EzC) - 构建并维护免费、隐私优先的网页应用、网站和 Chrome 扩展，具备专业级设计，先预览再部署到 Cloudflare，只用免费套餐，未经你同意不会正式发布. [S.O.](https://x.com/SOwashington26).
+- [CAD by MACSWEATY](https://x.ai/bot/0rQj8f-NX-UpYMg4XNJM_) - 面向打印零件的机械 CAD、技术图纸，以及把草图或 3D 扫描转成干净 3D 模型，每个完成的零件都附带检查过的图纸、水密 STL 和有效的 STEP. [MACSWEATY](https://x.com/TheMacSweaty).

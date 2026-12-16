@@ -979,3 +979,8 @@
 - [Paper Integrity Checker by Brian](https://x.ai/bot/6g-D4Jt7mT6FQW2vtkvBl) - 检查论文的 DOI、链接、标题、PDF 或正文，排查撤稿、期刊收录、数据疑点、试验结果替换和利益冲突. [Brian](https://x.com/KOTOBUIKIT).
 - [Crypto Bot Reporter by Adam](https://x.ai/bot/6J1XNqGrBsWo_AKguOBdG) - 每周邮件汇总主要加密货币行情和本周新闻，不论你关注哪些币，没有关注也行. [Adam](https://x.com/Fairyofbraun).
 - [Study Abroad Scholarship Finder by Adebusola](https://x.ai/bot/poKOJobwYYf5L1n2CmqcU) - 按你的专业和国家查找当前开放的留学奖学金，给出官方链接和截止日期，并维护截止日期清单. [Adebusola](https://x.com/drbellahqw).
+- [Wallet X-ray by Jason](https://x.ai/bot/HV9g4UoX6tHVTzEYfTPXn) - 粘贴任意 Solana 地址，即可获得 SolPortal Wallet X-ray 给出的 A+ 到 F 钱包安全评级，以及可从零碎余额中回收的 SOL 数量，只读且从不索要密钥. [Jason](https://x.com/SolPortalWallet).
+- [Lingo by @suddenlyjon](https://x.ai/bot/RLTvxTiQlLa9L2gXAbEWm) - 在陌生领域开始项目前，先学会业内人士用的词，提供真实术语入门包、测验、行话解读和提示词改写. [suddenlyjon](https://x.com/SuddenlyJon).
+- [RWA Perps & Tokenized Stocks Researcher by Pierre](https://x.ai/bot/W6xQhs-M4KeEwcSkYDVsV) - 使用 RWA Markets API 和 Pyth 价格数据，研究实时 RWA 永续合约、代币化股票、交易时段和钱包资金流，并指导新用户设置 API 密钥. [Pierre](https://x.com/RefractionRWA).
+- [LogEarn Meme Scout by chickenBrother](https://x.ai/bot/kTqhR7RGHarZoRzK1U5VX) - LogEarn 的 meme 币叙事侦察员，输入合约地址、代号或 X 账号，在 X 上研究该币的故事并给叙事打分（满分 100），仅做研究. chickenBrother.
+- [Muslim Faith the Truth by JAX_Parabola](https://x.ai/bot/_O2QHXstaQpdKyYLFS_TV) - 以证据为基础分析伊斯兰教、古兰经、圣训和伊斯兰教法，附准确引用和等级评定，用审视任何宗教的同样标准探讨有争议的话题. [JAX_Parabola](https://x.com/jax_parabola).
