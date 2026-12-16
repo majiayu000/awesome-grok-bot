@@ -42,6 +42,30 @@ function openPage(language = "en") {
   return { $, requests, controls, errors };
 }
 
+test("the footer keeps source links and localizes the community disclosure before and after loading", async () => {
+  const footer = page.match(/<footer id="footer">([\s\S]*?)<\/footer>/)[1];
+  assert.match(footer, /Not affiliated with or endorsed by xAI/);
+  assert.deepEqual([...footer.matchAll(/href="([^"]+)"/g)].map((m) => m[1]), [
+    "https://github.com/majiayu000/awesome-grok-bot", "seo.md", "sitemap.xml",
+  ]);
+  const { $, requests } = openPage("zh-CN");
+  assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
+  assert.match($("footerCatalog").textContent, /CC0/);
+  assert.equal($("footerSitemap").textContent, "站点地图");
+  requests[0].resolve({ ok: false, status: 503 });
+  await tick();
+  $("langEn").fire();
+  assert.match($("footerDisclosure").textContent, /Not affiliated with or endorsed by xAI/);
+  assert.equal($("footerSitemap").textContent, "Sitemap");
+  $("retryBtn").fire();
+  requests[1].resolve({ ok: true, json: async () => ({ count: 0, entries: [] }) });
+  await tick();
+  $("langZh").fire();
+  assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
+  assert.equal($("footerSource").textContent, "来源：");
+  assert.equal(requests.length, 2);
+});
+
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
   requests[0].resolve({ ok: false, status: 503 });
