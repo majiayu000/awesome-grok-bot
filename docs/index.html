@@ -572,6 +572,17 @@
     const i = t();
     const verified = e.verified === true;
     const status = verified ? i.verifiedLabel : e.verified === false ? i.unverifiedLabel : i.verificationUnknown;
+    // Search indexes both summaries. Show the matching translation only
+    // when the visible card would otherwise give no clue why it matched.
+    const summary = summaryOf(e);
+    const alternate = locale === 'zh' ? e.summary : e.summary_zh;
+    const query = ($('q').value || '').trim().toLowerCase();
+    const showAlternate = query && String(alternate || '').toLowerCase().includes(query) &&
+      ![summary, e.name, e.author, i.cats[e.category] || e.category, i.shelves[e.shelf] || e.shelf,
+        status, ...(e.tags || []).slice(0, 4)].some((value) => String(value || '').toLowerCase().includes(query));
+    const explanation = showAlternate
+      ? `<p class="summary matched-summary" lang="${locale === 'zh' ? 'en' : 'zh-CN'}">${escapeHtml(alternate)}</p>`
+      : '';
     const cls = ['card'];
     if (highlight === 'featured' || e.shelf === 'featured') cls.push('featured');
     if (highlight === 'studio-door' || e.shelf === 'studio-door') cls.push('studio-door');
@@ -581,7 +592,7 @@
         <h3 class="name"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
         <span class="tag ${shelfClass(e.shelf)}">${escapeHtml(i.shelves[e.shelf] || e.shelf)}</span>
       </div>
-      <p class="summary">${escapeHtml(summaryOf(e))}</p>
+      <p class="summary">${escapeHtml(summary)}</p>${explanation}
       <div class="row">
         <span class="tag">${escapeHtml(i.cats[e.category] || e.category)}</span>
         <span class="tag ${verified ? 'verified-yes' : 'verified-no'}">${escapeHtml(status)}</span>

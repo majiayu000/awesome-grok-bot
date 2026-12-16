@@ -10,6 +10,33 @@ assert.ok(start >= 0 && end > start);
 const script = page.slice(start + "<script>".length, end);
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
+test("a match in the other language stays visible without duplicating ordinary results", async () => {
+  const { $, requests } = openPage();
+  const entries = [{
+    name: "Planner", slug: "planner", category: "finance-ops", shelf: "raw", verified: false,
+    summary: "Compare <receipts> & invoices", summary_zh: "核对<收据>与发票 Planner",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: 1, entries }) });
+  await tick();
+  const grid = () => $("allGrid").innerHTML;
+  const search = (value) => { $("q").value = value; $("q").fire("input"); };
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search(" 收据 ");
+  assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  $("langZh").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search("RECEIPTS");
+  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
+  $("langEn").fire();
+  search("planner");
+  assert.doesNotMatch(grid(), /matched-summary/);
+  $("clearBtn").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  assert.equal(requests.length, 1);
+});
+
 // Exercise the actual boot, language buttons and filters without opening a share.
 function openPage(language = "en") {
   const elements = new Map();
