@@ -393,6 +393,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [tesla-fleet-mcp](https://github.com/supervised-nl/tesla-fleet-mcp) - Tesla Fleet MCP plus a .grok-plugin so a Bot can list cars and, with tesla-http-proxy, climate charge lock.
 - [grokbot-skills](https://github.com/jeremybrasher/grokbot-skills) - Scored skill shelf from awesome-claude-skills, licenses kept, only admitted folders ship.
 - [grokbot-x](https://github.com/YannisKiefer/grokbot-x) - Self-learning X growth kit. Scout gold, draft unslop, publish via Typefully, nightly SkillOpt.
+- [offmedian-mcp](https://github.com/offmedian/offmedian-mcp) - Read-only skill for tracing stories in English and Chinese X digests back to the original posts, with a personal key required for remote MCP queries.
 - [heavy-lift-cloud-agents](https://github.com/napiermd/heavy-lift-cloud-agents) - Skill that keeps Grok Bot as CoS and hands heavy work to Cursor CloudAgent or Grok Build.
 - [grokbot-peekaboo](https://github.com/bcharleson/grokbot-peekaboo) - Skill so a Bot drives registered Macs through Peekaboo for screen, shots, and UI input.
 
