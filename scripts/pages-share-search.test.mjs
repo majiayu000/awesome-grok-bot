@@ -34,6 +34,23 @@ test("find a pasted share locally and keep case-sensitive IDs distinct", () => {
   assert.deepEqual(search("https://example.org/bot/Fixture_X-7"), []);
 });
 
+test("tracking suffixes cannot turn multiple pasted tokens into a single share", () => {
+  const first = entries[0].import;
+  const second = entries[1].import;
+  assert.deepEqual(search(first + "?utm_source=chat " + second), []);
+  assert.deepEqual(search(first + "#preview\t" + second), []);
+  assert.deepEqual(search(first + "?source=chat\u00a0extra"), []);
+  assert.deepEqual(search(first + "#preview extra", "research-briefings", "featured"), []);
+  assert.deepEqual(search(" " + first + "?label=two%20words#page\t"), ["first"]);
+  assert.deepEqual(search(first + "?utm_source=chat"), ["first"]);
+  assert.deepEqual(search(first + "#preview"), ["first"]);
+  assert.deepEqual(search(first + "/?next=https%3A%2F%2Fexample.org#preview"), ["first"]);
+  assert.deepEqual(search(second + "?"), ["second"]);
+  assert.deepEqual(search(second + "#"), ["second"]);
+  assert.deepEqual(search(second + "#preview", "", "featured"), []);
+  assert.deepEqual(search("x.ai/bot/Fixture_X-7?ref=encoded%09tab"), ["first"]);
+});
+
 test("bare share IDs and URLs respect both dropdown filters", () => {
   assert.deepEqual(search("Fixture_X-7", "research-briefings", "featured"), ["first"]);
   assert.deepEqual(search("fixture_X-7"), ["second"]);

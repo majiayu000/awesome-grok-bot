@@ -647,8 +647,8 @@
     const query = ($('q').value || '').trim();
     const q = query.toLowerCase();
     // Share IDs are case-sensitive. Match a pasted link locally without
-    // navigating to it, and ignore its optional tracking query or fragment.
-    const link = query.match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#].*)?$/i);
+    // navigating to it. Ignore tracking parameters/fragment only on a single URL.
+    const link = query.match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#][^\s]*)?$/i);
     const shareUrl = 'https://x.ai/bot/' + (link ? link[1] : query);
     const cat = $('category').value;
     const shelf = $('shelf').value;
