@@ -655,28 +655,39 @@
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    // A complete compound tag such as code-review can also be typed as code review.
+    const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
-    // The index has at most four tags per entry. An exact set of tags
-    // shouldn't depend on the order in which a contributor wrote them.
-    const words = labelQuery.split(' ');
-    const matchTags = !labelCategory && words.length >= 2 && words.length <= 4 &&
-      new Set(words).size === words.length;
+    // Consume complete, distinct tags in any order. Try both spellings of
+    // a compound, and backtrack if a short tag shares a prefix with it.
+    const matchesTags = (phrase, tags) => tags.some((tag) => {
+      const consume = (part) => phrase === part ||
+        (phrase.startsWith(part + ' ') &&
+          matchesTags(phrase.slice(part.length + 1), tags.filter((other) => other !== tag)));
+      return consume(tag) || (tag.includes('-') && consume(tag.replaceAll('-', ' ')));
+    });
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
+      if (compoundTag && Array.isArray(e.tags) &&
+          e.tags.some((tag) => typeof tag === 'string' && tag.toLowerCase() === compoundTag)) return true;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         ...(e.tags || []),
       ].join(' ').toLowerCase();
       if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
       if (hay.includes(q)) return true;
-      return matchTags && Array.isArray(e.tags) && e.tags.length >= words.length &&
-        words.every((word) => e.tags.some((tag) => String(tag).toLowerCase() === word));
+      // Only multiword queries can combine tags. The index allows up to
+      // four tags per entry, bounding the number of possible orders.
+      if (labelCategory || !compoundTag || !Array.isArray(e.tags) ||
+          e.tags.length < 2 || e.tags.length > 4) return false;
+      return matchesTags(labelQuery, e.tags.filter((tag) => typeof tag === 'string' && tag)
+        .map((tag) => tag.toLowerCase()));
     });
   }
 

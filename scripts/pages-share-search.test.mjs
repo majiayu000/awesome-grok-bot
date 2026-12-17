@@ -63,6 +63,30 @@ test("exact tags can be searched together regardless of order without losing lit
   assert.deepEqual(find("calendar email", "", "featured"), ["phrase"]);
 });
 
+test("combine whole compound tags with other tags in either order", () => {
+  const rows = [
+    { slug: "both", tags: ["Knowledge-Base", "ops", "agent-team", "productivity"], category: "research-briefings", shelf: "raw" },
+    { slug: "literal", name: "Knowledge base productivity tracker", category: "personal-admin", shelf: "featured" },
+    { slug: "partial", tags: ["knowledge-base-guide", "productivity"] },
+    { slug: "prefix", tags: ["knowledge", "knowledge-base", "productivity"] },
+    { slug: "repeat", tags: ["knowledge-base", "Knowledge-Base"] },
+    { slug: "missing" },
+  ];
+  const find = (q, category, shelf) => search(q, category, shelf, rows);
+  assert.deepEqual(find("knowledge base productivity"), ["both", "literal", "prefix"]);
+  assert.deepEqual(find(" PRODUCTIVITY   Knowledge BASE "), ["both", "prefix"]);
+  assert.deepEqual(find("productivity knowledge base", "research-briefings", "raw"), ["both"]);
+  assert.deepEqual(find("productivity knowledge base", "", "featured"), []);
+  assert.deepEqual(find("knowledge base productivity", "personal-admin"), ["literal"]);
+  assert.deepEqual(find("agent team knowledge base"), ["both"]);
+  assert.deepEqual(find("agent-team knowledge base"), ["both"]);
+  assert.deepEqual(find("agent team productivity ops knowledge base"), ["both"]);
+  assert.deepEqual(find("knowledge base knowledge base"), []);
+  assert.deepEqual(find("base knowledge productivity"), []);
+  assert.deepEqual(find("knowledge ba productivity"), []);
+  assert.deepEqual(find("knowledge base productivity ops agent team extra"), []);
+});
+
 test("ordinary search remains case-insensitive across existing fields", () => {
   assert.deepEqual(search("  BRIEFING "), ["first"]);
   assert.deepEqual(search("摘要"), ["first"]);
