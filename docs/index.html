@@ -178,7 +178,9 @@
       <p><strong>Try this first:</strong> “Read the public page at the URL I provide. Summarize three facts with their source links. Do not sign in, submit forms, send messages or change files.” / 首次任务可以只要求阅读指定公开网页，列出三条事实与来源，不登录、不提交、不发消息、不改文件。</p>
       <p><a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/vetting.md#run-a-documented-first-task">First-task checks for Featured shares / 精选 Bot 的首次任务检查</a></p>
       <details><summary>Why can't I add a share? / 为什么无法导入？</summary><p>Official sharing supports Public and Team-only visibility. A Team-only template is limited to teammates, and recipients need the app to Add it. Check visibility and app access before assuming a link is broken. / 官方支持公开与团队内分享；团队链接只对同事开放，导入也需要应用。先检查可见范围和应用访问权限。</p></details>
-      <details><summary>Are listed bots tested? / 收录代表验证过吗？</summary><p>Reachability is checked when a share is collected; behavior verification is a separate catalog flag. A shelf is editorial navigation. Check the current entry and the <a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/vetting.md">vetting checklist</a>, then inspect the skills after importing. / 链接可达、编辑分层与行为验证是三件事；导入后仍要检查技能。</p></details>
+      <details><summary>Are listed bots tested? / 收录代表验证过吗？</summary><p>Reachability is checked when a share is collected; behavior verification is a separate catalog flag. A shelf is editorial navigation. Check the current entry and the <a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/vetting.md">vetting checklist</a>, then inspect the skills after importing. / 链接可达、编辑分层与行为验证是三件事；导入后仍要检查技能。</p>
+        <p>Start a search with <code>is:verified</code>, <code>is:unverified</code> or <code>is:unknown</code> to filter by the recorded flag, not words in descriptions. Add a keyword after a space. / 按记录筛选：用上述前缀分别查已核验、未核验或状态未知的条目，空格后可加关键词，如 <code>is:verified 日报</code>。</p>
+      </details>
       <details><summary>One bot, a pack, or an official starter? / 单个 Bot、组合包还是官方角色？</summary><p>A share adds one bot. <a href="https://github.com/majiayu000/awesome-grok-bot/tree/main/packs">Packs</a> are multi-bot recipes. <a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/official-starters.md">Official starters</a> help you create a new bot; they are not import links. / 分享导入单个 Bot，组合包是协作配方，官方角色是新建起点。</p></details>
       <p>Sharing behavior: <a href="https://docs.x.ai/grok-bot/bots">official Bots documentation</a>. This community catalog is not affiliated with xAI. / 分享行为以官方文档为准；本目录由社区维护。</p>
     </section>
@@ -438,6 +440,8 @@
       verifiedLabel: 'verified',
       unverifiedLabel: 'unverified',
       verificationUnknown: 'verification unknown',
+      flagFilter: (label) => ' · Filter: ' + label,
+      textHint: (state) => ' · Text matches only. Filter by status with is:' + state + '.',
       snapshotLabel: 'Snapshot',
       notice: 'Community shares come from third parties. Read the profile and try a read-only task before connecting services. The verified count reflects documented maintainer runs.',
       labelQ: 'Search',
@@ -485,6 +489,8 @@
       verifiedLabel: '已核验',
       unverifiedLabel: '未核验',
       verificationUnknown: '核验状态未知',
+      flagFilter: (label) => ' · 筛选：' + label,
+      textHint: (state) => ' · 当前按文字匹配。按核验状态筛选请输入 is:' + state + '。',
       snapshotLabel: '快照',
       notice: '社区分享来自第三方。先读简介并运行只读任务，再连接服务。已核验数量根据维护者留下的运行记录统计。',
       labelQ: '搜索',
@@ -576,7 +582,7 @@
     // when the visible card would otherwise give no clue why it matched.
     const summary = summaryOf(e);
     const alternate = locale === 'zh' ? e.summary : e.summary_zh;
-    const query = ($('q').value || '').trim().toLowerCase();
+    const query = verificationQuery($('q').value).query.toLowerCase();
     const showAlternate = query && String(alternate || '').toLowerCase().includes(query) &&
       ![summary, e.name, e.author, i.cats[e.category] || e.category, i.shelves[e.shelf] || e.shelf,
         status, ...(e.tags || []).slice(0, 4)].some((value) => String(value || '').toLowerCase().includes(query));
@@ -655,7 +661,7 @@
   }
 
   function filterEntries() {
-    const query = ($('q').value || '').trim();
+    const { query, state } = verificationQuery($('q').value);
     const q = query.toLowerCase();
     // Share IDs are case-sensitive. Match a pasted link locally without
     // navigating to it, and ignore its optional tracking query or fragment.
@@ -672,6 +678,7 @@
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
+      if (state && verificationState(e) !== state) return false;
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
@@ -682,6 +689,18 @@
       if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
       return hay.includes(q);
     });
+  }
+
+  // Reserve only a standalone leading token. Preserve case-sensitive share IDs.
+  function verificationQuery(value) {
+    const raw = (value || '').trim();
+    const token = /^is:(verified|unverified|unknown)(?:\s+|$)/i.exec(raw);
+    return token ? { state: token[1].toLowerCase(), query: raw.slice(token[0].length) }
+      : { state: '', query: raw };
+  }
+
+  function verificationState(entry) {
+    return entry.verified === true ? 'verified' : entry.verified === false ? 'unverified' : 'unknown';
   }
 
   function shelfRank(shelf) {
@@ -789,6 +808,18 @@
     if (truncated.length) {
       const detail = truncated.map((id) => `${id} ${painted.get(id) || 0}/${totals.get(id)}`).join(', ');
       stats += t().truncated(detail);
+    }
+    const { state, query } = verificationQuery($('q').value);
+    if (state) {
+      const label = state === 'verified' ? t().verifiedLabel
+        : state === 'unverified' ? t().unverifiedLabel : t().verificationUnknown;
+      stats += t().flagFilter(label);
+    } else if (/^(verified|已核验)$/i.test(query)) {
+      stats += t().textHint('verified');
+    } else if (/^(unverified|未核验)$/i.test(query)) {
+      stats += t().textHint('unverified');
+    } else if (/^(verification unknown|核验状态未知)$/i.test(query)) {
+      stats += t().textHint('unknown');
     }
     $('stats').textContent = stats;
   }
