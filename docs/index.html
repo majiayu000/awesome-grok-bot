@@ -648,7 +648,11 @@
     const q = query.toLowerCase();
     // Share IDs are case-sensitive. Match a pasted link locally without
     // navigating to it. Ignore tracking parameters/fragment only on a single URL.
-    const link = query.match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#][^\s]*)?$/i);
+    // A single Markdown share, including the bold form in both READMEs.
+    // Leave prose, multiple links and non-share destinations as free text.
+    const single = query.startsWith('**') && query.endsWith('**') ? query.slice(2, -2) : query;
+    const markdown = single.match(/^\[[^\[\]\r\n]+\]\((https?:\/\/[^\s()]+)\)$/i);
+    const link = (markdown?.[1] ?? query).match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#][^\s]*)?$/i);
     const shareUrl = 'https://x.ai/bot/' + (link ? link[1] : query);
     const cat = $('category').value;
     const shelf = $('shelf').value;
