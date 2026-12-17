@@ -449,6 +449,8 @@
       doorsTitle: 'Studio doors',
       allTitle: 'All matches',
       empty: 'No matches. Try another query or clear filters.',
+      partialEmpty: 'No matches in the loaded entries. Try reloading the page.',
+      coverageNote: (loaded, listed) => `Results may be incomplete: ${loaded} loaded, ${listed} listed.`,
       loading: 'Loading catalog…',
       err: 'Failed to load search. You can still browse the catalog.',
       retry: 'Retry search',
@@ -496,6 +498,8 @@
       doorsTitle: '工作室门',
       allTitle: '全部匹配',
       empty: '没有匹配。换个关键词或清空筛选。',
+      partialEmpty: '已加载的条目中没有匹配项。可尝试刷新页面。',
+      coverageNote: (loaded, listed) => `当前可搜索 ${loaded} 条，快照记录 ${listed} 条。结果可能不完整。`,
       loading: '正在加载目录…',
       err: '无法加载搜索索引，仍可浏览目录。',
       retry: '重试加载',
@@ -621,7 +625,6 @@
       $('prev' + end).textContent = i.previous;
       $('next' + end).textContent = i.next;
     }
-    $('empty').textContent = i.empty;
     $('langEn').setAttribute('aria-pressed', locale === 'en' ? 'true' : 'false');
     $('langZh').setAttribute('aria-pressed', locale === 'zh' ? 'true' : 'false');
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : 'en';
@@ -767,6 +770,9 @@
     }
     const sliced = shelfWindow(pool, MAX, pageIndex);
     $('allGrid').innerHTML = sliced.map((e) => cardHTML(e)).join('');
+    // A valid subset is still searchable, but a miss is not conclusive for the whole catalog.
+    const sizeMismatch = Number.isSafeInteger(data.count) && data.count >= 0 && data.count !== entries.length;
+    $('empty').textContent = sizeMismatch ? t().partialEmpty : t().empty;
     $('empty').hidden = matched.length > 0;
 
     const painted = countsByShelf([...featuredPainted, ...strip, ...sliced]);
@@ -779,6 +785,7 @@
       const detail = truncated.map((id) => `${id} ${painted.get(id) || 0}/${totals.get(id)}`).join(', ');
       stats += t().truncated(detail);
     }
+    if (sizeMismatch) stats += ' ' + t().coverageNote(entries.length, data.count);
     $('stats').textContent = stats;
   }
 
