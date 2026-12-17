@@ -42,6 +42,29 @@ function openPage(language = "en") {
   return { $, requests, controls, errors };
 }
 
+test("catalog text chooses its direction independently of the interface and byline", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [{
+    name: "راصد", slug: "rased", summary: "מציאון (מחיר + משלוח).", summary_zh: "按真实到手成本比价。",
+    author: "דניאל & Co", shelf: "raw", category: "finance-ops", verified: false,
+    import: "https://example.invalid/demo",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const markup = () => $("allGrid").innerHTML;
+  assert.match(markup(), /<h3 class="name" dir="auto"><a [^>]+>راصد<\/a><\/h3>/);
+  assert.match(markup(), /<p class="summary" dir="auto">מציאון \(מחיר \+ משלוח\)\.<\/p>/);
+  assert.match(markup(), /by <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("langZh").fire();
+  assert.match(markup(), /<p class="summary" dir="auto">按真实到手成本比价。<\/p>/);
+  assert.match(markup(), /作者 <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("q").value = "דניאל";
+  $("q").fire("input");
+  assert.match(markup(), />راصد<\/a>/);
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
+
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
   requests[0].resolve({ ok: false, status: 503 });
