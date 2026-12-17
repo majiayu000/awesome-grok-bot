@@ -655,6 +655,8 @@
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    // A complete compound tag such as code-review can also be typed as code review.
+    const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
@@ -664,6 +666,8 @@
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
+      if (compoundTag && Array.isArray(e.tags) &&
+          e.tags.some((tag) => typeof tag === 'string' && tag.toLowerCase() === compoundTag)) return true;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         ...(e.tags || []),

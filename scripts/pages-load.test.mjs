@@ -108,3 +108,46 @@ test("invalid entries cannot erase the static fallback; a valid empty array can"
   assert.equal($("retryBtn").hidden, true);
   assert.equal($("allGrid").innerHTML, "");
 });
+
+test("a complete hyphenated tag can be searched as a phrase without rewriting names or links", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    ["first", "Patch helper", ["Code-Review"], "raw"],
+    ["second", "Code Review Guide", [], "featured"],
+    ["third", "Code-Review Sidebar", ["code-reviewer"], "raw"],
+    ["fourth", "Staff helper", ["chief-of-staff"], "raw"],
+    ["fifth", "Ignore", ["code-review-guide"], "raw"],
+  ].map(([slug, name, tags, shelf]) => ({
+    slug, name, tags, shelf, category: "coding-shipping", import: "https://x.ai/bot/" + slug,
+    verified: false,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const phrase = search("code review");
+  assert.match(phrase, /Patch helper/);
+  assert.match(phrase, /Code Review Guide/);
+  assert.doesNotMatch(phrase, /Sidebar|Ignore/);
+  assert.match(search("  CODE   ReView "), /Patch helper/);
+  assert.match(search("CHIEF OF STAFF"), /Staff helper/);
+  assert.equal(search("chief of"), "");
+  assert.equal(search("review code"), "");
+  assert.match(search("code-review"), /Patch helper/);
+  assert.equal(search("https://x.ai/bot/FIRST"), "");
+  assert.match(search("https://x.ai/bot/first"), /Patch helper/);
+  $("langZh").fire();
+  $("shelf").value = "featured";
+  $("shelf").fire("change");
+  const filtered = search("code review");
+  assert.match(filtered, /Code Review Guide/);
+  assert.doesNotMatch(filtered, /Patch helper/);
+  $("category").value = "personal-admin";
+  $("category").fire("change");
+  assert.equal($("allGrid").textContent, "");
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
