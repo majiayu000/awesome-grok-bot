@@ -423,9 +423,9 @@
     </section>
 
     <footer id="footer">
-      Source: <a href="https://github.com/majiayu000/awesome-grok-bot">majiayu000/awesome-grok-bot</a>.
-      Catalog is CC0; product honesty: live shares only. Index regenerated from <code>catalog.json</code> — see <a href="seo.md">docs/seo.md</a>. <a href="sitemap.xml">Sitemap</a>.
-      Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
+      <span id="footerSource">Source:</span> <a href="https://github.com/majiayu000/awesome-grok-bot">majiayu000/awesome-grok-bot</a>.
+      <span id="footerCatalog">Catalog is CC0; product honesty: live shares only. Index regenerated from</span> <code>catalog.json</code> <span id="footerSee">— see</span> <a href="seo.md">docs/seo.md</a>. <a id="footerSitemap" href="sitemap.xml">Sitemap</a>.
+      <span id="footerDisclosure">Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.</span>
     </footer>
   </div>
 
@@ -460,7 +460,11 @@
       next: 'Next',
       showing: (n, total) => `Matches: ${n} / ${total}`,
       truncated: (shelves) => ` (partially shown shelves, this page / matches: ${shelves})`,
-      footer: 'Source: majiayu000/awesome-grok-bot. Catalog is CC0; product honesty: live shares only. Index regenerated from catalog.json — see docs/seo.md. Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.',
+      footerSource: 'Source:',
+      footerCatalog: 'Catalog is CC0; product honesty: live shares only. Index regenerated from',
+      footerSee: '— see',
+      footerSitemap: 'Sitemap',
+      footerDisclosure: 'Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.',
       cats: {
         'coding-shipping': 'Coding & shipping',
         'inbox-calendar': 'Inbox & calendar',
@@ -507,7 +511,11 @@
       next: '下一页',
       showing: (n, total) => `匹配 ${n} / ${total}`,
       truncated: (shelves) => `（未全部显示的货架，本页 / 匹配：${shelves}）`,
-      footer: '来源：majiayu000/awesome-grok-bot。目录 CC0；产品诚实：只收录活分享。索引由 catalog.json 生成 — 见 docs/seo.md。非官方社区维护目录，与 xAI 无关联，也未获 xAI 认可。Grok 是 xAI 的商标。',
+      footerSource: '来源：',
+      footerCatalog: '目录采用 CC0，仅收录可访问的分享。索引生成自',
+      footerSee: '— 详见',
+      footerSitemap: '站点地图',
+      footerDisclosure: '这是社区维护的非官方目录，与 xAI 无关联，也未获其认可。Grok 是 xAI 的商标。',
       cats: {
         'coding-shipping': 'Coding & shipping',
         'inbox-calendar': 'Inbox & calendar',
@@ -609,6 +617,9 @@
     $('verifiedLabel').textContent = i.verifiedLabel;
     $('snapshotLabel').textContent = i.snapshotLabel;
     $('notice').textContent = i.notice;
+    for (const id of ['footerSource', 'footerCatalog', 'footerSee', 'footerSitemap', 'footerDisclosure']) {
+      $(id).textContent = i[id];
+    }
     $('labelQ').textContent = i.labelQ;
     $('labelCat').textContent = i.labelCat;
     $('labelShelf').textContent = i.labelShelf;
