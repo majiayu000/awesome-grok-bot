@@ -17,7 +17,14 @@ function openPage(language = "en") {
     const events = new Map();
     elements.set(id, {
       value: "", hidden: /\bhidden\b/.test(rest), style: {}, setAttribute() {}, focus() {},
-      set innerHTML(value) { this.markup = value; this.textContent = value.replace(/<[^>]+>/g, ""); },
+      set innerHTML(value) {
+        this.markup = value;
+        this.textContent = value.replace(/<[^>]+>/g, "");
+        if (id === "category" || id === "shelf") {
+          this.options = Array.from(value.matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g),
+            ([, value, text]) => ({ value, text: text.replaceAll("&amp;", "&"), disabled: false }));
+        }
+      },
       get innerHTML() { return this.markup; },
       addEventListener(type, listener) {
         assert.ok(!events.has(type), "duplicate listener on " + id);
@@ -41,6 +48,51 @@ function openPage(language = "en") {
   }, { timeout: 1000 });
   return { $, requests, controls, errors };
 }
+
+test("category and shelf choices exclude empty combinations, not failed text searches", async () => {
+  const rows = [
+    { slug: "bill", name: "Bill", category: "finance-ops", shelf: "featured" },
+    { slug: "code", name: "Code", category: "coding-shipping", shelf: "raw" },
+  ];
+  const { $, requests } = openPage();
+  const disabled = (id, value) => $(id).options.find(o => o.value === value).disabled;
+  requests[0].resolve({ ok: true, json: async () => ({ count: rows.length, entries: rows }) });
+  await tick();
+  assert.equal(disabled("shelf", "solid"), true);
+  assert.equal(disabled("shelf", "featured"), false);
+  $("category").value = "coding-shipping";
+  $("category").fire("change");
+  assert.equal(disabled("shelf", "featured"), true);
+  assert.equal(disabled("shelf", "raw"), false);
+  $("langZh").fire();
+  assert.equal($("category").value, "coding-shipping");
+  assert.equal(disabled("shelf", "featured"), true);
+  $("clearBtn").fire();
+  assert.equal(disabled("shelf", "featured"), false);
+  $("shelf").value = "featured";
+  $("shelf").fire("change");
+  assert.equal(disabled("category", "coding-shipping"), true);
+  assert.equal(disabled("category", "finance-ops"), false);
+  $("q").value = "not in either record";
+  $("q").fire("input");
+  assert.equal($("empty").hidden, false);
+  assert.equal(disabled("category", "finance-ops"), false);
+  for (const id of ["category", "shelf"]) assert.equal(disabled(id, ""), false);
+  $("clearBtn").fire();
+  assert.equal(disabled("category", "coding-shipping"), false);
+});
+
+test("a partial index cannot establish that a choice is empty", async () => {
+  const { $, requests } = openPage();
+  requests[0].resolve({ ok: true, json: async () => ({
+    count: 2, entries: [{ slug: "one", name: "One", category: "finance-ops", shelf: "raw" }],
+  }) });
+  await tick();
+  for (const id of ["category", "shelf"]) {
+    assert.ok($(id).options.length > 1);
+    assert.ok($(id).options.every(o => !o.disabled));
+  }
+});
 
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();

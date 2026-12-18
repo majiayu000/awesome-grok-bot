@@ -720,6 +720,33 @@
     return out;
   }
 
+  // Only the full snapshot can tell us a category/shelf pair is absent.
+  // Keep text search independent so typing cannot disable filter choices.
+  const filterPairs = new WeakMap();
+  function syncFilterChoices() {
+    if (data.count !== entries.length) return;
+    let pairs = filterPairs.get(entries);
+    if (!pairs) {
+      pairs = new Set();
+      for (const { category, shelf } of entries) {
+        pairs.add(category + ':' + shelf);
+        pairs.add(category + ':');
+        pairs.add(':' + shelf);
+      }
+      filterPairs.set(entries, pairs);
+    }
+    const category = $('category');
+    const shelf = $('shelf');
+    for (const option of category.options ?? []) {
+      option.disabled = !!option.value && option.value !== category.value &&
+        !pairs.has(option.value + ':' + shelf.value);
+    }
+    for (const option of shelf.options ?? []) {
+      option.disabled = !!option.value && option.value !== shelf.value &&
+        !pairs.has(category.value + ':' + option.value);
+    }
+  }
+
   let pageIndex = 0;
   let lastFilters = '';
 
@@ -734,6 +761,7 @@
       }
       return;
     }
+    syncFilterChoices();
     const matched = filterEntries();
 
     // Highlights belong to the unfiltered view only. With any active filter,
