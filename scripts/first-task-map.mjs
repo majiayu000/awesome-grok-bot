@@ -10,9 +10,15 @@ const read = (name) => readFileSync(file(name), "utf8");
 function guideRows(markdown, heading, known) {
   const sections = markdown.split(/^## /m).slice(1).filter((s) => s.startsWith(`${heading}\n`));
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);
-  const rows = sections[0].split("\n").filter((line) => line.startsWith("|"));
+  const lines = sections[0].split("\n");
+  const rows = lines.filter((line) => line.startsWith("|"));
   if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){3}$/.test(rows[1])) {
     throw new Error(`Expected a task table: ${heading}`);
+  }
+  // A break ends the Markdown table; later pipe rows have no row number in it.
+  const start = lines.indexOf(rows[0]);
+  if (rows.some((row, i) => lines[start + i] !== row)) {
+    throw new Error(`Non-contiguous task table: ${heading}`);
   }
   const byShare = new Map();
   for (const row of rows.slice(2)) {
