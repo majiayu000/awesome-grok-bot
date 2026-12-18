@@ -655,6 +655,10 @@
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    // Accept typographic substitutions only for whole titles. Keep punctuation
+    // inside identifiers, partial text, and share URLs literal.
+    const titleKey = (s) => s.replace(/’/g, "'").replace(/ [–—] /g, ' - ');
+    const titleQuery = /['’]| [-–—] /.test(q) ? titleKey(q) : '';
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
@@ -664,6 +668,7 @@
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
+      if (titleQuery && typeof e.name === 'string' && titleKey(e.name.toLowerCase()) === titleQuery) return true;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         ...(e.tags || []),
