@@ -108,3 +108,38 @@ test("invalid entries cannot erase the static fallback; a valid empty array can"
   assert.equal($("retryBtn").hidden, true);
   assert.equal($("allGrid").innerHTML, "");
 });
+
+test("keyboard X finds the separate 𝕏 mark in titles without changing share IDs or other names", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    ["first", "𝕏 Lookalikes", "raw"], ["second", "X Lookalikes", "featured"],
+    ["third", "Reel to 𝕏", "raw"], ["fourth", "Deepa𝕏", "raw"], ["fifth", "𝕏-Caliber", "raw"],
+  ].map(([slug, name, shelf]) => ({
+    slug, name, shelf, category: "personal-admin", import: "https://x.ai/bot/" + slug,
+    author: "𝕏 Writers", tags: [], verified: false,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const both = search("  X LOOKALI  ");
+  assert.match(both, /𝕏 Lookalikes/);
+  assert.match(both, /X Lookalikes/);
+  $("langZh").fire();
+  $("shelf").value = "raw";
+  $("shelf").fire("change");
+  assert.match($("allGrid").textContent, /𝕏 Lookalikes/);
+  assert.doesNotMatch($("allGrid").textContent, /X Lookalikes/);
+  assert.match(search("reel to x"), /Reel to 𝕏/);
+  assert.match(search("X-Caliber"), /𝕏-Caliber/);
+  assert.equal(search("DeepaX"), "");
+  assert.equal(search("X Writers"), "");
+  assert.equal(search("https://x.ai/bot/FIRST"), "");
+  assert.match(search("https://x.ai/bot/first"), /𝕏 Lookalikes/);
+  assert.equal(search("x"), "");
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
