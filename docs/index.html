@@ -68,7 +68,10 @@
       grid-template-columns: 1fr;
       background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 0.85rem;
-      position: sticky; top: 0; z-index: 5;
+    }
+    /* Four stacked fields leave little room for results in short windows. */
+    @media (min-height: 38em), (min-width: 720px) and (min-height: 16em) {
+      .controls { position: sticky; top: 0; z-index: 5; }
     }
     @media (min-width: 720px) {
       .controls { grid-template-columns: 1.4fr 1fr 1fr auto; align-items: end; }
@@ -792,7 +795,9 @@
       pageIndex += step;
       render();
       const title = $('allTitle');
-      title.style.scrollMarginTop = (document.querySelector('.controls').offsetHeight + 12) + 'px';
+      const controls = document.querySelector('.controls');
+      const sticky = typeof getComputedStyle !== 'function' || getComputedStyle(controls).position === 'sticky';
+      title.style.scrollMarginTop = ((sticky ? controls.offsetHeight : 0) + 12) + 'px';
       title.focus({ preventScroll: true });
       title.scrollIntoView({ block: 'start' });
     };

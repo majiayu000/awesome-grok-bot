@@ -14,7 +14,7 @@ const code = script.slice(start, end);
 const entry = (slug, shelf = "raw", category = "coding-shipping") => ({ slug, name: slug, shelf, category });
 const rows = (n) => Array.from({ length: n }, (_, i) => entry("item-" + String(i).padStart(3, "0")));
 
-function catalog(input) {
+function catalog(input, controls = { offsetHeight: 80, position: "sticky" }) {
   const fields = new Map();
   for (const [, id] of page.matchAll(/ id="([^"]+)"/g)) {
     fields.set(id, {
@@ -25,7 +25,8 @@ function catalog(input) {
   const $ = (id) => fields.get(id);
   runInNewContext(code + "\ndata = {}; entries = input; cardHTML = e => e.slug + '\\n'; wire(); applyI18n();", {
     input, navigator: { language: "en" }, setTimeout: (fn) => fn(), clearTimeout() {},
-    document: { getElementById: $, documentElement: {}, querySelector: () => ({ offsetHeight: 80 }) },
+    document: { getElementById: $, documentElement: {}, querySelector: () => controls },
+    getComputedStyle: (element) => ({ position: element.position }),
   });
   const list = (id = "allGrid") => $(id).innerHTML.split("\n").filter(Boolean);
   const change = (id, value) => {
@@ -34,6 +35,23 @@ function catalog(input) {
   };
   return { $, list, change };
 }
+
+test("paging reserves space only for pinned controls and adapts after resize", () => {
+  const controls = { offsetHeight: 280, position: "static" };
+  const { $, list } = catalog(rows(401), controls);
+  $("nextBottom").click();
+  assert.equal($("allTitle").style.scrollMarginTop, "12px");
+  assert.equal(list()[0], "item-200");
+  controls.position = "sticky";
+  controls.offsetHeight = 80;
+  $("nextTop").click();
+  assert.equal($("allTitle").style.scrollMarginTop, "92px");
+  assert.equal(list()[0], "item-400");
+  controls.position = "static";
+  $("prevTop").click();
+  assert.equal($("allTitle").style.scrollMarginTop, "12px");
+  assert.equal(list()[0], "item-200");
+});
 
 test("a large category can be traversed in both directions without gaps or repeated shares", () => {
   const matches = [...rows(402), entry("a", "aka"), entry("b", "aka"), entry("door", "studio-door")];
