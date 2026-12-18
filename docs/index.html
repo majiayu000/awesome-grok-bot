@@ -664,10 +664,13 @@
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
+      // The search input is single-line. Separate fields so "raw" followed
+      // by "content-publishing" cannot invent a match for "raw content".
+      // Keep the existing ordered tag phrases inside their own field.
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
-        ...(e.tags || []),
-      ].join(' ').toLowerCase();
+        Array.isArray(e.tags) ? e.tags.join(' ') : '',
+      ].join('\n').toLowerCase();
       if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
       return hay.includes(q);
     });
