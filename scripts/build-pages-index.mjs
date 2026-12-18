@@ -73,7 +73,7 @@ const highlightCard = (entry) => `<article class="card ${entry.shelf}">
   <p class="summary">${escapeHtml(entry.summary)}</p>
   <div class="row"><span class="tag">${escapeHtml(categoriesEn[entry.category] || entry.category)}</span><span class="tag ${entry.verified ? "verified-yes" : "verified-no"}">${entry.verified ? "verified" : "unverified"}</span>${entry.tags.slice(0, 4).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}</div>
   <div class="row" style="color:var(--muted);font-size:0.78rem">by ${escapeHtml(entry.author || "—")}</div>
-  <div class="actions"><a class="btn" href="${escapeHtml(entry.import)}" target="_blank" rel="noopener noreferrer">Open share</a><a class="btn ghost" href="https://github.com/majiayu000/awesome-grok-bot" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+  <div class="actions"><a class="btn" href="${escapeHtml(entry.import)}" target="_blank" rel="noopener noreferrer">Open share</a><a class="btn ghost" href="https://github.com/majiayu000/awesome-grok-bot" target="_blank" rel="noopener noreferrer">Catalog on GitHub</a></div>
 </article>`;
 const featured = entries.filter(entry => entry.shelf === "featured");
 const doors = entries.filter(entry => entry.shelf === "studio-door").slice(0, 8);
