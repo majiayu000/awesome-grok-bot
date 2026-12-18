@@ -93,3 +93,34 @@ test("200 grid items need no pager; highlights do not inflate the page count", (
   assert.deepEqual(list("featuredGrid"), ["pick"]);
   assert.deepEqual(list("doorsGrid"), ["door"]);
 });
+
+test("editing only outer search whitespace keeps the same page and raw input", () => {
+  const { $, list, change } = catalog([...rows(403), entry("pick", "featured"), entry("door", "studio-door")]);
+  for (const [query, padded] of [["", " "], ["item", "\u3000item\u00a0"]]) {
+    $("clearBtn").click();
+    change("q", query);
+    $("nextTop").click();
+    $("nextBottom").click();
+    const wanted = list();
+    change("q", padded);
+    assert.equal($("q").value, padded);
+    assert.equal($("positionTop").textContent, "3 / 3");
+    assert.equal($("positionBottom").textContent, "3 / 3");
+    assert.deepEqual(list(), wanted);
+    change("q", query);
+    assert.deepEqual(list(), wanted);
+    $("clearBtn").click();
+    assert.equal($("positionTop").textContent, "1 / 3");
+  }
+});
+
+test("identity still distinguishes case and inner spaces even with surrounding whitespace", () => {
+  const { $, change } = catalog(rows(402).map((e) => ({ ...e, summary: "one two and one  two" })));
+  for (const [from, to] of [["item", "ITEM"], ["one two", "one  two"]]) {
+    change("q", from);
+    $("nextBottom").click();
+    assert.equal($("positionTop").textContent, "2 / 3");
+    change("q", " " + to + " ");
+    assert.equal($("positionTop").textContent, "1 / 3");
+  }
+});
