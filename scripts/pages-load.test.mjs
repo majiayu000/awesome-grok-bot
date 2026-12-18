@@ -42,6 +42,36 @@ function openPage(language = "en") {
   return { $, requests, controls, errors };
 }
 
+test("a count mismatch scopes results to loaded entries without hiding usable rows", async () => {
+  const row = { name: "Agenda", slug: "agenda", shelf: "raw", category: "inbox-calendar", verified: false };
+  for (const [count, entries] of [[2, [row]], [2, []], [0, [row]]]) {
+    const { $, requests, errors } = openPage();
+    requests[0].resolve({ ok: true, json: async () => ({ count, entries }) });
+    await tick();
+    assert.ok($("stats").textContent.includes(`Results may be incomplete: ${entries.length} loaded, ${count} listed.`));
+    assert.equal($("verified").textContent, "—");
+    if (entries.length) assert.match($("allGrid").innerHTML, /Agenda/);
+    $("q").value = "missing";
+    $("q").fire("input");
+    assert.equal($("empty").hidden, false);
+    assert.match($("empty").textContent, /No matches in the loaded entries/);
+    $("langZh").fire();
+    assert.match($("stats").textContent, /结果可能不完整/);
+    assert.match($("empty").textContent, /已加载的条目中没有匹配项/);
+    $("clearBtn").fire();
+    assert.equal($("empty").hidden, entries.length > 0);
+    assert.equal(errors.length, 0);
+    assert.equal(requests.length, 1);
+  }
+  for (const count of [undefined, 0]) {
+    const { $, requests } = openPage();
+    requests[0].resolve({ ok: true, json: async () => ({ count, entries: [] }) });
+    await tick();
+    assert.doesNotMatch($("stats").textContent, /incomplete/);
+    assert.match($("empty").textContent, /^No matches\./);
+  }
+});
+
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
   requests[0].resolve({ ok: false, status: 503 });
