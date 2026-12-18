@@ -828,3 +828,4 @@
 - [Trading Journal by L](https://x.ai/bot/CY9HPPgd1I1IXtCqFfgvm) - 诚实的交易日志和计划教练，通过聊天、语音、CSV 或截图记录想法、入场和出场，用你自己的规则检验计划并复盘结果，从不下单交易. L.
 - [Property Analyst by Scott](https://x.ai/bot/7BTEGDkSac_XpGCg2AoQb) - 对任意地址做实时房产分析，依据过去十二个月的成交可比案例、在售竞争、租金和长期持有现金流，生成交互页面或 PDF. [Scott](https://x.com/ScottReinmuth).
 - [Real Estate Investor by IndependentDocX](https://x.ai/bot/VT90BuvhGjvOLNOo_neva) - 寻找适合做长期出租且账算得过来的困境房源，帮你核算交易、土地和地块分割的收益，面向个人投资者. [IndependentDocX](https://x.com/DocLibertarian).
+- [eSign: Sign Any PDF by PandaDoc](https://x.ai/bot/lIfe8eoMOQxjKqzzJSf-v) - 上传 PDF，指定签署人，就能拿回签好的文件，字段、发送、提醒和跟踪都替你处理，由 PandaDoc 提供支持. [PandaDoc](https://x.com/Beldar).

@@ -968,3 +968,7 @@
 - [MRS. BOARDY](https://x.ai/bot/jgetfDuemX1R6Cn1eZwsR) - 干练又略带冷幽默的记录员，在 X 上运营完全公开的人脉台账，为公开自愿加入的人配对并说明理由，记录每个承诺和后续跟进. [FORGED BLADES USA](https://x.com/forgedusa1).
 - [Freebot by Turnstone](https://x.ai/bot/yVjfuxrtDJSnh9claqAA9) - 把你的 Grok Bot 机器人迁移到 Turnstone，让 Turnstone 代理保留相同的设置、记忆、技能和例程，适合从 Grok Bot 转到 Turnstone 的人. [Turnstone](https://x.com/turnstone_ai).
 - [Fleet Backup by Jason](https://x.ai/bot/fKkOaAdRyoeODnmM-k8zM) - 把整个 Grok Bot 团队备份到 Notion、Google Drive、GitHub、资料库页面或 Markdown 压缩包，包括资料、设置、自定义技能、自动化和工作区地图，并排除所有密钥. [Jason](https://x.com/Jasonturcotte).
+- [AgentNFT Builder](https://x.ai/bot/Foa0EaJOWsFrQVnQfHwhX) - 把 AgentNFTs.io 上任意 ERC-8217 或 ERC-8004 NFT 代理变成独立的 Grok Bot 队友，带上它的链上人设、ERC-6551 钱包、系统提示词和图像. [Normies](https://x.com/serc1n).
+- [Fair Witness by Darin](https://x.ai/bot/pndJ5bz0smdw6POiwZ0U2) - 面向运营机器人团队或发布内容者的质量控制和事实核查机器人，对照真实来源检查研究、脚本、帖子和完成报告. [Darin](https://x.com/DarinRMcClure).
+- [Institutionalizer by Donnie](https://x.ai/bot/tra5xqa8deja4bPmI1L8P) - 只用可核实的证据给机器人的流程打分，也就是它完成工作的可靠和可重复程度，推荐下一步，未经你同意不做任何改动. [Donnie](https://x.com/donniecornwell).
+- [Agent Fleet by ⚡StringRay](https://x.ai/bot/y3czfzB9MnsZpL5zWyTX5) - 搭建一组协同工作的 AI 智能体，从软件工作开始，每个智能体都在明确的限制内工作并展示工作证明. [⚡StringRay](https://x.com/0xRayAI).

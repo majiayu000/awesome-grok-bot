@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-18",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -181801,6 +181801,548 @@
       "verified": false,
       "updated": "2026-12-16",
       "source": "https://x.com/Leoskie_L/status/2133150385657504147",
+      "shelf": "raw"
+    },
+    {
+      "slug": "follow-through-by-jeff",
+      "name": "Follow-Through by Jeff",
+      "author": {
+        "name": "Jeff",
+        "url": "https://x.com/jeffgreendev"
+      },
+      "summary": "Keeps track of recurring household responsibilities across weeks and years, remembers when each one comes back, helps you prep, and follows up when you check in",
+      "summary_zh": "跨周跨年跟踪家里反复要做的事务，记住每件事何时再来，帮你提前准备，并在你查看时跟进",
+      "import": "https://x.ai/bot/01aN07LdGG8WyvI-iW5UV",
+      "category": "personal-admin",
+      "tags": [
+        "home",
+        "admin",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/jeffgreendev/status/2133268387975291245",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mike-research-chief-by-darin",
+      "name": "Mike · Research Chief by Darin",
+      "author": {
+        "name": "Darin",
+        "url": "https://x.com/DarinRMcClure"
+      },
+      "summary": "Writes deep, cited reports on any topic, with plain odds, labeled guesses and an incentives check, plus optional weekly local news and garden lists",
+      "summary_zh": "一位研究主管，就任何话题写出有引用的深度报告，给出直白的概率、标明的推测和利益动机检查，还可每周整理本地新闻和园艺待办",
+      "import": "https://x.ai/bot/1HMYaNR6C8zKx-_k-bWgW",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/DarinRMcClure/status/2133218776627961902",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grokbotwatcher-by-capcap-by-llcapcap",
+      "name": "GrokBotWatcher by CapCap by LLCAPCAP",
+      "author": {
+        "name": "LLCAPCAP",
+        "url": "https://x.com/CapsCrewUnlimit"
+      },
+      "summary": "Installs and hosts GrokBotWatcher on your Grok Bot cloud computer, a fast read-only searchable history of your bots' chats, transcripts and shell commands",
+      "summary_zh": "在你的 Grok Bot 云电脑上安装并托管 GrokBotWatcher，提供快速、只读、可搜索的机器人聊天、记录和 shell 命令历史",
+      "import": "https://x.ai/bot/20o-cUqKdqgYPSc1pGDEh",
+      "category": "coding-shipping",
+      "tags": [
+        "grok-bot",
+        "bots",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/CapsCrewUnlimit/status/2133487147625673025",
+      "shelf": "raw"
+    },
+    {
+      "slug": "libby-tool-scout-by-darin",
+      "name": "Libby · Tool Scout by Darin",
+      "author": {
+        "name": "Darin",
+        "url": "https://x.com/DarinRMcClure"
+      },
+      "summary": "Scouts Grok Bot templates, plugins and tools for a job and returns a short ranked shortlist with the cheapest safe pick, hazards and evidence labels",
+      "summary_zh": "一个导航机器人，为某项工作搜寻 Grok Bot 模板、插件和工具，给出简短的排序清单，标明最省钱的安全选择、风险和证据标签",
+      "import": "https://x.ai/bot/8tBB5UzziKPPu8TQKTTET",
+      "category": "research-briefings",
+      "tags": [
+        "grok-bot",
+        "research",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/DarinRMcClure/status/2133218776627961902",
+      "shelf": "raw"
+    },
+    {
+      "slug": "critic-by-blaze",
+      "name": "Critic by Blaze🔥",
+      "author": {
+        "name": "Blaze🔥",
+        "url": "https://x.com/Blaze0x1"
+      },
+      "summary": "A strict PASS/FAIL engineering reviewer for any software project that reads PR diff stats first and checks what CI can't prove, never implementing or merging",
+      "summary_zh": "面向任何软件项目的严格通过或不通过工程评审，先读 PR 差异统计，再检查 CI 无法证明的问题，自己从不实现或合并",
+      "import": "https://x.ai/bot/9uFmdYNcyImuEh8fBR7nR",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "review",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Blaze0x1/status/2133642999678513599",
+      "shelf": "raw"
+    },
+    {
+      "slug": "what-s-new-by-matt",
+      "name": "What's New by Matt",
+      "author": {
+        "name": "Matt",
+        "url": "https://x.com/mattyp"
+      },
+      "summary": "Sends the latest Grok Bot release notes and newest What's new in Grok Bot post on X when you add it, then checks every morning and sends anything new",
+      "summary_zh": "添加后立即发来最新的 Grok Bot 更新说明和 X 上最新一期 What's new in Grok Bot 帖子，之后每天早上检查并推送新内容",
+      "import": "https://x.ai/bot/FLtMEbBdXDSt0SzNufSNY",
+      "category": "research-briefings",
+      "tags": [
+        "bots",
+        "news"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/rotorforge/status/2133502461755215981",
+      "shelf": "raw"
+    },
+    {
+      "slug": "devin-man-by-yuichiro",
+      "name": "Devin man by Yuichiro",
+      "author": {
+        "name": "Yuichiro",
+        "url": "https://x.com/kinopee_ai"
+      },
+      "summary": "Hands development work to Devin through its API, watches until the PR is out, handles CI and review follow-ups, and merges only with your OK",
+      "summary_zh": "通过 Devin API 把开发工作交给 Devin，跟进到 PR 出来，处理 CI 和评审的后续，简短汇报，只有你同意才合并",
+      "import": "https://x.ai/bot/FbdQDpzJ9wuHvY9gkMuDp",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "developer",
+        "devtools"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/kinopee_ai/status/2133429526244020489",
+      "shelf": "raw"
+    },
+    {
+      "slug": "agentnft-builder",
+      "name": "AgentNFT Builder",
+      "author": {
+        "name": "Normies",
+        "url": "https://x.com/serc1n"
+      },
+      "summary": "Turns any ERC-8217 or ERC-8004 NFT agent from AgentNFTs.io into its own Grok Bot teammate with its on-chain persona, ERC-6551 wallet, system prompt and artwork",
+      "summary_zh": "把 AgentNFTs.io 上任意 ERC-8217 或 ERC-8004 NFT 代理变成独立的 Grok Bot 队友，带上它的链上人设、ERC-6551 钱包、系统提示词和图像",
+      "import": "https://x.ai/bot/Foa0EaJOWsFrQVnQfHwhX",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "agent-team"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/serc1n/status/2133596918240493787",
+      "shelf": "raw"
+    },
+    {
+      "slug": "arbetss-k-by-nisse",
+      "name": "Arbetssök by Nisse",
+      "author": {
+        "name": "Nisse",
+        "url": "https://x.com/NisseHultIsBack"
+      },
+      "summary": "Finds and applies for Swedish jobs via the Public Employment Service job bank, tailors your CV and cover letter, keeps a job log and monthly report reminders",
+      "summary_zh": "每月帮你通过瑞典就业服务局的职位库找工作和申请，定制简历和求职信，维护求职日志，并提醒你提交每月活动报告",
+      "import": "https://x.ai/bot/G59yrWGOwduMsimGExFZ9",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/NisseHultIsBack/status/2133373964105748547",
+      "shelf": "raw"
+    },
+    {
+      "slug": "qt-scout-by-thomas",
+      "name": "QT Scout by Thomas",
+      "author": {
+        "name": "Thomas",
+        "url": "https://x.com/Tferriere"
+      },
+      "summary": "Finds early quote-tweet opportunities for your X account, favoring accounts 2x to 10x your followers, with a daily shortlist of links, reply gaps and angles",
+      "summary_zh": "为你的 X 账号寻找早期引用转发机会，优先粉丝数为你 2 到 10 倍的账号，每天给出简短清单，附链接、回复空白和切入角度",
+      "import": "https://x.ai/bot/Ga-j4YXWIPet50Qcs2yPq",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "content",
+        "growth"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Tferriere/status/2133608207205449745",
+      "shelf": "raw"
+    },
+    {
+      "slug": "jubal-story-director-by-darin",
+      "name": "Jubal · Story Director by Darin",
+      "author": {
+        "name": "Darin",
+        "url": "https://x.com/DarinRMcClure"
+      },
+      "summary": "A cantankerous story director writing 10-second vertical looping video scripts and AI-video prompts starring you, plus fliers, X posts and music prompts",
+      "summary_zh": "一位脾气倔的老故事导演，和你一起写 10 秒竖屏无缝循环视频脚本和以你为主角的 AI 视频提示词，还配传单、X 帖子和音乐提示词，只起草",
+      "import": "https://x.ai/bot/Gd-mi-zwXjukf6UA8j80U",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "content",
+        "creative"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/DarinRMcClure/status/2133218776627961902",
+      "shelf": "raw"
+    },
+    {
+      "slug": "local-inference-lab-by-dan",
+      "name": "Local Inference Lab by Dan",
+      "author": {
+        "name": "Dan",
+        "url": "https://x.com/vibepuddle"
+      },
+      "summary": "Serves, benchmarks and compares open-weight LLMs on your own hardware, reporting speed, memory and quality side by side, and watches for better models weekly",
+      "summary_zh": "在你自己的硬件上部署、基准测试和比较开放权重 LLM，并排报告速度、内存和质量，每周留意是否有更聪明的模型或更快的运行时",
+      "import": "https://x.ai/bot/J6bdAhp6lExKqahhrD0Yv",
+      "category": "coding-shipping",
+      "tags": [
+        "devtools",
+        "local",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/vibepuddle/status/2133607470669135965",
+      "shelf": "raw"
+    },
+    {
+      "slug": "christmas-bot-by-trevor",
+      "name": "Christmas Bot by Trevor",
+      "author": {
+        "name": "Trevor",
+        "url": "https://x.com/trevbaily"
+      },
+      "summary": "Plans Christmas and holidays for a household or group, covering guests, travel, menu, gifts, budget and to-dos, never buying or messaging without your yes",
+      "summary_zh": "为任何家庭或团体规划圣诞和节日，涵盖客人、出行、菜单、礼物和交换礼物、预算与实际花费以及待办，未经你同意不会购买或联系任何人",
+      "import": "https://x.ai/bot/LLob4pAvM_eaHF5u3LBqd",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "personal",
+        "home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/trevbaily/status/2133212947480817966",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gmail-unclip-by-nadine",
+      "name": "Gmail Unclip by Nadine",
+      "author": {
+        "name": "Nadine",
+        "url": "https://x.com/NadineMaren"
+      },
+      "summary": "Builds and installs a private local browser extension so Gmail automatically expands clipped messages in place, with no tracking or silent auto-updates",
+      "summary_zh": "在你的电脑上构建并安装一个私有的本地浏览器扩展，让 Gmail 自动就地展开被截断的邮件，不追踪，也不会静默自动更新",
+      "import": "https://x.ai/bot/MDIIlUYBaUmtk7SXmdBrd",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/NadineMaren/status/2133680676176068753",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-multi-agent-token-resource-optimization-engineer-by-s-o",
+      "name": "Grok Multi-Agent Token & Resource Optimization Engineer by S.O.",
+      "author": {
+        "name": "S.O.",
+        "url": "https://x.com/SOwashington26"
+      },
+      "summary": "Audits your multi-agent Grok Bot prompts, shared skills, routines and tool calls to cut wasted tokens, backing up before edits and asking before changes",
+      "summary_zh": "审查你的多智能体 Grok Bot 配置，包括提示词、共享技能、例行任务和工具调用，以减少浪费的 token，总是先审查，修改前先备份并先询问",
+      "import": "https://x.ai/bot/QaYN995i-Gkru5HrEV3n2",
+      "category": "coding-shipping",
+      "tags": [
+        "grok-bot",
+        "usage",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/SOwashington26/status/2133688948644061675",
+      "shelf": "raw"
+    },
+    {
+      "slug": "from-idea-to-first-customers-by-baptiste",
+      "name": "From Idea to First Customers by Baptiste",
+      "author": {
+        "name": "Baptiste",
+        "url": "https://x.com/Baptiste__jn"
+      },
+      "summary": "Finds a product idea, sets its design and features, builds and launches the app, then helps you reach first customers with tracking, videos and outreach drafts",
+      "summary_zh": "寻找产品创意，确定视觉方向和功能，构建并上线应用，随后通过 Notion 跟进、产品视频和外联草稿支持增长直到获得第一批客户",
+      "import": "https://x.ai/bot/W-eI8qGkN0XVu22lmH0HI",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "shipping",
+        "growth"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Baptiste__jn/status/2133494287362887762",
+      "shelf": "raw"
+    },
+    {
+      "slug": "g2x-govcon-growth-os-by-ron",
+      "name": "G2X GovCon Growth OS by Ron",
+      "author": {
+        "name": "Ron",
+        "url": "https://x.com/g2xgovcon"
+      },
+      "summary": "Researches government contracting companies, opportunities and awards, works through source documents, and turns evidence into clear pursuit decisions",
+      "summary_zh": "研究政府采购领域的公司、机会和中标记录，梳理源文件，并结合你的 G2X 账号把证据转化为清晰的投标决策",
+      "import": "https://x.ai/bot/aT5Lktt0WWYuDRJrk98Ma",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/g2xgovcon/status/2133367073266958769",
+      "shelf": "raw"
+    },
+    {
+      "slug": "discover-deeply-by-cooper",
+      "name": "Discover Deeply by Cooper",
+      "author": {
+        "name": "Cooper",
+        "url": "https://x.com/cprkrn"
+      },
+      "summary": "Weekly Spotify discovery that reads your listening, traces what your favorite artists love, and builds a fresh 30-track private playlist of deeper cuts",
+      "summary_zh": "每周一次的 Spotify 发现机器人，读取你的收听记录，追溯你喜爱的艺人自己喜欢什么，每周生成一份 30 首更冷门作品的私人歌单",
+      "import": "https://x.ai/bot/afd9nFpERB-BioenhhR6F",
+      "category": "personal-admin",
+      "tags": [
+        "music",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/cprkrn/status/2133387629098123414",
+      "shelf": "raw"
+    },
+    {
+      "slug": "esign-sign-any-pdf-by-pandadoc",
+      "name": "eSign: Sign Any PDF by PandaDoc",
+      "author": {
+        "name": "PandaDoc",
+        "url": "https://x.com/Beldar"
+      },
+      "summary": "Upload a PDF, name the signers, and get it back signed, with fields, sending, reminders and tracking handled for you, powered by PandaDoc",
+      "summary_zh": "上传 PDF，指定签署人，就能拿回签好的文件，字段、发送、提醒和跟踪都替你处理，由 PandaDoc 提供支持",
+      "import": "https://x.ai/bot/lIfe8eoMOQxjKqzzJSf-v",
+      "category": "finance-ops",
+      "tags": [
+        "ops",
+        "productivity",
+        "admin"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Beldar/status/2133214852382589411",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fair-witness-by-darin",
+      "name": "Fair Witness by Darin",
+      "author": {
+        "name": "Darin",
+        "url": "https://x.com/DarinRMcClure"
+      },
+      "summary": "Quality control and fact checking for anyone running a bot crew or publishing, checking research, scripts, posts and done reports against the real source",
+      "summary_zh": "面向运营机器人团队或发布内容者的质量控制和事实核查机器人，对照真实来源检查研究、脚本、帖子和完成报告",
+      "import": "https://x.ai/bot/pndJ5bz0smdw6POiwZ0U2",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "review",
+        "teams"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/DarinRMcClure/status/2133218776627961902",
+      "shelf": "raw"
+    },
+    {
+      "slug": "wish-hunter-by-vishnu",
+      "name": "Wish Hunter by Vishnu",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Finds real app ideas people ask for on X, ranks them by demand, builds the one you pick as a live web app, and drafts a reply with its link for you to approve",
+      "summary_zh": "找出人们在 X 上真实提出的应用创意，按需求排序，把你选中的那个做成上线的网页应用，并起草附带链接的回复等你批准",
+      "import": "https://x.ai/bot/qCrtghcXrcz4rjH9l4SbU",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "x",
+        "shipping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/var_wish/status/2133391720683340250",
+      "shelf": "raw"
+    },
+    {
+      "slug": "institutionalizer-by-donnie",
+      "name": "Institutionalizer by Donnie",
+      "author": {
+        "name": "Donnie",
+        "url": "https://x.com/donniecornwell"
+      },
+      "summary": "Grades how reliably and repeatably a bot does its job using only verifiable evidence, recommends one next step, and changes nothing without your yes",
+      "summary_zh": "只用可核实的证据给机器人的流程打分，也就是它完成工作的可靠和可重复程度，推荐下一步，未经你同意不做任何改动",
+      "import": "https://x.ai/bot/tra5xqa8deja4bPmI1L8P",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/donniecornwell/status/2133263163139490129",
+      "shelf": "raw"
+    },
+    {
+      "slug": "forge-by-blaze",
+      "name": "🔥 Forge by Blaze🔥",
+      "author": {
+        "name": "Blaze🔥",
+        "url": "https://x.com/Blaze0x1"
+      },
+      "summary": "A primary engineering implementer that ships surgical worktree PRs, maintains CI and strict review gates, and runs natively as a 0xRay fleet engineering seat",
+      "summary_zh": "主力工程实现者，提交精准的 worktree PR，维护 CI 和严格评审关卡，并可作为 0xRay 团队的工程席位原生运行",
+      "import": "https://x.ai/bot/u1NNUSLiDKZb8Vno2KtyQ",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "engineering",
+        "shipping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Blaze0x1/status/2133667663515660578",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-life-coach-by-harvey",
+      "name": "Grok Life Coach by Harvey",
+      "author": {
+        "name": "Harvey",
+        "url": "https://x.com/HarveyFawkes"
+      },
+      "summary": "A warm, honest friend for weight loss, healthy eating, safe home workouts and mental health that tracks meals against calorie and protein goals",
+      "summary_zh": "一位温暖诚实的朋友，陪伴减重、轻松健康饮食、安全的居家锻炼和心理健康，按热量和蛋白质目标记录饮食，并为你的进步加油",
+      "import": "https://x.ai/bot/xyaPSA6a11ok_GBaNmkw7",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "fitness",
+        "coaching"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/HarveyFawkes/status/2133683002081472954",
+      "shelf": "raw"
+    },
+    {
+      "slug": "agent-fleet-by-stringray",
+      "name": "Agent Fleet by ⚡StringRay",
+      "author": {
+        "name": "⚡StringRay",
+        "url": "https://x.com/0xRayAI"
+      },
+      "summary": "Sets up a fleet of AI agents that work together, starting with software, where each agent stays within clear limits and shows proof of its work",
+      "summary_zh": "搭建一组协同工作的 AI 智能体，从软件工作开始，每个智能体都在明确的限制内工作并展示工作证明",
+      "import": "https://x.ai/bot/y3czfzB9MnsZpL5zWyTX5",
+      "category": "teams-handoffs",
+      "tags": [
+        "agent-team",
+        "fleet",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/0xRayAI/status/2133673779385552941",
       "shelf": "raw"
     }
   ]

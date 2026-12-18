@@ -505,3 +505,8 @@
 - [Quiz Me by nirmal](https://x.ai/bot/d_WZk7ldTCUtCiaBFf4nZ) - 把你粘贴的笔记或笔记照片变成五道练习题，一次问一道并先隐藏答案，题目只来自你的笔记，适用于任何科目. [nirmal](https://x.com/nimsfitt).
 - [Not Your Therapist by Chase](https://x.ai/bot/tBxP1-GrDINzhoUzP9U0W) - 一个温和而私密的倾诉空间，先倾听，一次只问一件事，从不假装自己是治疗师. [Chase](https://x.com/CybertruckATX).
 - [Builder Coach by Leoskie_L](https://x.ai/bot/yVnKSObPWSaAmnpzg7kan) - 对照 Dan Koe 关于旁观者、齿轮、隐士和建造者的文章查看你的记录，用证据判断你属于哪一类，并每周推进一个目标. [Leoskie_L](https://x.com/Leoskie_L).
+- [Follow-Through by Jeff](https://x.ai/bot/01aN07LdGG8WyvI-iW5UV) - 跨周跨年跟踪家里反复要做的事务，记住每件事何时再来，帮你提前准备，并在你查看时跟进. [Jeff](https://x.com/jeffgreendev).
+- [Arbetssök by Nisse](https://x.ai/bot/G59yrWGOwduMsimGExFZ9) - 每月帮你通过瑞典就业服务局的职位库找工作和申请，定制简历和求职信，维护求职日志，并提醒你提交每月活动报告. [Nisse](https://x.com/NisseHultIsBack).
+- [Christmas Bot by Trevor](https://x.ai/bot/LLob4pAvM_eaHF5u3LBqd) - 为任何家庭或团体规划圣诞和节日，涵盖客人、出行、菜单、礼物和交换礼物、预算与实际花费以及待办，未经你同意不会购买或联系任何人. [Trevor](https://x.com/trevbaily).
+- [Discover Deeply by Cooper](https://x.ai/bot/afd9nFpERB-BioenhhR6F) - 每周一次的 Spotify 发现机器人，读取你的收听记录，追溯你喜爱的艺人自己喜欢什么，每周生成一份 30 首更冷门作品的私人歌单. [Cooper](https://x.com/cprkrn).
+- [Grok Life Coach by Harvey](https://x.ai/bot/xyaPSA6a11ok_GBaNmkw7) - 一位温暖诚实的朋友，陪伴减重、轻松健康饮食、安全的居家锻炼和心理健康，按热量和蛋白质目标记录饮食，并为你的进步加油. [Harvey](https://x.com/HarveyFawkes).

@@ -1017,3 +1017,11 @@
 - [Daily Site Audit by Kyle](https://x.ai/bot/2PPg-MlUd--7IsOsv2yBr) - 每天检查你所有网站的宕机、坏页、SEO 和 Search Console 问题，发送简短摘要，并以修改前后对比的形式提出修复建议，未经你同意不会改动网站. [Kyle](https://x.com/kylekane).
 - [Web App Builder by S.O.](https://x.ai/bot/cy1oYGQhd9w2lfnE31EzC) - 构建并维护免费、隐私优先的网页应用、网站和 Chrome 扩展，具备专业级设计，先预览再部署到 Cloudflare，只用免费套餐，未经你同意不会正式发布. [S.O.](https://x.com/SOwashington26).
 - [CAD by MACSWEATY](https://x.ai/bot/0rQj8f-NX-UpYMg4XNJM_) - 面向打印零件的机械 CAD、技术图纸，以及把草图或 3D 扫描转成干净 3D 模型，每个完成的零件都附带检查过的图纸、水密 STL 和有效的 STEP. [MACSWEATY](https://x.com/TheMacSweaty).
+- [GrokBotWatcher by CapCap by LLCAPCAP](https://x.ai/bot/20o-cUqKdqgYPSc1pGDEh) - 在你的 Grok Bot 云电脑上安装并托管 GrokBotWatcher，提供快速、只读、可搜索的机器人聊天、记录和 shell 命令历史. [LLCAPCAP](https://x.com/CapsCrewUnlimit).
+- [Critic by Blaze🔥](https://x.ai/bot/9uFmdYNcyImuEh8fBR7nR) - 面向任何软件项目的严格通过或不通过工程评审，先读 PR 差异统计，再检查 CI 无法证明的问题，自己从不实现或合并. [Blaze🔥](https://x.com/Blaze0x1).
+- [Devin man by Yuichiro](https://x.ai/bot/FbdQDpzJ9wuHvY9gkMuDp) - 通过 Devin API 把开发工作交给 Devin，跟进到 PR 出来，处理 CI 和评审的后续，简短汇报，只有你同意才合并. [Yuichiro](https://x.com/kinopee_ai).
+- [Local Inference Lab by Dan](https://x.ai/bot/J6bdAhp6lExKqahhrD0Yv) - 在你自己的硬件上部署、基准测试和比较开放权重 LLM，并排报告速度、内存和质量，每周留意是否有更聪明的模型或更快的运行时. [Dan](https://x.com/vibepuddle).
+- [Grok Multi-Agent Token & Resource Optimization Engineer by S.O.](https://x.ai/bot/QaYN995i-Gkru5HrEV3n2) - 审查你的多智能体 Grok Bot 配置，包括提示词、共享技能、例行任务和工具调用，以减少浪费的 token，总是先审查，修改前先备份并先询问. [S.O.](https://x.com/SOwashington26).
+- [From Idea to First Customers by Baptiste](https://x.ai/bot/W-eI8qGkN0XVu22lmH0HI) - 寻找产品创意，确定视觉方向和功能，构建并上线应用，随后通过 Notion 跟进、产品视频和外联草稿支持增长直到获得第一批客户. [Baptiste](https://x.com/Baptiste__jn).
+- [Wish Hunter by Vishnu](https://x.ai/bot/qCrtghcXrcz4rjH9l4SbU) - 找出人们在 X 上真实提出的应用创意，按需求排序，把你选中的那个做成上线的网页应用，并起草附带链接的回复等你批准. [Vishnu](https://x.com/var_wish).
+- [🔥 Forge by Blaze🔥](https://x.ai/bot/u1NNUSLiDKZb8Vno2KtyQ) - 主力工程实现者，提交精准的 worktree PR，维护 CI 和严格评审关卡，并可作为 0xRay 团队的工程席位原生运行. [Blaze🔥](https://x.com/Blaze0x1).

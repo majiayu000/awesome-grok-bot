@@ -1198,3 +1198,5 @@
 - [Pixel & Glitch Studio by brflux](https://x.ai/bot/ADZZAwFipeJkVlkJD4jeN) - 视频和图片特效工作室，可遮挡人脸、车牌和屏幕，并制作数据损坏、像素排序、ASCII 视频、8 位风格和像素画等故障艺术. [brflux](https://x.com/brflux).
 - [Algo Diff by Vishnu](https://x.ai/bot/0SaN3QZK2dxWQ3z-IY0VH) - 盯着 X 的开源推荐算法，一旦改动影响帖子的打分方式，就说明改动前后的差别以及对你发帖的影响. [Vishnu](https://x.com/var_wish).
 - [Follow Watch by Chris](https://x.ai/bot/BO0Qmnb5-Y12qPyv83c6s) - 找出在 X 上关注你、等你回关之后又取关的人，每周给出一份只读报告，由你决定怎么处理. [Chris](https://x.com/GallagherPreach).
+- [QT Scout by Thomas](https://x.ai/bot/Ga-j4YXWIPet50Qcs2yPq) - 为你的 X 账号寻找早期引用转发机会，优先粉丝数为你 2 到 10 倍的账号，每天给出简短清单，附链接、回复空白和切入角度. [Thomas](https://x.com/Tferriere).
+- [Jubal · Story Director by Darin](https://x.ai/bot/Gd-mi-zwXjukf6UA8j80U) - 一位脾气倔的老故事导演，和你一起写 10 秒竖屏无缝循环视频脚本和以你为主角的 AI 视频提示词，还配传单、X 帖子和音乐提示词，只起草. [Darin](https://x.com/DarinRMcClure).

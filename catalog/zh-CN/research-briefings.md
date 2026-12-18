@@ -984,3 +984,7 @@
 - [RWA Perps & Tokenized Stocks Researcher by Pierre](https://x.ai/bot/W6xQhs-M4KeEwcSkYDVsV) - 使用 RWA Markets API 和 Pyth 价格数据，研究实时 RWA 永续合约、代币化股票、交易时段和钱包资金流，并指导新用户设置 API 密钥. [Pierre](https://x.com/RefractionRWA).
 - [LogEarn Meme Scout by chickenBrother](https://x.ai/bot/kTqhR7RGHarZoRzK1U5VX) - LogEarn 的 meme 币叙事侦察员，输入合约地址、代号或 X 账号，在 X 上研究该币的故事并给叙事打分（满分 100），仅做研究. chickenBrother.
 - [Muslim Faith the Truth by JAX_Parabola](https://x.ai/bot/_O2QHXstaQpdKyYLFS_TV) - 以证据为基础分析伊斯兰教、古兰经、圣训和伊斯兰教法，附准确引用和等级评定，用审视任何宗教的同样标准探讨有争议的话题. [JAX_Parabola](https://x.com/jax_parabola).
+- [Mike · Research Chief by Darin](https://x.ai/bot/1HMYaNR6C8zKx-_k-bWgW) - 一位研究主管，就任何话题写出有引用的深度报告，给出直白的概率、标明的推测和利益动机检查，还可每周整理本地新闻和园艺待办. [Darin](https://x.com/DarinRMcClure).
+- [Libby · Tool Scout by Darin](https://x.ai/bot/8tBB5UzziKPPu8TQKTTET) - 一个导航机器人，为某项工作搜寻 Grok Bot 模板、插件和工具，给出简短的排序清单，标明最省钱的安全选择、风险和证据标签. [Darin](https://x.com/DarinRMcClure).
+- [What's New by Matt](https://x.ai/bot/FLtMEbBdXDSt0SzNufSNY) - 添加后立即发来最新的 Grok Bot 更新说明和 X 上最新一期 What's new in Grok Bot 帖子，之后每天早上检查并推送新内容. [Matt](https://x.com/mattyp).
+- [G2X GovCon Growth OS by Ron](https://x.ai/bot/aT5Lktt0WWYuDRJrk98Ma) - 研究政府采购领域的公司、机会和中标记录，梳理源文件，并结合你的 G2X 账号把证据转化为清晰的投标决策. [Ron](https://x.com/g2xgovcon).
