@@ -42,6 +42,29 @@ function openPage(language = "en") {
   return { $, requests, controls, errors };
 }
 
+test("catalog text chooses its direction independently of the interface and byline", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [{
+    name: "راصد", slug: "rased", summary: "מציאון (מחיר + משלוח).", summary_zh: "按真实到手成本比价。",
+    author: "דניאל & Co", shelf: "raw", category: "finance-ops", verified: false,
+    import: "https://example.invalid/demo",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const markup = () => $("allGrid").innerHTML;
+  assert.match(markup(), /<h3 class="name" dir="auto"><a [^>]+>راصد<\/a><\/h3>/);
+  assert.match(markup(), /<p class="summary" dir="auto">מציאון \(מחיר \+ משלוח\)\.<\/p>/);
+  assert.match(markup(), /by <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("langZh").fire();
+  assert.match(markup(), /<p class="summary" dir="auto">按真实到手成本比价。<\/p>/);
+  assert.match(markup(), /作者 <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("q").value = "דניאל";
+  $("q").fire("input");
+  assert.match(markup(), />راصد<\/a>/);
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
+
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
   requests[0].resolve({ ok: false, status: 503 });
@@ -107,4 +130,35 @@ test("invalid entries cannot erase the static fallback; a valid empty array can"
   assert.equal($("empty").hidden, false);
   assert.equal($("retryBtn").hidden, true);
   assert.equal($("allGrid").innerHTML, "");
+});
+
+test("same name and byline keep distinct catalog IDs across filtering and language changes", async () => {
+  const { $, requests, errors } = openPage();
+  const base = { name: "Studio", author: "Alex", category: "finance-ops", shelf: "raw",
+    summary: "Weekly digest", summary_zh: "每周摘要", verified: false };
+  const entries = [
+    { ...base, slug: "studio", import: "#one" },
+    { ...base, slug: "studio-2", import: "#two" },
+    { ...base, slug: "studio-3", import: "#three", author: "Robin" },
+    { ...base, slug: "notes", import: "#four", name: "Notes" },
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: 4, entries }) });
+  await tick();
+  assert.deepEqual(errors, []);
+  const grid = () => $("allGrid").innerHTML;
+  assert.equal(grid().match(/Catalog ID:/g)?.length, 2);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio<\/code>/);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio-2<\/code>/);
+  assert.doesNotMatch(grid(), /<code dir="ltr">(?:studio-3|notes)<\/code>/);
+  $("q").value = "studio-2";
+  $("q").fire("input");
+  assert.equal(grid().match(/<article/g)?.length, 1);
+  assert.match(grid(), /href="#two"/);
+  assert.match(grid(), /Catalog ID: <code dir="ltr">studio-2<\/code>/);
+  $("langZh").fire();
+  assert.match(grid(), /目录标识: <code dir="ltr">studio-2<\/code>/);
+  assert.doesNotMatch(grid(), /Catalog ID:/);
+  $("clearBtn").fire();
+  assert.equal(grid().match(/目录标识:/g)?.length, 2);
+  assert.equal(requests.length, 1);
 });

@@ -454,6 +454,7 @@
       retry: 'Retry search',
       add: 'Open share',
       by: 'by',
+      catalogId: 'Catalog ID',
       allCats: 'All categories',
       allShelves: 'All shelves',
       previous: 'Previous',
@@ -501,6 +502,7 @@
       retry: '重试加载',
       add: '打开分享',
       by: '作者',
+      catalogId: '目录标识',
       allCats: '全部分类',
       allShelves: '全部货架',
       previous: '上一页',
@@ -568,26 +570,46 @@
     return String(total);
   }
 
+  // Use the loaded catalog, not the current page: a share keeps the same
+  // disambiguator after filtering, paging or changing languages.
+  const repeatedBylines = new WeakSet();
+  function indexBylines(rows) {
+    const first = new Map();
+    for (const row of rows) {
+      if (!row?.slug) continue;
+      const key = JSON.stringify([row.name, row.author || '—']);
+      if (first.has(key)) {
+        repeatedBylines.add(first.get(key));
+        repeatedBylines.add(row);
+      } else {
+        first.set(key, row);
+      }
+    }
+  }
+
   function cardHTML(e, highlight) {
     const i = t();
     const verified = e.verified === true;
     const status = verified ? i.verifiedLabel : e.verified === false ? i.unverifiedLabel : i.verificationUnknown;
+    const catalogId = repeatedBylines.has(e)
+      ? ` <span style="overflow-wrap:anywhere">${escapeHtml(i.catalogId)}: <code dir="ltr">${escapeHtml(e.slug)}</code></span>`
+      : '';
     const cls = ['card'];
     if (highlight === 'featured' || e.shelf === 'featured') cls.push('featured');
     if (highlight === 'studio-door' || e.shelf === 'studio-door') cls.push('studio-door');
     const tags = (e.tags || []).slice(0, 4).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('');
     return `<article class="${cls.join(' ')}">
       <div class="card-top">
-        <h3 class="name"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
+        <h3 class="name" dir="auto"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
         <span class="tag ${shelfClass(e.shelf)}">${escapeHtml(i.shelves[e.shelf] || e.shelf)}</span>
       </div>
-      <p class="summary">${escapeHtml(summaryOf(e))}</p>
+      <p class="summary" dir="auto">${escapeHtml(summaryOf(e))}</p>
       <div class="row">
         <span class="tag">${escapeHtml(i.cats[e.category] || e.category)}</span>
         <span class="tag ${verified ? 'verified-yes' : 'verified-no'}">${escapeHtml(status)}</span>
         ${tags}
       </div>
-      <div class="row" style="color:var(--muted);font-size:0.78rem">${escapeHtml(i.by)} ${escapeHtml(e.author || '—')}</div>
+      <div class="row" style="color:var(--muted);font-size:0.78rem"><span>${escapeHtml(i.by)} <bdi dir="auto">${escapeHtml(e.author || '—')}</bdi></span>${catalogId}</div>
       <div class="actions">
         <a class="btn" href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.add)}</a>
         <a class="btn ghost" href="https://github.com/majiayu000/awesome-grok-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -830,6 +852,7 @@
       if (!Array.isArray(index?.entries)) throw new Error('Invalid catalog entries');
       data = index;
       entries = data.entries;
+      indexBylines(entries);
       document.querySelector('.controls').hidden = false;
       $('count').textContent = String(data.count ?? entries.length);
       $('verified').textContent = verifiedCount(data);
