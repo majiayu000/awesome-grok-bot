@@ -1,0 +1,11 @@
+# Keep checked-in catalog rows and generated Pages files byte-stable on
+# fresh checkouts, including when core.autocrlf is true.
+/README*.md text eol=lf
+/catalog/**/*.md text eol=lf
+/docs/*.md text eol=lf
+/docs/index.html text eol=lf
+/docs/browse/*.html text eol=lf
+/docs/catalog-index.json text eol=lf
+/docs/sitemap.xml text eol=lf
+/docs/*.txt text eol=lf
+/llms.txt text eol=lf
