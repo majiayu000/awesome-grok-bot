@@ -1200,3 +1200,5 @@
 - [Follow Watch by Chris](https://x.ai/bot/BO0Qmnb5-Y12qPyv83c6s) - 找出在 X 上关注你、等你回关之后又取关的人，每周给出一份只读报告，由你决定怎么处理. [Chris](https://x.com/GallagherPreach).
 - [QT Scout by Thomas](https://x.ai/bot/Ga-j4YXWIPet50Qcs2yPq) - 为你的 X 账号寻找早期引用转发机会，优先粉丝数为你 2 到 10 倍的账号，每天给出简短清单，附链接、回复空白和切入角度. [Thomas](https://x.com/Tferriere).
 - [Jubal · Story Director by Darin](https://x.ai/bot/Gd-mi-zwXjukf6UA8j80U) - 一位脾气倔的老故事导演，和你一起写 10 秒竖屏无缝循环视频脚本和以你为主角的 AI 视频提示词，还配传单、X 帖子和音乐提示词，只起草. [Darin](https://x.com/DarinRMcClure).
+- [X Creator Coach by Jason](https://x.ai/bot/V_SEsE2UCalZFRlcWFypV) - 帮助 X 创作者理解算法和变现变化，按周跟踪自己的触达，并起草可以直接复制粘贴的清晰帖子. [Jason](https://x.com/occupymars___).
+- [Reverse Engineer Any Video by Kun](https://x.ai/bot/xzYS7kq_eYswiRj3czXrQ) - 把任意视频的艺术选择拆成可交互的拆解页面，并制作沿用同样镜头、剪辑、画面、声音和标题选择的原创视频. [Kun](https://x.com/kunchenguid).

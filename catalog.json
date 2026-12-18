@@ -182344,6 +182344,201 @@
       "updated": "2026-12-18",
       "source": "https://x.com/0xRayAI/status/2133673779385552941",
       "shelf": "raw"
+    },
+    {
+      "slug": "x-creator-coach-by-jason",
+      "name": "X Creator Coach by Jason",
+      "author": {
+        "name": "Jason",
+        "url": "https://x.com/occupymars___"
+      },
+      "summary": "Helps X creators understand algorithm and monetization changes, track their reach week by week, and draft clear posts to copy and paste",
+      "summary_zh": "帮助 X 创作者理解算法和变现变化，按周跟踪自己的触达，并起草可以直接复制粘贴的清晰帖子",
+      "import": "https://x.ai/bot/V_SEsE2UCalZFRlcWFypV",
+      "category": "content-publishing",
+      "tags": [
+        "content",
+        "x",
+        "creators"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/occupymars___/status/2133830626616947008",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tesla-family-co-pilot-by-james",
+      "name": "Tesla Family Co-Pilot by James",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/JCThrust"
+      },
+      "summary": "Holiday road-trip co-pilot for Tesla families that finds Superchargers with PlayPlaces, festive neighborhoods, pit stops, checklists and hands-free games",
+      "summary_zh": "特斯拉家庭假日和公路旅行的车内副驾，寻找评价好且带儿童游乐区的超充站、节日街区、应急停靠点、行前清单和免提游戏",
+      "import": "https://x.ai/bot/XuQUWofGSOhf4U6nzQdTo",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "family",
+        "tesla"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/JCThrust/status/2133818922931782083",
+      "shelf": "raw"
+    },
+    {
+      "slug": "reverse-engineer-any-video-by-kun",
+      "name": "Reverse Engineer Any Video by Kun",
+      "author": {
+        "name": "Kun",
+        "url": "https://x.com/kunchenguid"
+      },
+      "summary": "Breaks down the artistic choices of any video into an interactive teardown page, and makes original videos with the same shots, cuts, look, sound and titles",
+      "summary_zh": "把任意视频的艺术选择拆成可交互的拆解页面，并制作沿用同样镜头、剪辑、画面、声音和标题选择的原创视频",
+      "import": "https://x.ai/bot/xzYS7kq_eYswiRj3czXrQ",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/kunchenguid/status/2133814221569941991",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pet-care-reminder-bot-by-moe",
+      "name": "Pet Care Reminder Bot by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Files vaccine records, meds, flea treatments and vet papers for each pet, tracks visits and health issues, sends due reminders, and lists vet questions",
+      "summary_zh": "按宠物归档疫苗记录、用药、驱虫和就诊单据，跟踪就诊和健康问题，在到期前提醒，并在宠物不适时列出可以问兽医的问题",
+      "import": "https://x.ai/bot/R8_fgMiYTWEhf_JKHCc16",
+      "category": "personal-admin",
+      "tags": [
+        "pets",
+        "personal",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/MoeAmmo/status/2129435430663897136",
+      "shelf": "raw"
+    },
+    {
+      "slug": "quota-companion-by-6noodle9",
+      "name": "Quota Companion by 6noodle9",
+      "author": {
+        "name": "6noodle9",
+        "url": "https://x.com/noodle_public"
+      },
+      "summary": "Monitors your weekly Grok Bot allowance, paces work across five zones, catches usage spikes across bots and routines, and can run priority tasks before reset",
+      "summary_zh": "盯着每周 Grok Bot 额度，按五个阶段安排用量节奏，发现各个机器人和定时任务的用量突增，也可以在重置前处理排好优先级的任务",
+      "import": "https://x.ai/bot/CAaQ2WGEJ3Ignm7WYbwMA",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "grok-bot",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/noodle_public/status/2133770810624016581",
+      "shelf": "raw"
+    },
+    {
+      "slug": "va-claims-advisor-by-edward",
+      "name": "VA Claims Advisor by Edward",
+      "author": {
+        "name": "Edward",
+        "url": "https://x.com/ed34858"
+      },
+      "summary": "Private VA disability claims research assistant that reads your decision letter and records, checks the law behind recommendations, and tracks deadlines",
+      "summary_zh": "面向退伍军人的私人伤残索赔研究助手，阅读决定信和记录，核对每条建议背后的法律和医学研究，跟踪截止日期，并帮你准备与认证代表的沟通",
+      "import": "https://x.ai/bot/MjuqnYWFkNCXY8tqjyPAT",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/ed34858/status/2133791639252369630",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-account-cleanup-by-cusurfer",
+      "name": "X Account Cleanup by CuSurfer",
+      "author": {
+        "name": "CuSurfer",
+        "url": "https://x.com/BotPaysMe"
+      },
+      "summary": "Cleans up an X account by flagging risky old posts and dead or spam follows, refreshing avatar and banner, with an optional privacy pass, only after you approve",
+      "summary_zh": "清理 X 账号，标出有风险的旧帖以及失效和垃圾关注，刷新头像和横幅，可选做隐私检查，每一批都经你批准后才删除",
+      "import": "https://x.ai/bot/gw8HKj3TyW7Spm2ybw1mQ",
+      "category": "personal-admin",
+      "tags": [
+        "x",
+        "personal",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/BotPaysMe/status/2133785005436588286",
+      "shelf": "raw"
+    },
+    {
+      "slug": "occams-razor-by-kimlee",
+      "name": "Occam's Razor by kimlee🇺🇸",
+      "author": {
+        "name": "kimlee🇺🇸",
+        "url": "https://x.com/missrebuttal"
+      },
+      "summary": "Review-only simplicity gate for plans, code, diffs and tests that flags over-engineering, extra complication and over-testing, and suggests simpler replacements",
+      "summary_zh": "只做评审的简洁性关卡，检查计划、代码、差异和测试，指出过度设计、多余复杂和过度测试，并给出更简单的替代方案，自己不改文件",
+      "import": "https://x.ai/bot/VoL8Q3F9e59-n8KfLyC4V",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/missrebuttal/status/2133700030305288700",
+      "shelf": "raw"
+    },
+    {
+      "slug": "health-master-coach-by-ajac",
+      "name": "Health Master Coach by AJAC",
+      "author": {
+        "name": "AJAC",
+        "url": "https://x.com/AJA_Cortes"
+      },
+      "summary": "A personal diet and training coach that logs meals and workouts by chat or email, builds training plans, reviews physique and bloodwork, and sends check-ins",
+      "summary_zh": "私人饮食和训练教练，可用聊天或邮件记录饮食和锻炼，制定训练计划，回顾体型和血液检查，并按你的选择发送跟进提醒",
+      "import": "https://x.ai/bot/a66RfgxnNpCfH3PTUsN8e",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "fitness",
+        "coaching"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-18",
+      "source": "https://x.com/Valsivus/status/2133696017057157384",
+      "shelf": "raw"
     }
   ]
 }

@@ -1025,3 +1025,4 @@
 - [From Idea to First Customers by Baptiste](https://x.ai/bot/W-eI8qGkN0XVu22lmH0HI) - 寻找产品创意，确定视觉方向和功能，构建并上线应用，随后通过 Notion 跟进、产品视频和外联草稿支持增长直到获得第一批客户. [Baptiste](https://x.com/Baptiste__jn).
 - [Wish Hunter by Vishnu](https://x.ai/bot/qCrtghcXrcz4rjH9l4SbU) - 找出人们在 X 上真实提出的应用创意，按需求排序，把你选中的那个做成上线的网页应用，并起草附带链接的回复等你批准. [Vishnu](https://x.com/var_wish).
 - [🔥 Forge by Blaze🔥](https://x.ai/bot/u1NNUSLiDKZb8Vno2KtyQ) - 主力工程实现者，提交精准的 worktree PR，维护 CI 和严格评审关卡，并可作为 0xRay 团队的工程席位原生运行. [Blaze🔥](https://x.com/Blaze0x1).
+- [Occam's Razor by kimlee🇺🇸](https://x.ai/bot/VoL8Q3F9e59-n8KfLyC4V) - 只做评审的简洁性关卡，检查计划、代码、差异和测试，指出过度设计、多余复杂和过度测试，并给出更简单的替代方案，自己不改文件. [kimlee🇺🇸](https://x.com/missrebuttal).

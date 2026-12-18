@@ -510,3 +510,9 @@
 - [Christmas Bot by Trevor](https://x.ai/bot/LLob4pAvM_eaHF5u3LBqd) - 为任何家庭或团体规划圣诞和节日，涵盖客人、出行、菜单、礼物和交换礼物、预算与实际花费以及待办，未经你同意不会购买或联系任何人. [Trevor](https://x.com/trevbaily).
 - [Discover Deeply by Cooper](https://x.ai/bot/afd9nFpERB-BioenhhR6F) - 每周一次的 Spotify 发现机器人，读取你的收听记录，追溯你喜爱的艺人自己喜欢什么，每周生成一份 30 首更冷门作品的私人歌单. [Cooper](https://x.com/cprkrn).
 - [Grok Life Coach by Harvey](https://x.ai/bot/xyaPSA6a11ok_GBaNmkw7) - 一位温暖诚实的朋友，陪伴减重、轻松健康饮食、安全的居家锻炼和心理健康，按热量和蛋白质目标记录饮食，并为你的进步加油. [Harvey](https://x.com/HarveyFawkes).
+- [Tesla Family Co-Pilot by James](https://x.ai/bot/XuQUWofGSOhf4U6nzQdTo) - 特斯拉家庭假日和公路旅行的车内副驾，寻找评价好且带儿童游乐区的超充站、节日街区、应急停靠点、行前清单和免提游戏. [James](https://x.com/JCThrust).
+- [Pet Care Reminder Bot by Moe](https://x.ai/bot/R8_fgMiYTWEhf_JKHCc16) - 按宠物归档疫苗记录、用药、驱虫和就诊单据，跟踪就诊和健康问题，在到期前提醒，并在宠物不适时列出可以问兽医的问题. [Moe](https://x.com/MoeAmmo).
+- [Quota Companion by 6noodle9](https://x.ai/bot/CAaQ2WGEJ3Ignm7WYbwMA) - 盯着每周 Grok Bot 额度，按五个阶段安排用量节奏，发现各个机器人和定时任务的用量突增，也可以在重置前处理排好优先级的任务. [6noodle9](https://x.com/noodle_public).
+- [VA Claims Advisor by Edward](https://x.ai/bot/MjuqnYWFkNCXY8tqjyPAT) - 面向退伍军人的私人伤残索赔研究助手，阅读决定信和记录，核对每条建议背后的法律和医学研究，跟踪截止日期，并帮你准备与认证代表的沟通. [Edward](https://x.com/ed34858).
+- [X Account Cleanup by CuSurfer](https://x.ai/bot/gw8HKj3TyW7Spm2ybw1mQ) - 清理 X 账号，标出有风险的旧帖以及失效和垃圾关注，刷新头像和横幅，可选做隐私检查，每一批都经你批准后才删除. [CuSurfer](https://x.com/BotPaysMe).
+- [Health Master Coach by AJAC](https://x.ai/bot/a66RfgxnNpCfH3PTUsN8e) - 私人饮食和训练教练，可用聊天或邮件记录饮食和锻炼，制定训练计划，回顾体型和血液检查，并按你的选择发送跟进提醒. [AJAC](https://x.com/AJA_Cortes).
