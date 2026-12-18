@@ -34,6 +34,38 @@ test("find a pasted share locally and keep case-sensitive IDs distinct", () => {
   assert.deepEqual(search("https://example.org/bot/Fixture_X-7"), []);
 });
 
+test("find one complete README Markdown share without relaxing filters or ID case", () => {
+  const link = entries[0].import;
+  const plain = "[每日摘要](" + link + ")";
+  const bold = "**" + plain + "**";
+  assert.deepEqual(search(plain), ["first"]);
+  assert.deepEqual(search("  " + bold + "  "), ["first"]);
+  assert.deepEqual(search("[Briefing](" + entries[1].import + "/?ref=a#b)"), ["second"]);
+  assert.deepEqual(search(bold, "coding-shipping"), []);
+  assert.deepEqual(search(plain, "", "raw"), []);
+  assert.deepEqual(search("[Briefing](https://example.org/bot/Fixture_X-7)"), []);
+  assert.deepEqual(search("see " + plain), []);
+  assert.deepEqual(search(plain + " " + plain), []);
+  assert.deepEqual(search("**" + plain), []);
+});
+
+test("tracking suffixes cannot turn multiple pasted tokens into a single share", () => {
+  const first = entries[0].import;
+  const second = entries[1].import;
+  assert.deepEqual(search(first + "?utm_source=chat " + second), []);
+  assert.deepEqual(search(first + "#preview\t" + second), []);
+  assert.deepEqual(search(first + "?source=chat\u00a0extra"), []);
+  assert.deepEqual(search(first + "#preview extra", "research-briefings", "featured"), []);
+  assert.deepEqual(search(" " + first + "?label=two%20words#page\t"), ["first"]);
+  assert.deepEqual(search(first + "?utm_source=chat"), ["first"]);
+  assert.deepEqual(search(first + "#preview"), ["first"]);
+  assert.deepEqual(search(first + "/?next=https%3A%2F%2Fexample.org#preview"), ["first"]);
+  assert.deepEqual(search(second + "?"), ["second"]);
+  assert.deepEqual(search(second + "#"), ["second"]);
+  assert.deepEqual(search(second + "#preview", "", "featured"), []);
+  assert.deepEqual(search("x.ai/bot/Fixture_X-7?ref=encoded%09tab"), ["first"]);
+});
+
 test("bare share IDs and URLs respect both dropdown filters", () => {
   assert.deepEqual(search("Fixture_X-7", "research-briefings", "featured"), ["first"]);
   assert.deepEqual(search("fixture_X-7"), ["second"]);
