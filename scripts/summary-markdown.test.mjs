@@ -171,6 +171,27 @@ test("lint holds excluded financial shares even after renaming or self-claimed v
   }
 });
 
+test("lint checks the category table total in both READMEs", (t) => {
+  const f = fixture(t);
+  for (const [name, label] of [["README.md", "Total"], ["README.zh-CN.md", "合计"]]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const total = (n) => `| **${label}** | **${n}** |`;
+    const row = total(f.catalog.entries.length);
+    assert.ok(source.includes(row));
+    for (const other of ["", total(f.catalog.entries.length - 1), row + "\n" + row, "\n" + row]) {
+      writeFileSync(path, source.replace(row, other));
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name);
+      assert.ok(result.stderr.includes(name), result.stderr);
+      assert.match(result.stderr, /category table/);
+    }
+    writeFileSync(path, source);
+  }
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
+});
+
 test("lint points to both copies of a duplicate share across catalog parts", (t) => {
   for (const readme of ["README.md", "README.zh-CN.md"]) {
     const f = fixture(t);
