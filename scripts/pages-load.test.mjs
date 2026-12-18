@@ -10,6 +10,42 @@ assert.ok(start >= 0 && end > start);
 const script = page.slice(start + "<script>".length, end);
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
+test("a match in the other language stays visible without duplicating ordinary results", async () => {
+  const { $, requests } = openPage();
+  const entries = [{
+    name: "Planner", slug: "planner", category: "finance-ops", shelf: "raw", verified: false,
+    summary: "Compare <receipts> & invoices", summary_zh: "核对<收据>与发票 Planner",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: 1, entries }) });
+  await tick();
+  const grid = () => $("allGrid").innerHTML;
+  const search = (value) => { $("q").value = value; $("q").fire("input"); };
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search(" 收据 ");
+  assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  search(" IS:UNVERIFIED  收据 ");
+  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  search("is:verified 收据");
+  assert.equal(grid(), "");
+  search("is:unverified");
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search("is:unverified 收据");
+  $("langZh").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search("RECEIPTS");
+  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
+  search("is:unverified RECEIPTS");
+  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  $("langEn").fire();
+  search("planner");
+  assert.doesNotMatch(grid(), /matched-summary/);
+  $("clearBtn").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  assert.equal(requests.length, 1);
+});
+
 // Exercise the actual boot, language buttons and filters without opening a share.
 function openPage(language = "en") {
   const elements = new Map();
@@ -88,6 +124,49 @@ test("retry is explicit, single-flight and restores filtering without re-binding
   assert.match($("allGrid").innerHTML, /beta/);
   assert.doesNotMatch($("allGrid").innerHTML, /alpha/);
   assert.equal(requests.length, 3);
+});
+
+test("verification filters use explicit flags; ordinary words remain text searches", async () => {
+  const entries = [true, false, "false", "true", 0, 1, undefined, null].map((verified, i) => ({
+    slug: "sample-" + i, name: "Sample " + i, verified,
+    shelf: i === 1 ? "featured" : "raw", category: i === 0 ? "finance-ops" : "personal-admin",
+    summary: i === 1 ? "Verified source 已核验 is:verified-ish" : "Document",
+    import: "https://x.ai/bot/" + (i === 0 ? "ABC" : "abc" + i),
+  }));
+  const { $, requests } = openPage();
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, verified: 7, entries }) });
+  await tick();
+  const search = (q) => {
+    $("q").value = q;
+    $("q").fire("input");
+    return [...$("allGrid").innerHTML.matchAll(/>Sample (\d)<\/a>/g)].map((m) => Number(m[1]));
+  };
+  assert.deepEqual(search("verified"), [1]);
+  assert.match($("stats").textContent, /Text matches only.*is:verified/);
+  assert.deepEqual(search("is:verified-ish"), [1]);
+  assert.deepEqual(search("  IS:VERIFIED  "), [0]);
+  assert.match($("stats").textContent, /Filter: verified/);
+  assert.deepEqual(search("is:unverified"), [1]);
+  assert.deepEqual(search("is:unknown"), [2, 3, 4, 5, 6, 7]);
+  assert.equal($("verified").textContent, "—");
+  $("langZh").fire();
+  assert.match($("stats").textContent, /筛选：核验状态未知/);
+  assert.deepEqual(search("已核验"), [1]);
+  assert.match($("stats").textContent, /按核验状态筛选请输入 is:verified/);
+  assert.deepEqual(search("is:verified  x.ai/bot/ABC?ref=sample"), [0]);
+  assert.deepEqual(search("is:verified x.ai/bot/abc"), []);
+  assert.deepEqual(search("is:unverified ABC"), []);
+  assert.deepEqual(search("is:unverified 已核验"), [1]);
+  $("shelf").value = "raw";
+  assert.deepEqual(search("is:unverified"), []);
+  $("shelf").value = "";
+  $("category").value = "personal-admin";
+  assert.deepEqual(search("is:verified"), []);
+  $("clearBtn").fire();
+  assert.equal($("q").value, "");
+  assert.equal($("featuredBlock").hidden, false);
+  assert.doesNotMatch($("stats").textContent, /筛选/);
+  assert.equal(requests.length, 1);
 });
 
 test("invalid entries cannot erase the static fallback; a valid empty array can", async () => {
