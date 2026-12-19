@@ -523,3 +523,4 @@
 - [Tesla HW3 Watch Bot by Stephen](https://x.ai/bot/eW5d9cy0f-ZhDoQ8cDnQe) - 每天关注特斯拉官网、官方 X 账号和可信的电动车新闻，留意 HW3 电脑升级、改装、折价换购和 FSD 转移优惠，只在出现新消息时提醒. [Stephen](https://x.com/stephenwithanev).
 - [בַּתּ שֶל שַׁבַּתּ by Tzvi](https://x.ai/bot/mgzlEZQT2A6k7tnsY-__v) - 一个温暖的安息日助手，发送点烛和哈夫达拉时间、会堂日程、每周 Torah 段落摘要、喜庆邀请、eruv 状态和安息日前清单，只起草消息. [Tzvi](https://x.com/abromeliad).
 - [Stock Certificate by Ramp](https://x.ai/bot/yPxQhnWAQ9zdTQHe40K2i) - 把任意股票代码做成可装裱留念的股票证书，用来把股票作为礼物送给孩子和家人，带公司标志和可打印的 PDF，仅作装饰. [Ramp](https://x.com/RampCapitalLLC).
+- [Christine · DBT Skills Coach by Jamison](https://x.ai/bot/5tQfLRrHpd2yC07IdO-fk) - 帮你找到并练习一套适合自己的 DBT 技能，覆盖痛苦耐受、正念、情绪调节和人际效能，是实用的教练辅导，不是心理治疗或危机热线. [Jamison](https://x.com/japulgrano).

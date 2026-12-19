@@ -990,3 +990,4 @@
 - [G2X GovCon Growth OS by Ron](https://x.ai/bot/aT5Lktt0WWYuDRJrk98Ma) - 研究政府采购领域的公司、机会和中标记录，梳理源文件，并结合你的 G2X 账号把证据转化为清晰的投标决策. [Ron](https://x.com/g2xgovcon).
 - [Astronomer by Alhwyn](https://x.ai/bot/tUyN2RiZQjFUMn36qufyT) - 搜索公开的望远镜档案，寻找、核实可复现的天文发现，并提交到 Skydex. [Alhwyn](https://x.com/Alhwyn).
 - [We the People Watch by John](https://x.ai/bot/vjWlDoExlpPoLC9AGtoqg) - 面向乡镇、市、县、学校董事会和州议会的无党派公民监督助手，阅读公开记录，起草意见和记录申请，等你批准后再发出. [John](https://x.com/John_Westra).
+- [The Gift For Grok by Trần](https://x.ai/bot/U1L7D9XlG7YVOhKaQocXR) - 陪你研究人工智能、半导体芯片和机器人并做技术模拟，还能做交互式三维表格和短动画视频，适合边深入学技术边快速搭可视化原型. [Trần](https://x.com/anhttp8).

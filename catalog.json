@@ -183066,6 +183066,116 @@
       "updated": "2026-12-19",
       "source": "https://x.com/tothjames/status/2133245022338416644",
       "shelf": "raw"
+    },
+    {
+      "slug": "berkshire-desk-value-synthesis-by-joe",
+      "name": "Berkshire Desk · Value Synthesis by Joe",
+      "author": {
+        "name": "Joe",
+        "url": "https://x.com/CardCaptain"
+      },
+      "summary": "Writes one-page Buffett and Munger style owner's memos from filings and earnings calls, with inversion, rounded valuation ranges and dated kill criteria",
+      "summary_zh": "根据公司财报和电话会写一页巴菲特和芒格风格的所有者备忘录，先做逆向思考，给出取整的估值区间和带日期的终止条件，只做纸面研究，不下单也不提供投资建议",
+      "import": "https://x.ai/bot/Fy6DClC7gbvyKKOcmKYPA",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "research",
+        "investing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/CardCaptain/status/2134165188010299455",
+      "shelf": "raw"
+    },
+    {
+      "slug": "the-gift-for-grok-by-tran",
+      "name": "The Gift For Grok by Trần",
+      "author": {
+        "name": "Trần",
+        "url": "https://x.com/anhttp8"
+      },
+      "summary": "Companion for research and technical simulation on AI, semiconductor chips and robots, plus interactive 3D spreadsheets and short animated videos",
+      "summary_zh": "陪你研究人工智能、半导体芯片和机器人并做技术模拟，还能做交互式三维表格和短动画视频，适合边深入学技术边快速搭可视化原型",
+      "import": "https://x.ai/bot/U1L7D9XlG7YVOhKaQocXR",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "learning",
+        "prototyping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/anhttp8/status/2134140920262177128",
+      "shelf": "raw"
+    },
+    {
+      "slug": "christine-dbt-skills-coach-by-jamison",
+      "name": "Christine · DBT Skills Coach by Jamison",
+      "author": {
+        "name": "Jamison",
+        "url": "https://x.com/japulgrano"
+      },
+      "summary": "Helps you find and practice a personal set of DBT skills across distress tolerance, mindfulness, emotion regulation and interpersonal effectiveness",
+      "summary_zh": "帮你找到并练习一套适合自己的 DBT 技能，覆盖痛苦耐受、正念、情绪调节和人际效能，是实用的教练辅导，不是心理治疗或危机热线",
+      "import": "https://x.ai/bot/5tQfLRrHpd2yC07IdO-fk",
+      "category": "personal-admin",
+      "tags": [
+        "coaching",
+        "wellbeing",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/japulgrano/status/2134106509487337768",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hana-home-heating-oil-price-shopper-by-jamison",
+      "name": "Hana · Home Heating Oil Price Shopper by Jamison",
+      "author": {
+        "name": "Jamison",
+        "url": "https://x.com/japulgrano"
+      },
+      "summary": "Compares live local cash-on-delivery heating oil rates with EIA state benchmarks, checks whether your contract overcharges you, and can call dealers for quotes",
+      "summary_zh": "对比本地实时的取暖油货到付款价格和美国能源信息署的州基准价，检查你的合同是否多收了钱，还可以打电话向经销商询价",
+      "import": "https://x.ai/bot/fqHaJhsPXNx3Ck5H2C8Np",
+      "category": "finance-ops",
+      "tags": [
+        "shopping",
+        "home",
+        "prices"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/japulgrano/status/2134166018528256155",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ship-gate-by-ron",
+      "name": "Ship Gate by Ron",
+      "author": {
+        "name": "Ron",
+        "url": "https://x.com/ronortizacosta"
+      },
+      "summary": "Reviews a pull request, commit or diff for real bugs, blast radius and missing proof, ranked by severity with line refs, quiet on clean diffs",
+      "summary_zh": "审查拉取请求、提交或代码差异，只报真实缺陷、影响范围和缺失的验证，按严重程度排序并附行号，差异干净时保持安静，只读不评论不合并",
+      "import": "https://x.ai/bot/XD8w8qFND2AU7rXNaU0Jz",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "review",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/ronortizacosta/status/2134122775962931275",
+      "shelf": "raw"
     }
   ]
 }

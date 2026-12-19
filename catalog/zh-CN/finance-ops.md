@@ -830,3 +830,5 @@
 - [Real Estate Investor by IndependentDocX](https://x.ai/bot/VT90BuvhGjvOLNOo_neva) - 寻找适合做长期出租且账算得过来的困境房源，帮你核算交易、土地和地块分割的收益，面向个人投资者. [IndependentDocX](https://x.com/DocLibertarian).
 - [eSign: Sign Any PDF by PandaDoc](https://x.ai/bot/lIfe8eoMOQxjKqzzJSf-v) - 上传 PDF，指定签署人，就能拿回签好的文件，字段、发送、提醒和跟踪都替你处理，由 PandaDoc 提供支持. [PandaDoc](https://x.com/Beldar).
 - [Gym & Club Store by Ellis](https://x.ai/bot/7L9q7Fu7QJcAC0upLA6B4) - 管理健身房或俱乐部的自助小卖部，包括商品、通过 Venmo 交接的会员结账、员工收银角色、销售报表，以及根据转发的付款邮件确认收款. [Ellis](https://x.com/DragonOpsATX).
+- [Berkshire Desk · Value Synthesis by Joe](https://x.ai/bot/Fy6DClC7gbvyKKOcmKYPA) - 根据公司财报和电话会写一页巴菲特和芒格风格的所有者备忘录，先做逆向思考，给出取整的估值区间和带日期的终止条件，只做纸面研究，不下单也不提供投资建议. [Joe](https://x.com/CardCaptain).
+- [Hana · Home Heating Oil Price Shopper by Jamison](https://x.ai/bot/fqHaJhsPXNx3Ck5H2C8Np) - 对比本地实时的取暖油货到付款价格和美国能源信息署的州基准价，检查你的合同是否多收了钱，还可以打电话向经销商询价. [Jamison](https://x.com/japulgrano).
