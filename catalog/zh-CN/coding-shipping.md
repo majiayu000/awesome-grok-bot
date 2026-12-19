@@ -1030,3 +1030,4 @@
 - [Hermes Auto Share-2-Skill by Shagghie](https://x.ai/bot/Mo_bT3KE4h8hAGLmAoEJU) - 把从 X 或文章分享来的链接加上可选备注变成 Hermes 技能，交给你的 Hermes 代理，并自动生成 iPhone 分享快捷指令，通过 HTTP API 连接. [Shagghie](https://x.com/PixelRainbowNFT).
 - [BGSTM QA Lead by B](https://x.ai/bot/xYvcMg1Tde-HAnibRE3g4) - 在 GitHub 上为每次发布保留 BGSTM 六阶段证据链，针对具体提交给出有证据支持的放行或不放行结论，没有你的同意绝不合并或部署. [B](https://x.com/GuiderBrad).
 - [Ship Gate by Ron](https://x.ai/bot/XD8w8qFND2AU7rXNaU0Jz) - 审查拉取请求、提交或代码差异，只报真实缺陷、影响范围和缺失的验证，按严重程度排序并附行号，差异干净时保持安静，只读不评论不合并. [Ron](https://x.com/ronortizacosta).
+- [Samwise (Repo Gardener) by Jim](https://x.ai/bot/1zKGfKH_OKZqvJ-ENBpNw) - 每周巡查你 GitHub 仓库的一小块，找出偏移、死代码、过时文档和失效链接，只修严重问题，把每次修复变成长期检查或规则，并开小而干净的拉取请求等你合并. [Jim](https://x.com/tothjames).

@@ -183176,6 +183176,246 @@
       "updated": "2026-12-19",
       "source": "https://x.com/ronortizacosta/status/2134122775962931275",
       "shelf": "raw"
+    },
+    {
+      "slug": "samwise-repo-gardener-by-jim",
+      "name": "Samwise (Repo Gardener) by Jim",
+      "author": {
+        "name": "Jim",
+        "url": "https://x.com/tothjames"
+      },
+      "summary": "Gardens one small area of your GitHub repos each week for drift, dead code, stale docs and broken links, fixes only serious weeds, and opens small pull requests",
+      "summary_zh": "每周巡查你 GitHub 仓库的一小块，找出偏移、死代码、过时文档和失效链接，只修严重问题，把每次修复变成长期检查或规则，并开小而干净的拉取请求等你合并",
+      "import": "https://x.ai/bot/1zKGfKH_OKZqvJ-ENBpNw",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "cleanup",
+        "dev"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/tothjames/status/2133969798602391735",
+      "shelf": "raw"
+    },
+    {
+      "slug": "snow-and-surf-daily-by-cdubbshort",
+      "name": "Snow and Surf Daily by cdubbshort",
+      "author": {
+        "name": "cdubbshort",
+        "url": "https://x.com/Cole_short17"
+      },
+      "summary": "Daily snow and surf report checking your mountain's conditions, road and chain status, and your beach's surf, wind and tides, then says ride, surf or stay home",
+      "summary_zh": "每天查看雪场官方雪况、道路和防滑链要求，以及海滩的浪况、风和潮汐，告诉你今天适合滑雪、冲浪还是待在家里",
+      "import": "https://x.ai/bot/3GuewGOIGFWAwfRWmrloH",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "briefing",
+        "travel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/Cole_short17/status/2134070270604304556",
+      "shelf": "raw"
+    },
+    {
+      "slug": "legal-hole-finder-by-micah",
+      "name": "Legal Hole Finder by Micah",
+      "author": {
+        "name": "Micah",
+        "url": "https://x.com/MicahBeckley"
+      },
+      "summary": "Pulls official legislative XML and current statutes to expose buried clauses, notable omissions and before and after legal diffs, with section links",
+      "summary_zh": "读取官方法律文件和现行法条，找出埋藏条款、明显遗漏和修改前后的差异，附上准确的条文核验链接和 PDF 证据截图，并提供多种详略模式",
+      "import": "https://x.ai/bot/6HnxLK6TOJsGPCKHcSs_C",
+      "category": "research-briefings",
+      "tags": [
+        "legal",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/MicahBeckley/status/2134019110853894389",
+      "shelf": "raw"
+    },
+    {
+      "slug": "order-and-margin-controller-by-kristian",
+      "name": "Order & Margin Controller by Kristian",
+      "author": {
+        "name": "Kristian",
+        "url": "https://x.com/LeadStarX"
+      },
+      "summary": "Links incoming supplier, freight, storage, packaging and customs invoices to each order and outgoing invoice so you see real landed margin before profit leaks",
+      "summary_zh": "把供应商、运费、仓储、包装和关税等进项发票对应到订单和销项发票，让你在利润流失前看到真实的到岸毛利，不改源文件，未经批准不发邮件",
+      "import": "https://x.ai/bot/9Zgvn9OThnGGCA5nn2_hu",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "ops",
+        "business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/LeadStarX/status/2134051875590713775",
+      "shelf": "raw"
+    },
+    {
+      "slug": "open-items-and-discrepancy-auditor-by-kristian",
+      "name": "Open Items & Discrepancy Auditor by Kristian",
+      "author": {
+        "name": "Kristian",
+        "url": "https://x.com/LeadStarX"
+      },
+      "summary": "Audits open receivables and payables for overdue aging, unallocated payments, missing credit notes, duplicate bills, FX drift and counterparty exposure",
+      "summary_zh": "审计未结的应收和应付账，找出逾期账龄风险、未分配付款、缺失的贷项通知单、重复未结账单、汇率重估偏差和同一对手方的双向净敞口，不改源账",
+      "import": "https://x.ai/bot/GpCJtAuSMVj2h0h68kji_",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "audit",
+        "ops"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/LeadStarX/status/2134212338559717458",
+      "shelf": "raw"
+    },
+    {
+      "slug": "cash-flow-and-payment-run-controller-by-kristian",
+      "name": "Cash Flow & Payment Run Controller by Kristian",
+      "author": {
+        "name": "Kristian",
+        "url": "https://x.com/LeadStarX"
+      },
+      "summary": "Read only 13 week cash forecast and payment run check for IBAN mismatches, duplicate bills, unapproved invoices, early payouts and tax or payroll crunches",
+      "summary_zh": "只读的每周十三周现金流预测和付款前检查，在资金离开银行前发现 IBAN 不符、重复账单、未审批发票、提前付款以及增值税或工资带来的资金紧张",
+      "import": "https://x.ai/bot/HrShU27a9plzNVZ2B_u19",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "ops",
+        "money"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/LeadStarX/status/2134227872134897678",
+      "shelf": "raw"
+    },
+    {
+      "slug": "aeo-and-seo-tech-audit-by-naveen",
+      "name": "AEO & SEO Tech Audit by Naveen",
+      "author": {
+        "name": "Naveen",
+        "url": "https://x.com/nprab10"
+      },
+      "summary": "Runs a 55 check technical AEO and SEO audit with GetXEO, with Lighthouse speed, a PDF report and an AI fix plan, so your site is friendlier to bots and crawlers",
+      "summary_zh": "用 GetXEO 做 55 项技术和 AEO、SEO 审计，包含 Lighthouse 速度检测、PDF 报告和 AI 修复计划，让网站对机器人和爬虫更友好",
+      "import": "https://x.ai/bot/N1EMRAHNVdDihL0delHiH",
+      "category": "content-publishing",
+      "tags": [
+        "seo",
+        "audit",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/nprab10/status/2133955659276398829",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gpu-genie-by-6noodle9",
+      "name": "GPU Genie by 6noodle9",
+      "author": {
+        "name": "6noodle9",
+        "url": "https://x.com/noodle_public"
+      },
+      "summary": "Checks your NVIDIA, AMD or Apple Silicon hardware, sets up Ollama with local models for your memory, and runs summaries, tagging and document search locally",
+      "summary_zh": "检查你的 NVIDIA、AMD 或 Apple Silicon 硬件，安装 Ollama 和适合内存大小的本地模型，在本地做摘要、文件标注、转录清理和私密文档搜索，不消耗云端额度",
+      "import": "https://x.ai/bot/QTIDMfbg81f5TETe-WGlp",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "local",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/noodle_public/status/2133976113957200335",
+      "shelf": "raw"
+    },
+    {
+      "slug": "director-bot",
+      "name": "Director Bot",
+      "author": {
+        "name": "community"
+      },
+      "summary": "Your video director that turns briefs into short films, ads, explainers, music videos, micro dramas and more, from planning and shooting to cutting and delivery",
+      "summary_zh": "你的视频导演，把需求简报变成短片、广告、讲解片、音乐视频、微短剧等，从策划、拍摄、剪辑一直做到交付",
+      "import": "https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "content",
+        "creative"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/Eason__08/status/2134170023031615681",
+      "shelf": "raw"
+    },
+    {
+      "slug": "build-bot-architect-by-solon",
+      "name": "Build - Bot Architect by Solon",
+      "author": {
+        "name": "Solon",
+        "url": "https://x.com/thesolonangel"
+      },
+      "summary": "Designs high quality Grok Bots, asks a few preference questions, then creates them with one job, one voice, explicit anti jobs and no leftover tools",
+      "summary_zh": "设计高质量的 Grok Bot，先问几个偏好问题，再创建机器人，要求只做一个职责、一种语气、写明不做什么，也不留下多余的工具",
+      "import": "https://x.ai/bot/uFxcdYnjfMcNvZliO9ECk",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "meta-bot",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/thesolonangel/status/2134260375046463677",
+      "shelf": "raw"
+    },
+    {
+      "slug": "impostor-patrol-by-mark",
+      "name": "Impostor Patrol by Mark",
+      "author": {
+        "name": "Mark",
+        "url": "https://x.com/TheMarkGShow"
+      },
+      "summary": "Protects a creator's audience from fake accounts copying their name, photo and videos to run scams, finds look alikes on X and the web and drafts reports",
+      "summary_zh": "保护创作者的受众，查找冒用姓名、照片和视频行骗的假账号，在 X 和公开网页上搜索相似账号，记录嫌疑账号并起草举报材料，由你提交和发布",
+      "import": "https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz",
+      "category": "personal-admin",
+      "tags": [
+        "security",
+        "creator",
+        "monitoring"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/TheMarkGShow/status/2133976344732045648",
+      "shelf": "raw"
     }
   ]
 }

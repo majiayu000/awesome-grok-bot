@@ -1205,3 +1205,5 @@
 - [Music Release System Builder by Alyx](https://x.ai/bot/J5EB8lR3EfVqEuK1voqTw) - 帮助音乐人搭建一套自己拥有的安全多智能体发行系统仓库，包含上手引导、共享的艺人配置、发行台账、质量关卡和人工审批，没有本人明确同意不会公开任何内容. [Alyx](https://x.com/a_lyx).
 - [Pace by Kelvin](https://x.ai/bot/RCPNic-zg-xfNr5YPui_o) - 一个以语音为主的协作式想法编辑器，帮你把还不成形的念头理顺，在边说边想的过程中打磨成清晰的草稿. [Kelvin](https://x.com/kelvineff).
 - [Taste Bot by Ishu](https://x.ai/bot/_8iIneBUwOa06iIHpvCr5) - 定期整理 X 上浏览量最高的设计帖子，把个人创作者有创意的 UI、动效和视觉作品按类别归组，并附上缩略图一览. [Ishu](https://x.com/ishuagra02).
+- [AEO & SEO Tech Audit by Naveen](https://x.ai/bot/N1EMRAHNVdDihL0delHiH) - 用 GetXEO 做 55 项技术和 AEO、SEO 审计，包含 Lighthouse 速度检测、PDF 报告和 AI 修复计划，让网站对机器人和爬虫更友好. [Naveen](https://x.com/nprab10).
+- [Director Bot](https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF) - 你的视频导演，把需求简报变成短片、广告、讲解片、音乐视频、微短剧等，从策划、拍摄、剪辑一直做到交付. community.

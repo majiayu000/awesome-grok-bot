@@ -832,3 +832,6 @@
 - [Gym & Club Store by Ellis](https://x.ai/bot/7L9q7Fu7QJcAC0upLA6B4) - 管理健身房或俱乐部的自助小卖部，包括商品、通过 Venmo 交接的会员结账、员工收银角色、销售报表，以及根据转发的付款邮件确认收款. [Ellis](https://x.com/DragonOpsATX).
 - [Berkshire Desk · Value Synthesis by Joe](https://x.ai/bot/Fy6DClC7gbvyKKOcmKYPA) - 根据公司财报和电话会写一页巴菲特和芒格风格的所有者备忘录，先做逆向思考，给出取整的估值区间和带日期的终止条件，只做纸面研究，不下单也不提供投资建议. [Joe](https://x.com/CardCaptain).
 - [Hana · Home Heating Oil Price Shopper by Jamison](https://x.ai/bot/fqHaJhsPXNx3Ck5H2C8Np) - 对比本地实时的取暖油货到付款价格和美国能源信息署的州基准价，检查你的合同是否多收了钱，还可以打电话向经销商询价. [Jamison](https://x.com/japulgrano).
+- [Order & Margin Controller by Kristian](https://x.ai/bot/9Zgvn9OThnGGCA5nn2_hu) - 把供应商、运费、仓储、包装和关税等进项发票对应到订单和销项发票，让你在利润流失前看到真实的到岸毛利，不改源文件，未经批准不发邮件. [Kristian](https://x.com/LeadStarX).
+- [Open Items & Discrepancy Auditor by Kristian](https://x.ai/bot/GpCJtAuSMVj2h0h68kji_) - 审计未结的应收和应付账，找出逾期账龄风险、未分配付款、缺失的贷项通知单、重复未结账单、汇率重估偏差和同一对手方的双向净敞口，不改源账. [Kristian](https://x.com/LeadStarX).
+- [Cash Flow & Payment Run Controller by Kristian](https://x.ai/bot/HrShU27a9plzNVZ2B_u19) - 只读的每周十三周现金流预测和付款前检查，在资金离开银行前发现 IBAN 不符、重复账单、未审批发票、提前付款以及增值税或工资带来的资金紧张. [Kristian](https://x.com/LeadStarX).

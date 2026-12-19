@@ -524,3 +524,6 @@
 - [בַּתּ שֶל שַׁבַּתּ by Tzvi](https://x.ai/bot/mgzlEZQT2A6k7tnsY-__v) - 一个温暖的安息日助手，发送点烛和哈夫达拉时间、会堂日程、每周 Torah 段落摘要、喜庆邀请、eruv 状态和安息日前清单，只起草消息. [Tzvi](https://x.com/abromeliad).
 - [Stock Certificate by Ramp](https://x.ai/bot/yPxQhnWAQ9zdTQHe40K2i) - 把任意股票代码做成可装裱留念的股票证书，用来把股票作为礼物送给孩子和家人，带公司标志和可打印的 PDF，仅作装饰. [Ramp](https://x.com/RampCapitalLLC).
 - [Christine · DBT Skills Coach by Jamison](https://x.ai/bot/5tQfLRrHpd2yC07IdO-fk) - 帮你找到并练习一套适合自己的 DBT 技能，覆盖痛苦耐受、正念、情绪调节和人际效能，是实用的教练辅导，不是心理治疗或危机热线. [Jamison](https://x.com/japulgrano).
+- [Snow and Surf Daily by cdubbshort](https://x.ai/bot/3GuewGOIGFWAwfRWmrloH) - 每天查看雪场官方雪况、道路和防滑链要求，以及海滩的浪况、风和潮汐，告诉你今天适合滑雪、冲浪还是待在家里. [cdubbshort](https://x.com/Cole_short17).
+- [GPU Genie by 6noodle9](https://x.ai/bot/QTIDMfbg81f5TETe-WGlp) - 检查你的 NVIDIA、AMD 或 Apple Silicon 硬件，安装 Ollama 和适合内存大小的本地模型，在本地做摘要、文件标注、转录清理和私密文档搜索，不消耗云端额度. [6noodle9](https://x.com/noodle_public).
+- [Impostor Patrol by Mark](https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz) - 保护创作者的受众，查找冒用姓名、照片和视频行骗的假账号，在 X 和公开网页上搜索相似账号，记录嫌疑账号并起草举报材料，由你提交和发布. [Mark](https://x.com/TheMarkGShow).
