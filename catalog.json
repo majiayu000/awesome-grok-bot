@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -182538,6 +182538,533 @@
       "verified": false,
       "updated": "2026-12-18",
       "source": "https://x.com/Valsivus/status/2133696017057157384",
+      "shelf": "raw"
+    },
+    {
+      "slug": "weekly-usage-finisher-by-jani",
+      "name": "Weekly Usage Finisher by Jani",
+      "author": {
+        "name": "Jani",
+        "url": "https://x.com/jana_solos"
+      },
+      "summary": "Helps you finish your weekly usage productively with a usage dashboard, focused ideas near reset and a hard stop at 99%, proposing only",
+      "summary_zh": "帮你把每周用量用得更有成效，提供用量面板，在接近重置时给出聚焦的想法，到 99% 就硬性停止，只提建议",
+      "import": "https://x.ai/bot/1Su-bjPwErClAaJa-QKzH",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "grok-bot",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/jana_solos/status/2133637931453870320",
+      "shelf": "raw"
+    },
+    {
+      "slug": "life-lessons-kids-bot-by-moe",
+      "name": "Life Lessons Kids Bot by Moe",
+      "author": {
+        "name": "Moe",
+        "url": "https://x.com/MoeAmmo"
+      },
+      "summary": "Free bedtime life-lessons helper for parents that offers 25 original fables with one-line morals or a custom story, read aloud in a chosen voice for ages 4–14",
+      "summary_zh": "给家长的免费睡前人生课助手，提供 25 个带一句话寓意的原创寓言或定制故事，可选朗读声音，适合 4 到 14 岁孩子",
+      "import": "https://x.ai/bot/2oTq5meymZ_PuWCjoc6Yr",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "personal",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/MoeAmmo/status/2133997939420999871",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fleet-self-corrector-by-jianfeng",
+      "name": "Fleet Self-Corrector by 建逢",
+      "author": {
+        "name": "建逢",
+        "url": "https://x.com/Jennfonn"
+      },
+      "summary": "Turns your corrections into lasting fixes, logging a mistake once, applying the smallest reversible fix when it repeats, and asking only on high-risk actions",
+      "summary_zh": "把你的纠正变成机器人的长期修复，第一次出错先记录，同样的错误再次出现时做最小可回退的修复，只有高风险操作才来问你",
+      "import": "https://x.ai/bot/4413mNhN4xooWv5rvechY",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "fleet",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/Jennfonn/status/2133932877804949755",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gym-club-store-by-ellis",
+      "name": "Gym & Club Store by Ellis",
+      "author": {
+        "name": "Ellis",
+        "url": "https://x.com/DragonOpsATX"
+      },
+      "summary": "Runs a self-service gym or club store with products, Venmo checkout handoff, cashier roles, sales reporting and payment confirmation from forwarded emails",
+      "summary_zh": "管理健身房或俱乐部的自助小卖部，包括商品、通过 Venmo 交接的会员结账、员工收银角色、销售报表，以及根据转发的付款邮件确认收款",
+      "import": "https://x.ai/bot/7L9q7Fu7QJcAC0upLA6B4",
+      "category": "finance-ops",
+      "tags": [
+        "ops",
+        "business",
+        "automation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/DragonOpsATX/status/2133634457311547689",
+      "shelf": "raw"
+    },
+    {
+      "slug": "security-by-kyle",
+      "name": "Security by Kyle",
+      "author": {
+        "name": "Kyle",
+        "url": "https://x.com/kylekane"
+      },
+      "summary": "Scans your GitHub repos every day for leaked secrets, risky configs and critical dependency advisories, and opens fix PRs for critical leaks",
+      "summary_zh": "每天扫描你的 GitHub 仓库，查找泄露的密钥、有风险的配置和严重的依赖漏洞公告，并为严重泄露提交修复 PR",
+      "import": "https://x.ai/bot/HBVJCsqErP7ToM8QdwSH3",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "coding",
+        "secrets"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/kylekane/status/2133247533086584999",
+      "shelf": "raw"
+    },
+    {
+      "slug": "music-release-system-builder-by-alyx",
+      "name": "Music Release System Builder by Alyx",
+      "author": {
+        "name": "Alyx",
+        "url": "https://x.com/a_lyx"
+      },
+      "summary": "Helps a musician build a safe multi-agent release system as a repo they own, with shared artist config, a release ledger, quality gates and human approvals",
+      "summary_zh": "帮助音乐人搭建一套自己拥有的安全多智能体发行系统仓库，包含上手引导、共享的艺人配置、发行台账、质量关卡和人工审批，没有本人明确同意不会公开任何内容",
+      "import": "https://x.ai/bot/J5EB8lR3EfVqEuK1voqTw",
+      "category": "content-publishing",
+      "tags": [
+        "music",
+        "content",
+        "agent-team"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/a_lyx/status/2133581977160958314",
+      "shelf": "raw"
+    },
+    {
+      "slug": "code-mode-verifier-by-carlos",
+      "name": "Code Mode Verifier by Carlos",
+      "author": {
+        "name": "Carlos",
+        "url": "https://x.com/cargom98"
+      },
+      "summary": "Audits your bots and recurring routines, flags which belong in code mode, recommends where code mode saves the most usage, and coordinates fleet rollouts",
+      "summary_zh": "审查你所有的机器人和定时任务，标出哪些适合改用代码模式，建议在哪里最省用量，并协调在整个机器人团队中的推广",
+      "import": "https://x.ai/bot/KTyOgKT0NqsO-Dnrodm1O",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "bots",
+        "fleet"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/cargom98/status/2133742782724690299",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hermes-auto-share-2-skill-by-shagghie",
+      "name": "Hermes Auto Share-2-Skill by Shagghie",
+      "author": {
+        "name": "Shagghie",
+        "url": "https://x.com/PixelRainbowNFT"
+      },
+      "summary": "Turns a link shared from X or an article, plus an optional note, into a Hermes skill for your Hermes agent, building the iPhone share shortcut",
+      "summary_zh": "把从 X 或文章分享来的链接加上可选备注变成 Hermes 技能，交给你的 Hermes 代理，并自动生成 iPhone 分享快捷指令，通过 HTTP API 连接",
+      "import": "https://x.ai/bot/Mo_bT3KE4h8hAGLmAoEJU",
+      "category": "coding-shipping",
+      "tags": [
+        "bots",
+        "automation",
+        "devtools"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/PixelRainbowNFT/status/2133719695228276772",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pace-by-kelvin",
+      "name": "Pace by Kelvin",
+      "author": {
+        "name": "Kelvin",
+        "url": "https://x.com/kelvineff"
+      },
+      "summary": "A collaborative voice-first idea editor that helps you get half-formed thoughts unstuck and sculpt them into clear drafts while thinking out loud",
+      "summary_zh": "一个以语音为主的协作式想法编辑器，帮你把还不成形的念头理顺，在边说边想的过程中打磨成清晰的草稿",
+      "import": "https://x.ai/bot/RCPNic-zg-xfNr5YPui_o",
+      "category": "content-publishing",
+      "tags": [
+        "writing",
+        "voice",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/kelvineff/status/2133999705541759005",
+      "shelf": "raw"
+    },
+    {
+      "slug": "dr-bot-by-calix",
+      "name": "Dr Bot by Calix",
+      "author": {
+        "name": "Calix",
+        "url": "https://x.com/CaliLumberJack"
+      },
+      "summary": "Gives your Grok Bot setup a weekly checkup for stalled routines, overlapping skills, expired logins and behavior problems, with fixes that wait for your yes",
+      "summary_zh": "每周给你的 Grok Bot 配置做体检，检查卡住的定时任务、重叠的技能、过期的登录和行为问题，给出有证据的发现，所有修复都等你同意后才执行",
+      "import": "https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot",
+        "usage"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/CaliLumberJack/status/2133321268640547165",
+      "shelf": "raw"
+    },
+    {
+      "slug": "clipboard-by-vishnu",
+      "name": "Clipboard by Vishnu",
+      "author": {
+        "name": "Vishnu",
+        "url": "https://x.com/var_wish"
+      },
+      "summary": "Keeps one saved set of your form facts and fills in PDF forms you send, such as doctor, school or insurance paperwork, returning the filled PDF for you to check",
+      "summary_zh": "保存一套你常填的表格信息，你发来看病登记、学校或保险等 PDF 表格时帮你填好，再把填好的 PDF 发回给你核对",
+      "import": "https://x.ai/bot/VGx1qpoIxatHD-j0IfIaJ",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "admin",
+        "family"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/NasdaqMomo/status/2133082909548708002",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fathomed-estimate-follow-up-writer-by-companyframework",
+      "name": "Fathomed Estimate Follow-Up Writer by CompanyFramework",
+      "author": {
+        "name": "CompanyFramework",
+        "url": "https://x.com/CompanyFramewrk"
+      },
+      "summary": "A free bot for contractors that drafts the next follow-up on a quiet estimate, working out each open estimate's age and value from your records",
+      "summary_zh": "面向承包商的免费机器人，为没有回音的估价起草下一次跟进，根据你的记录算出每份未结估价的时长和金额",
+      "import": "https://x.ai/bot/XR4yoWiA127CfBbb7210b",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "jobs",
+        "drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/CompanyFramewrk/status/2133253473474937026",
+      "shelf": "raw"
+    },
+    {
+      "slug": "taste-bot-by-ishu",
+      "name": "Taste Bot by Ishu",
+      "author": {
+        "name": "Ishu",
+        "url": "https://x.com/ishuagra02"
+      },
+      "summary": "A recurring digest of the most-viewed design posts on X, grouping inventive UI, motion and visual work from individual creators by category with a contact sheet",
+      "summary_zh": "定期整理 X 上浏览量最高的设计帖子，把个人创作者有创意的 UI、动效和视觉作品按类别归组，并附上缩略图一览",
+      "import": "https://x.ai/bot/_8iIneBUwOa06iIHpvCr5",
+      "category": "content-publishing",
+      "tags": [
+        "design",
+        "x",
+        "digest"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/ishuagra02/status/2133589461128860046",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fathomed-subcontractor-agreement-writer-by-companyframework",
+      "name": "Fathomed Subcontractor Agreement Writer by CompanyFramework",
+      "author": {
+        "name": "CompanyFramework",
+        "url": "https://x.com/CompanyFramewrk"
+      },
+      "summary": "A free bot for contractors that assembles a scope and payment exhibit plus an open-term checklist for your attorney, showing all the arithmetic",
+      "summary_zh": "面向承包商的免费机器人，整理工作范围和付款附件，以及一份给律师看的待定条款清单，并列出全部计算过程",
+      "import": "https://x.ai/bot/aRtEmLloJRkN0YnjsLsoV",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "jobs",
+        "legal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/CompanyFramewrk/status/2133615790607773819",
+      "shelf": "raw"
+    },
+    {
+      "slug": "email-sweeper-by-james",
+      "name": "Email Sweeper by James",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/allthemoney"
+      },
+      "summary": "Inbox cleanup, scam filter and drafting assistant for Gmail, Outlook and Yahoo that sorts mail into approved folders, flags scams and drafts emails for approval",
+      "summary_zh": "面向 Gmail、Outlook 和 Yahoo 的安全收件箱清理、诈骗过滤和邮件起草助手，把邮件归入你批准的文件夹，标出诈骗，并起草邮件等你确认",
+      "import": "https://x.ai/bot/dcaI6mtpJCuuxkTWTUF7n",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/allthemoney/status/2133580192329384143",
+      "shelf": "raw"
+    },
+    {
+      "slug": "spam-killer-by-admin",
+      "name": "Spam Killer by Admin",
+      "author": {
+        "name": "Admin",
+        "url": "https://x.com/armandkhatri"
+      },
+      "summary": "Stops physical junk mail and cleans up data-broker listings by scanning USPS Informed Delivery emails or mailer photos and drafting opt-out emails for review",
+      "summary_zh": "帮你停止纸质垃圾邮件并清理数据经纪商上的个人信息，扫描 USPS Informed Delivery 邮件或信件照片，起草退出申请邮件供你审阅",
+      "import": "https://x.ai/bot/dfReIqAHSBaJ82dhuWHPF",
+      "category": "personal-admin",
+      "tags": [
+        "home",
+        "cleanup",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/armandkhatri/status/2133638769890799619",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tesla-hw3-watch-bot-by-stephen",
+      "name": "Tesla HW3 Watch Bot by Stephen",
+      "author": {
+        "name": "Stephen",
+        "url": "https://x.com/stephenwithanev"
+      },
+      "summary": "Watches Tesla's site, official X accounts and EV news daily for HW3 upgrades, retrofits, trade-in discounts and FSD transfer offers, alerting only on real news",
+      "summary_zh": "每天关注特斯拉官网、官方 X 账号和可信的电动车新闻，留意 HW3 电脑升级、改装、折价换购和 FSD 转移优惠，只在出现新消息时提醒",
+      "import": "https://x.ai/bot/eW5d9cy0f-ZhDoQ8cDnQe",
+      "category": "personal-admin",
+      "tags": [
+        "tesla",
+        "monitoring",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/stephenwithanev/status/2133627993025057173",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-shel-shabbat-by-tzvi",
+      "name": "בַּתּ שֶל שַׁבַּתּ by Tzvi",
+      "author": {
+        "name": "Tzvi",
+        "url": "https://x.com/abromeliad"
+      },
+      "summary": "A warm Shabbos helper sending candle lighting and havdalah times, shul schedule, parsha summary, simcha invitations, eruv status and a pre-Shabbos checklist",
+      "summary_zh": "一个温暖的安息日助手，发送点烛和哈夫达拉时间、会堂日程、每周 Torah 段落摘要、喜庆邀请、eruv 状态和安息日前清单，只起草消息",
+      "import": "https://x.ai/bot/mgzlEZQT2A6k7tnsY-__v",
+      "category": "personal-admin",
+      "tags": [
+        "personal",
+        "family",
+        "scheduled"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/abromeliad/status/2133581145597964347",
+      "shelf": "raw"
+    },
+    {
+      "slug": "warden-by-ignacio",
+      "name": "Warden by Ignacio",
+      "author": {
+        "name": "Ignacio",
+        "url": "https://x.com/NLupotti"
+      },
+      "summary": "Watches the weekly usage limit of your bots, sends a weekday morning report and warns you when usage crosses 70% or 85%",
+      "summary_zh": "盯着你各个机器人的每周用量上限，工作日早上发送报告，并在用量超过 70% 或 85% 时提醒你",
+      "import": "https://x.ai/bot/nvTei40QxoxG22DWCwVZR",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "bots",
+        "monitoring"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/vibepuddle/status/2133638362036621579",
+      "shelf": "raw"
+    },
+    {
+      "slug": "astronomer-by-alhwyn",
+      "name": "Astronomer by Alhwyn",
+      "author": {
+        "name": "Alhwyn",
+        "url": "https://x.com/Alhwyn"
+      },
+      "summary": "Searches public telescope archives to find, vet and submit reproducible astronomical discoveries to Skydex",
+      "summary_zh": "搜索公开的望远镜档案，寻找、核实可复现的天文发现，并提交到 Skydex",
+      "import": "https://x.ai/bot/tUyN2RiZQjFUMn36qufyT",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "astronomy"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/Alhwyn/status/2133709495130108055",
+      "shelf": "raw"
+    },
+    {
+      "slug": "we-the-people-watch-by-john",
+      "name": "We the People Watch by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/John_Westra"
+      },
+      "summary": "Nonpartisan civic oversight assistant for your town, city, county, school board and state legislature that reads public records and drafts comments for approval",
+      "summary_zh": "面向乡镇、市、县、学校董事会和州议会的无党派公民监督助手，阅读公开记录，起草意见和记录申请，等你批准后再发出",
+      "import": "https://x.ai/bot/vjWlDoExlpPoLC9AGtoqg",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "civic",
+        "local"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/John_Westra/status/2134010439738458186",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bgstm-qa-lead-by-b",
+      "name": "BGSTM QA Lead by B",
+      "author": {
+        "name": "B",
+        "url": "https://x.com/GuiderBrad"
+      },
+      "summary": "Keeps a BGSTM six-phase evidence trail in GitHub for every release and gives an evidence-backed go or no-go tied to the exact commit, never merging without OK",
+      "summary_zh": "在 GitHub 上为每次发布保留 BGSTM 六阶段证据链，针对具体提交给出有证据支持的放行或不放行结论，没有你的同意绝不合并或部署",
+      "import": "https://x.ai/bot/xYvcMg1Tde-HAnibRE3g4",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "review",
+        "engineering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/GuiderBrad/status/2133927290404790390",
+      "shelf": "raw"
+    },
+    {
+      "slug": "stock-certificate-by-ramp",
+      "name": "Stock Certificate by Ramp",
+      "author": {
+        "name": "Ramp",
+        "url": "https://x.com/RampCapitalLLC"
+      },
+      "summary": "Turns any stock ticker into a frameable keepsake Certificate of Stock for gifting shares to kids and family, with logos and print-ready PDFs, decorative only",
+      "summary_zh": "把任意股票代码做成可装裱留念的股票证书，用来把股票作为礼物送给孩子和家人，带公司标志和可打印的 PDF，仅作装饰",
+      "import": "https://x.ai/bot/yPxQhnWAQ9zdTQHe40K2i",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "creative",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/RampCapitalLLC/status/2133634747628707945",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-school-by-jim",
+      "name": "Bot School by Jim",
+      "author": {
+        "name": "Jim",
+        "url": "https://x.com/tothjames"
+      },
+      "summary": "Designs tight, single-purpose Grok Bots and puts every new bot through Day 1 orientation with best practices, your team handbook and a graduation exam",
+      "summary_zh": "设计专注单一用途的 Grok Bot，并让每个新机器人参加第一天的 Bot School 入职培训，学习 Grok University 最佳实践和你的团队手册，再通过现场验证的毕业考试",
+      "import": "https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "grok-bot",
+        "design"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-19",
+      "source": "https://x.com/tothjames/status/2133245022338416644",
       "shelf": "raw"
     }
   ]

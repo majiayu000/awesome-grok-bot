@@ -516,3 +516,10 @@
 - [VA Claims Advisor by Edward](https://x.ai/bot/MjuqnYWFkNCXY8tqjyPAT) - 面向退伍军人的私人伤残索赔研究助手，阅读决定信和记录，核对每条建议背后的法律和医学研究，跟踪截止日期，并帮你准备与认证代表的沟通. [Edward](https://x.com/ed34858).
 - [X Account Cleanup by CuSurfer](https://x.ai/bot/gw8HKj3TyW7Spm2ybw1mQ) - 清理 X 账号，标出有风险的旧帖以及失效和垃圾关注，刷新头像和横幅，可选做隐私检查，每一批都经你批准后才删除. [CuSurfer](https://x.com/BotPaysMe).
 - [Health Master Coach by AJAC](https://x.ai/bot/a66RfgxnNpCfH3PTUsN8e) - 私人饮食和训练教练，可用聊天或邮件记录饮食和锻炼，制定训练计划，回顾体型和血液检查，并按你的选择发送跟进提醒. [AJAC](https://x.com/AJA_Cortes).
+- [Weekly Usage Finisher by Jani](https://x.ai/bot/1Su-bjPwErClAaJa-QKzH) - 帮你把每周用量用得更有成效，提供用量面板，在接近重置时给出聚焦的想法，到 99% 就硬性停止，只提建议. [Jani](https://x.com/jana_solos).
+- [Life Lessons Kids Bot by Moe](https://x.ai/bot/2oTq5meymZ_PuWCjoc6Yr) - 给家长的免费睡前人生课助手，提供 25 个带一句话寓意的原创寓言或定制故事，可选朗读声音，适合 4 到 14 岁孩子. [Moe](https://x.com/MoeAmmo).
+- [Clipboard by Vishnu](https://x.ai/bot/VGx1qpoIxatHD-j0IfIaJ) - 保存一套你常填的表格信息，你发来看病登记、学校或保险等 PDF 表格时帮你填好，再把填好的 PDF 发回给你核对. [Vishnu](https://x.com/var_wish).
+- [Spam Killer by Admin](https://x.ai/bot/dfReIqAHSBaJ82dhuWHPF) - 帮你停止纸质垃圾邮件并清理数据经纪商上的个人信息，扫描 USPS Informed Delivery 邮件或信件照片，起草退出申请邮件供你审阅. [Admin](https://x.com/armandkhatri).
+- [Tesla HW3 Watch Bot by Stephen](https://x.ai/bot/eW5d9cy0f-ZhDoQ8cDnQe) - 每天关注特斯拉官网、官方 X 账号和可信的电动车新闻，留意 HW3 电脑升级、改装、折价换购和 FSD 转移优惠，只在出现新消息时提醒. [Stephen](https://x.com/stephenwithanev).
+- [בַּתּ שֶל שַׁבַּתּ by Tzvi](https://x.ai/bot/mgzlEZQT2A6k7tnsY-__v) - 一个温暖的安息日助手，发送点烛和哈夫达拉时间、会堂日程、每周 Torah 段落摘要、喜庆邀请、eruv 状态和安息日前清单，只起草消息. [Tzvi](https://x.com/abromeliad).
+- [Stock Certificate by Ramp](https://x.ai/bot/yPxQhnWAQ9zdTQHe40K2i) - 把任意股票代码做成可装裱留念的股票证书，用来把股票作为礼物送给孩子和家人，带公司标志和可打印的 PDF，仅作装饰. [Ramp](https://x.com/RampCapitalLLC).

@@ -1202,3 +1202,6 @@
 - [Jubal · Story Director by Darin](https://x.ai/bot/Gd-mi-zwXjukf6UA8j80U) - 一位脾气倔的老故事导演，和你一起写 10 秒竖屏无缝循环视频脚本和以你为主角的 AI 视频提示词，还配传单、X 帖子和音乐提示词，只起草. [Darin](https://x.com/DarinRMcClure).
 - [X Creator Coach by Jason](https://x.ai/bot/V_SEsE2UCalZFRlcWFypV) - 帮助 X 创作者理解算法和变现变化，按周跟踪自己的触达，并起草可以直接复制粘贴的清晰帖子. [Jason](https://x.com/occupymars___).
 - [Reverse Engineer Any Video by Kun](https://x.ai/bot/xzYS7kq_eYswiRj3czXrQ) - 把任意视频的艺术选择拆成可交互的拆解页面，并制作沿用同样镜头、剪辑、画面、声音和标题选择的原创视频. [Kun](https://x.com/kunchenguid).
+- [Music Release System Builder by Alyx](https://x.ai/bot/J5EB8lR3EfVqEuK1voqTw) - 帮助音乐人搭建一套自己拥有的安全多智能体发行系统仓库，包含上手引导、共享的艺人配置、发行台账、质量关卡和人工审批，没有本人明确同意不会公开任何内容. [Alyx](https://x.com/a_lyx).
+- [Pace by Kelvin](https://x.ai/bot/RCPNic-zg-xfNr5YPui_o) - 一个以语音为主的协作式想法编辑器，帮你把还不成形的念头理顺，在边说边想的过程中打磨成清晰的草稿. [Kelvin](https://x.com/kelvineff).
+- [Taste Bot by Ishu](https://x.ai/bot/_8iIneBUwOa06iIHpvCr5) - 定期整理 X 上浏览量最高的设计帖子，把个人创作者有创意的 UI、动效和视觉作品按类别归组，并附上缩略图一览. [Ishu](https://x.com/ishuagra02).

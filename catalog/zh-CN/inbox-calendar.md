@@ -341,3 +341,4 @@
 - [Email Clean-Up by Stephanie](https://x.ai/bot/cStxaP07s6V2F2_JbVOuV) - 找出你从不打开的订阅邮件和促销发件人，只退订你选中的那些，之后每月检查一次新出现的订阅. [Stephanie](https://x.com/ILoveHCHO).
 - [Email Inbox Manager](https://x.ai/bot/fJjmo63IA5Nwvcw3I8hoN) - 把邮件分成需要你处理、可以稍后处理和可以归档三类，按你的语气结合上下文起草回复，并跟踪需要跟进的事项. Unknown.
 - [Gmail Unclip by Nadine](https://x.ai/bot/MDIIlUYBaUmtk7SXmdBrd) - 在你的电脑上构建并安装一个私有的本地浏览器扩展，让 Gmail 自动就地展开被截断的邮件，不追踪，也不会静默自动更新. [Nadine](https://x.com/NadineMaren).
+- [Email Sweeper by James](https://x.ai/bot/dcaI6mtpJCuuxkTWTUF7n) - 面向 Gmail、Outlook 和 Yahoo 的安全收件箱清理、诈骗过滤和邮件起草助手，把邮件归入你批准的文件夹，标出诈骗，并起草邮件等你确认. [James](https://x.com/allthemoney).

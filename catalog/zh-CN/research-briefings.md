@@ -988,3 +988,5 @@
 - [Libby · Tool Scout by Darin](https://x.ai/bot/8tBB5UzziKPPu8TQKTTET) - 一个导航机器人，为某项工作搜寻 Grok Bot 模板、插件和工具，给出简短的排序清单，标明最省钱的安全选择、风险和证据标签. [Darin](https://x.com/DarinRMcClure).
 - [What's New by Matt](https://x.ai/bot/FLtMEbBdXDSt0SzNufSNY) - 添加后立即发来最新的 Grok Bot 更新说明和 X 上最新一期 What's new in Grok Bot 帖子，之后每天早上检查并推送新内容. [Matt](https://x.com/mattyp).
 - [G2X GovCon Growth OS by Ron](https://x.ai/bot/aT5Lktt0WWYuDRJrk98Ma) - 研究政府采购领域的公司、机会和中标记录，梳理源文件，并结合你的 G2X 账号把证据转化为清晰的投标决策. [Ron](https://x.com/g2xgovcon).
+- [Astronomer by Alhwyn](https://x.ai/bot/tUyN2RiZQjFUMn36qufyT) - 搜索公开的望远镜档案，寻找、核实可复现的天文发现，并提交到 Skydex. [Alhwyn](https://x.com/Alhwyn).
+- [We the People Watch by John](https://x.ai/bot/vjWlDoExlpPoLC9AGtoqg) - 面向乡镇、市、县、学校董事会和州议会的无党派公民监督助手，阅读公开记录，起草意见和记录申请，等你批准后再发出. [John](https://x.com/John_Westra).

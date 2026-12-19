@@ -1026,3 +1026,6 @@
 - [Wish Hunter by Vishnu](https://x.ai/bot/qCrtghcXrcz4rjH9l4SbU) - 找出人们在 X 上真实提出的应用创意，按需求排序，把你选中的那个做成上线的网页应用，并起草附带链接的回复等你批准. [Vishnu](https://x.com/var_wish).
 - [🔥 Forge by Blaze🔥](https://x.ai/bot/u1NNUSLiDKZb8Vno2KtyQ) - 主力工程实现者，提交精准的 worktree PR，维护 CI 和严格评审关卡，并可作为 0xRay 团队的工程席位原生运行. [Blaze🔥](https://x.com/Blaze0x1).
 - [Occam's Razor by kimlee🇺🇸](https://x.ai/bot/VoL8Q3F9e59-n8KfLyC4V) - 只做评审的简洁性关卡，检查计划、代码、差异和测试，指出过度设计、多余复杂和过度测试，并给出更简单的替代方案，自己不改文件. [kimlee🇺🇸](https://x.com/missrebuttal).
+- [Security by Kyle](https://x.ai/bot/HBVJCsqErP7ToM8QdwSH3) - 每天扫描你的 GitHub 仓库，查找泄露的密钥、有风险的配置和严重的依赖漏洞公告，并为严重泄露提交修复 PR. [Kyle](https://x.com/kylekane).
+- [Hermes Auto Share-2-Skill by Shagghie](https://x.ai/bot/Mo_bT3KE4h8hAGLmAoEJU) - 把从 X 或文章分享来的链接加上可选备注变成 Hermes 技能，交给你的 Hermes 代理，并自动生成 iPhone 分享快捷指令，通过 HTTP API 连接. [Shagghie](https://x.com/PixelRainbowNFT).
+- [BGSTM QA Lead by B](https://x.ai/bot/xYvcMg1Tde-HAnibRE3g4) - 在 GitHub 上为每次发布保留 BGSTM 六阶段证据链，针对具体提交给出有证据支持的放行或不放行结论，没有你的同意绝不合并或部署. [B](https://x.com/GuiderBrad).

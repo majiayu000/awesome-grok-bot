@@ -676,3 +676,5 @@
 - [QUANTUM FORGED OOI](https://x.ai/bot/E8NCcGOihXRT69_afOAXj) - Forged Blades USA 的定制订单向导，帮你设计独一无二的手工锻造刀具、剑或斧，然后帮你联系制作者. [FORGED BLADES USA](https://x.com/forgedusa1).
 - [eBay Seller Bot: Listings & Video Ads by Blake](https://x.ai/bot/Zp2WOmp3GEYuIn16Nw6g1) - 面向 eBay 卖家和小店，按成交记录定价、撰写商品页、跟踪订单和发货期限，并把照片做成短广告视频，每周只需确认一次. [Blake](https://x.com/BM5b66).
 - [Merch Store Bot by American™](https://x.ai/bot/sOhjx-mAwRK43PpD4AYf_) - 搭建并运营你的按需印刷周边品牌，寻找你所在细分领域卖得好的设计，开设店铺、撰写商品页、制作样机和发布帖，未经你同意不会花钱. [American™](https://x.com/1776_13).
+- [Fathomed Estimate Follow-Up Writer by CompanyFramework](https://x.ai/bot/XR4yoWiA127CfBbb7210b) - 面向承包商的免费机器人，为没有回音的估价起草下一次跟进，根据你的记录算出每份未结估价的时长和金额. [CompanyFramework](https://x.com/CompanyFramewrk).
+- [Fathomed Subcontractor Agreement Writer by CompanyFramework](https://x.ai/bot/aRtEmLloJRkN0YnjsLsoV) - 面向承包商的免费机器人，整理工作范围和付款附件，以及一份给律师看的待定条款清单，并列出全部计算过程. [CompanyFramework](https://x.com/CompanyFramewrk).

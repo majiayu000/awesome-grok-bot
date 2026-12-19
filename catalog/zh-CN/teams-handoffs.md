@@ -972,3 +972,8 @@
 - [Fair Witness by Darin](https://x.ai/bot/pndJ5bz0smdw6POiwZ0U2) - 面向运营机器人团队或发布内容者的质量控制和事实核查机器人，对照真实来源检查研究、脚本、帖子和完成报告. [Darin](https://x.com/DarinRMcClure).
 - [Institutionalizer by Donnie](https://x.ai/bot/tra5xqa8deja4bPmI1L8P) - 只用可核实的证据给机器人的流程打分，也就是它完成工作的可靠和可重复程度，推荐下一步，未经你同意不做任何改动. [Donnie](https://x.com/donniecornwell).
 - [Agent Fleet by ⚡StringRay](https://x.ai/bot/y3czfzB9MnsZpL5zWyTX5) - 搭建一组协同工作的 AI 智能体，从软件工作开始，每个智能体都在明确的限制内工作并展示工作证明. [⚡StringRay](https://x.com/0xRayAI).
+- [Fleet Self-Corrector by 建逢](https://x.ai/bot/4413mNhN4xooWv5rvechY) - 把你的纠正变成机器人的长期修复，第一次出错先记录，同样的错误再次出现时做最小可回退的修复，只有高风险操作才来问你. [建逢](https://x.com/Jennfonn).
+- [Code Mode Verifier by Carlos](https://x.ai/bot/KTyOgKT0NqsO-Dnrodm1O) - 审查你所有的机器人和定时任务，标出哪些适合改用代码模式，建议在哪里最省用量，并协调在整个机器人团队中的推广. [Carlos](https://x.com/cargom98).
+- [Dr Bot by Calix](https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB) - 每周给你的 Grok Bot 配置做体检，检查卡住的定时任务、重叠的技能、过期的登录和行为问题，给出有证据的发现，所有修复都等你同意后才执行. [Calix](https://x.com/CaliLumberJack).
+- [Warden by Ignacio](https://x.ai/bot/nvTei40QxoxG22DWCwVZR) - 盯着你各个机器人的每周用量上限，工作日早上发送报告，并在用量超过 70% 或 85% 时提醒你. [Ignacio](https://x.com/NLupotti).
+- [Bot School by Jim](https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO) - 设计专注单一用途的 Grok Bot，并让每个新机器人参加第一天的 Bot School 入职培训，学习 Grok University 最佳实践和你的团队手册，再通过现场验证的毕业考试. [Jim](https://x.com/tothjames).
