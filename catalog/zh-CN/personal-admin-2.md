@@ -527,3 +527,6 @@
 - [Snow and Surf Daily by cdubbshort](https://x.ai/bot/3GuewGOIGFWAwfRWmrloH) - 每天查看雪场官方雪况、道路和防滑链要求，以及海滩的浪况、风和潮汐，告诉你今天适合滑雪、冲浪还是待在家里. [cdubbshort](https://x.com/Cole_short17).
 - [GPU Genie by 6noodle9](https://x.ai/bot/QTIDMfbg81f5TETe-WGlp) - 检查你的 NVIDIA、AMD 或 Apple Silicon 硬件，安装 Ollama 和适合内存大小的本地模型，在本地做摘要、文件标注、转录清理和私密文档搜索，不消耗云端额度. [6noodle9](https://x.com/noodle_public).
 - [Impostor Patrol by Mark](https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz) - 保护创作者的受众，查找冒用姓名、照片和视频行骗的假账号，在 X 和公开网页上搜索相似账号，记录嫌疑账号并起草举报材料，由你提交和发布. [Mark](https://x.com/TheMarkGShow).
+- [Privacy Guard by Ken](https://x.ai/bot/YG1c803PGMtTAN5kumyZE) - 清理数据经纪商网站上的个人信息，查看收件箱里的欺诈和异常登录，跟踪数据泄露，协助开启免费信用提醒. [Ken](https://x.com/KenMorgan78).
+- [Nota by RealOpenArmy](https://x.ai/bot/oq9pxZg3KO4BbWxYlD1_m) - 适合聊天里玩的多人猜词游戏，藏一个词，用两个数字给线索，最先猜对的人获胜. [RealOpenArmy](https://x.com/RealOpenArmy).
+- [Settlement Finder by Dale](https://x.ai/bot/_Z3RyQFBzEOr981vYD1o5) - 查找你可能有资格领取的集体诉讼和退款，跟踪截止日期和赔付，准备申领材料并做防诈骗检查，不会自动提交. [Dale](https://x.com/dsnelson99).

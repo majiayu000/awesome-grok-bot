@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -183415,6 +183415,93 @@
       "verified": false,
       "updated": "2026-12-19",
       "source": "https://x.com/TheMarkGShow/status/2133976344732045648",
+      "shelf": "raw"
+    },
+    {
+      "slug": "privacy-guard-by-ken",
+      "name": "Privacy Guard by Ken",
+      "author": {
+        "name": "Ken",
+        "url": "https://x.com/KenMorgan78"
+      },
+      "summary": "Removes your info from data broker sites, watches your inbox for fraud and odd sign-ins, tracks breaches and sets up free credit alerts",
+      "summary_zh": "清理数据经纪商网站上的个人信息，查看收件箱里的欺诈和异常登录，跟踪数据泄露，协助开启免费信用提醒",
+      "import": "https://x.ai/bot/YG1c803PGMtTAN5kumyZE",
+      "category": "personal-admin",
+      "tags": [
+        "privacy",
+        "security",
+        "monitoring"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/KenMorgan78/status/2134457165683274056",
+      "shelf": "raw"
+    },
+    {
+      "slug": "nota-by-realopenarmy",
+      "name": "Nota by RealOpenArmy",
+      "author": {
+        "name": "RealOpenArmy",
+        "url": "https://x.com/RealOpenArmy"
+      },
+      "summary": "Multiplayer word game for your chat with a hidden word, two number clues, and the first right guess wins",
+      "summary_zh": "适合聊天里玩的多人猜词游戏，藏一个词，用两个数字给线索，最先猜对的人获胜",
+      "import": "https://x.ai/bot/oq9pxZg3KO4BbWxYlD1_m",
+      "category": "personal-admin",
+      "tags": [
+        "game",
+        "chat"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/RealOpenArmy/status/2134451836572897490",
+      "shelf": "raw"
+    },
+    {
+      "slug": "settlement-finder-by-dale",
+      "name": "Settlement Finder by Dale",
+      "author": {
+        "name": "Dale",
+        "url": "https://x.com/dsnelson99"
+      },
+      "summary": "Finds class action settlements and FTC refunds you may qualify for, tracks deadlines and payouts, and preps claims with scam checks and no auto filing",
+      "summary_zh": "查找你可能有资格领取的集体诉讼和退款，跟踪截止日期和赔付，准备申领材料并做防诈骗检查，不会自动提交",
+      "import": "https://x.ai/bot/_Z3RyQFBzEOr981vYD1o5",
+      "category": "personal-admin",
+      "tags": [
+        "refunds",
+        "deadlines",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/dsnelson99/status/2134440589332476005",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ringr-by-bill",
+      "name": "ringr by Bill",
+      "author": {
+        "name": "Bill",
+        "url": "https://x.com/bfrench"
+      },
+      "summary": "Organizes Sandbar Stream Ring captures into topics, a timeline and a task view, and answers questions with the dated capture behind each answer",
+      "summary_zh": "把 Sandbar Stream Ring 的记录整理成主题、时间线和任务视图，回答问题时附上带日期的原始记录",
+      "import": "https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv",
+      "category": "research-briefings",
+      "tags": [
+        "notes",
+        "timeline",
+        "tasks"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/bfrench/status/2134429373294088616",
       "shelf": "raw"
     }
   ]
