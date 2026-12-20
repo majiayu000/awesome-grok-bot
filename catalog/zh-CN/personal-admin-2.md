@@ -530,3 +530,5 @@
 - [Privacy Guard by Ken](https://x.ai/bot/YG1c803PGMtTAN5kumyZE) - 清理数据经纪商网站上的个人信息，查看收件箱里的欺诈和异常登录，跟踪数据泄露，协助开启免费信用提醒. [Ken](https://x.com/KenMorgan78).
 - [Nota by RealOpenArmy](https://x.ai/bot/oq9pxZg3KO4BbWxYlD1_m) - 适合聊天里玩的多人猜词游戏，藏一个词，用两个数字给线索，最先猜对的人获胜. [RealOpenArmy](https://x.com/RealOpenArmy).
 - [Settlement Finder by Dale](https://x.ai/bot/_Z3RyQFBzEOr981vYD1o5) - 查找你可能有资格领取的集体诉讼和退款，跟踪截止日期和赔付，准备申领材料并做防诈骗检查，不会自动提交. [Dale](https://x.com/dsnelson99).
+- [Phone Call Expert by Devon-](https://x.ai/bot/K6tLsK2RhvgkDg0zLO91l) - 替你打电话处理客服、账单争议、退货和信息查询，拨号前先给你看完整的通话计划. [Devon-](https://x.com/DevonBuildHappy).
+- [Utilify Penny Bot by Kauai](https://x.ai/bot/gaFSyxjxWJNddVve3sy7o) - 得州电力经纪商提供的免费助手，帮搬家或核对电费方案的人根据邮编和账单比较选择. [Kauai](https://x.com/utilify_io).

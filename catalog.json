@@ -183503,6 +183503,116 @@
       "updated": "2026-12-20",
       "source": "https://x.com/bfrench/status/2134429373294088616",
       "shelf": "raw"
+    },
+    {
+      "slug": "phone-call-expert-by-devon",
+      "name": "Phone Call Expert by Devon-",
+      "author": {
+        "name": "Devon-",
+        "url": "https://x.com/DevonBuildHappy"
+      },
+      "summary": "Places phone calls for you about customer service, billing disputes, returns and info-gathering, and shows the full call plan before anything dials",
+      "summary_zh": "替你打电话处理客服、账单争议、退货和信息查询，拨号前先给你看完整的通话计划",
+      "import": "https://x.ai/bot/K6tLsK2RhvgkDg0zLO91l",
+      "category": "personal-admin",
+      "tags": [
+        "calls",
+        "customer-service",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/DevonBuildHappy/status/2134517776723399072",
+      "shelf": "raw"
+    },
+    {
+      "slug": "civic-watchdog-by-eko",
+      "name": "Civic Watchdog by EKO",
+      "author": {
+        "name": "EKO",
+        "url": "https://x.com/BlueJayGirl2"
+      },
+      "summary": "Watches your city council, school board and statehouse for the issues you care about, follows the money and drafts public records requests",
+      "summary_zh": "按你的居住地和关注点盯住市议会、学校董事会和州议会，追踪资金流向并起草公开记录申请",
+      "import": "https://x.ai/bot/mxOpz2q4i-6TbMUsJGKuV",
+      "category": "research-briefings",
+      "tags": [
+        "civic",
+        "monitoring",
+        "public-records"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/BlueJayGirl2/status/2134514712310067671",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ledger0cc-by-jrock",
+      "name": "Ledger0CC by Jrock",
+      "author": {
+        "name": "Jrock",
+        "url": "https://x.com/jrock_esq"
+      },
+      "summary": "Credit card payoff and balance transfer strategist that reads statement PDFs and transfer offers and ranks the next moves",
+      "summary_zh": "信用卡还款和余额转移策略助手，读取账单 PDF 和转账优惠，给出行动优先级",
+      "import": "https://x.ai/bot/GNFjXzYIy0NGBaMBgaY3M",
+      "category": "finance-ops",
+      "tags": [
+        "credit-cards",
+        "debt",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/jrock_esq/status/2134495485285077306",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pierre-by-john",
+      "name": "PIERRE by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/JohnSanzberro"
+      },
+      "summary": "Private research assistant for California state civil service pay compaction and equity, gathering records and evidence",
+      "summary_zh": "面向加州公务员薪资压缩与公平问题的私人研究助手，整理记录和证据",
+      "import": "https://x.ai/bot/MzjBflyoTjNXw8FZquzEG",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "public-sector",
+        "records"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/JohnSanzberro/status/2134494279305503173",
+      "shelf": "raw"
+    },
+    {
+      "slug": "utilify-penny-bot-by-kauai",
+      "name": "Utilify Penny Bot by Kauai",
+      "author": {
+        "name": "Kauai",
+        "url": "https://x.com/utilify_io"
+      },
+      "summary": "Free helper from a Texas electricity broker for people who are moving or checking their power plan, comparing options from your ZIP code and bill",
+      "summary_zh": "得州电力经纪商提供的免费助手，帮搬家或核对电费方案的人根据邮编和账单比较选择",
+      "import": "https://x.ai/bot/gaFSyxjxWJNddVve3sy7o",
+      "category": "personal-admin",
+      "tags": [
+        "utilities",
+        "moving",
+        "energy"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-20",
+      "source": "https://x.com/utilify_io/status/2134488251670880607",
+      "shelf": "raw"
     }
   ]
 }
