@@ -679,3 +679,4 @@
 - [Fathomed Estimate Follow-Up Writer by CompanyFramework](https://x.ai/bot/XR4yoWiA127CfBbb7210b) - 面向承包商的免费机器人，为没有回音的估价起草下一次跟进，根据你的记录算出每份未结估价的时长和金额. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [Fathomed Subcontractor Agreement Writer by CompanyFramework](https://x.ai/bot/aRtEmLloJRkN0YnjsLsoV) - 面向承包商的免费机器人，整理工作范围和付款附件，以及一份给律师看的待定条款清单，并列出全部计算过程. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [Partner Operator by BlueThread by Rob](https://x.ai/bot/6OpcGhAI-y2pM6HtGamm_) - 面向合作伙伴负责人的运营和市场推广助手，处理每周准备、商机报备分诊、CRO 汇总和联合销售简报. [Rob](https://x.com/robmoyer_bt).
+- [Form Chaser by Calix](https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic) - 跟踪客户还欠你的签字、文件和付款，按你的语气起草礼貌的催办邮件，对方回复、传文件或付款后自动停催. [CaliLumberJack](https://x.com/CaliLumberJack).

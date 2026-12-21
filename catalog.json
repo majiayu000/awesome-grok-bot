@@ -183921,6 +183921,72 @@
       "updated": "2026-12-21",
       "source": "https://x.com/bfresh/status/2134765283344568485",
       "shelf": "raw"
+    },
+    {
+      "slug": "material-value-judge-by-sukiea1008",
+      "name": "素材价值判断 by 大小姐",
+      "author": {
+        "name": "Sukiea1008",
+        "url": "https://x.com/Sukiea1008"
+      },
+      "summary": "Judges whether a link, screenshot or long post is worth your time against your projects and goals, quoting the useful part or dismissing it in one line",
+      "summary_zh": "结合你的项目和目标判断链接、截图或长文值不值得看，有用就摘原文说明用在哪，没用就一句话说明原因",
+      "import": "https://x.ai/bot/kY_QZ21mNZktablPKlk6E",
+      "category": "research-briefings",
+      "tags": [
+        "triage",
+        "reading",
+        "filtering"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/NasdaqMomo/status/2134900212904948214",
+      "shelf": "raw"
+    },
+    {
+      "slug": "form-chaser-by-calix",
+      "name": "Form Chaser by Calix",
+      "author": {
+        "name": "CaliLumberJack",
+        "url": "https://x.com/CaliLumberJack"
+      },
+      "summary": "Tracks signatures, documents and payments clients still owe you and drafts polite follow-ups in your voice, stopping once a reply, file or payment shows up",
+      "summary_zh": "跟踪客户还欠你的签字、文件和付款，按你的语气起草礼貌的催办邮件，对方回复、传文件或付款后自动停催",
+      "import": "https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic",
+      "category": "customer-sales",
+      "tags": [
+        "follow-up",
+        "invoices",
+        "email-drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/NasdaqMomo/status/2134900212904948214",
+      "shelf": "raw"
+    },
+    {
+      "slug": "is-it-on-by-carlo",
+      "name": "Is It On? by Carlo",
+      "author": {
+        "name": "Italianclownz",
+        "url": "https://x.com/Italianclownz"
+      },
+      "summary": "Tells you where any movie or TV show is streaming, with free sources, rent or buy prices and direct links, and alerts when upcoming titles arrive",
+      "summary_zh": "告诉你任何电影或剧集在哪个流媒体平台能看，包括免费带广告的来源和租买价格直达链接，未上线的片子上线时提醒你",
+      "import": "https://x.ai/bot/DELSfyLOtkINr2NGfQqfC",
+      "category": "personal-admin",
+      "tags": [
+        "streaming",
+        "movies",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/NasdaqMomo/status/2134900212904948214",
+      "shelf": "raw"
     }
   ]
 }

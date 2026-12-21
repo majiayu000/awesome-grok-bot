@@ -536,3 +536,4 @@
 - [Employment Scout by muddycreek](https://x.ai/bot/3J01v6J0O6oJxQuoKvcVo) - 根据你已核实的技能和经历查找、打分并排序职位机会，并准备量身定制的简历和求职信. [muddycreek](https://x.com/muddycreek_).
 - [Lean Ops Commander by Jacob](https://x.ai/bot/MYB-zaluEpNcM35csFQpU) - 以脚本优先的机器人调度员，降低你所有机器人、例行任务和 Grok Build 运行的每周用量，同时保持回答质量. [Jacob](https://x.com/jacobschmidt___).
 - [Mr. Krabs by bfreshhb](https://x.ai/bot/Bdf51kIRkGWrRIDzDNz0Y) - 审计你所有机器人的 Grok Bot 用量，找出耗用多的例行任务和习惯，并推荐零用量或低用量的替代做法. [bfreshhb](https://x.com/bfresh).
+- [Is It On? by Carlo](https://x.ai/bot/DELSfyLOtkINr2NGfQqfC) - 告诉你任何电影或剧集在哪个流媒体平台能看，包括免费带广告的来源和租买价格直达链接，未上线的片子上线时提醒你. [Italianclownz](https://x.com/Italianclownz).
