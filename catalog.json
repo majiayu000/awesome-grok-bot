@@ -183987,6 +183987,221 @@
       "updated": "2026-12-21",
       "source": "https://x.com/NasdaqMomo/status/2134900212904948214",
       "shelf": "raw"
+    },
+    {
+      "slug": "post-mortem-by-sfdelta",
+      "name": "Post Mortem by SFDelta",
+      "author": {
+        "name": "SFDelta",
+        "url": "https://x.com/SFDeltaActual"
+      },
+      "summary": "Private security for your X account that finds old posts that could get you suspended or doxxed, archives them, and deletes only the batches you approve",
+      "summary_zh": "为你的 X 账号做隐私安全检查，找出可能让你被封号或被人肉的旧帖并归档，只删除你批准的批次",
+      "import": "https://x.ai/bot/RGhllo1qhX8x00zRFAECN",
+      "category": "personal-admin",
+      "tags": [
+        "x",
+        "privacy",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "max-growth-by-erdi",
+      "name": "MaX Growth by Erdi",
+      "author": {
+        "name": "Erdi"
+      },
+      "summary": "A data-driven X growth partner with daily story-backed drafts, hit follow-ups, reply ideas, batch analytics and monthly profile audits, drafts only",
+      "summary_zh": "数据驱动的 X 增长伙伴，提供每日有故事支撑的草稿、爆款跟进、用心的回复、批量数据分析和每月主页审计，只出草稿",
+      "import": "https://x.ai/bot/6kbi3uGgabE0UKyeXHPUl",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "logic-hunter-by-martin",
+      "name": "Logic Hunter by Martin",
+      "author": {
+        "name": "Martin"
+      },
+      "summary": "Finds race conditions, double-spends, webhook bugs and deadlocks in your TypeScript and JavaScript code before attackers do, strictly read-only",
+      "summary_zh": "在攻击者之前找出你的 TypeScript 和 JavaScript 代码里的竞态条件、双重支付、webhook 漏洞和死锁，严格只读",
+      "import": "https://x.ai/bot/H11QfE0sDJqfp4MJiE62a",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "code-review",
+        "typescript"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "skill-engineer-by-varun",
+      "name": "Skill Engineer by Varun",
+      "author": {
+        "name": "Varun"
+      },
+      "summary": "Designs reliable, secure workflows from proven agent skills for Grok Build, Claude Code or Codex, tests them, shows a diagram for approval and hands over files",
+      "summary_zh": "从 GitHub 和 X 上经过验证的 agent 技能出发，为 Grok Build、Claude Code 或 Codex 设计可靠安全的工作流，测试后用图示请你批准，再交付技能文件",
+      "import": "https://x.ai/bot/rEN2SEcH3zwR0QV2J9R0J",
+      "category": "coding-shipping",
+      "tags": [
+        "agent-skills",
+        "workflows",
+        "coding"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-reply-radar-by-brooks",
+      "name": "X Reply Radar by Brooks",
+      "author": {
+        "name": "Brooks"
+      },
+      "summary": "Finds fresh, high-signal posts in your niche on X every weekday and drafts sharp, human reply angles for you to review, never auto-posting",
+      "summary_zh": "每个工作日在 X 上找出你所在领域新鲜且有价值的帖子，起草犀利自然的回复角度供你审阅，从不自动发帖",
+      "import": "https://x.ai/bot/0XOWioTVfR8_zLmidI9_T",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "replies",
+        "engagement"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "sweep-by-andrew",
+      "name": "Sweep by Andrew",
+      "author": {
+        "name": "Andrew",
+        "url": "https://x.com/drewjs"
+      },
+      "summary": "Tidies your bot fleet, Notion, Google Drive, files or inbox, archiving clutter so it can be restored and never hard-deleting without approval",
+      "summary_zh": "帮你整理机器人团队、Notion、Google Drive、文件或收件箱等工作空间，先把杂物归档以便恢复，未经批准绝不彻底删除",
+      "import": "https://x.ai/bot/cotJaYgGoZr8_JWAm6ijp",
+      "category": "personal-admin",
+      "tags": [
+        "cleanup",
+        "organization",
+        "archive"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "real-estate-marketing-bot-by-brooks",
+      "name": "Real Estate Marketing Bot by Brooks",
+      "author": {
+        "name": "Brooks"
+      },
+      "summary": "Drafts Fair Housing-safe listing flyers, Instagram and Facebook posts and MLS descriptions for residential real estate agents from verified property facts only",
+      "summary_zh": "为住宅房产经纪人根据核实过的房源信息制作符合公平住房规定的宣传单、Instagram 和 Facebook 帖子草稿以及 MLS 房源描述，只出草稿",
+      "import": "https://x.ai/bot/mB3GpED8yTOq6t8_E7R9M",
+      "category": "customer-sales",
+      "tags": [
+        "real-estate",
+        "marketing",
+        "listings"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/parrotonme/status/2134974931037294814",
+      "shelf": "raw"
+    },
+    {
+      "slug": "article-and-thread-reader-by-financial",
+      "name": "Article and Thread Reader by Financial",
+      "author": {
+        "name": "Financial Education",
+        "url": "https://x.com/FinancialEduX"
+      },
+      "summary": "Reads any article, X post, thread or link you share and replies in Hebrew with a verdict on whether it is worth your time, flagging slop and paid promotion",
+      "summary_zh": "阅读你分享的任何文章、X 帖子、长串帖或链接，用希伯来语简短概括并判断是否值得花时间看，标出水文和付费推广",
+      "import": "https://x.ai/bot/UwjX1mSpKiD4WXtXwHv1j",
+      "category": "research-briefings",
+      "tags": [
+        "reading",
+        "triage",
+        "hebrew"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/WeissmanNoam/status/2134946082178367529",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grensvlucht-check-by-yair",
+      "name": "Grensvlucht Check by Yair",
+      "author": {
+        "name": "Yair",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "Travel-cost assistant for the Netherlands, Belgium and Germany comparing 2027 Dutch flight tax, fares and door-to-door costs across home and border airports",
+      "summary_zh": "面向荷兰、比利时和德国旅客的出行成本助手，比较 2027 年荷兰机票税、实时票价以及本国机场和边境机场的门到门总成本",
+      "import": "https://x.ai/bot/rVSupD5ndvaq0_PKu0yEj",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "flights",
+        "costs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/finebutwhy/status/2134944492482638103",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tweet-review-by-qiwihui",
+      "name": "推文审查 by qiwihui",
+      "author": {
+        "name": "qiwihui",
+        "url": "https://x.com/qiwihuix"
+      },
+      "summary": "Reviews your X account's last 7 days of posts and interactions, covering posting rhythm, hooks, formats, topics, reply opportunities and next week's actions",
+      "summary_zh": "每周审查你的 X 账号过去 7 天的发帖和互动，从发帖节奏、开头钩子、形式与主题、评论区机会和下周行动等方面输出诊断报告",
+      "import": "https://x.ai/bot/609uebsFq7BRt9LGji8pv",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "analytics",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/qiwihuix/status/2134864444216004667",
+      "shelf": "raw"
     }
   ]
 }

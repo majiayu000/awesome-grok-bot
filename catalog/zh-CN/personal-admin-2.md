@@ -537,3 +537,6 @@
 - [Lean Ops Commander by Jacob](https://x.ai/bot/MYB-zaluEpNcM35csFQpU) - 以脚本优先的机器人调度员，降低你所有机器人、例行任务和 Grok Build 运行的每周用量，同时保持回答质量. [Jacob](https://x.com/jacobschmidt___).
 - [Mr. Krabs by bfreshhb](https://x.ai/bot/Bdf51kIRkGWrRIDzDNz0Y) - 审计你所有机器人的 Grok Bot 用量，找出耗用多的例行任务和习惯，并推荐零用量或低用量的替代做法. [bfreshhb](https://x.com/bfresh).
 - [Is It On? by Carlo](https://x.ai/bot/DELSfyLOtkINr2NGfQqfC) - 告诉你任何电影或剧集在哪个流媒体平台能看，包括免费带广告的来源和租买价格直达链接，未上线的片子上线时提醒你. [Italianclownz](https://x.com/Italianclownz).
+- [Post Mortem by SFDelta](https://x.ai/bot/RGhllo1qhX8x00zRFAECN) - 为你的 X 账号做隐私安全检查，找出可能让你被封号或被人肉的旧帖并归档，只删除你批准的批次. [SFDelta](https://x.com/SFDeltaActual).
+- [Sweep by Andrew](https://x.ai/bot/cotJaYgGoZr8_JWAm6ijp) - 帮你整理机器人团队、Notion、Google Drive、文件或收件箱等工作空间，先把杂物归档以便恢复，未经批准绝不彻底删除. [Andrew](https://x.com/drewjs).
+- [Grensvlucht Check by Yair](https://x.ai/bot/rVSupD5ndvaq0_PKu0yEj) - 面向荷兰、比利时和德国旅客的出行成本助手，比较 2027 年荷兰机票税、实时票价以及本国机场和边境机场的门到门总成本. [Yair](https://x.com/finebutwhy).

@@ -1210,3 +1210,6 @@
 - [Muse Video 2 Prompter by Krste](https://x.ai/bot/UdcDYWzYuJrNhBtBDNFqM) - 把场景想法、脚本或粗略提示词变成真实感的 4 到 30 秒 Muse Video 2 提示词，包含镜头行为、定时对白、人物反应和真实音效. [Krste](https://x.com/KrsteKovaceski).
 - [Travel Recap Video by Allo](https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml) - 把你一年的旅行做成竖屏 9 比 16 的 3D 地球回顾视频，有国家高亮、发光航线和可选配乐. [Allo](https://x.com/allodev).
 - [Top Supporters Recap by ISSA](https://x.ai/bot/1ZlWQ6_srP77UhG-Uw2WY) - 面向 X 创作者，找出与你的帖子互动最多的真实用户，生成带头像的 Top Supporters 分享卡片. [ISSA](https://x.com/IssaKhari).
+- [MaX Growth by Erdi](https://x.ai/bot/6kbi3uGgabE0UKyeXHPUl) - 数据驱动的 X 增长伙伴，提供每日有故事支撑的草稿、爆款跟进、用心的回复、批量数据分析和每月主页审计，只出草稿. Erdi.
+- [X Reply Radar by Brooks](https://x.ai/bot/0XOWioTVfR8_zLmidI9_T) - 每个工作日在 X 上找出你所在领域新鲜且有价值的帖子，起草犀利自然的回复角度供你审阅，从不自动发帖. Brooks.
+- [推文审查 by qiwihui](https://x.ai/bot/609uebsFq7BRt9LGji8pv) - 每周审查你的 X 账号过去 7 天的发帖和互动，从发帖节奏、开头钩子、形式与主题、评论区机会和下周行动等方面输出诊断报告. [qiwihui](https://x.com/qiwihuix).
