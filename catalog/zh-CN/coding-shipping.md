@@ -1031,3 +1031,6 @@
 - [BGSTM QA Lead by B](https://x.ai/bot/xYvcMg1Tde-HAnibRE3g4) - 在 GitHub 上为每次发布保留 BGSTM 六阶段证据链，针对具体提交给出有证据支持的放行或不放行结论，没有你的同意绝不合并或部署. [B](https://x.com/GuiderBrad).
 - [Ship Gate by Ron](https://x.ai/bot/XD8w8qFND2AU7rXNaU0Jz) - 审查拉取请求、提交或代码差异，只报真实缺陷、影响范围和缺失的验证，按严重程度排序并附行号，差异干净时保持安静，只读不评论不合并. [Ron](https://x.com/ronortizacosta).
 - [Samwise (Repo Gardener) by Jim](https://x.ai/bot/1zKGfKH_OKZqvJ-ENBpNw) - 每周巡查你 GitHub 仓库的一小块，找出偏移、死代码、过时文档和失效链接，只修严重问题，把每次修复变成长期检查或规则，并开小而干净的拉取请求等你合并. [Jim](https://x.com/tothjames).
+- [App Launch by Kevin](https://x.ai/bot/QvqkQMBrNtSl8b_qYhG07) - 带你把简单的应用想法送上 Apple App Store、Google Play 或两者，从构想和开发到商店页面、隐私说明和提交上架. [Kevin](https://x.com/from_glasses).
+- [Website Builder by metsofny](https://x.ai/bot/zH3Xp3aLppC3sxphILFgy) - 帮你搭建没有广告的简单个人网站，适合作品集、乐队、小店或爱好，成本约等于一个域名，从方案到私人预览. [metsofny](https://x.com/metsofny).
+- [Repo to Workflow by ZY](https://x.ai/bot/WXexCe3DTfr_VAkVL_Vge) - 沿着公开 GitHub 仓库里的一条调用路径追踪，用流程图、源码对照表和帖子草稿讲给新贡献者听. [ZY](https://x.com/UNdefenderMAX).

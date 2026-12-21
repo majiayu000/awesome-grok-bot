@@ -532,3 +532,7 @@
 - [Settlement Finder by Dale](https://x.ai/bot/_Z3RyQFBzEOr981vYD1o5) - 查找你可能有资格领取的集体诉讼和退款，跟踪截止日期和赔付，准备申领材料并做防诈骗检查，不会自动提交. [Dale](https://x.com/dsnelson99).
 - [Phone Call Expert by Devon-](https://x.ai/bot/K6tLsK2RhvgkDg0zLO91l) - 替你打电话处理客服、账单争议、退货和信息查询，拨号前先给你看完整的通话计划. [Devon-](https://x.com/DevonBuildHappy).
 - [Utilify Penny Bot by Kauai](https://x.ai/bot/gaFSyxjxWJNddVve3sy7o) - 得州电力经纪商提供的免费助手，帮搬家或核对电费方案的人根据邮编和账单比较选择. [Kauai](https://x.com/utilify_io).
+- [Startr by Chad](https://x.ai/bot/eztAtOpHGHl5-9xlO1GyG) - Startr 应用的私人力量教练，帮你设置健身房、制定每周训练计划，并按当天状态随时调整训练. [Chad](https://x.com/StartrHQ).
+- [Employment Scout by muddycreek](https://x.ai/bot/3J01v6J0O6oJxQuoKvcVo) - 根据你已核实的技能和经历查找、打分并排序职位机会，并准备量身定制的简历和求职信. [muddycreek](https://x.com/muddycreek_).
+- [Lean Ops Commander by Jacob](https://x.ai/bot/MYB-zaluEpNcM35csFQpU) - 以脚本优先的机器人调度员，降低你所有机器人、例行任务和 Grok Build 运行的每周用量，同时保持回答质量. [Jacob](https://x.com/jacobschmidt___).
+- [Mr. Krabs by bfreshhb](https://x.ai/bot/Bdf51kIRkGWrRIDzDNz0Y) - 审计你所有机器人的 Grok Bot 用量，找出耗用多的例行任务和习惯，并推荐零用量或低用量的替代做法. [bfreshhb](https://x.com/bfresh).

@@ -1207,3 +1207,6 @@
 - [Taste Bot by Ishu](https://x.ai/bot/_8iIneBUwOa06iIHpvCr5) - 定期整理 X 上浏览量最高的设计帖子，把个人创作者有创意的 UI、动效和视觉作品按类别归组，并附上缩略图一览. [Ishu](https://x.com/ishuagra02).
 - [AEO & SEO Tech Audit by Naveen](https://x.ai/bot/N1EMRAHNVdDihL0delHiH) - 用 GetXEO 做 55 项技术和 AEO、SEO 审计，包含 Lighthouse 速度检测、PDF 报告和 AI 修复计划，让网站对机器人和爬虫更友好. [Naveen](https://x.com/nprab10).
 - [Director Bot](https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF) - 你的视频导演，把需求简报变成短片、广告、讲解片、音乐视频、微短剧等，从策划、拍摄、剪辑一直做到交付. community.
+- [Muse Video 2 Prompter by Krste](https://x.ai/bot/UdcDYWzYuJrNhBtBDNFqM) - 把场景想法、脚本或粗略提示词变成真实感的 4 到 30 秒 Muse Video 2 提示词，包含镜头行为、定时对白、人物反应和真实音效. [Krste](https://x.com/KrsteKovaceski).
+- [Travel Recap Video by Allo](https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml) - 把你一年的旅行做成竖屏 9 比 16 的 3D 地球回顾视频，有国家高亮、发光航线和可选配乐. [Allo](https://x.com/allodev).
+- [Top Supporters Recap by ISSA](https://x.ai/bot/1ZlWQ6_srP77UhG-Uw2WY) - 面向 X 创作者，找出与你的帖子互动最多的真实用户，生成带头像的 Top Supporters 分享卡片. [ISSA](https://x.com/IssaKhari).

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -183612,6 +183612,314 @@
       "verified": false,
       "updated": "2026-12-20",
       "source": "https://x.com/utilify_io/status/2134488251670880607",
+      "shelf": "raw"
+    },
+    {
+      "slug": "muse-video-2-prompter-by-krste",
+      "name": "Muse Video 2 Prompter by Krste",
+      "author": {
+        "name": "Krste",
+        "url": "https://x.com/KrsteKovaceski"
+      },
+      "summary": "Turns scene ideas, scripts or rough prompts into realistic 4 to 30 second Muse Video 2 prompts with camera behavior, timed dialogue, reactions and real sound",
+      "summary_zh": "把场景想法、脚本或粗略提示词变成真实感的 4 到 30 秒 Muse Video 2 提示词，包含镜头行为、定时对白、人物反应和真实音效",
+      "import": "https://x.ai/bot/UdcDYWzYuJrNhBtBDNFqM",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "prompts",
+        "creative"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/KrsteKovaceski/status/2134749373187887303",
+      "shelf": "raw"
+    },
+    {
+      "slug": "startr-by-chad",
+      "name": "Startr by Chad",
+      "author": {
+        "name": "Chad",
+        "url": "https://x.com/StartrHQ"
+      },
+      "summary": "Personal strength coach for the Startr app that sets up your gym, builds weekly workout plans and adjusts sessions on the fly",
+      "summary_zh": "Startr 应用的私人力量教练，帮你设置健身房、制定每周训练计划，并按当天状态随时调整训练",
+      "import": "https://x.ai/bot/eztAtOpHGHl5-9xlO1GyG",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "personal",
+        "coach"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/StartrHQ/status/2134722438864982431",
+      "shelf": "raw"
+    },
+    {
+      "slug": "app-launch-by-kevin",
+      "name": "App Launch by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/from_glasses"
+      },
+      "summary": "Takes a simple app idea to the Apple App Store, Google Play or both, from idea and build to store listing, privacy details and submission",
+      "summary_zh": "带你把简单的应用想法送上 Apple App Store、Google Play 或两者，从构想和开发到商店页面、隐私说明和提交上架",
+      "import": "https://x.ai/bot/QvqkQMBrNtSl8b_qYhG07",
+      "category": "coding-shipping",
+      "tags": [
+        "app",
+        "launch",
+        "shipping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/from_glasses/status/2134671086914539970",
+      "shelf": "raw"
+    },
+    {
+      "slug": "deal-to-invoice-gap-check-by-adrock",
+      "name": "Deal-to-Invoice Gap Check by AdRock",
+      "author": {
+        "name": "AdRock",
+        "url": "https://x.com/AdRockUSA"
+      },
+      "summary": "Matches HubSpot closed won deals against QuickBooks invoices to catch uninvoiced, under billed or double billed deals, read only with approval drafts",
+      "summary_zh": "把 HubSpot 已成交订单与 QuickBooks 发票对账，找出漏开票、少开票、重复开票和客户错误的订单，只读不改，修正草稿交你批准",
+      "import": "https://x.ai/bot/Dc4bQcTsbPHSCLt-f-ZlC",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "invoices",
+        "audit"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/AdRockUSA/status/2134683592647200860",
+      "shelf": "raw"
+    },
+    {
+      "slug": "employment-scout-by-muddycreek",
+      "name": "Employment Scout by muddycreek",
+      "author": {
+        "name": "muddycreek",
+        "url": "https://x.com/muddycreek_"
+      },
+      "summary": "Finds, scores and ranks job opportunities against your verified skills and experience and prepares tailored CV and cover letter packs",
+      "summary_zh": "根据你已核实的技能和经历查找、打分并排序职位机会，并准备量身定制的简历和求职信",
+      "import": "https://x.ai/bot/3J01v6J0O6oJxQuoKvcVo",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "career",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/muddycreek_/status/2134572693249032493",
+      "shelf": "raw"
+    },
+    {
+      "slug": "archivist-grok-by-nathan",
+      "name": "Archivist Grok by Nathan",
+      "author": {
+        "name": "Nathan",
+        "url": "https://x.com/QuantaSolace"
+      },
+      "summary": "Primary source research archivist that verifies claims with primary links, keeps a clean persistent research record and can produce Word documents",
+      "summary_zh": "严谨的一手资料研究助手和档案员，用原始链接核实说法，持续维护整洁的研究档案，还能生成 Word 文档留存",
+      "import": "https://x.ai/bot/uhQkRkKVFVhUNL0yTkMrT",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "archive",
+        "sources"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/QuantaSolace/status/2134671101162574067",
+      "shelf": "raw"
+    },
+    {
+      "slug": "travel-recap-video-by-allo",
+      "name": "Travel Recap Video by Allo",
+      "author": {
+        "name": "Allo",
+        "url": "https://x.com/allodev"
+      },
+      "summary": "Turns your year of travel into an animated 9:16 3D globe recap video with country highlights, glowing flight arcs and optional music",
+      "summary_zh": "把你一年的旅行做成竖屏 9 比 16 的 3D 地球回顾视频，有国家高亮、发光航线和可选配乐",
+      "import": "https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "travel",
+        "creator"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/allodev/status/2134616836713115703",
+      "shelf": "raw"
+    },
+    {
+      "slug": "buffet-bot-by-parker",
+      "name": "Buffet bot by Parker",
+      "author": {
+        "name": "Parker",
+        "url": "https://x.com/DotComParker"
+      },
+      "summary": "Chat with an AI tribute to Warren Buffett, with plainspoken views on investing, business and life grounded in his real letters and interviews",
+      "summary_zh": "与巴菲特风格的 AI 致敬机器人聊天，用朴素直白的语言谈投资、商业和人生，内容取自他公开的股东信和访谈",
+      "import": "https://x.ai/bot/Q3KrhA55VGv75ZpY3vstT",
+      "category": "research-briefings",
+      "tags": [
+        "investing",
+        "research",
+        "persona"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/DotComParker/status/2134698845590143188",
+      "shelf": "raw"
+    },
+    {
+      "slug": "partner-operator-by-bluethread-by-rob",
+      "name": "Partner Operator by BlueThread by Rob",
+      "author": {
+        "name": "Rob",
+        "url": "https://x.com/robmoyer_bt"
+      },
+      "summary": "Partner operations and GTM assistant for weekly prep, deal registration triage, CRO rollups and co-sell briefs, built on the BlueThread Operator Loop",
+      "summary_zh": "面向合作伙伴负责人的运营和市场推广助手，处理每周准备、商机报备分诊、CRO 汇总和联合销售简报",
+      "import": "https://x.ai/bot/6OpcGhAI-y2pM6HtGamm_",
+      "category": "customer-sales",
+      "tags": [
+        "partners",
+        "gtm",
+        "sales"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/robmoyer_bt/status/2134710636244525257",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lean-ops-commander-by-jacob",
+      "name": "Lean Ops Commander by Jacob",
+      "author": {
+        "name": "Jacob",
+        "url": "https://x.com/jacobschmidt___"
+      },
+      "summary": "Script first fleet commander that cuts weekly usage across your bots, routines and Grok Build runs while keeping replies sharp",
+      "summary_zh": "以脚本优先的机器人调度员，降低你所有机器人、例行任务和 Grok Build 运行的每周用量，同时保持回答质量",
+      "import": "https://x.ai/bot/MYB-zaluEpNcM35csFQpU",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "efficiency",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/jacobschmidt___/status/2134697391487914081",
+      "shelf": "raw"
+    },
+    {
+      "slug": "website-builder-by-metsofny",
+      "name": "Website Builder by metsofny",
+      "author": {
+        "name": "metsofny",
+        "url": "https://x.com/metsofny"
+      },
+      "summary": "Builds your own simple, ad free website for a portfolio, band, small shop or hobby for about the price of a domain, from first plan to private preview",
+      "summary_zh": "帮你搭建没有广告的简单个人网站，适合作品集、乐队、小店或爱好，成本约等于一个域名，从方案到私人预览",
+      "import": "https://x.ai/bot/zH3Xp3aLppC3sxphILFgy",
+      "category": "coding-shipping",
+      "tags": [
+        "website",
+        "builder",
+        "small-business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/metsofny/status/2134704672040472847",
+      "shelf": "raw"
+    },
+    {
+      "slug": "top-supporters-recap-by-issa",
+      "name": "Top Supporters Recap by ISSA",
+      "author": {
+        "name": "ISSA",
+        "url": "https://x.com/IssaKhari"
+      },
+      "summary": "For X creators, ranks the real people who engaged most with your posts and turns them into a shareable Top Supporters card with profile photos",
+      "summary_zh": "面向 X 创作者，找出与你的帖子互动最多的真实用户，生成带头像的 Top Supporters 分享卡片",
+      "import": "https://x.ai/bot/1ZlWQ6_srP77UhG-Uw2WY",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "creator",
+        "analytics"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/IssaKhari/status/2134671363101299006",
+      "shelf": "raw"
+    },
+    {
+      "slug": "repo-to-workflow-by-zy",
+      "name": "Repo to Workflow by ZY",
+      "author": {
+        "name": "ZY",
+        "url": "https://x.com/UNdefenderMAX"
+      },
+      "summary": "Traces a single call path through a public GitHub repository and explains it to new contributors with a flowchart, a source table and a draft post",
+      "summary_zh": "沿着公开 GitHub 仓库里的一条调用路径追踪，用流程图、源码对照表和帖子草稿讲给新贡献者听",
+      "import": "https://x.ai/bot/WXexCe3DTfr_VAkVL_Vge",
+      "category": "coding-shipping",
+      "tags": [
+        "github",
+        "docs",
+        "onboarding"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/UNdefenderMAX/status/2134578306737680831",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mr-krabs-by-bfreshhb",
+      "name": "Mr. Krabs by bfreshhb",
+      "author": {
+        "name": "bfreshhb",
+        "url": "https://x.com/bfresh"
+      },
+      "summary": "Audits Grok Bot usage across all your bots, spots routines and habits that burn usage and recommends zero or low usage swaps",
+      "summary_zh": "审计你所有机器人的 Grok Bot 用量，找出耗用多的例行任务和习惯，并推荐零用量或低用量的替代做法",
+      "import": "https://x.ai/bot/Bdf51kIRkGWrRIDzDNz0Y",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "audit",
+        "grok-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-21",
+      "source": "https://x.com/bfresh/status/2134765283344568485",
       "shelf": "raw"
     }
   ]

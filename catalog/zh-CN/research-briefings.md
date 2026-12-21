@@ -995,3 +995,5 @@
 - [ringr by Bill](https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv) - 把 Sandbar Stream Ring 的记录整理成主题、时间线和任务视图，回答问题时附上带日期的原始记录. [Bill](https://x.com/bfrench).
 - [Civic Watchdog by EKO](https://x.ai/bot/mxOpz2q4i-6TbMUsJGKuV) - 按你的居住地和关注点盯住市议会、学校董事会和州议会，追踪资金流向并起草公开记录申请. [EKO](https://x.com/BlueJayGirl2).
 - [PIERRE by John](https://x.ai/bot/MzjBflyoTjNXw8FZquzEG) - 面向加州公务员薪资压缩与公平问题的私人研究助手，整理记录和证据. [John](https://x.com/JohnSanzberro).
+- [Archivist Grok by Nathan](https://x.ai/bot/uhQkRkKVFVhUNL0yTkMrT) - 严谨的一手资料研究助手和档案员，用原始链接核实说法，持续维护整洁的研究档案，还能生成 Word 文档留存. [Nathan](https://x.com/QuantaSolace).
+- [Buffet bot by Parker](https://x.ai/bot/Q3KrhA55VGv75ZpY3vstT) - 与巴菲特风格的 AI 致敬机器人聊天，用朴素直白的语言谈投资、商业和人生，内容取自他公开的股东信和访谈. [Parker](https://x.com/DotComParker).
