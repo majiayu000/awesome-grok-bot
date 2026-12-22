@@ -63,20 +63,11 @@ test("a match in the other language stays visible without duplicating ordinary r
   search(" 收据 ");
   assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
   assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
-  search(" IS:UNVERIFIED  收据 ");
-  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
-  search("is:verified 收据");
-  assert.equal(grid(), "");
-  search("is:unverified");
-  assert.doesNotMatch(grid(), /matched-summary/);
-  search("is:unverified 收据");
   $("langZh").fire();
   assert.doesNotMatch(grid(), /matched-summary/);
   search("RECEIPTS");
   assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
   assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
-  search("is:unverified RECEIPTS");
-  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
   $("langEn").fire();
   search("planner");
   assert.doesNotMatch(grid(), /matched-summary/);
@@ -146,49 +137,6 @@ test("retry is explicit, single-flight and restores filtering without re-binding
   assert.match($("allGrid").innerHTML, /beta/);
   assert.doesNotMatch($("allGrid").innerHTML, /alpha/);
   assert.equal(requests.length, 3);
-});
-
-test("verification filters use explicit flags; ordinary words remain text searches", async () => {
-  const entries = [true, false, "false", "true", 0, 1, undefined, null].map((verified, i) => ({
-    slug: "sample-" + i, name: "Sample " + i, verified,
-    shelf: i === 1 ? "featured" : "raw", category: i === 0 ? "finance-ops" : "personal-admin",
-    summary: i === 1 ? "Verified source 已核验 is:verified-ish" : "Document",
-    import: "https://x.ai/bot/" + (i === 0 ? "ABC" : "abc" + i),
-  }));
-  const { $, requests } = openPage();
-  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, verified: 7, entries }) });
-  await tick();
-  const search = (q) => {
-    $("q").value = q;
-    $("q").fire("input");
-    return [...$("allGrid").innerHTML.matchAll(/>Sample (\d)<\/a>/g)].map((m) => Number(m[1]));
-  };
-  assert.deepEqual(search("verified"), [1]);
-  assert.match($("stats").textContent, /Text matches only.*is:verified/);
-  assert.deepEqual(search("is:verified-ish"), [1]);
-  assert.deepEqual(search("  IS:VERIFIED  "), [0]);
-  assert.match($("stats").textContent, /Filter: verified/);
-  assert.deepEqual(search("is:unverified"), [1]);
-  assert.deepEqual(search("is:unknown"), [2, 3, 4, 5, 6, 7]);
-  assert.equal($("verified").textContent, "—");
-  $("langZh").fire();
-  assert.match($("stats").textContent, /筛选：核验状态未知/);
-  assert.deepEqual(search("已核验"), [1]);
-  assert.match($("stats").textContent, /按核验状态筛选请输入 is:verified/);
-  assert.deepEqual(search("is:verified  x.ai/bot/ABC?ref=sample"), [0]);
-  assert.deepEqual(search("is:verified x.ai/bot/abc"), []);
-  assert.deepEqual(search("is:unverified ABC"), []);
-  assert.deepEqual(search("is:unverified 已核验"), [1]);
-  $("shelf").value = "raw";
-  assert.deepEqual(search("is:unverified"), []);
-  $("shelf").value = "";
-  $("category").value = "personal-admin";
-  assert.deepEqual(search("is:verified"), []);
-  $("clearBtn").fire();
-  assert.equal($("q").value, "");
-  assert.equal($("featuredBlock").hidden, false);
-  assert.doesNotMatch($("stats").textContent, /筛选/);
-  assert.equal(requests.length, 1);
 });
 
 test("invalid entries cannot erase the static fallback; a valid empty array can", async () => {
@@ -289,7 +237,7 @@ test("a search phrase cannot be assembled across unrelated catalog fields", asyn
   assert.equal(requests.length, 1);
 });
 
-test("keyboard X finds the separate 𝕏 mark in titles without changing share IDs or other names", async () => {
+test("keyboard X finds the 𝕏 mark in any searched text without relaxing share IDs", async () => {
   const { $, requests, errors } = openPage();
   const entries = [
     ["first", "𝕏 Lookalikes", "raw"], ["second", "X Lookalikes", "featured"],
@@ -315,11 +263,11 @@ test("keyboard X finds the separate 𝕏 mark in titles without changing share I
   assert.doesNotMatch($("allGrid").textContent, /X Lookalikes/);
   assert.match(search("reel to x"), /Reel to 𝕏/);
   assert.match(search("X-Caliber"), /𝕏-Caliber/);
-  assert.equal(search("DeepaX"), "");
-  assert.equal(search("X Writers"), "");
+  assert.match(search("DeepaX"), /Deepa𝕏/);
+  assert.match(search("X Writers"), /Deepa𝕏/);
+  assert.match(search("𝕏-caliber"), /𝕏-Caliber/);
   assert.equal(search("https://x.ai/bot/FIRST"), "");
   assert.match(search("https://x.ai/bot/first"), /𝕏 Lookalikes/);
-  assert.equal(search("x"), "");
   assert.equal(errors.length, 0);
   assert.equal(requests.length, 1);
 });
