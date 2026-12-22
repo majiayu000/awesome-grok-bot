@@ -451,6 +451,7 @@ See also [Grok Bot 橙皮书](https://github.com/KinGao294/grok-bot-orange-book)
 - [Grok Bot setup guide for small business](https://whatshouldmybotdo.com/guides/grok-bot-setup-guide) - WhatShouldMyBotDo. First Bot, connector permissions, a drafts-you-approve rule, then the first routine.
 - [grokguide.si (Chinese)](https://grokguide.si/) - Independent Chinese-language tutorial site. Beginner course plus step-by-step guides on setup, routines, skills and the Linux app.
 - [The Grok Bot Guide](https://thegrokbotguide.com/how-to-use-grok-bot/) - Unofficial beginner-to-advanced path. First task, connector permission levels, skills, routines, and 240+ tips each linked to the original creator.
+- [Post to social media from Grok Bot](https://dev.to/publora/97-bots-in-the-grok-bot-marketplace-not-one-posts-to-social-media-2gee) - Adds Publora as a plugin with OAuth sign-in, sets an Ask first rule, then drafts and schedules posts on 10 networks only after your yes.
 
 ## Reviews
 

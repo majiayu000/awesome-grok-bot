@@ -451,6 +451,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [面向小企业的 Grok Bot 设置指南](https://whatshouldmybotdo.com/guides/grok-bot-setup-guide) - WhatShouldMyBotDo。首个 Bot、连接器权限、“草稿需你批准”规则，然后是第一个例行任务。
 - [grokguide.si 中文教程站](https://grokguide.si/) - 非官方中文教程站。从 0 到 1 课程，加上安装、例行任务、技能和 Linux 版的分步实操。
 - [The Grok Bot Guide（英文）](https://thegrokbotguide.com/how-to-use-grok-bot/) - 非官方指南，介绍如何设置首个任务、管理连接器权限、使用技能和安排例行任务，附原始资料链接。
+- [从 Grok Bot 发布到社交媒体（英文）](https://dev.to/publora/97-bots-in-the-grok-bot-marketplace-not-one-posts-to-social-media-2gee) - 把 Publora 作为插件接入并用 OAuth 登录，设置先询问规则，经你同意后再在 10 个社交平台起草和排期帖子。
 
 ## 评测
 
