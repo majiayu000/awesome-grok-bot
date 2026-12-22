@@ -47,6 +47,28 @@ test("card verification follows the language and not the editorial shelf", async
   assert.equal($("count").textContent, "3");
 });
 
+test("catalog repository links name their shared destination in each language", async () => {
+  const entries = [row("star", "featured", false), row("studio", "studio-door", false), row("one", "raw", false)];
+  const $ = await open({ count: entries.length, entries });
+  const labels = (html) => Array.from(html.matchAll(/href="https:\/\/github\.com\/majiayu000\/awesome-grok-bot" target="_blank" rel="noopener noreferrer">([^<]*)<\/a>/g), (match) => match[1]);
+  for (const id of ["featuredGrid", "doorsGrid", "allGrid"]) {
+    assert.deepEqual(labels($(id).innerHTML), ["Catalog on GitHub"]);
+    assert.match($(id).innerHTML, /href="#fixture"/);
+  }
+  $("langZh").click();
+  for (const id of ["featuredGrid", "doorsGrid", "allGrid"]) {
+    assert.deepEqual(labels($(id).innerHTML), ["GitHub 目录仓库"]);
+    assert.match($(id).innerHTML, /href="#fixture"/);
+  }
+  $("langEn").click();
+  assert.deepEqual(labels($("allGrid").innerHTML), ["Catalog on GitHub"]);
+  for (const [, region] of page.matchAll(/<!-- generated:(featured|doors)-start -->[\s\S]*?<!-- generated:\1-end -->/g)) {
+    const body = page.split("<!-- generated:" + region + "-start -->")[1].split("<!-- generated:" + region + "-end -->")[0];
+    const count = (body.match(/<article\b/g) || []).length;
+    assert.deepEqual(labels(body), Array(count).fill("Catalog on GitHub"));
+  }
+});
+
 test("a complete index uses all explicit flags, not an absent or stale total or just visible cards", async () => {
   const entries = Array.from({ length: 201 }, (_, i) => row("item-" + (1000 + i), "raw", i === 200));
   for (const verified of [undefined, 0, 18]) {
