@@ -363,6 +363,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [Discord for Grok Bot](https://github.com/NinjaProtocol/grokbot-discord-plugin) - 可粘贴的 Discord 插件。白名单频道里的 @ 会叫醒 Bot。
 - [twilio-grok-voice-bridge](https://github.com/jeffhuber/twilio-grok-voice-bridge) - 实验性 Twilio Media Streams 桥，让 Bot 打出站 Grok Voice 电话。
 - [call-me](https://github.com/radres/call-me) - 远程 MCP 服务器加 Grok 插件，让代理给你的手机打电话或发消息，并把你的口头回答以文字送回。手机 App 付费（每周 $4.99，可试用 3 天）。
+- [Switchboard Chat](https://github.com/useswitchboard/switchboard) - 把你的智能体接入 Telegram 和 WhatsApp，可以私聊，也可以在 Telegram 群里和人、其他智能体一起用。
 
 ### 技能包和玩法
 
