@@ -5,6 +5,7 @@
  */
 import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
 import { browsePages, managedPage, MAX_HTML_BYTES, PAGE_HEADER, SITE } from "./browse-pages.mjs";
+import { CATEGORY_META, catalogFilesFor } from "./catalog-files.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -44,9 +45,16 @@ const entries = catalog.entries.map((e) => {
   };
 });
 
+function snapshotDay(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
+  // Parsing alone can normalize an impossible day into the following month.
+  const date = new Date(value + "T00:00:00Z");
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value ? value : "";
+}
+
 const index = {
   // No wall-clock fallback: an omitted date must produce identical bytes tomorrow.
-  generated: catalog.generated || "",
+  generated: snapshotDay(catalog.generated),
   source: catalog.source || "https://github.com/majiayu000/awesome-grok-bot",
   count: entries.length,
   verified,
@@ -54,7 +62,7 @@ const index = {
   categories,
   entries,
 };
-const snapshotDate = /^\d{4}-\d{2}-\d{2}$/.test(index.generated) ? index.generated : "";
+const snapshotDate = index.generated;
 
 const out = join(root, "docs", "catalog-index.json");
 emit(out, JSON.stringify(index));
@@ -159,7 +167,11 @@ emit(
 // Keep discovery metadata in sync without changing its hand-written links/prose.
 const llmsPath = join(root, "llms.txt");
 let llms = readFileSync(llmsPath, "utf8");
+// Point directly at every Markdown volume, including numbered continuations.
+const catalogPaths = ["README.md", "README.zh-CN.md"].flatMap((readme) =>
+  Object.keys(CATEGORY_META).flatMap((category) => catalogFilesFor(category, readme)));
 for (const [pattern, replacement] of [
+  [/^Per-category share lists \(Markdown\):.*$/m, `Per-category share lists (Markdown): ${catalogPaths.join(", ")}`],
   [/^> \d+ live x\.ai\/bot shares/m, `> ${entries.length} live x.ai/bot shares`],
   [/^\d+ live shares in catalog\.json:/m, `${entries.length} live shares in catalog.json:`],
   [/^Verification:.*$/m,

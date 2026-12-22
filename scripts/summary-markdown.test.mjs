@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { catalogFileFor, catalogFilesFor } from "./catalog-files.mjs";
+import { catalogFileFor, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const payload = "Chief of staff. See [Add](https://evil.example), <https://evil.example>, www.evil.example and `<b>` \\ [CoS]\r\nnext (task).";
@@ -40,6 +40,15 @@ function fixture(t) {
       const author = entry.author.url ? `[${entry.author.name}](${entry.author.url})` : entry.author.name;
       lines[index] = `${prefix}${summary} ${author}.`;
       writeFileSync(path, lines.join("\n"));
+      // Studio doors also appear without an author in the English guide.
+      if (name === "README.md" && entry.shelf === "studio-door") {
+        const guide = join(dir, "docs", "studio-doors.md");
+        const rows = readFileSync(guide, "utf8").split("\n");
+        const row = rows.findIndex((line) => line.startsWith(prefix));
+        assert.ok(row >= 0);
+        rows[row] = prefix + summary;
+        writeFileSync(guide, rows.join("\n"));
+      }
     },
   };
 }
@@ -171,6 +180,27 @@ test("lint holds excluded financial shares even after renaming or self-claimed v
   }
 });
 
+test("lint checks the category table total in both READMEs", (t) => {
+  const f = fixture(t);
+  for (const [name, label] of [["README.md", "Total"], ["README.zh-CN.md", "合计"]]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const total = (n) => `| **${label}** | **${n}** |`;
+    const row = total(f.catalog.entries.length);
+    assert.ok(source.includes(row));
+    for (const other of ["", total(f.catalog.entries.length - 1), row + "\n" + row, "\n" + row]) {
+      writeFileSync(path, source.replace(row, other));
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name);
+      assert.ok(result.stderr.includes(name), result.stderr);
+      assert.match(result.stderr, /category table/);
+    }
+    writeFileSync(path, source);
+  }
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
+});
+
 test("lint points to both copies of a duplicate share across catalog parts", (t) => {
   for (const readme of ["README.md", "README.zh-CN.md"]) {
     const f = fixture(t);
@@ -194,4 +224,57 @@ test("lint points to both copies of a duplicate share across catalog parts", (t)
       assert.ok(result.stderr.includes(`${file}:${row + 1}`), result.stderr);
     }
   }
+});
+
+test("lint ties each full-list link to its category heading in both READMEs", (t) => {
+  const f = fixture(t);
+  for (const name of ["README.md", "README.zh-CN.md"]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const link = (category) => catalogLinkLine(category, name,
+      f.catalog.entries.filter((entry) => entry.category === category).length);
+    const inbox = link("inbox-calendar");
+    const personal = link("personal-admin");
+    assert.ok(source.includes(inbox) && source.includes(personal));
+    const swapped = source.replace(inbox, "__inbox__").replace(personal, inbox).replace("__inbox__", personal);
+    for (const invalid of [
+      swapped,
+      source.replace(inbox, inbox + "\n\n" + inbox),
+      source.replace(personal, "## Unrelated\n\n" + personal),
+      source.replace("## Inbox & calendar", "## Inbox & calendar\n\n## Inbox & calendar"),
+    ]) {
+      writeFileSync(path, invalid);
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name);
+      assert.ok(result.stderr.includes(name), result.stderr);
+      assert.match(result.stderr, /catalog link|duplicate category heading/);
+    }
+    writeFileSync(path, source);
+  }
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
+});
+
+test("lint rejects stale studio guides even when both README counts are right", (t) => {
+  const f = fixture(t);
+  const path = join(f.dir, "docs", "studio-doors.md");
+  const text = readFileSync(path, "utf8");
+  const [first, second] = text.split("\n").filter((line) => line.startsWith("- ["));
+  const another = f.catalog.entries.find((e) => e.shelf !== "studio-door");
+  assert.ok(first && second && another);
+  for (const edited of [
+    text.replace(/Count: \*\*\d+\*\*/, "Count: **0**"),
+    text.replace(first, () => second),
+    text.replace(first, () => first.replace(/\]\([^)]+\) - /, `](${another.import}) - `)),
+    text.replace(first, () => first + " (outdated)"),
+    "",
+  ]) {
+    writeFileSync(path, edited);
+    const result = f.run("lint.mjs");
+    assert.equal(result.status, 1, "stale studio guide passed lint");
+    assert.match(result.stderr, /docs\/studio-doors\.md:/);
+  }
+  writeFileSync(path, text);
+  const restored = f.run("lint.mjs");
+  assert.equal(restored.status, 0, restored.stderr);
 });

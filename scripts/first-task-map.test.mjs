@@ -50,3 +50,13 @@ test("the checked-in map matches both guide tables and is linked from each READM
     assert.ok(read(name).includes("](catalog/README.md)"), name);
   }
 });
+
+test("a row outside the task table cannot silently keep its row number", () => {
+  const split = (md, gap) => md.replace("| [Example](https://x.ai/bot/b)", gap + "\r\n| [Example](https://x.ai/bot/b)");
+  for (const gap of ["", "   ", "### Notes", "<!-- note -->"]) {
+    assert.throws(() => taskMap(entries, split(starters("a", "b"), gap), checks("a")), /Non-contiguous/);
+    assert.throws(() => taskMap(entries, starters("a"), split(checks("a", "b"), gap)), /Non-contiguous/);
+  }
+  const intro = starters("a", "b").replace("| Bot |", "A short introduction.\r\n\r\n| Bot |");
+  assert.equal(taskMap(entries, intro, checks("b"))[1].starterRow, 2);
+});

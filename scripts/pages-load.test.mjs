@@ -56,6 +56,21 @@ test("a failed request stays failed in both languages and preserves the static c
   assert.equal(requests.length, 1);
 });
 
+test("the search header never displays an impossible snapshot day", async () => {
+  for (const [generated, shown] of [
+    ["2026-02-29", "—"], ["2026-04-31", "—"], ["2026-13-01", "—"],
+    [["2000-02-29"], "—"], ["2000-02-29", "2000-02-29"],
+  ]) {
+    const { $, requests, controls } = openPage("zh-CN");
+    requests[0].resolve({ ok: true, json: async () => ({ generated, count: 0, entries: [] }) });
+    await tick();
+    assert.equal(controls.hidden, false);
+    assert.equal($("snapshotDate").textContent, shown);
+    $("langEn").fire();
+    assert.equal($("snapshotDate").textContent, shown);
+  }
+});
+
 test("retry is explicit, single-flight and restores filtering without re-binding listeners", async () => {
   const { $, requests, controls, errors } = openPage("zh-CN");
   requests[0].reject(new Error("offline"));
