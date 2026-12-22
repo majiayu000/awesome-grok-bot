@@ -615,7 +615,7 @@
       ![summary, e.name, e.author, i.cats[e.category] || e.category, i.shelves[e.shelf] || e.shelf,
         status, ...(e.tags || []).slice(0, 4)].some((value) => foldText(value).includes(query));
     const explanation = showAlternate
-      ? `<p class="summary matched-summary" lang="${locale === 'zh' ? 'en' : 'zh-CN'}">${escapeHtml(alternate)}</p>`
+      ? `<p class="summary matched-summary" dir="auto" lang="${locale === 'zh' ? 'en' : 'zh-CN'}">${escapeHtml(alternate)}</p>`
       : '';
     const cls = ['card'];
     if (highlight === 'featured' || e.shelf === 'featured') cls.push('featured');
@@ -623,16 +623,16 @@
     const tags = (e.tags || []).slice(0, 4).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('');
     return `<article class="${cls.join(' ')}">
       <div class="card-top">
-        <h3 class="name"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
+        <h3 class="name" dir="auto"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
         <span class="tag ${shelfClass(e.shelf)}">${escapeHtml(i.shelves[e.shelf] || e.shelf)}</span>
       </div>
-      <p class="summary">${escapeHtml(summary)}</p>${explanation}
+      <p class="summary" dir="auto">${escapeHtml(summary)}</p>${explanation}
       <div class="row">
         <span class="tag">${escapeHtml(i.cats[e.category] || e.category)}</span>
         <span class="tag ${verified ? 'verified-yes' : 'verified-no'}">${escapeHtml(status)}</span>
         ${tags}
       </div>
-      <div class="row" style="color:var(--muted);font-size:0.78rem">${escapeHtml(i.by)} ${escapeHtml(e.author || '—')}</div>
+      <div class="row" style="color:var(--muted);font-size:0.78rem"><span>${escapeHtml(i.by)} <bdi dir="auto">${escapeHtml(e.author || '—')}</bdi></span></div>
       <div class="actions">
         <a class="btn" href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.add)}</a>
         <a class="btn ghost" href="https://github.com/majiayu000/awesome-grok-bot" target="_blank" rel="noopener noreferrer">${escapeHtml(i.catalogRepo)}</a>

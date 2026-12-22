@@ -46,7 +46,7 @@ test("catalog card titles and actions can reflow while keeping existing links", 
     assert.match(first, /<div class="card-top">/);
     assert.match(first, /<div class="actions">/);
   }
-  assert.match(script, /<h3 class="name"><a href=/);
+  assert.match(script, /<h3 class="name" dir="auto"><a href=/);
   assert.match(script, /<div class="actions">/);
 });
 

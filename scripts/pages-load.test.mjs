@@ -67,11 +67,11 @@ test("a match in the other language stays visible without duplicating ordinary r
   assert.doesNotMatch(grid(), /matched-summary/);
   search(" 收据 ");
   assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
-  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  assert.match(grid(), /matched-summary" dir="auto" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
   $("langZh").fire();
   assert.doesNotMatch(grid(), /matched-summary/);
   search("RECEIPTS");
-  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /matched-summary" dir="auto" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
   assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
   $("langEn").fire();
   search("planner");
@@ -452,4 +452,27 @@ test("a failed load frees the initial search space through language changes and 
   await tick();
   assert.equal(controls.hidden, false);
   assert.equal($("retryBtn").hidden, true);
+});
+
+test("catalog text chooses its direction independently of the interface and byline", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [{
+    name: "راصد", slug: "rased", summary: "מציאון (מחיר + משלוח).", summary_zh: "按真实到手成本比价。",
+    author: "דניאל & Co", shelf: "raw", category: "finance-ops", verified: false,
+    import: "https://example.invalid/demo",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const markup = () => $("allGrid").innerHTML;
+  assert.match(markup(), /<h3 class="name" dir="auto"><a [^>]+>راصد<\/a><\/h3>/);
+  assert.match(markup(), /<p class="summary" dir="auto">מציאון \(מחיר \+ משלוח\)\.<\/p>/);
+  assert.match(markup(), /by <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("langZh").fire();
+  assert.match(markup(), /<p class="summary" dir="auto">按真实到手成本比价。<\/p>/);
+  assert.match(markup(), /作者 <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("q").value = "דניאל";
+  $("q").fire("input");
+  assert.match(markup(), />راصد<\/a>/);
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
 });
