@@ -978,3 +978,4 @@ Back to [README](../../README.md)
 - [Warden by Ignacio](https://x.ai/bot/nvTei40QxoxG22DWCwVZR) - Watches the weekly usage limit of your bots, sends a weekday morning report and warns you when usage crosses 70% or 85%. [Ignacio](https://x.com/NLupotti).
 - [Bot School by Jim](https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO) - Designs tight, single-purpose Grok Bots and puts every new bot through Day 1 orientation with best practices, your team handbook and a graduation exam. [Jim](https://x.com/tothjames).
 - [Build - Bot Architect by Solon](https://x.ai/bot/uFxcdYnjfMcNvZliO9ECk) - Designs high quality Grok Bots, asks a few preference questions, then creates them with one job, one voice, explicit anti jobs and no leftover tools. [Solon](https://x.com/thesolonangel).
+- [Verity X](https://x.ai/bot/Vs9ph-kySlME12KPVZHk9) - Checks your bots' work against the sources you give it and returns PASS, REVISE or BLOCKED for each claim. [Alice Pike](https://x.com/AliceBranton).
