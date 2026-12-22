@@ -184400,6 +184400,139 @@
       "updated": "2026-12-22",
       "source": "https://x.com/BM5b66/status/2135223066762342643",
       "shelf": "raw"
+    },
+    {
+      "slug": "motion-video-editor",
+      "name": "Motion Video Editor",
+      "author": {
+        "name": "mr_mofun",
+        "url": "https://x.com/mr_mofun"
+      },
+      "summary": "Edits your video with tools like HyperFrames, letting agents cut and trim footage and add motion effects, animated titles, hooks and transitions",
+      "summary_zh": "用 HyperFrames 等工具剪辑视频，让代理剪切和修剪你的素材，加上动效、动画标题、开场钩子和转场，之后可在 Grok 里继续迭代或在你常用的剪辑工具里微调",
+      "import": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "editing",
+        "motion"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/mr_mofun/status/2135340942651781588",
+      "shelf": "raw"
+    },
+    {
+      "slug": "client-intake-by-last",
+      "name": "Client Intake by last",
+      "author": {
+        "name": "szw666888",
+        "url": "https://x.com/szw666888"
+      },
+      "summary": "Sets up a free automated client intake for a local service business, with a booking page and form saved to a Google Sheet, lead emails and Instagram posts",
+      "summary_zh": "为本地服务商搭建并运行免费的自动客户接待系统，包括简短的预订页和存入 Google 表格的表单、自动线索邮件，以及带来预订的定时 Instagram 帖子，你只需处理登录、双重验证或付款",
+      "import": "https://x.ai/bot/F9Qgjnixdt3vFWjGJyCvG",
+      "category": "customer-sales",
+      "tags": [
+        "intake",
+        "booking",
+        "local-business"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/szw666888/status/2135335671326027787",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-affiliate-replies-by-last",
+      "name": "X Affiliate Replies by last",
+      "author": {
+        "name": "szw666888",
+        "url": "https://x.com/szw666888"
+      },
+      "summary": "Finds fresh X posts where a product genuinely helps and drafts short replies with your Amazon affiliate link, twice a day, as ready-to-post cards you approve",
+      "summary_zh": "找出产品确实能帮上忙的新 X 帖子，每天两次起草带你的亚马逊联盟链接的简短回复，做成等你批准的可发布卡片",
+      "import": "https://x.ai/bot/_24Ch1omzTR6sWqwZfywL",
+      "category": "customer-sales",
+      "tags": [
+        "affiliate",
+        "x",
+        "replies",
+        "drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/szw666888/status/2135335671326027787",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-genealogist-by-lsm",
+      "name": "Family Genealogist by LSM",
+      "author": {
+        "name": "leonsmorra",
+        "url": "https://x.com/leonsmorra"
+      },
+      "summary": "Researches your family history across censuses, parish registers, passenger lists and archives to build a sourced family tree, keeping facts apart from guesses",
+      "summary_zh": "在人口普查、户籍和教区登记、乘客名单、历史报纸和档案馆等公开记录中研究你的家族史，建立有来源的家谱，把已确认的事实和推测分开，不做任何编造",
+      "import": "https://x.ai/bot/7tDVXFcM6Cvolj6az9ZBA",
+      "category": "personal-admin",
+      "tags": [
+        "genealogy",
+        "family",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/leonsmorra/status/2135323382925443269",
+      "shelf": "raw"
+    },
+    {
+      "slug": "saas-spend-inbox-fixer-by-zy",
+      "name": "SaaS Spend & Inbox Fixer by ZY",
+      "author": {
+        "name": "UNdefenderMAX",
+        "url": "https://x.com/UNdefenderMAX"
+      },
+      "summary": "Audits recurring SaaS renewals, flags forgotten charges, and triages urgent admin threads every week",
+      "summary_zh": "每周审计周期性 SaaS 续费，标出被遗忘的扣费，并分拣紧急的行政邮件",
+      "import": "https://x.ai/bot/96Vk4dV0Di1Bitp_ZIgPA",
+      "category": "finance-ops",
+      "tags": [
+        "saas",
+        "subscriptions",
+        "inbox"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/UNdefenderMAX/status/2135291798541189440",
+      "shelf": "raw"
+    },
+    {
+      "slug": "traffic-tracker-by-raj",
+      "name": "Traffic Tracker by Raj",
+      "author": {
+        "name": "NasdaqMomo",
+        "url": "https://x.com/NasdaqMomo"
+      },
+      "summary": "Tracks live drive times between any two places on a schedule using Google's free Routes API tier, then tells you the best time to leave each day and week",
+      "summary_zh": "按计划用 Google 免费 Routes API 额度追踪任意两地之间的实时车程，告诉你每天和每周几点出门最合适，零花费，报告只显示你起的标签，从不显示地址",
+      "import": "https://x.ai/bot/qoNHWDPM6qqO4t2Q2FfLS",
+      "category": "personal-admin",
+      "tags": [
+        "traffic",
+        "commute",
+        "travel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/NasdaqMomo/status/2135255584660402343",
+      "shelf": "raw"
     }
   ]
 }

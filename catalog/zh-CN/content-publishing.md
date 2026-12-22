@@ -1214,3 +1214,4 @@
 - [X Reply Radar by Brooks](https://x.ai/bot/0XOWioTVfR8_zLmidI9_T) - 每个工作日在 X 上找出你所在领域新鲜且有价值的帖子，起草犀利自然的回复角度供你审阅，从不自动发帖. Brooks.
 - [推文审查 by qiwihui](https://x.ai/bot/609uebsFq7BRt9LGji8pv) - 每周审查你的 X 账号过去 7 天的发帖和互动，从发帖节奏、开头钩子、形式与主题、评论区机会和下周行动等方面输出诊断报告. [qiwihui](https://x.com/qiwihuix).
 - [Van Gogh Painter by jdlookabaugh](https://x.ai/bot/xekqHPr4uwfxrMbzOckwV) - 把你的照片按梵高 1886 至 1890 年法国时期的 11 种笔触重新绘制，带油画颜料混色、厚涂肌理和自动防抄袭版面检查. [jdlookabaugh](https://x.com/jdlookabaugh).
+- [Motion Video Editor](https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59) - 用 HyperFrames 等工具剪辑视频，让代理剪切和修剪你的素材，加上动效、动画标题、开场钩子和转场，之后可在 Grok 里继续迭代或在你常用的剪辑工具里微调. [mr_mofun](https://x.com/mr_mofun).

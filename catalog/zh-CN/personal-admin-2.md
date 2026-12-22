@@ -544,3 +544,5 @@
 - [Stylux by RealOpenArmy](https://x.ai/bot/OeA5gJ1TZZnWiLHsoKg78) - 根据你拍的衣服、鞋子、首饰和香水照片生成新的搭配轮换，附香水搭配和可选的试穿预览. [RealOpenArmy](https://x.com/RealOpenArmy).
 - [Health Adventure Bot by Sexta](https://x.ai/bot/lmaGYEkKf9TK7FySUoYCF) - 不带负罪感的奇幻跑团主持人，把每天的运动、喝水和自我照顾变成 30 格桌面冒险，有 d20 首领战和定制角色画像. [SextaStrand](https://x.com/SextaStrand).
 - [Expert & Claim Prep Assistant by Blake](https://x.ai/bot/QnlWOSJTZCBz1moaXlkqZ) - 帮你为律师、理赔、保险或合同咨询做准备，把杂乱的通知和财务记录整理成评分表、核实过的数字表和五个重点问题清单. [BM5b66](https://x.com/BM5b66).
+- [Family Genealogist by LSM](https://x.ai/bot/7tDVXFcM6Cvolj6az9ZBA) - 在人口普查、户籍和教区登记、乘客名单、历史报纸和档案馆等公开记录中研究你的家族史，建立有来源的家谱，把已确认的事实和推测分开，不做任何编造. [leonsmorra](https://x.com/leonsmorra).
+- [Traffic Tracker by Raj](https://x.ai/bot/qoNHWDPM6qqO4t2Q2FfLS) - 按计划用 Google 免费 Routes API 额度追踪任意两地之间的实时车程，告诉你每天和每周几点出门最合适，零花费，报告只显示你起的标签，从不显示地址. [NasdaqMomo](https://x.com/NasdaqMomo).
