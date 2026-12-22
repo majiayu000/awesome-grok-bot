@@ -579,6 +579,17 @@
     const i = t();
     const verified = e.verified === true;
     const status = verified ? i.verifiedLabel : e.verified === false ? i.unverifiedLabel : i.verificationUnknown;
+    // Search indexes both summaries. Show the matching translation only
+    // when the visible card would otherwise give no clue why it matched.
+    const summary = summaryOf(e);
+    const alternate = locale === 'zh' ? e.summary : e.summary_zh;
+    const query = foldText(($('q').value || '').trim());
+    const showAlternate = query && foldText(alternate).includes(query) &&
+      ![summary, e.name, e.author, i.cats[e.category] || e.category, i.shelves[e.shelf] || e.shelf,
+        status, ...(e.tags || []).slice(0, 4)].some((value) => foldText(value).includes(query));
+    const explanation = showAlternate
+      ? `<p class="summary matched-summary" lang="${locale === 'zh' ? 'en' : 'zh-CN'}">${escapeHtml(alternate)}</p>`
+      : '';
     const cls = ['card'];
     if (highlight === 'featured' || e.shelf === 'featured') cls.push('featured');
     if (highlight === 'studio-door' || e.shelf === 'studio-door') cls.push('studio-door');
@@ -588,7 +599,7 @@
         <h3 class="name"><a href="${escapeAttr(e.import)}" target="_blank" rel="noopener noreferrer">${escapeHtml(e.name)}</a></h3>
         <span class="tag ${shelfClass(e.shelf)}">${escapeHtml(i.shelves[e.shelf] || e.shelf)}</span>
       </div>
-      <p class="summary">${escapeHtml(summaryOf(e))}</p>
+      <p class="summary">${escapeHtml(summary)}</p>${explanation}
       <div class="row">
         <span class="tag">${escapeHtml(i.cats[e.category] || e.category)}</span>
         <span class="tag ${verified ? 'verified-yes' : 'verified-no'}">${escapeHtml(status)}</span>
@@ -652,32 +663,64 @@
 
   function filterEntries() {
     const query = ($('q').value || '').trim();
-    const q = query.toLowerCase();
+    const q = foldText(query);
     // Share IDs are case-sensitive. Match a pasted link locally without
-    // navigating to it, and ignore its optional tracking query or fragment.
-    const link = query.match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#].*)?$/i);
+    // navigating to it. Ignore tracking parameters/fragment only on a single URL.
+    // A single Markdown share, including the bold form in both READMEs.
+    // Leave prose, multiple links and non-share destinations as free text.
+    const single = query.startsWith('**') && query.endsWith('**') ? query.slice(2, -2) : query;
+    const markdown = single.match(/^\[[^\[\]\r\n]+\]\((https?:\/\/[^\s()]+)\)$/i);
+    const link = (markdown?.[1] ?? query).match(/^(?:https?:\/\/)?x\.ai\/bot\/([a-z0-9_-]+)\/?(?:[?#][^\s]*)?$/i);
     const shareUrl = 'https://x.ai/bot/' + (link ? link[1] : query);
     const cat = $('category').value;
     const shelf = $('shelf').value;
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    // A complete compound tag such as code-review can also be typed as code review.
+    const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
+    // Consume complete, distinct tags in any order. Try both spellings of
+    // a compound, and backtrack if a short tag shares a prefix with it.
+    const matchesTags = (phrase, tags) => tags.some((tag) => {
+      const consume = (part) => phrase === part ||
+        (phrase.startsWith(part + ' ') &&
+          matchesTags(phrase.slice(part.length + 1), tags.filter((other) => other !== tag)));
+      return consume(tag) || (tag.includes('-') && consume(tag.replaceAll('-', ' ')));
+    });
     return entries.filter((e) => {
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
-      const hay = [
+      if (compoundTag && Array.isArray(e.tags) &&
+          e.tags.some((tag) => typeof tag === 'string' && tag.toLowerCase() === compoundTag)) return true;
+      // The search input is single-line. Separate fields so "raw" followed
+      // by "content-publishing" cannot invent a match for "raw content".
+      // Keep the existing ordered tag phrases inside their own field.
+      const hay = foldText([
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
-        ...(e.tags || []),
-      ].join(' ').toLowerCase();
+        Array.isArray(e.tags) ? e.tags.join(' ') : '',
+      ].join('\n'));
       if (labelCategory && (e.category === labelCategory || hay.includes(labelQuery))) return true;
-      return hay.includes(q);
+      if (hay.includes(q)) return true;
+      // Only multiword queries can combine tags. The index allows up to
+      // four tags per entry, bounding the number of possible orders.
+      if (labelCategory || !compoundTag || !Array.isArray(e.tags) ||
+          e.tags.length < 2 || e.tags.length > 4) return false;
+      return matchesTags(labelQuery, e.tags.filter((tag) => typeof tag === 'string' && tag)
+        .map((tag) => tag.toLowerCase()));
     });
+  }
+
+  // Typed text rarely has the typographic apostrophes, dashes or 𝕏 used in
+  // catalog copy (and phones do the opposite), so compare both sides alike.
+  function foldText(value) {
+    return String(value || '').toLowerCase()
+      .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/𝕏/gu, 'x');
   }
 
   function shelfRank(shelf) {
@@ -727,6 +770,33 @@
     return out;
   }
 
+  // Only the full snapshot can tell us a category/shelf pair is absent.
+  // Keep text search independent so typing cannot disable filter choices.
+  const filterPairs = new WeakMap();
+  function syncFilterChoices() {
+    if (data.count !== entries.length) return;
+    let pairs = filterPairs.get(entries);
+    if (!pairs) {
+      pairs = new Set();
+      for (const { category, shelf } of entries) {
+        pairs.add(category + ':' + shelf);
+        pairs.add(category + ':');
+        pairs.add(':' + shelf);
+      }
+      filterPairs.set(entries, pairs);
+    }
+    const category = $('category');
+    const shelf = $('shelf');
+    for (const option of category.options ?? []) {
+      option.disabled = !!option.value && option.value !== category.value &&
+        !pairs.has(option.value + ':' + shelf.value);
+    }
+    for (const option of shelf.options ?? []) {
+      option.disabled = !!option.value && option.value !== shelf.value &&
+        !pairs.has(category.value + ':' + option.value);
+    }
+  }
+
   let pageIndex = 0;
   let lastFilters = '';
 
@@ -741,6 +811,7 @@
       }
       return;
     }
+    syncFilterChoices();
     const matched = filterEntries();
 
     // Highlights belong to the unfiltered view only. With any active filter,
@@ -761,7 +832,8 @@
     }
 
     const MAX = 200;
-    const filters = JSON.stringify([$('q').value, $('category').value, $('shelf').value]);
+    // Use the same edge trim as search; keep case-sensitive IDs and inner spaces intact.
+    const filters = JSON.stringify([($('q').value || '').trim(), $('category').value, $('shelf').value]);
     if (filters !== lastFilters) pageIndex = 0;
     lastFilters = filters;
     const pageCount = Math.max(1, Math.ceil(pool.length / MAX));

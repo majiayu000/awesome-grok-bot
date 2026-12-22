@@ -17,7 +17,14 @@ function openPage(language = "en") {
     const events = new Map();
     elements.set(id, {
       value: "", hidden: /\bhidden\b/.test(rest), style: {}, setAttribute() {}, focus() {},
-      set innerHTML(value) { this.markup = value; this.textContent = value.replace(/<[^>]+>/g, ""); },
+      set innerHTML(value) {
+        this.markup = value;
+        this.textContent = value.replace(/<[^>]+>/g, "");
+        if (id === "category" || id === "shelf") {
+          this.options = Array.from(value.matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g),
+            ([, value, text]) => ({ value, text: text.replaceAll("&amp;", "&"), disabled: false }));
+        }
+      },
       get innerHTML() { return this.markup; },
       addEventListener(type, listener) {
         assert.ok(!events.has(type), "duplicate listener on " + id);
@@ -41,6 +48,33 @@ function openPage(language = "en") {
   }, { timeout: 1000 });
   return { $, requests, controls, errors };
 }
+
+test("a match in the other language stays visible without duplicating ordinary results", async () => {
+  const { $, requests } = openPage();
+  const entries = [{
+    name: "Planner", slug: "planner", category: "finance-ops", shelf: "raw", verified: false,
+    summary: "Compare <receipts> & invoices", summary_zh: "核对<收据>与发票 Planner",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: 1, entries }) });
+  await tick();
+  const grid = () => $("allGrid").innerHTML;
+  const search = (value) => { $("q").value = value; $("q").fire("input"); };
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search(" 收据 ");
+  assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  $("langZh").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  search("RECEIPTS");
+  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
+  $("langEn").fire();
+  search("planner");
+  assert.doesNotMatch(grid(), /matched-summary/);
+  $("clearBtn").fire();
+  assert.doesNotMatch(grid(), /matched-summary/);
+  assert.equal(requests.length, 1);
+});
 
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
@@ -122,4 +156,163 @@ test("invalid entries cannot erase the static fallback; a valid empty array can"
   assert.equal($("empty").hidden, false);
   assert.equal($("retryBtn").hidden, true);
   assert.equal($("allGrid").innerHTML, "");
+});
+
+test("a complete hyphenated tag can be searched as a phrase without rewriting names or links", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    ["first", "Patch helper", ["Code-Review"], "raw"],
+    ["second", "Code Review Guide", [], "featured"],
+    ["third", "Code-Review Sidebar", ["code-reviewer"], "raw"],
+    ["fourth", "Staff helper", ["chief-of-staff"], "raw"],
+    ["fifth", "Ignore", ["code-review-guide"], "raw"],
+  ].map(([slug, name, tags, shelf]) => ({
+    slug, name, tags, shelf, category: "coding-shipping", import: "https://x.ai/bot/" + slug,
+    verified: false,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const phrase = search("code review");
+  assert.match(phrase, /Patch helper/);
+  assert.match(phrase, /Code Review Guide/);
+  assert.doesNotMatch(phrase, /Sidebar|Ignore/);
+  assert.match(search("  CODE   ReView "), /Patch helper/);
+  assert.match(search("CHIEF OF STAFF"), /Staff helper/);
+  assert.equal(search("chief of"), "");
+  assert.equal(search("review code"), "");
+  assert.match(search("code-review"), /Patch helper/);
+  assert.equal(search("https://x.ai/bot/FIRST"), "");
+  assert.match(search("https://x.ai/bot/first"), /Patch helper/);
+  $("langZh").fire();
+  $("shelf").value = "featured";
+  $("shelf").fire("change");
+  const filtered = search("code review");
+  assert.match(filtered, /Code Review Guide/);
+  assert.doesNotMatch(filtered, /Patch helper/);
+  $("category").value = "personal-admin";
+  $("category").fire("change");
+  assert.equal($("allGrid").textContent, "");
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
+
+test("a search phrase cannot be assembled across unrelated catalog fields", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    { slug: "noise", name: "Kitchen Notes", summary: "Collect recipes", tags: ["video", "tips"] },
+    { slug: "actual", name: "Raw content guide", summary: "Publishing video in a hurry" },
+    { slug: "extra", name: "Toolbox", summary_zh: "厨房笔记", author: "Alice" },
+  ].map((row) => ({
+    ...row, shelf: "raw", category: "content-publishing", verified: false,
+    import: "https://x.ai/bot/" + row.slug,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const raw = search("RAW content");
+  assert.match(raw, /Raw content guide/);
+  assert.doesNotMatch(raw, /Kitchen Notes|Toolbox/);
+  assert.doesNotMatch(search("publishing video"), /Kitchen Notes/);
+  assert.match(search("publishing video"), /Raw content guide/);
+  assert.equal(search("notes collect"), "");
+  assert.equal(search("alice extra"), "");
+  assert.match(search("video tips"), /Kitchen Notes/);
+  $("langZh").fire();
+  assert.equal(search("笔记 Alice"), "");
+  assert.match(search("厨房笔记"), /Toolbox/);
+  assert.match(search("content-publishing"), /Kitchen Notes/);
+  assert.match(search("https://x.ai/bot/actual"), /Raw content guide/);
+  $("shelf").value = "featured";
+  assert.equal(search("raw content"), "");
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
+
+test("keyboard X finds the 𝕏 mark in any searched text without relaxing share IDs", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    ["first", "𝕏 Lookalikes", "raw"], ["second", "X Lookalikes", "featured"],
+    ["third", "Reel to 𝕏", "raw"], ["fourth", "Deepa𝕏", "raw"], ["fifth", "𝕏-Caliber", "raw"],
+  ].map(([slug, name, shelf]) => ({
+    slug, name, shelf, category: "personal-admin", import: "https://x.ai/bot/" + slug,
+    author: "𝕏 Writers", tags: [], verified: false,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const both = search("  X LOOKALI  ");
+  assert.match(both, /𝕏 Lookalikes/);
+  assert.match(both, /X Lookalikes/);
+  $("langZh").fire();
+  $("shelf").value = "raw";
+  $("shelf").fire("change");
+  assert.match($("allGrid").textContent, /𝕏 Lookalikes/);
+  assert.doesNotMatch($("allGrid").textContent, /X Lookalikes/);
+  assert.match(search("reel to x"), /Reel to 𝕏/);
+  assert.match(search("X-Caliber"), /𝕏-Caliber/);
+  assert.match(search("DeepaX"), /Deepa𝕏/);
+  assert.match(search("X Writers"), /Deepa𝕏/);
+  assert.match(search("𝕏-caliber"), /𝕏-Caliber/);
+  assert.equal(search("https://x.ai/bot/FIRST"), "");
+  assert.match(search("https://x.ai/bot/first"), /𝕏 Lookalikes/);
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
+
+test("category and shelf choices exclude empty combinations, not failed text searches", async () => {
+  const rows = [
+    { slug: "bill", name: "Bill", category: "finance-ops", shelf: "featured" },
+    { slug: "code", name: "Code", category: "coding-shipping", shelf: "raw" },
+  ];
+  const { $, requests } = openPage();
+  const disabled = (id, value) => $(id).options.find(o => o.value === value).disabled;
+  requests[0].resolve({ ok: true, json: async () => ({ count: rows.length, entries: rows }) });
+  await tick();
+  assert.equal(disabled("shelf", "solid"), true);
+  assert.equal(disabled("shelf", "featured"), false);
+  $("category").value = "coding-shipping";
+  $("category").fire("change");
+  assert.equal(disabled("shelf", "featured"), true);
+  assert.equal(disabled("shelf", "raw"), false);
+  $("langZh").fire();
+  assert.equal($("category").value, "coding-shipping");
+  assert.equal(disabled("shelf", "featured"), true);
+  $("clearBtn").fire();
+  assert.equal(disabled("shelf", "featured"), false);
+  $("shelf").value = "featured";
+  $("shelf").fire("change");
+  assert.equal(disabled("category", "coding-shipping"), true);
+  assert.equal(disabled("category", "finance-ops"), false);
+  $("q").value = "not in either record";
+  $("q").fire("input");
+  assert.equal($("empty").hidden, false);
+  assert.equal(disabled("category", "finance-ops"), false);
+  for (const id of ["category", "shelf"]) assert.equal(disabled(id, ""), false);
+  $("clearBtn").fire();
+  assert.equal(disabled("category", "coding-shipping"), false);
+});
+
+test("a partial index cannot establish that a choice is empty", async () => {
+  const { $, requests } = openPage();
+  requests[0].resolve({ ok: true, json: async () => ({
+    count: 2, entries: [{ slug: "one", name: "One", category: "finance-ops", shelf: "raw" }],
+  }) });
+  await tick();
+  for (const id of ["category", "shelf"]) {
+    assert.ok($(id).options.length > 1);
+    assert.ok($(id).options.every(o => !o.disabled));
+  }
 });
