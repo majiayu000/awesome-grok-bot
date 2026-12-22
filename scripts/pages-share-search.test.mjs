@@ -126,3 +126,20 @@ test("ordinary search remains case-insensitive across existing fields", () => {
   assert.deepEqual(search("kim"), ["second"]);
   assert.deepEqual(search("  "), ["first", "second"]);
 });
+
+test("smart punctuation matches complete titles, preserving literal hits and filters", () => {
+  const pool = [
+    { ...entries[0], name: "Editor's Desk — Planning" },
+    { ...entries[1], name: "Other", summary: "Editor’s Desk - Planning" },
+  ];
+  const find = (q, category, shelf) => search(q, category, shelf, pool);
+  assert.deepEqual(find("Editor’s Desk - Planning"), ["first", "second"]);
+  assert.deepEqual(find("  EDITOR’S DESK – PLANNING  "), ["first"]);
+  assert.deepEqual(find("Editor’s Desk - Planning", "coding-shipping"), ["second"]);
+  assert.deepEqual(find("Editor’s Desk - Planning", "", "featured"), ["first"]);
+  assert.deepEqual(find("Editor’s Desk"), ["second"]);
+  assert.deepEqual(find("Editor's Desk-Planning"), []);
+  assert.deepEqual(find("Editors Desk - Planning"), []);
+  assert.deepEqual(find("Editor's Desk — Planning"), ["first"]);
+  assert.deepEqual(find(entries[1].import + "?ref=Editor’s"), ["second"]);
+});

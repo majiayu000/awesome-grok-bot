@@ -685,6 +685,10 @@
     const labelQuery = q.replace(/\s+/g, ' ');
     // A complete compound tag such as code-review can also be typed as code review.
     const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
+    // Accept typographic substitutions only for whole titles. Keep punctuation
+    // inside identifiers, partial text, and share URLs literal.
+    const titleKey = (s) => s.replace(/’/g, "'").replace(/ [–—] /g, ' - ');
+    const titleQuery = /['’]| [-–—] /.test(q) ? titleKey(q) : '';
     const labelCategory = Array.from($('category').options ?? []).find(
       (option) => option.value && option.text.toLowerCase() === labelQuery
     )?.value;
@@ -708,6 +712,7 @@
       // The search input is single-line. Separate fields so "raw" followed
       // by "content-publishing" cannot invent a match for "raw content".
       // Keep the existing ordered tag phrases inside their own field.
+      if (titleQuery && typeof e.name === 'string' && titleKey(e.name.toLowerCase()) === titleQuery) return true;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         Array.isArray(e.tags) ? e.tags.join(' ') : '',
