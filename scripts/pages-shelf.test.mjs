@@ -34,6 +34,22 @@ function display(entries) {
   };
 }
 
+test("catalog card titles and actions can reflow while keeping existing links", () => {
+  const css = page.slice(page.indexOf("<style>"), page.indexOf("</style>"));
+  assert.match(css, /\.card\s*\{[^}]*min-inline-size:\s*0\s*;/);
+  assert.match(css, /\.card\s*\{[^}]*overflow-wrap:\s*anywhere\s*;/);
+  assert.match(css, /\.card-top\s*\{[^}]*flex-wrap:\s*wrap\s*;/);
+  assert.match(css, /\.actions\s*\{[^}]*flex-wrap:\s*wrap\s*;/);
+  const first = page.slice(page.indexOf('<!-- generated:featured-start -->'), page.indexOf('<!-- generated:featured-end -->'));
+  if (first.includes("<article")) {
+    assert.match(first, /<article class="card featured">/);
+    assert.match(first, /<div class="card-top">/);
+    assert.match(first, /<div class="actions">/);
+  }
+  assert.match(script, /<h3 class="name" dir="auto"><a href=/);
+  assert.match(script, /<div class="actions">/);
+});
+
 test("selecting Featured shows each share once; clearing restores both highlights", () => {
   const view = display([entry("beta", "featured"), entry("alpha", "featured", "finance-ops"),
     entry("desk", "studio-door"), entry("extra", "raw")]);

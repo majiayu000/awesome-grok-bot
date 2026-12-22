@@ -11,12 +11,12 @@ const script = page.slice(start + "<script>".length, end);
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
 // Exercise the actual boot, language buttons and filters without opening a share.
-function openPage(language = "en") {
+function openPage(language = "en", clock = {}) {
   const elements = new Map();
   for (const [, id, rest] of page.matchAll(/ id="([^"]+)"([^>]*)>/g)) {
     const events = new Map();
     elements.set(id, {
-      value: "", hidden: /\bhidden\b/.test(rest), style: {}, setAttribute() {}, focus() {},
+      value: "", hidden: /\bhidden\b/.test(rest), style: {}, attributes: {}, setAttribute(k, v) { this.attributes[k] = v; }, focus() {},
       set innerHTML(value) {
         this.markup = value;
         this.textContent = value.replace(/<[^>]+>/g, "");
@@ -34,7 +34,11 @@ function openPage(language = "en") {
     });
   }
   const $ = (id) => elements.get(id);
-  const controls = { hidden: true };
+  const controls = {
+    hidden: true,
+    reserved: /<div class="controls"[^>]*\bdata-reserve\b/.test(page),
+    removeAttribute(name) { if (name === "data-reserve") this.reserved = false; },
+  };
   $("allGrid").innerHTML = "static catalog";
   const requests = [];
   const errors = [];
@@ -44,7 +48,8 @@ function openPage(language = "en") {
     fetch: (url, options) => new Promise((resolve, reject) => {
       requests.push({ url, options, resolve, reject });
     }),
-    clearTimeout() {}, setTimeout(fn) { fn(); },
+    getComputedStyle: () => ({ position: "sticky" }),
+    clearTimeout() {}, setTimeout(fn) { fn(); }, ...clock,
   }, { timeout: 1000 });
   return { $, requests, controls, errors };
 }
@@ -62,11 +67,11 @@ test("a match in the other language stays visible without duplicating ordinary r
   assert.doesNotMatch(grid(), /matched-summary/);
   search(" 收据 ");
   assert.match(grid(), /Compare &lt;receipts&gt; &amp; invoices/);
-  assert.match(grid(), /matched-summary" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
+  assert.match(grid(), /matched-summary" dir="auto" lang="zh-CN">核对&lt;收据&gt;与发票 Planner/);
   $("langZh").fire();
   assert.doesNotMatch(grid(), /matched-summary/);
   search("RECEIPTS");
-  assert.match(grid(), /matched-summary" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
+  assert.match(grid(), /matched-summary" dir="auto" lang="en">Compare &lt;receipts&gt; &amp; invoices/);
   assert.match(grid(), /核对&lt;收据&gt;与发票 Planner/);
   $("langEn").fire();
   search("planner");
@@ -315,4 +320,159 @@ test("a partial index cannot establish that a choice is empty", async () => {
     assert.ok($(id).options.length > 1);
     assert.ok($(id).options.every(o => !o.disabled));
   }
+});
+
+test("category links survive a failed load, retry and paginated search results", async () => {
+  const { $, requests, controls } = openPage();
+  const home = page.slice(0, start);
+  const links = (html) => [...html.matchAll(/href="(browse\/[^"]+)"/g)].map((m) => m[1]);
+  const expected = links(home);
+  assert.ok(expected.length > 0);
+  // Seed the mock with the real fallback so moving links into allGrid fails on render.
+  const grid = home.match(/<div class="grid" id="allGrid">([\s\S]*?)<\/div>/);
+  assert.ok(grid);
+  $("allGrid").innerHTML = grid[1];
+  const nav = home.match(/<nav\b[^>]*aria-labelledby="browseTitle"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? "";
+  const checkLinks = () => assert.deepEqual(links(nav + $("allGrid").innerHTML), expected);
+  requests[0].resolve({ ok: false, status: 503 });
+  await tick();
+  checkLinks();
+  $("retryBtn").fire();
+  const entries = Array.from({ length: 201 }, (_, i) => ({
+    name: "Item " + i, slug: "item-" + i, shelf: "raw", category: "finance-ops", verified: false,
+  }));
+  requests[1].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  assert.equal(controls.hidden, false);
+  checkLinks();
+  $("langZh").fire();
+  checkLinks();
+  controls.offsetHeight = 0;
+  $("allTitle").scrollIntoView = () => {};
+  $("nextTop").fire();
+  assert.equal($("positionTop").textContent, "2 / 2");
+  checkLinks();
+  $("q").value = "no such item";
+  $("q").fire("input");
+  assert.equal($("empty").hidden, false);
+  checkLinks();
+  assert.equal(requests.length, 2);
+});
+
+test("the filter group can bypass the guide and focus the latest result count", async () => {
+  const controlsHtml = page.slice(page.indexOf('class="controls"'), page.indexOf('id="getting-started"'));
+  assert.match(controlsHtml, /<button type="button"[^>]*id="jumpResults" aria-controls="stats">/);
+  assert.match(controlsHtml, /<div class="filter-actions">\s*<button[^>]+id="clearBtn">Clear<\/button>\s*<button[^>]+id="jumpResults"/);
+  assert.match(page, /\.filter-actions\s*\{[^}]*flex-wrap:\s*wrap/);
+  let callback = null;
+  const { $, requests, controls } = openPage("en", {
+    setTimeout(fn) { callback = fn; return 1; },
+    clearTimeout(id) { if (id === 1) callback = null; },
+  });
+  assert.equal($("stats").attributes.tabindex, "-1");
+  const events = [];
+  controls.offsetHeight = 90;
+  $("stats").focus = (options) => events.push(["focus", options.preventScroll, $("stats").textContent]);
+  $("stats").scrollIntoView = (options) => events.push(["scroll", options.block]);
+  $("jumpResults").fire();
+  assert.equal(controls.hidden, true);
+  assert.deepEqual(events, []);
+  const entries = ["alpha", "beta"].map((name) => ({ name, slug: name, shelf: "raw", category: "finance-ops" }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: 2, entries }) });
+  await tick();
+  assert.equal($("jumpResults").textContent, "Jump to results");
+  $("q").value = "beta";
+  $("q").fire("input");
+  assert.equal(typeof callback, "function");
+  assert.deepEqual(events, []);
+  $("jumpResults").fire();
+  assert.equal(callback, null);
+  assert.deepEqual(events, [["focus", true, "Matches: 1 / 2"], ["scroll", "start"]]);
+  assert.equal($("stats").style.scrollMarginTop, "102px");
+  assert.match($("allGrid").innerHTML, /beta/);
+  assert.doesNotMatch($("allGrid").innerHTML, /alpha/);
+  $("langZh").fire();
+  assert.equal($("jumpResults").textContent, "跳到结果");
+  $("q").value = "not found";
+  $("q").fire("input");
+  callback();
+  controls.offsetHeight = 210;
+  $("jumpResults").fire();
+  assert.equal($("empty").hidden, false);
+  assert.deepEqual(events.slice(2), [["focus", true, "匹配 0 / 2"], ["scroll", "start"]]);
+  assert.equal($("stats").style.scrollMarginTop, "222px");
+  assert.equal(requests.length, 1);
+});
+
+test("the footer keeps source links and localizes the community disclosure before and after loading", async () => {
+  const footer = page.match(/<footer id="footer">([\s\S]*?)<\/footer>/)[1];
+  assert.match(footer, /Not affiliated with or endorsed by xAI/);
+  assert.deepEqual([...footer.matchAll(/href="([^"]+)"/g)].map((m) => m[1]), [
+    "https://github.com/majiayu000/awesome-grok-bot", "seo.md", "sitemap.xml",
+  ]);
+  const { $, requests } = openPage("zh-CN");
+  assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
+  assert.match($("footerCatalog").textContent, /CC0/);
+  assert.equal($("footerSitemap").textContent, "站点地图");
+  requests[0].resolve({ ok: false, status: 503 });
+  await tick();
+  $("langEn").fire();
+  assert.match($("footerDisclosure").textContent, /Not affiliated with or endorsed by xAI/);
+  assert.equal($("footerSitemap").textContent, "Sitemap");
+  $("retryBtn").fire();
+  requests[1].resolve({ ok: true, json: async () => ({ count: 0, entries: [] }) });
+  await tick();
+  $("langZh").fire();
+  assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
+  assert.equal($("footerSource").textContent, "来源：");
+  assert.equal(requests.length, 2);
+});
+
+test("a failed load frees the initial search space through language changes and retries", async () => {
+  const { $, requests, controls } = openPage();
+  const reservesSpace = () => controls.hidden && (
+    /\.js \.controls\[hidden\]\s*\{\s*display:\s*grid/.test(page) ||
+    (controls.reserved && /\.js \.controls\[hidden\]\[data-reserve\]\s*\{\s*display:\s*grid/.test(page))
+  );
+  assert.match(page, /\.controls\[hidden\]\s*\{\s*display:\s*none/);
+  assert.equal(reservesSpace(), true);
+  requests[0].reject(new Error("offline"));
+  await tick();
+  assert.equal(controls.hidden, true);
+  assert.equal(reservesSpace(), false);
+  $("langZh").fire();
+  $("retryBtn").fire();
+  assert.equal(reservesSpace(), false);
+  requests[1].resolve({ ok: false, status: 503 });
+  await tick();
+  assert.equal(reservesSpace(), false);
+  assert.equal($("allGrid").innerHTML, "static catalog");
+  $("retryBtn").fire();
+  requests[2].resolve({ ok: true, json: async () => ({ entries: [] }) });
+  await tick();
+  assert.equal(controls.hidden, false);
+  assert.equal($("retryBtn").hidden, true);
+});
+
+test("catalog text chooses its direction independently of the interface and byline", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [{
+    name: "راصد", slug: "rased", summary: "מציאון (מחיר + משלוח).", summary_zh: "按真实到手成本比价。",
+    author: "דניאל & Co", shelf: "raw", category: "finance-ops", verified: false,
+    import: "https://example.invalid/demo",
+  }];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const markup = () => $("allGrid").innerHTML;
+  assert.match(markup(), /<h3 class="name" dir="auto"><a [^>]+>راصد<\/a><\/h3>/);
+  assert.match(markup(), /<p class="summary" dir="auto">מציאון \(מחיר \+ משלוח\)\.<\/p>/);
+  assert.match(markup(), /by <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("langZh").fire();
+  assert.match(markup(), /<p class="summary" dir="auto">按真实到手成本比价。<\/p>/);
+  assert.match(markup(), /作者 <bdi dir="auto">דניאל &amp; Co<\/bdi>/);
+  $("q").value = "דניאל";
+  $("q").fire("input");
+  assert.match(markup(), />راصد<\/a>/);
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
 });
