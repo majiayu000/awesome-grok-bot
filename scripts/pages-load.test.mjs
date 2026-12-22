@@ -316,3 +316,40 @@ test("a partial index cannot establish that a choice is empty", async () => {
     assert.ok($(id).options.every(o => !o.disabled));
   }
 });
+
+test("category links survive a failed load, retry and paginated search results", async () => {
+  const { $, requests, controls } = openPage();
+  const home = page.slice(0, start);
+  const links = (html) => [...html.matchAll(/href="(browse\/[^"]+)"/g)].map((m) => m[1]);
+  const expected = links(home);
+  assert.ok(expected.length > 0);
+  // Seed the mock with the real fallback so moving links into allGrid fails on render.
+  const grid = home.match(/<div class="grid" id="allGrid">([\s\S]*?)<\/div>/);
+  assert.ok(grid);
+  $("allGrid").innerHTML = grid[1];
+  const nav = home.match(/<nav\b[^>]*aria-labelledby="browseTitle"[^>]*>[\s\S]*?<\/nav>/)?.[0] ?? "";
+  const checkLinks = () => assert.deepEqual(links(nav + $("allGrid").innerHTML), expected);
+  requests[0].resolve({ ok: false, status: 503 });
+  await tick();
+  checkLinks();
+  $("retryBtn").fire();
+  const entries = Array.from({ length: 201 }, (_, i) => ({
+    name: "Item " + i, slug: "item-" + i, shelf: "raw", category: "finance-ops", verified: false,
+  }));
+  requests[1].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  assert.equal(controls.hidden, false);
+  checkLinks();
+  $("langZh").fire();
+  checkLinks();
+  controls.offsetHeight = 0;
+  $("allTitle").scrollIntoView = () => {};
+  $("nextTop").fire();
+  assert.equal($("positionTop").textContent, "2 / 2");
+  checkLinks();
+  $("q").value = "no such item";
+  $("q").fire("input");
+  assert.equal($("empty").hidden, false);
+  checkLinks();
+  assert.equal(requests.length, 2);
+});
