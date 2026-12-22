@@ -713,6 +713,10 @@
       // by "content-publishing" cannot invent a match for "raw content".
       // Keep the existing ordered tag phrases inside their own field.
       if (titleQuery && typeof e.name === 'string' && titleKey(e.name.toLowerCase()) === titleQuery) return true;
+      // A keyboard X can stand for the separate 𝕏 mark in a title.
+      // Keep bylines, IDs, and symbols embedded in names literal.
+      if (q.length > 1 && q.includes('x') && typeof e.name === 'string' && e.name.includes('𝕏') &&
+          e.name.replace(/(^|[\s-])𝕏(?=$|[\s-])/gu, '$1X').toLowerCase().includes(q)) return true;
       const hay = [
         e.name, e.summary, e.summary_zh, e.author, e.slug, e.shelf, e.category,
         Array.isArray(e.tags) ? e.tags.join(' ') : '',
