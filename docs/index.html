@@ -557,6 +557,13 @@
     return 'shelf-raw';
   }
 
+  function snapshotDay(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+    // Parsing alone can normalize an impossible day into the following month.
+    const date = new Date(value + 'T00:00:00Z');
+    return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value ? value : '';
+  }
+
   // Only a complete index can establish the catalog-wide verification count.
   function verifiedCount(index) {
     if (!Array.isArray(index.entries) || index.entries.length !== index.count) return '—';
@@ -833,7 +840,7 @@
       document.querySelector('.controls').hidden = false;
       $('count').textContent = String(data.count ?? entries.length);
       $('verified').textContent = verifiedCount(data);
-      $('snapshotDate').textContent = /^\d{4}-\d{2}-\d{2}$/.test(data.generated) ? data.generated : '—';
+      $('snapshotDate').textContent = snapshotDay(data.generated) || '—';
       render();
     } catch (err) {
       data = null;

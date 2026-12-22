@@ -44,9 +44,16 @@ const entries = catalog.entries.map((e) => {
   };
 });
 
+function snapshotDay(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "";
+  // Parsing alone can normalize an impossible day into the following month.
+  const date = new Date(value + "T00:00:00Z");
+  return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value ? value : "";
+}
+
 const index = {
   // No wall-clock fallback: an omitted date must produce identical bytes tomorrow.
-  generated: catalog.generated || "",
+  generated: snapshotDay(catalog.generated),
   source: catalog.source || "https://github.com/majiayu000/awesome-grok-bot",
   count: entries.length,
   verified,
@@ -54,7 +61,7 @@ const index = {
   categories,
   entries,
 };
-const snapshotDate = /^\d{4}-\d{2}-\d{2}$/.test(index.generated) ? index.generated : "";
+const snapshotDate = index.generated;
 
 const out = join(root, "docs", "catalog-index.json");
 emit(out, JSON.stringify(index));
