@@ -474,6 +474,8 @@ PR a live `https://x.ai/bot/…` URL, a field case, or a GitHub tool. One senten
 
 Do not invent share URLs. Do not paste another person's full standing instructions. Do not send meetup or Luma links.
 
+Found a useful bot here? You can help me check links and keep the English and Chinese guides in sync by supporting the catalog on [Ko-fi](https://ko-fi.com/lifcc) or [Afdian](https://ifdian.net/a/lifcc).
+
 ## Related
 
 Community galleries of live shares: [somi.ai/grok-bots](https://somi.ai/grok-bots) · [grokbot.dev](https://grokbot.dev) · [grokyard.com](https://www.grokyard.com) · [agentcookbook.dev](https://agentcookbook.dev/grok-bot-use-cases)

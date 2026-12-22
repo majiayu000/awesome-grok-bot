@@ -474,6 +474,8 @@ PR 一条活的 `https://x.ai/bot/…` 链接、一条真人案例、或一个 G
 
 不要编造分享链接。不要整段粘贴别人的 standing instructions。不要投稿线下活动或 Luma。
 
+如果你在这里找到了好用的 Bot，欢迎通过[爱发电](https://ifdian.net/a/lifcc)或 [Ko-fi](https://ko-fi.com/lifcc) 请我喝杯咖啡，支持我继续检查失效链接、更新中英文指南。
+
 ## 相关
 
 社区活分享画廊在 [somi.ai/grok-bots](https://somi.ai/grok-bots) · [grokbot.dev](https://grokbot.dev) · [grokyard.com](https://www.grokyard.com) · [agentcookbook.dev](https://agentcookbook.dev/grok-bot-use-cases)
