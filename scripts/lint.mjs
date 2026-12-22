@@ -209,13 +209,32 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const text = readFileSync(join(root, readmeName), "utf8");
   checkMarkdownSize(readmeName, text);
   const catalogLines = new Map();
-  if (text.split("\n").some((line) => line.startsWith("- [") && line.includes("](https://x.ai/bot/") && catalogImports.has(catalogLineImport(line)))) {
+  const lines = text.split("\n");
+  if (lines.some((line) => line.startsWith("- [") && line.includes("](https://x.ai/bot/") && catalogImports.has(catalogLineImport(line)))) {
     fail(`${readmeName}: catalog entries belong in catalog/, not the README`);
   }
-  for (const category of Object.keys(CATEGORY_META)) {
+  // A correct link elsewhere in the file doesn't help someone following a category anchor.
+  const headings = new Set(Object.values(CATEGORY_META).map(({ heading }) => `## ${heading}`));
+  const byHeading = new Map();
+  let section;
+  for (const line of lines) {
+    if (/^#{1,2}(?:\s|$)/.test(line)) {
+      section = headings.has(line) ? line : null;
+      if (!section) continue;
+      if (byHeading.has(section)) fail(`${readmeName}: duplicate category heading "${section}"`);
+      byHeading.set(section, []);
+    } else if (/^(?:Full list \(|完整列表（)/.test(line) && line.includes("](catalog/")) {
+      if (!section) fail(`${readmeName}: catalog link outside a category section: ${line}`);
+      byHeading.get(section).push(line);
+    }
+  }
+  for (const [category, meta] of Object.entries(CATEGORY_META)) {
     const count = catalog.entries.filter((entry) => entry.category === category).length;
-    if (!text.split("\n").includes(catalogLinkLine(category, readmeName, count))) {
-      fail(`${readmeName}: expected line "${catalogLinkLine(category, readmeName, count)}"`);
+    const heading = `## ${meta.heading}`;
+    const links = byHeading.get(heading);
+    const expected = catalogLinkLine(category, readmeName, count);
+    if (links?.length !== 1 || links[0] !== expected) {
+      fail(`${readmeName}: expected exactly one catalog link under "${heading}": ${expected}`);
     }
     // Index each list once per language and category. Keep every occurrence,
     // including repeats across numbered files, so duplicates cannot hide a gap.
@@ -264,7 +283,7 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const studioDoors = readmeName === "README.md"
     ? `Studio doors (orchestrators, installers, front desks): **${studioDoorCount}** listed in [docs/studio-doors.md](docs/studio-doors.md).`
     : `工作室门（调度、安装器、前台）共 **${studioDoorCount}** 条，见 [docs/studio-doors.md](docs/studio-doors.md)。`;
-  if (!text.split("\n").includes(studioDoors)) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
+  if (!lines.includes(studioDoors)) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
 }
 
 const shelfCounts = { featured: 0, solid: 0, "studio-door": 0, aka: 0, raw: 0 };
