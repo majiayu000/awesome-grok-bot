@@ -166,3 +166,39 @@ test("a complete hyphenated tag can be searched as a phrase without rewriting na
   assert.equal(errors.length, 0);
   assert.equal(requests.length, 1);
 });
+
+test("a search phrase cannot be assembled across unrelated catalog fields", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    { slug: "noise", name: "Kitchen Notes", summary: "Collect recipes", tags: ["video", "tips"] },
+    { slug: "actual", name: "Raw content guide", summary: "Publishing video in a hurry" },
+    { slug: "extra", name: "Toolbox", summary_zh: "厨房笔记", author: "Alice" },
+  ].map((row) => ({
+    ...row, shelf: "raw", category: "content-publishing", verified: false,
+    import: "https://x.ai/bot/" + row.slug,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  const raw = search("RAW content");
+  assert.match(raw, /Raw content guide/);
+  assert.doesNotMatch(raw, /Kitchen Notes|Toolbox/);
+  assert.doesNotMatch(search("publishing video"), /Kitchen Notes/);
+  assert.match(search("publishing video"), /Raw content guide/);
+  assert.equal(search("notes collect"), "");
+  assert.equal(search("alice extra"), "");
+  assert.match(search("video tips"), /Kitchen Notes/);
+  $("langZh").fire();
+  assert.equal(search("笔记 Alice"), "");
+  assert.match(search("厨房笔记"), /Toolbox/);
+  assert.match(search("content-publishing"), /Kitchen Notes/);
+  assert.match(search("https://x.ai/bot/actual"), /Raw content guide/);
+  $("shelf").value = "featured";
+  assert.equal(search("raw content"), "");
+  assert.equal(errors.length, 0);
+  assert.equal(requests.length, 1);
+});
