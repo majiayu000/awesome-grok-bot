@@ -540,3 +540,5 @@
 - [Post Mortem by SFDelta](https://x.ai/bot/RGhllo1qhX8x00zRFAECN) - 为你的 X 账号做隐私安全检查，找出可能让你被封号或被人肉的旧帖并归档，只删除你批准的批次. [SFDelta](https://x.com/SFDeltaActual).
 - [Sweep by Andrew](https://x.ai/bot/cotJaYgGoZr8_JWAm6ijp) - 帮你整理机器人团队、Notion、Google Drive、文件或收件箱等工作空间，先把杂物归档以便恢复，未经批准绝不彻底删除. [Andrew](https://x.com/drewjs).
 - [Grensvlucht Check by Yair](https://x.ai/bot/rVSupD5ndvaq0_PKu0yEj) - 面向荷兰、比利时和德国旅客的出行成本助手，比较 2027 年荷兰机票税、实时票价以及本国机场和边境机场的门到门总成本. [Yair](https://x.com/finebutwhy).
+- [PGA TOUR Fantasy by hdelacampa](https://x.ai/bot/w4bm_dQSPuWfCuq3b3GGJ) - 2027 赛季 PGA TOUR 梦幻高尔夫助手，提供数据、赛程、队长人选和阵容点评. [hdelacampa](https://x.com/hdelacampa).
+- [Stylux by RealOpenArmy](https://x.ai/bot/OeA5gJ1TZZnWiLHsoKg78) - 根据你拍的衣服、鞋子、首饰和香水照片生成新的搭配轮换，附香水搭配和可选的试穿预览. [RealOpenArmy](https://x.com/RealOpenArmy).

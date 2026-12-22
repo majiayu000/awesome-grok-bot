@@ -1036,3 +1036,4 @@
 - [Repo to Workflow by ZY](https://x.ai/bot/WXexCe3DTfr_VAkVL_Vge) - 沿着公开 GitHub 仓库里的一条调用路径追踪，用流程图、源码对照表和帖子草稿讲给新贡献者听. [ZY](https://x.com/UNdefenderMAX).
 - [Logic Hunter by Martin](https://x.ai/bot/H11QfE0sDJqfp4MJiE62a) - 在攻击者之前找出你的 TypeScript 和 JavaScript 代码里的竞态条件、双重支付、webhook 漏洞和死锁，严格只读. Martin.
 - [Skill Engineer by Varun](https://x.ai/bot/rEN2SEcH3zwR0QV2J9R0J) - 从 GitHub 和 X 上经过验证的 agent 技能出发，为 Grok Build、Claude Code 或 Codex 设计可靠安全的工作流，测试后用图示请你批准，再交付技能文件. Varun.
+- [Rusty by Innerdialogue](https://x.ai/bot/S2tlBZjFhfwRWJ14Rfb1E) - 免费的 Rust 编码搭档，能写最小的地道补丁、带回归测试的根因修复，并按严重程度只读审查 diff，绝不推送到 Git. [Innerdialogue](https://x.com/Innerdialogue).

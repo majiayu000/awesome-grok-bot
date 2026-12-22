@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -184201,6 +184201,116 @@
       "verified": false,
       "updated": "2026-12-21",
       "source": "https://x.com/qiwihuix/status/2134864444216004667",
+      "shelf": "raw"
+    },
+    {
+      "slug": "van-gogh-painter-by-jdlookabaugh",
+      "name": "Van Gogh Painter by jdlookabaugh",
+      "author": {
+        "name": "jdlookabaugh",
+        "url": "https://x.com/jdlookabaugh"
+      },
+      "summary": "Repaints your photo in Van Gogh's 1886 to 1890 French period using 11 stroke types, oil pigment mixing, impasto relief and automated not-a-copy layout checks",
+      "summary_zh": "把你的照片按梵高 1886 至 1890 年法国时期的 11 种笔触重新绘制，带油画颜料混色、厚涂肌理和自动防抄袭版面检查",
+      "import": "https://x.ai/bot/xekqHPr4uwfxrMbzOckwV",
+      "category": "content-publishing",
+      "tags": [
+        "art",
+        "image",
+        "creator"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/jdlookabaugh/status/2135150191271387219",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rusty-by-innerdialogue",
+      "name": "Rusty by Innerdialogue",
+      "author": {
+        "name": "Innerdialogue",
+        "url": "https://x.com/Innerdialogue"
+      },
+      "summary": "A free Rust coding companion with smallest idiomatic patches, root-cause fixes with regression tests, and read-only diff reviews, never pushing to Git",
+      "summary_zh": "免费的 Rust 编码搭档，能写最小的地道补丁、带回归测试的根因修复，并按严重程度只读审查 diff，绝不推送到 Git",
+      "import": "https://x.ai/bot/S2tlBZjFhfwRWJ14Rfb1E",
+      "category": "coding-shipping",
+      "tags": [
+        "rust",
+        "coding",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/Innerdialogue/status/2135146049597530248",
+      "shelf": "raw"
+    },
+    {
+      "slug": "dm-monitor-by-zaardaar",
+      "name": "DM Monitor by Zaardaar",
+      "author": {
+        "name": "Zaardaar",
+        "url": "https://x.com/Zaardaar"
+      },
+      "summary": "Watches your DMs and filters out the nonsense so you only see the messages that matter",
+      "summary_zh": "盯着你的私信并过滤掉无用信息，只把真正重要的消息留给你",
+      "import": "https://x.ai/bot/tp2w_vfHPPa-b8FDJsAIt",
+      "category": "inbox-calendar",
+      "tags": [
+        "dm",
+        "inbox",
+        "productivity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/Zaardaar/status/2135129590607794328",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pga-tour-fantasy-by-hdelacampa",
+      "name": "PGA TOUR Fantasy by hdelacampa",
+      "author": {
+        "name": "hdelacampa",
+        "url": "https://x.com/hdelacampa"
+      },
+      "summary": "A 2027 PGA TOUR fantasy golf bot with stats, schedules, captain picks and team reviews",
+      "summary_zh": "2027 赛季 PGA TOUR 梦幻高尔夫助手，提供数据、赛程、队长人选和阵容点评",
+      "import": "https://x.ai/bot/w4bm_dQSPuWfCuq3b3GGJ",
+      "category": "personal-admin",
+      "tags": [
+        "sports",
+        "fantasy",
+        "golf"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/hdelacampa/status/2135122896460673051",
+      "shelf": "raw"
+    },
+    {
+      "slug": "stylux-by-realopenarmy",
+      "name": "Stylux by RealOpenArmy",
+      "author": {
+        "name": "RealOpenArmy",
+        "url": "https://x.com/RealOpenArmy"
+      },
+      "summary": "Turns photos of your clothes, shoes, jewelry and fragrances into a fresh styling rotation with fragrance pairings and optional try-on previews",
+      "summary_zh": "根据你拍的衣服、鞋子、首饰和香水照片生成新的搭配轮换，附香水搭配和可选的试穿预览",
+      "import": "https://x.ai/bot/OeA5gJ1TZZnWiLHsoKg78",
+      "category": "personal-admin",
+      "tags": [
+        "fashion",
+        "styling",
+        "photos"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/RealOpenArmy/status/2135118429627777131",
       "shelf": "raw"
     }
   ]
