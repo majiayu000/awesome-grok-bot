@@ -16,10 +16,10 @@ const entries = [
     import: "https://x.ai/bot/fixture_X-7", category: "coding-shipping", shelf: "raw" },
 ];
 
-function search(q, category = "", shelf = "") {
+function search(q, category = "", shelf = "", pool = entries) {
   const fields = { q, category, shelf };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, $: (id) => ({ value: fields[id] }),
+    entries: pool, $: (id) => ({ value: fields[id] }),
   });
   return Array.from(matches, (e) => e.slug);
 }
@@ -72,6 +72,51 @@ test("bare share IDs and URLs respect both dropdown filters", () => {
   assert.deepEqual(search("Fixture_X-7", "coding-shipping"), []);
   assert.deepEqual(search(entries[0].import, "", "raw"), []);
   assert.deepEqual(search(entries[1].import, "research-briefings"), []);
+});
+
+test("exact tags can be searched together regardless of order without losing literal hits", () => {
+  const rows = [
+    { slug: "both", tags: ["Calendar", "updates", "email", "ops"], category: "inbox-calendar", shelf: "raw" },
+    { slug: "phrase", name: "Calendar email digest", category: "personal-admin", shelf: "featured" },
+    { slug: "partial", tags: ["calendar", "emailing"] },
+    { slug: "single", tags: ["email"] },
+    { slug: "missing" },
+  ];
+  const find = (q, category, shelf) => search(q, category, shelf, rows);
+  assert.deepEqual(find("calendar email"), ["both", "phrase", "partial"]);
+  assert.deepEqual(find("  EMAIL  calendar "), ["both"]);
+  assert.deepEqual(find("email ops calendar"), ["both"]);
+  assert.deepEqual(find("ops updates calendar email"), ["both"]);
+  assert.deepEqual(find("email calend"), []);
+  assert.deepEqual(find("email email"), []);
+  assert.deepEqual(find("email calendar", "personal-admin"), []);
+  assert.deepEqual(find("email calendar", "inbox-calendar", "featured"), []);
+  assert.deepEqual(find("email calendar", "inbox-calendar", "raw"), ["both"]);
+  assert.deepEqual(find("calendar email", "", "featured"), ["phrase"]);
+});
+
+test("combine whole compound tags with other tags in either order", () => {
+  const rows = [
+    { slug: "both", tags: ["Knowledge-Base", "ops", "agent-team", "productivity"], category: "research-briefings", shelf: "raw" },
+    { slug: "literal", name: "Knowledge base productivity tracker", category: "personal-admin", shelf: "featured" },
+    { slug: "partial", tags: ["knowledge-base-guide", "productivity"] },
+    { slug: "prefix", tags: ["knowledge", "knowledge-base", "productivity"] },
+    { slug: "repeat", tags: ["knowledge-base", "Knowledge-Base"] },
+    { slug: "missing" },
+  ];
+  const find = (q, category, shelf) => search(q, category, shelf, rows);
+  assert.deepEqual(find("knowledge base productivity"), ["both", "literal", "prefix"]);
+  assert.deepEqual(find(" PRODUCTIVITY   Knowledge BASE "), ["both", "prefix"]);
+  assert.deepEqual(find("productivity knowledge base", "research-briefings", "raw"), ["both"]);
+  assert.deepEqual(find("productivity knowledge base", "", "featured"), []);
+  assert.deepEqual(find("knowledge base productivity", "personal-admin"), ["literal"]);
+  assert.deepEqual(find("agent team knowledge base"), ["both"]);
+  assert.deepEqual(find("agent-team knowledge base"), ["both"]);
+  assert.deepEqual(find("agent team productivity ops knowledge base"), ["both"]);
+  assert.deepEqual(find("knowledge base knowledge base"), []);
+  assert.deepEqual(find("base knowledge productivity"), []);
+  assert.deepEqual(find("knowledge ba productivity"), []);
+  assert.deepEqual(find("knowledge base productivity ops agent team extra"), []);
 });
 
 test("ordinary search remains case-insensitive across existing fields", () => {
