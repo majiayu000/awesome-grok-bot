@@ -184312,6 +184312,94 @@
       "updated": "2026-12-22",
       "source": "https://x.com/RealOpenArmy/status/2135118429627777131",
       "shelf": "raw"
+    },
+    {
+      "slug": "hackathon-tracker-by-marcello",
+      "name": "Hackathon Tracker by Marcello",
+      "author": {
+        "name": "MathCat0000",
+        "url": "https://x.com/MathCat0000"
+      },
+      "summary": "Finds open hackathons you can join, dedupes them across Devpost, Devfolio and Unstop, and sends a weekly digest by fit and deadline. Never applies for you",
+      "summary_zh": "找出你能参加的线上和线下黑客松，跨 Devpost、Devfolio 和 Unstop 去重，每周按匹配度和截止日期整理成摘要，只收集汇报，从不替你报名",
+      "import": "https://x.ai/bot/IkBIs4eDl8DAzUcb8_Aga",
+      "category": "research-briefings",
+      "tags": [
+        "hackathons",
+        "weekly-digest",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/MathCat0000/status/2135284216585654441",
+      "shelf": "raw"
+    },
+    {
+      "slug": "health-adventure-bot-by-sexta",
+      "name": "Health Adventure Bot by Sexta",
+      "author": {
+        "name": "SextaStrand",
+        "url": "https://x.com/SextaStrand"
+      },
+      "summary": "A guilt-free fantasy RPG game master that turns daily movement, hydration and self-care into a 30-square adventure with d20 boss battles and character art",
+      "summary_zh": "不带负罪感的奇幻跑团主持人，把每天的运动、喝水和自我照顾变成 30 格桌面冒险，有 d20 首领战和定制角色画像",
+      "import": "https://x.ai/bot/lmaGYEkKf9TK7FySUoYCF",
+      "category": "personal-admin",
+      "tags": [
+        "wellness",
+        "rpg",
+        "habits"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/SextaStrand/status/2135240286389322197",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tam-0-finance-assistant-by-tran",
+      "name": "Tâm 0 Finance Assistant by Trần",
+      "author": {
+        "name": "anhttp8",
+        "url": "https://x.com/anhttp8"
+      },
+      "summary": "Vietnamese finance and market analysis assistant with a 7-layer framework that separates verified facts from emotional noise, plus a sourced daily morning brief",
+      "summary_zh": "越南语财经和市场分析助手，用七层视角框架把可验证的事实和情绪噪音分开，每天发送带来源的晨报",
+      "import": "https://x.ai/bot/tpoyhjRbBFx3B59_vHSj2",
+      "category": "finance-ops",
+      "tags": [
+        "finance",
+        "markets",
+        "morning-brief"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/anhttp8/status/2135228997458149784",
+      "shelf": "raw"
+    },
+    {
+      "slug": "expert-claim-prep-assistant-by-blake",
+      "name": "Expert & Claim Prep Assistant by Blake",
+      "author": {
+        "name": "BM5b66",
+        "url": "https://x.com/BM5b66"
+      },
+      "summary": "Preps you for attorney, claim, insurance or contract consults, turning messy notices and records into a scorecard, a numbers sheet and a top-5 question agenda",
+      "summary_zh": "帮你为律师、理赔、保险或合同咨询做准备，把杂乱的通知和财务记录整理成评分表、核实过的数字表和五个重点问题清单",
+      "import": "https://x.ai/bot/QnlWOSJTZCBz1moaXlkqZ",
+      "category": "personal-admin",
+      "tags": [
+        "legal-prep",
+        "insurance",
+        "contracts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-22",
+      "source": "https://x.com/BM5b66/status/2135223066762342643",
+      "shelf": "raw"
     }
   ]
 }

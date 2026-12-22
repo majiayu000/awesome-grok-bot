@@ -999,3 +999,4 @@
 - [Buffet bot by Parker](https://x.ai/bot/Q3KrhA55VGv75ZpY3vstT) - 与巴菲特风格的 AI 致敬机器人聊天，用朴素直白的语言谈投资、商业和人生，内容取自他公开的股东信和访谈. [Parker](https://x.com/DotComParker).
 - [素材价值判断 by 大小姐](https://x.ai/bot/kY_QZ21mNZktablPKlk6E) - 结合你的项目和目标判断链接、截图或长文值不值得看，有用就摘原文说明用在哪，没用就一句话说明原因. [Sukiea1008](https://x.com/Sukiea1008).
 - [Article and Thread Reader by Financial](https://x.ai/bot/UwjX1mSpKiD4WXtXwHv1j) - 阅读你分享的任何文章、X 帖子、长串帖或链接，用希伯来语简短概括并判断是否值得花时间看，标出水文和付费推广. [Financial Education](https://x.com/FinancialEduX).
+- [Hackathon Tracker by Marcello](https://x.ai/bot/IkBIs4eDl8DAzUcb8_Aga) - 找出你能参加的线上和线下黑客松，跨 Devpost、Devfolio 和 Unstop 去重，每周按匹配度和截止日期整理成摘要，只收集汇报，从不替你报名. [MathCat0000](https://x.com/MathCat0000).
