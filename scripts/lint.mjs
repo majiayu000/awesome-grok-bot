@@ -268,10 +268,24 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
     }
   }
 
+  // Verify the rendered table, not matching lines elsewhere in the document.
+  // Its hand-written total is separate from the generated snapshot banner.
+  const chinese = readmeName === "README.zh-CN.md";
+  const header = chinese ? "| 分类 | 收录数 |" : "| Category | Listed |";
+  const total = `| **${chinese ? "合计" : "Total"}** | **${catalog.entries.length}** |`;
+  const tableLines = text.split("\n");
+  const start = tableLines.indexOf(header);
+  const rows = [];
+  for (let i = start + 2; tableLines[i]?.startsWith("|"); i++) rows.push(tableLines[i]);
+  if (start < 0 || tableLines.lastIndexOf(header) !== start ||
+      !/^\|(?:\s*:?-+:?\s*\|){2}$/.test(tableLines[start + 1]) ||
+      rows.length !== Object.keys(CATEGORY_META).length + 1 || rows.at(-1) !== total) {
+    fail(`${readmeName}: expected one category table ending in ${total}`);
+  }
   for (const [category, meta] of Object.entries(CATEGORY_META)) {
     const count = catalog.entries.filter((entry) => entry.category === category).length;
     const row = `| [${meta.heading}](#${meta.anchor}) | ${count} |`;
-    if (!text.includes(row)) fail(`${readmeName}: missing or stale category row: ${row}`);
+    if (!rows.includes(row)) fail(`${readmeName}: missing or stale category row: ${row}`);
   }
   const verified = catalog.entries.filter((entry) => entry.verified).length;
   const status = readmeName === "README.md"
