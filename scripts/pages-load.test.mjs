@@ -11,12 +11,12 @@ const script = page.slice(start + "<script>".length, end);
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
 // Exercise the actual boot, language buttons and filters without opening a share.
-function openPage(language = "en") {
+function openPage(language = "en", clock = {}) {
   const elements = new Map();
   for (const [, id, rest] of page.matchAll(/ id="([^"]+)"([^>]*)>/g)) {
     const events = new Map();
     elements.set(id, {
-      value: "", hidden: /\bhidden\b/.test(rest), style: {}, setAttribute() {}, focus() {},
+      value: "", hidden: /\bhidden\b/.test(rest), style: {}, attributes: {}, setAttribute(k, v) { this.attributes[k] = v; }, focus() {},
       set innerHTML(value) {
         this.markup = value;
         this.textContent = value.replace(/<[^>]+>/g, "");
@@ -44,7 +44,7 @@ function openPage(language = "en") {
     fetch: (url, options) => new Promise((resolve, reject) => {
       requests.push({ url, options, resolve, reject });
     }),
-    clearTimeout() {}, setTimeout(fn) { fn(); },
+    clearTimeout() {}, setTimeout(fn) { fn(); }, ...clock,
   }, { timeout: 1000 });
   return { $, requests, controls, errors };
 }
@@ -352,4 +352,49 @@ test("category links survive a failed load, retry and paginated search results",
   assert.equal($("empty").hidden, false);
   checkLinks();
   assert.equal(requests.length, 2);
+});
+
+test("the filter group can bypass the guide and focus the latest result count", async () => {
+  const controlsHtml = page.slice(page.indexOf('class="controls"'), page.indexOf('id="getting-started"'));
+  assert.match(controlsHtml, /<button type="button"[^>]*id="jumpResults" aria-controls="stats">/);
+  assert.match(controlsHtml, /<div class="filter-actions">\s*<button[^>]+id="clearBtn">Clear<\/button>\s*<button[^>]+id="jumpResults"/);
+  assert.match(page, /\.filter-actions\s*\{[^}]*flex-wrap:\s*wrap/);
+  let callback = null;
+  const { $, requests, controls } = openPage("en", {
+    setTimeout(fn) { callback = fn; return 1; },
+    clearTimeout(id) { if (id === 1) callback = null; },
+  });
+  assert.equal($("stats").attributes.tabindex, "-1");
+  const events = [];
+  controls.offsetHeight = 90;
+  $("stats").focus = (options) => events.push(["focus", options.preventScroll, $("stats").textContent]);
+  $("stats").scrollIntoView = (options) => events.push(["scroll", options.block]);
+  $("jumpResults").fire();
+  assert.equal(controls.hidden, true);
+  assert.deepEqual(events, []);
+  const entries = ["alpha", "beta"].map((name) => ({ name, slug: name, shelf: "raw", category: "finance-ops" }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: 2, entries }) });
+  await tick();
+  assert.equal($("jumpResults").textContent, "Jump to results");
+  $("q").value = "beta";
+  $("q").fire("input");
+  assert.equal(typeof callback, "function");
+  assert.deepEqual(events, []);
+  $("jumpResults").fire();
+  assert.equal(callback, null);
+  assert.deepEqual(events, [["focus", true, "Matches: 1 / 2"], ["scroll", "start"]]);
+  assert.equal($("stats").style.scrollMarginTop, "102px");
+  assert.match($("allGrid").innerHTML, /beta/);
+  assert.doesNotMatch($("allGrid").innerHTML, /alpha/);
+  $("langZh").fire();
+  assert.equal($("jumpResults").textContent, "跳到结果");
+  $("q").value = "not found";
+  $("q").fire("input");
+  callback();
+  controls.offsetHeight = 210;
+  $("jumpResults").fire();
+  assert.equal($("empty").hidden, false);
+  assert.deepEqual(events.slice(2), [["focus", true, "匹配 0 / 2"], ["scroll", "start"]]);
+  assert.equal($("stats").style.scrollMarginTop, "222px");
+  assert.equal(requests.length, 1);
 });
