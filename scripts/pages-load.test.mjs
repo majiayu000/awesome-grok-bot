@@ -34,7 +34,11 @@ function openPage(language = "en", clock = {}) {
     });
   }
   const $ = (id) => elements.get(id);
-  const controls = { hidden: true };
+  const controls = {
+    hidden: true,
+    reserved: /<div class="controls"[^>]*\bdata-reserve\b/.test(page),
+    removeAttribute(name) { if (name === "data-reserve") this.reserved = false; },
+  };
   $("allGrid").innerHTML = "static catalog";
   const requests = [];
   const errors = [];
@@ -422,4 +426,30 @@ test("the footer keeps source links and localizes the community disclosure befor
   assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
   assert.equal($("footerSource").textContent, "来源：");
   assert.equal(requests.length, 2);
+});
+
+test("a failed load frees the initial search space through language changes and retries", async () => {
+  const { $, requests, controls } = openPage();
+  const reservesSpace = () => controls.hidden && (
+    /\.js \.controls\[hidden\]\s*\{\s*display:\s*grid/.test(page) ||
+    (controls.reserved && /\.js \.controls\[hidden\]\[data-reserve\]\s*\{\s*display:\s*grid/.test(page))
+  );
+  assert.match(page, /\.controls\[hidden\]\s*\{\s*display:\s*none/);
+  assert.equal(reservesSpace(), true);
+  requests[0].reject(new Error("offline"));
+  await tick();
+  assert.equal(controls.hidden, true);
+  assert.equal(reservesSpace(), false);
+  $("langZh").fire();
+  $("retryBtn").fire();
+  assert.equal(reservesSpace(), false);
+  requests[1].resolve({ ok: false, status: 503 });
+  await tick();
+  assert.equal(reservesSpace(), false);
+  assert.equal($("allGrid").innerHTML, "static catalog");
+  $("retryBtn").fire();
+  requests[2].resolve({ ok: true, json: async () => ({ entries: [] }) });
+  await tick();
+  assert.equal(controls.hidden, false);
+  assert.equal($("retryBtn").hidden, true);
 });
