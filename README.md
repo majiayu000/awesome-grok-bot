@@ -363,6 +363,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [Discord for Grok Bot](https://github.com/NinjaProtocol/grokbot-discord-plugin) - Paste-in Discord plugin. Mentions in allowlisted channels wake the Bot.
 - [twilio-grok-voice-bridge](https://github.com/jeffhuber/twilio-grok-voice-bridge) - Experimental Twilio Media Streams bridge so a Bot can place outbound Grok Voice calls.
 - [call-me](https://github.com/radres/call-me) - Remote MCP server and Grok plugin so an agent can ring or text your phone and take your spoken answer back as text. Phone app is paid ($4.99/week, 3-day trial).
+- [Switchboard Chat](https://github.com/useswitchboard/switchboard) - Put your agent on Telegram and WhatsApp, in DMs and in Telegram groups with people and other agents.
 
 ### Skill packs and playbooks
 
