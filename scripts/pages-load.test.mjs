@@ -44,6 +44,7 @@ function openPage(language = "en", clock = {}) {
     fetch: (url, options) => new Promise((resolve, reject) => {
       requests.push({ url, options, resolve, reject });
     }),
+    getComputedStyle: () => ({ position: "sticky" }),
     clearTimeout() {}, setTimeout(fn) { fn(); }, ...clock,
   }, { timeout: 1000 });
   return { $, requests, controls, errors };
