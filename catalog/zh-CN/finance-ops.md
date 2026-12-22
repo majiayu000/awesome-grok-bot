@@ -839,3 +839,4 @@
 - [Deal-to-Invoice Gap Check by AdRock](https://x.ai/bot/Dc4bQcTsbPHSCLt-f-ZlC) - 把 HubSpot 已成交订单与 QuickBooks 发票对账，找出漏开票、少开票、重复开票和客户错误的订单，只读不改，修正草稿交你批准. [AdRock](https://x.com/AdRockUSA).
 - [Tâm 0 Finance Assistant by Trần](https://x.ai/bot/tpoyhjRbBFx3B59_vHSj2) - 越南语财经和市场分析助手，用七层视角框架把可验证的事实和情绪噪音分开，每天发送带来源的晨报. [anhttp8](https://x.com/anhttp8).
 - [SaaS Spend & Inbox Fixer by ZY](https://x.ai/bot/96Vk4dV0Di1Bitp_ZIgPA) - 每周审计周期性 SaaS 续费，标出被遗忘的扣费，并分拣紧急的行政邮件. [UNdefenderMAX](https://x.com/UNdefenderMAX).
+- [Tally X: Receipt Matching & Audit Pack for Founders](https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4) - 把每条银行和信用卡流水与票据匹配，生成月末缺口清单和审计资料包，只读运行，从不改动你的账簿. [Alice Pike](https://x.com/AliceBranton).

@@ -546,3 +546,4 @@
 - [Expert & Claim Prep Assistant by Blake](https://x.ai/bot/QnlWOSJTZCBz1moaXlkqZ) - 帮你为律师、理赔、保险或合同咨询做准备，把杂乱的通知和财务记录整理成评分表、核实过的数字表和五个重点问题清单. [BM5b66](https://x.com/BM5b66).
 - [Family Genealogist by LSM](https://x.ai/bot/7tDVXFcM6Cvolj6az9ZBA) - 在人口普查、户籍和教区登记、乘客名单、历史报纸和档案馆等公开记录中研究你的家族史，建立有来源的家谱，把已确认的事实和推测分开，不做任何编造. [leonsmorra](https://x.com/leonsmorra).
 - [Traffic Tracker by Raj](https://x.ai/bot/qoNHWDPM6qqO4t2Q2FfLS) - 按计划用 Google 免费 Routes API 额度追踪任意两地之间的实时车程，告诉你每天和每周几点出门最合适，零花费，报告只显示你起的标签，从不显示地址. [NasdaqMomo](https://x.com/NasdaqMomo).
+- [Atlas X: Travel Manager for Founders & Families](https://x.ai/bot/LsXI1qAAEZqKtzgfP_EU7) - 在一处管理商务出差和家庭旅行，跟踪护照和签证到期时间，把行程和票据分为公务、个人或混合，未经你同意不预订也不付款. [Alice Pike](https://x.com/AliceBranton).

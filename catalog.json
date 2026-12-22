@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -184532,6 +184532,72 @@
       "verified": false,
       "updated": "2026-12-22",
       "source": "https://x.com/NasdaqMomo/status/2135255584660402343",
+      "shelf": "raw"
+    },
+    {
+      "slug": "atlas-x",
+      "name": "Atlas X: Travel Manager for Founders & Families",
+      "author": {
+        "name": "Alice Pike",
+        "url": "https://x.com/AliceBranton"
+      },
+      "summary": "Runs business trips and family travel in one place, tracks passport and visa expiry, and splits costs into business or personal; never books without your OK",
+      "summary_zh": "在一处管理商务出差和家庭旅行，跟踪护照和签证到期时间，把行程和票据分为公务、个人或混合，未经你同意不预订也不付款",
+      "import": "https://x.ai/bot/LsXI1qAAEZqKtzgfP_EU7",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "family",
+        "expenses"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://github.com/majiayu000/awesome-grok-bot/issues/108",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tally-x",
+      "name": "Tally X: Receipt Matching & Audit Pack for Founders",
+      "author": {
+        "name": "Alice Pike",
+        "url": "https://x.com/AliceBranton"
+      },
+      "summary": "Matches every bank and card line to a receipt, then builds a month-end gap list and audit pack. Read-only, so it never posts to your books",
+      "summary_zh": "把每条银行和信用卡流水与票据匹配，生成月末缺口清单和审计资料包，只读运行，从不改动你的账簿",
+      "import": "https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4",
+      "category": "finance-ops",
+      "tags": [
+        "receipts",
+        "audit",
+        "bookkeeping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://github.com/majiayu000/awesome-grok-bot/issues/109",
+      "shelf": "raw"
+    },
+    {
+      "slug": "verity-x",
+      "name": "Verity X",
+      "author": {
+        "name": "Alice Pike",
+        "url": "https://x.com/AliceBranton"
+      },
+      "summary": "Checks your bots' work against the sources you give it and returns PASS, REVISE or BLOCKED for each claim",
+      "summary_zh": "对照你提供的来源检查其他 Bot 的工作成果，对每条结论给出 PASS、REVISE 或 BLOCKED",
+      "import": "https://x.ai/bot/Vs9ph-kySlME12KPVZHk9",
+      "category": "teams-handoffs",
+      "tags": [
+        "review",
+        "verification",
+        "agents"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://github.com/majiayu000/awesome-grok-bot/issues/110",
       "shelf": "raw"
     }
   ]

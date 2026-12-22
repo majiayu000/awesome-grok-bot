@@ -978,3 +978,4 @@
 - [Warden by Ignacio](https://x.ai/bot/nvTei40QxoxG22DWCwVZR) - 盯着你各个机器人的每周用量上限，工作日早上发送报告，并在用量超过 70% 或 85% 时提醒你. [Ignacio](https://x.com/NLupotti).
 - [Bot School by Jim](https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO) - 设计专注单一用途的 Grok Bot，并让每个新机器人参加第一天的 Bot School 入职培训，学习 Grok University 最佳实践和你的团队手册，再通过现场验证的毕业考试. [Jim](https://x.com/tothjames).
 - [Build - Bot Architect by Solon](https://x.ai/bot/uFxcdYnjfMcNvZliO9ECk) - 设计高质量的 Grok Bot，先问几个偏好问题，再创建机器人，要求只做一个职责、一种语气、写明不做什么，也不留下多余的工具. [Solon](https://x.com/thesolonangel).
+- [Verity X](https://x.ai/bot/Vs9ph-kySlME12KPVZHk9) - 对照你提供的来源检查其他 Bot 的工作成果，对每条结论给出 PASS、REVISE 或 BLOCKED. [Alice Pike](https://x.com/AliceBranton).
