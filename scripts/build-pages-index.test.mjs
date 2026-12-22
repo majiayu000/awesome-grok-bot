@@ -89,6 +89,30 @@ test("Pages and repository discovery count verification separately from Featured
   }
 });
 
+test("discovery lists every Markdown volume in both languages and detects stale paths", (t) => {
+  const f = fixture(t);
+  const prefix = "Per-category share lists (Markdown): ";
+  const manifest = (file) => f.read(file).split("\n").find((line) => line.startsWith(prefix));
+  const paths = ["README.md", "README.zh-CN.md"].flatMap((readme) =>
+    [...f.read(readme).matchAll(/\]\((catalog\/(?:en|zh-CN)\/[a-z0-9-]+\.md)\)/g)].map((match) => match[1]));
+  assert.ok(paths.includes("catalog/en/personal-admin-2.md"));
+  assert.ok(paths.includes("catalog/zh-CN/personal-admin-2.md"));
+  const expected = prefix + paths.join(", ");
+  assert.equal(manifest("llms.txt"), expected);
+  assert.equal(manifest("docs/llms.txt"), expected);
+
+  const stale = f.read("llms.txt").replace(", catalog/en/personal-admin-2.md", "");
+  for (const file of ["llms.txt", "docs/llms.txt"]) f.write(file, stale);
+  const check = f.run("--check");
+  assert.equal(check.status, 1);
+  assert.equal(f.read("llms.txt"), stale);
+  assert.equal(f.read("docs/llms.txt"), stale);
+  assert.equal(f.run().status, 0);
+  assert.equal(manifest("llms.txt"), expected);
+  assert.equal(f.read("docs/llms.txt"), f.read("llms.txt"));
+  assert.equal(f.run("--check").status, 0);
+});
+
 test("standalone builds reject a string verification flag before writing", (t) => {
   const f = fixture(t);
   f.write("catalog.json", JSON.stringify({ entries: [{ slug: "fixture", verified: "false" }] }));
