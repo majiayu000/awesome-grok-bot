@@ -286,6 +286,34 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   if (!lines.includes(studioDoors)) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
 }
 
+// apply-shelf generates a separate guide above 80 doors. The README count
+// alone cannot catch a stale row or a same-name link to a different share.
+const doors = catalog.entries.filter((entry) => entry.shelf === "studio-door");
+if (doors.length > 80) {
+  const guide = "docs/studio-doors.md";
+  let text;
+  try {
+    text = readFileSync(join(root, guide), "utf8");
+  } catch {
+    fail(`${guide}: cannot read generated studio guide`);
+  }
+  checkMarkdownSize(guide, text);
+  const lines = text.split(/\r?\n/);
+  const counts = lines.filter((line) => line.startsWith("Generated from "));
+  if (counts.length !== 1 || counts[0] !== `Generated from [catalog.json](../catalog.json). Count: **${doors.length}**.`) {
+    fail(`${guide}: missing or stale studio-door count`);
+  }
+  const rows = lines.filter((line) => line.startsWith("- ["));
+  const unique = new Set(rows);
+  if (rows.length !== doors.length || unique.size !== doors.length) {
+    fail(`${guide}: expected ${doors.length} distinct studio-door rows`);
+  }
+  for (const entry of doors) {
+    const line = `- ${markdownLink(entry.name, entry.import)} - ${punctuate(escapeMarkdownSummary(entry.summary))}`;
+    if (!unique.has(line)) fail(`${guide}: missing or stale studio-door row for ${entry.slug}`);
+  }
+}
+
 const shelfCounts = { featured: 0, solid: 0, "studio-door": 0, aka: 0, raw: 0 };
 for (const entry of catalog.entries) {
   if (!(entry.shelf in shelfCounts)) fail(`catalog.json:${entry.slug}: unexpected shelf ${entry.shelf}`);
