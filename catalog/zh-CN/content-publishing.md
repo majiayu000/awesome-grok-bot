@@ -1220,3 +1220,4 @@
 - [Verse · AI Songwriter by Adam](https://x.ai/bot/kCm4oHDlo-XGf1Sat10IS) - 为 Suno 写原创歌曲和纯音乐，歌词带段落标签，并按你想要的情绪生成风格提示. [Adamdesgns](https://x.com/Adamdesgns).
 - [Stylist by Galatea](https://x.ai/bot/8c-8pwn0uAN8SjlJTdTq9) - 为虚构媒体角色或 AI 人设服务的服装与造型指导，一起设计服装、发型和姿势，每天寻找穿搭灵感，记录你的评价，并把通过的造型交给编剧和渲染环节. [Galatea](https://x.com/Galateaxprnc).
 - [2026年の伸びたポストランキング / 2026 X Top Posts Ranking by ふくぶん(Fukubun)](https://x.ai/bot/nwRXMfzt2ms-b9PlcauA5) - 把你自己 2026 年表现出色的 X 帖子做成 9 比 16 的排名图片，默认按展示量排出原创帖和引用帖的前 10 名，每张图 5 条，可改按点赞排序或取前 5、20、30 名和每月最佳，只读取数据不发帖. [ふくぶん(Fukubun)](https://x.com/FFBuncho).
+- [Social Media Manager (Postory)](https://x.ai/bot/07sw9cIbJCYuuy-O0M2EH) - 由 Postory 开发者发布，需使用付费排期工具 Postory（有 7 天试用），帮你规划一周帖子、复用表现最好的内容、起草回复并在周五出报告，未经你同意不会发布任何内容. [Vadym Petryshyn](https://x.com/vadym_petryshyn).
