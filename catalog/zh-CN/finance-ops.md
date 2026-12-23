@@ -840,3 +840,10 @@
 - [Tâm 0 Finance Assistant by Trần](https://x.ai/bot/tpoyhjRbBFx3B59_vHSj2) - 越南语财经和市场分析助手，用七层视角框架把可验证的事实和情绪噪音分开，每天发送带来源的晨报. [anhttp8](https://x.com/anhttp8).
 - [SaaS Spend & Inbox Fixer by ZY](https://x.ai/bot/96Vk4dV0Di1Bitp_ZIgPA) - 每周审计周期性 SaaS 续费，标出被遗忘的扣费，并分拣紧急的行政邮件. [UNdefenderMAX](https://x.com/UNdefenderMAX).
 - [Tally X: Receipt Matching & Audit Pack for Founders](https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4) - 把每条银行和信用卡流水与票据匹配，生成月末缺口清单和审计资料包，只读运行，从不改动你的账簿. [Alice Pike](https://x.com/AliceBranton).
+- [Torch by CuSurfer](https://x.ai/bot/AMjLYwjJG39PTBSwK664z) - 扫描收据和银行流水，找出遗忘、重复或不必要的周期性账单，每天早上跟进待取消项，只取消你明确同意的项目. [BotPaysMe](https://x.com/BotPaysMe).
+- [LazyBooks Starter (QB Migration) by Jeff](https://x.ai/bot/0-E77nqRdq32I35R2Ml-B) - 给从 QuickBooks 迁出的小企业和手艺人用的 LazyBooks 记账开票助手，提供迁移提示、日历生成发票草稿、信用卡 CSV 导入和每月备份. [Jeff7306](https://x.com/Jeff7306).
+- [Options tracker by FinSh*t](https://x.ai/bot/xTejanJ5P35xo-JWCBRGo) - 面向流动性好的股票和 ETF 的只读期权筛选器，按波动率、delta、财报和流动性规则检查看跌和看涨期权，从不下单. [Big_Fin_Art](https://x.com/Big_Fin_Art).
+- [Tab · Sole-owner money buddy by John](https://x.ai/bot/Z6RjqBJx1LMXTmIfjcFEE) - 给个体经营者的理财伙伴，把每笔支出分成公务或个人并保存理由，维护账本并展示完整资金状况，对银行只读. [bad_decisions](https://x.com/bad_decisions).
+- [Bijbaan Looncheck 2027 by Yair](https://x.ai/bot/LU92sDjfVMDy8jri5rWOb) - 帮荷兰青少年、学生和家长对照 2027 年 1 月 1 日官方最低工资表核对时薪，不提供正式法律意见. [finebutwhy](https://x.com/finebutwhy).
+- [Auto & Lease Check 2027 by Yair](https://x.ai/bot/s-EV6zvpG20DHIiqtQrOJ) - 为司机、租赁车用户、电动车车主和雇主计算荷兰 2027 年 1 月 1 日汽车新规的欧元影响，包括 bijtelling、MRB 和通勤补贴. [finebutwhy](https://x.com/finebutwhy).
+- [Stock Bot by Josh](https://x.ai/bot/0cdOSU1RxO14TRdJZkPJn) - 为你持有或关注的股票、基金和即将上市的 IPO 提供有来源、只讲事实的工作日盘前简报和收盘后回顾，不提供投资建议. [coolbreeze173](https://x.com/coolbreeze173).

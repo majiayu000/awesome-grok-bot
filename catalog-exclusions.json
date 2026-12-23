@@ -198,6 +198,12 @@
       "import": "https://x.ai/bot/HEFeb0h1J42v1cIl0BXue",
       "reason": "unverified_financial_execution",
       "catalog_description": "A same-day options strategist with six intraday call and put setups, starting on paper; live orders need your yes and a pass from a blocking risk gate."
+    },
+    {
+      "slug": "mamo-portfolio-manager-by-carlos",
+      "import": "https://x.ai/bot/FjTJ0MxhmWs3r29LO5c39",
+      "reason": "unverified_financial_execution",
+      "catalog_description": "Build and manage a tokenized stock portfolio on Base with Mamo. Connects Coinbase Wallet, turns your thesis into a basket, watches news, and rebalances."
     }
   ]
 }

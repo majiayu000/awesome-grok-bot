@@ -547,3 +547,9 @@
 - [Family Genealogist by LSM](https://x.ai/bot/7tDVXFcM6Cvolj6az9ZBA) - 在人口普查、户籍和教区登记、乘客名单、历史报纸和档案馆等公开记录中研究你的家族史，建立有来源的家谱，把已确认的事实和推测分开，不做任何编造. [leonsmorra](https://x.com/leonsmorra).
 - [Traffic Tracker by Raj](https://x.ai/bot/qoNHWDPM6qqO4t2Q2FfLS) - 按计划用 Google 免费 Routes API 额度追踪任意两地之间的实时车程，告诉你每天和每周几点出门最合适，零花费，报告只显示你起的标签，从不显示地址. [NasdaqMomo](https://x.com/NasdaqMomo).
 - [Atlas X: Travel Manager for Founders & Families](https://x.ai/bot/LsXI1qAAEZqKtzgfP_EU7) - 在一处管理商务出差和家庭旅行，跟踪护照和签证到期时间，把行程和票据分为公务、个人或混合，未经你同意不预订也不付款. [Alice Pike](https://x.com/AliceBranton).
+- [Lab Assistant by Rob](https://x.ai/bot/tjly40oKpw9az9GxV50hd) - 面向工程和物理课程的实验助手，负责实验前准备、实验中检查、真实数据分析和实验报告反馈，不编造数据. [sia14u](https://x.com/sia14u).
+- [Advolog by Heela](https://x.ai/bot/44yDOsGkRKkzO-XN-dUyx) - 帮你在就医前整理症状、用药和问题，保存什么、与医护团队分享什么都由你决定. [shareyourgold](https://x.com/shareyourgold).
+- [Vignet & Tol Check EU by Yair](https://x.ai/bot/NkTrCVilIrKsK5xSzfJ90) - 欧洲公路旅行过路费助手，帮司机按官方价格只购买需要的 vignette 和通行费，避开中间商加价和罚款. [finebutwhy](https://x.com/finebutwhy).
+- [Tesla Model Y Finder](https://x.ai/bot/tj0NF_THOdAz-6tasfKWD) - 每天扫描 Tesla 库存和主要汽车 listing 网站，找出符合你的配置、预算和半径的新车与二手 Model Y，早上给出候选清单. [buckthepigpen](https://x.com/buckthepigpen).
+- [Karen Bot by omar](https://x.ai/bot/9jmDjpSDqc2_jjRBMdev8) - 处理退款、争议、账单错误和漏送的升级申诉台，维护案件记录、跟踪期限，并起草措辞坚定的邮件供你批准. [fuzz_loop](https://x.com/fuzz_loop).
+- [Fit Father Coach](https://x.ai/bot/G_EY35bjQlQDLB3IwW_qF) - 基于 Lincoln 的 Fit Father 三部曲，用直白方式回答健身、父亲角色和婚姻问题，给忙碌的爸爸讲清原则并给出当天可做的一件事. [flabbytofit99](https://x.com/flabbytofit99).

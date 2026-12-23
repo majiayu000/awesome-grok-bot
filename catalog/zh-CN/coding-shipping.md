@@ -1037,3 +1037,5 @@
 - [Logic Hunter by Martin](https://x.ai/bot/H11QfE0sDJqfp4MJiE62a) - 在攻击者之前找出你的 TypeScript 和 JavaScript 代码里的竞态条件、双重支付、webhook 漏洞和死锁，严格只读. Martin.
 - [Skill Engineer by Varun](https://x.ai/bot/rEN2SEcH3zwR0QV2J9R0J) - 从 GitHub 和 X 上经过验证的 agent 技能出发，为 Grok Build、Claude Code 或 Codex 设计可靠安全的工作流，测试后用图示请你批准，再交付技能文件. Varun.
 - [Rusty by Innerdialogue](https://x.ai/bot/S2tlBZjFhfwRWJ14Rfb1E) - 免费的 Rust 编码搭档，能写最小的地道补丁、带回归测试的根因修复，并按严重程度只读审查 diff，绝不推送到 Git. [Innerdialogue](https://x.com/Innerdialogue).
+- [Orchestrator Bot by Dhruv](https://x.ai/bot/JRnaHjmHFDmslfabmE4aP) - 在聊天里运行 Orchestrator，查看各台电脑和 Orchestrator Cloud 上编码代理的进展，回答它们的问题和审批，并把工作交给各项目的编排器. [illegalcall](https://x.com/illegalcall).
+- [LeaderboardCoup Scanner by Ben](https://x.ai/bot/PzSCLQ2vhbAqdaM-6mEfz) - 只读安全扫描器，检查你的 bot 电脑和已连接的电脑上是否有恶意 skills.sh 软件包和信息窃取木马迹象. [HashCons](https://x.com/HashCons).

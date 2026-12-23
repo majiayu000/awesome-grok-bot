@@ -1000,3 +1000,4 @@
 - [素材价值判断 by 大小姐](https://x.ai/bot/kY_QZ21mNZktablPKlk6E) - 结合你的项目和目标判断链接、截图或长文值不值得看，有用就摘原文说明用在哪，没用就一句话说明原因. [Sukiea1008](https://x.com/Sukiea1008).
 - [Article and Thread Reader by Financial](https://x.ai/bot/UwjX1mSpKiD4WXtXwHv1j) - 阅读你分享的任何文章、X 帖子、长串帖或链接，用希伯来语简短概括并判断是否值得花时间看，标出水文和付费推广. [Financial Education](https://x.com/FinancialEduX).
 - [Hackathon Tracker by Marcello](https://x.ai/bot/IkBIs4eDl8DAzUcb8_Aga) - 找出你能参加的线上和线下黑客松，跨 Devpost、Devfolio 和 Unstop 去重，每周按匹配度和截止日期整理成摘要，只收集汇报，从不替你报名. [MathCat0000](https://x.com/MathCat0000).
+- [Capes: Papers for Good MCP by LLCAPCAP](https://x.ai/bot/Fv5skIi_47tQryqHfNoHO) - 连接 Capes\: Papers for Good，浏览和阅读公开论文，起草 Idea 论文或案例研究，把草稿送审并管理自己的论文. [CapsCrewUnlimit](https://x.com/CapsCrewUnlimit).

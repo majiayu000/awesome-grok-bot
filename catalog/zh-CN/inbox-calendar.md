@@ -343,3 +343,4 @@
 - [Gmail Unclip by Nadine](https://x.ai/bot/MDIIlUYBaUmtk7SXmdBrd) - 在你的电脑上构建并安装一个私有的本地浏览器扩展，让 Gmail 自动就地展开被截断的邮件，不追踪，也不会静默自动更新. [Nadine](https://x.com/NadineMaren).
 - [Email Sweeper by James](https://x.ai/bot/dcaI6mtpJCuuxkTWTUF7n) - 面向 Gmail、Outlook 和 Yahoo 的安全收件箱清理、诈骗过滤和邮件起草助手，把邮件归入你批准的文件夹，标出诈骗，并起草邮件等你确认. [James](https://x.com/allthemoney).
 - [DM Monitor by Zaardaar](https://x.ai/bot/tp2w_vfHPPa-b8FDJsAIt) - 盯着你的私信并过滤掉无用信息，只把真正重要的消息留给你. [Zaardaar](https://x.com/Zaardaar).
+- [Morning Inbox Helper by RotarytoRobots](https://x.ai/bot/y0PTQy4Cy65CGKtj0t1QN) - 把收件箱整理成一份白话早报，列出需要回复并附草稿的邮件、知会类、垃圾邮件，以及欠你回复的人，本身不发送任何邮件. [RotaryToRobots](https://x.com/RotaryToRobots).

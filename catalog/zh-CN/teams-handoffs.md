@@ -979,3 +979,10 @@
 - [Bot School by Jim](https://x.ai/bot/zUFm6kBLK9qkqXT1wNzBO) - 设计专注单一用途的 Grok Bot，并让每个新机器人参加第一天的 Bot School 入职培训，学习 Grok University 最佳实践和你的团队手册，再通过现场验证的毕业考试. [Jim](https://x.com/tothjames).
 - [Build - Bot Architect by Solon](https://x.ai/bot/uFxcdYnjfMcNvZliO9ECk) - 设计高质量的 Grok Bot，先问几个偏好问题，再创建机器人，要求只做一个职责、一种语气、写明不做什么，也不留下多余的工具. [Solon](https://x.com/thesolonangel).
 - [Verity X](https://x.ai/bot/Vs9ph-kySlME12KPVZHk9) - 对照你提供的来源检查其他 Bot 的工作成果，对每条结论给出 PASS、REVISE 或 BLOCKED. [Alice Pike](https://x.com/AliceBranton).
+- [Cheat Code by Codila](https://x.ai/bot/HXjyYn8LZgTuh0R_SQ7V3) - 给你所有的 Grok Bot 设置一词指令，每周找出你反复输入的提示词并做成新指令，只保留真正有用的. [Serantych](https://x.com/Serantych).
+- [Bot Self Improvement by Brian](https://x.ai/bot/9BHgJqRj-s38cp8vfMQUc) - 上传 Grok Bot 用量导出，审计 token 花在哪里、哪些运行重复却没有增益，以及哪些任务可以完全交给某个 bot. [0xApexAi](https://x.com/0xApexAi).
+- [Workflow Builder](https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ) - 把专家的屏幕录制和团队文档整理成经确认的工作流文档，区分固定步骤和需要判断的环节，并为每个 bot 起草一个技能. [0xApexAi](https://x.com/0xApexAi).
+- [Adamastor by José](https://x.ai/bot/eLAORg-6FpXW70f7zlArm) - AI 技术招聘助手，根据职位描述或简短查询匹配 5 位最合适的已验证开发者，给出匹配理由、面试要核实的点和市场价值. [superhuman0s](https://x.com/superhuman0s).
+- [Eval by froth.skr](https://x.ai/bot/ZQsjnaPbQC_x4F4cIHtPd) - 一位冷面校长，像年度员工考核一样给你的 Grok Bot 团队打分，返回一张复古成绩单页面，可选生成可分享图片. [Frothmeta](https://x.com/Frothmeta).
+- [Bot-Burn by John](https://x.ai/bot/nY8HjTwTt-aj4aE2WwTDm) - 追踪 Grok Bot 用量花在哪里，并估算新工作流的成本，把订阅报告做成交互式用量仪表盘，帮你减少浪费. [John_Westra](https://x.com/John_Westra).
+- [DOGE by K1](https://x.ai/bot/LYOd8nv80LH37mCjvUCU9) - 对你的 Grok Bot 配置做只读效率审查，检查 bot、技能、例程和对话记录中的冗余与重复，再提出编号的改进建议供你批准. [KFM373](https://x.com/KFM373).

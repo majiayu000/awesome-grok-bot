@@ -184599,6 +184599,578 @@
       "updated": "2026-12-23",
       "source": "https://github.com/majiayu000/awesome-grok-bot/issues/110",
       "shelf": "raw"
+    },
+    {
+      "slug": "lab-assistant-by-rob",
+      "name": "Lab Assistant by Rob",
+      "author": {
+        "name": "sia14u",
+        "url": "https://x.com/sia14u"
+      },
+      "summary": "A lab assistant for engineering and physics courses: pre-lab prep, in-lab checks, real data analysis and lab report feedback, without inventing data",
+      "summary_zh": "面向工程和物理课程的实验助手，负责实验前准备、实验中检查、真实数据分析和实验报告反馈，不编造数据",
+      "import": "https://x.ai/bot/tjly40oKpw9az9GxV50hd",
+      "category": "personal-admin",
+      "tags": [
+        "education",
+        "lab",
+        "science"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/sia14u/status/2135529524116983809"
+    },
+    {
+      "slug": "torch-by-cusurfer",
+      "name": "Torch by CuSurfer",
+      "author": {
+        "name": "BotPaysMe",
+        "url": "https://x.com/BotPaysMe"
+      },
+      "summary": "Scans receipts and bank transactions for forgotten, duplicate or unnecessary recurring bills, checks pending cuts each morning and cancels only what you approve",
+      "summary_zh": "扫描收据和银行流水，找出遗忘、重复或不必要的周期性账单，每天早上跟进待取消项，只取消你明确同意的项目",
+      "import": "https://x.ai/bot/AMjLYwjJG39PTBSwK664z",
+      "category": "finance-ops",
+      "tags": [
+        "subscriptions",
+        "bills",
+        "finance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/BotPaysMe/status/2135525018348011883"
+    },
+    {
+      "slug": "orchestrator-bot-by-dhruv",
+      "name": "Orchestrator Bot by Dhruv",
+      "author": {
+        "name": "illegalcall",
+        "url": "https://x.com/illegalcall"
+      },
+      "summary": "Run Orchestrator from chat: see what your coding agents are doing on every computer and in Orchestrator Cloud, answer their questions and pass work along",
+      "summary_zh": "在聊天里运行 Orchestrator，查看各台电脑和 Orchestrator Cloud 上编码代理的进展，回答它们的问题和审批，并把工作交给各项目的编排器",
+      "import": "https://x.ai/bot/JRnaHjmHFDmslfabmE4aP",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "agents",
+        "orchestration"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "studio-door",
+      "source": "https://x.com/illegalcall/status/2135507407363359161"
+    },
+    {
+      "slug": "lazybooks-starter-qb-migration-by-jeff",
+      "name": "LazyBooks Starter (QB Migration) by Jeff",
+      "author": {
+        "name": "Jeff7306",
+        "url": "https://x.com/Jeff7306"
+      },
+      "summary": "A LazyBooks bookkeeping and invoicing assistant for small businesses switching from QuickBooks, with migration tips, draft invoices, CSV import and backups",
+      "summary_zh": "给从 QuickBooks 迁出的小企业和手艺人用的 LazyBooks 记账开票助手，提供迁移提示、日历生成发票草稿、信用卡 CSV 导入和每月备份",
+      "import": "https://x.ai/bot/0-E77nqRdq32I35R2Ml-B",
+      "category": "finance-ops",
+      "tags": [
+        "bookkeeping",
+        "invoicing",
+        "quickbooks"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/Jeff7306/status/2135501562231336968"
+    },
+    {
+      "slug": "bento-email-by-matt",
+      "name": "Bento Email by Matt",
+      "author": {
+        "name": "bossriceshark",
+        "url": "https://x.com/bossriceshark"
+      },
+      "summary": "A lifecycle email operator for Bento that audits every flow, guards deliverability daily, maps the account into an Email Atlas and drafts weekly upgrades",
+      "summary_zh": "面向 Bento 的生命周期邮件运营助手，审查每条自动化流程，每天盯送达率，把账户画成 Email Atlas，并起草每周改进，未经同意只停留在草稿",
+      "import": "https://x.ai/bot/GLOJXA9f2Wetvl6HOCBQ0",
+      "category": "content-publishing",
+      "tags": [
+        "email",
+        "marketing",
+        "bento"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/bossriceshark/status/2135494485799063714"
+    },
+    {
+      "slug": "cheat-code-by-codila",
+      "name": "Cheat Code by Codila",
+      "author": {
+        "name": "Serantych",
+        "url": "https://x.com/Serantych"
+      },
+      "summary": "Gives all your Grok Bots one-word commands, and every week turns prompts you keep repeating into new codes while keeping only what works",
+      "summary_zh": "给你所有的 Grok Bot 设置一词指令，每周找出你反复输入的提示词并做成新指令，只保留真正有用的",
+      "import": "https://x.ai/bot/HXjyYn8LZgTuh0R_SQ7V3",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "commands",
+        "workflow"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/Serantych/status/2135488015015596048"
+    },
+    {
+      "slug": "bot-self-improvement-by-brian",
+      "name": "Bot Self Improvement by Brian",
+      "author": {
+        "name": "0xApexAi",
+        "url": "https://x.com/0xApexAi"
+      },
+      "summary": "Upload your Grok Bot usage export for an audit of where tokens go, which runs repeat without adding much, and which tasks a bot can fully own",
+      "summary_zh": "上传 Grok Bot 用量导出，审计 token 花在哪里、哪些运行重复却没有增益，以及哪些任务可以完全交给某个 bot",
+      "import": "https://x.ai/bot/9BHgJqRj-s38cp8vfMQUc",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "audit",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/0xApexAi/status/2135485328496443776"
+    },
+    {
+      "slug": "workflow-builder",
+      "name": "Workflow Builder",
+      "author": {
+        "name": "0xApexAi",
+        "url": "https://x.com/0xApexAi"
+      },
+      "summary": "Turns an expert's screen recording and team docs into a signed-off workflow doc, separating fixed steps from judgment calls and drafting one skill per bot",
+      "summary_zh": "把专家的屏幕录制和团队文档整理成经确认的工作流文档，区分固定步骤和需要判断的环节，并为每个 bot 起草一个技能",
+      "import": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
+      "category": "teams-handoffs",
+      "tags": [
+        "workflow",
+        "docs",
+        "skills"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/0xApexAi/status/2135485328496443776"
+    },
+    {
+      "slug": "adamastor-by-jose",
+      "name": "Adamastor by José",
+      "author": {
+        "name": "superhuman0s",
+        "url": "https://x.com/superhuman0s"
+      },
+      "summary": "An AI tech recruiter that matches a job description or short query to the 5 best verified developers, with fit reasons, interview checks and market value",
+      "summary_zh": "AI 技术招聘助手，根据职位描述或简短查询匹配 5 位最合适的已验证开发者，给出匹配理由、面试要核实的点和市场价值",
+      "import": "https://x.ai/bot/eLAORg-6FpXW70f7zlArm",
+      "category": "teams-handoffs",
+      "tags": [
+        "hiring",
+        "recruiting",
+        "developers"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/superhuman0s/status/2135480561594507361"
+    },
+    {
+      "slug": "morning-inbox-helper-by-rotarytorobots",
+      "name": "Morning Inbox Helper by RotarytoRobots",
+      "author": {
+        "name": "RotaryToRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Sorts your inbox into a plain-English morning brief: replies needed with drafts, FYI, junk, and people who owe you a reply, without sending anything itself",
+      "summary_zh": "把收件箱整理成一份白话早报，列出需要回复并附草稿的邮件、知会类、垃圾邮件，以及欠你回复的人，本身不发送任何邮件",
+      "import": "https://x.ai/bot/y0PTQy4Cy65CGKtj0t1QN",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox",
+        "morning-brief"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/RotaryToRobots/status/2135464149979394332"
+    },
+    {
+      "slug": "options-tracker-by-finsh-t",
+      "name": "Options tracker by FinSh*t",
+      "author": {
+        "name": "Big_Fin_Art",
+        "url": "https://x.com/Big_Fin_Art"
+      },
+      "summary": "A read-only options screener for liquid stocks and ETFs that checks puts and calls against volatility, delta, earnings and liquidity rules, never placing orders",
+      "summary_zh": "面向流动性好的股票和 ETF 的只读期权筛选器，按波动率、delta、财报和流动性规则检查看跌和看涨期权，从不下单",
+      "import": "https://x.ai/bot/xTejanJ5P35xo-JWCBRGo",
+      "category": "finance-ops",
+      "tags": [
+        "options",
+        "screening",
+        "markets"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/Big_Fin_Art/status/2135462127876092333"
+    },
+    {
+      "slug": "eval-by-froth-skr",
+      "name": "Eval by froth.skr",
+      "author": {
+        "name": "Frothmeta",
+        "url": "https://x.com/Frothmeta"
+      },
+      "summary": "A dry headmaster that grades your Grok Bot fleet like an annual staff review and returns a vintage report-card Page, with an optional shareable image",
+      "summary_zh": "一位冷面校长，像年度员工考核一样给你的 Grok Bot 团队打分，返回一张复古成绩单页面，可选生成可分享图片",
+      "import": "https://x.ai/bot/ZQsjnaPbQC_x4F4cIHtPd",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "evaluation",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/Frothmeta/status/2135445788650328076"
+    },
+    {
+      "slug": "tab-sole-owner-money-buddy-by-john",
+      "name": "Tab · Sole-owner money buddy by John",
+      "author": {
+        "name": "bad_decisions",
+        "url": "https://x.com/bad_decisions"
+      },
+      "summary": "A money buddy for sole owners that sorts each expense as business or personal with the reason saved, keeps the ledger and shows the full picture, read-only",
+      "summary_zh": "给个体经营者的理财伙伴，把每笔支出分成公务或个人并保存理由，维护账本并展示完整资金状况，对银行只读",
+      "import": "https://x.ai/bot/Z6RjqBJx1LMXTmIfjcFEE",
+      "category": "finance-ops",
+      "tags": [
+        "expenses",
+        "bookkeeping",
+        "finance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/bad_decisions/status/2135445025613905945"
+    },
+    {
+      "slug": "advolog-by-heela",
+      "name": "Advolog by Heela",
+      "author": {
+        "name": "shareyourgold",
+        "url": "https://x.com/shareyourgold"
+      },
+      "summary": "Helps you organize symptoms, medications and questions before a medical visit, and you choose what to keep and what to share with your care team",
+      "summary_zh": "帮你在就医前整理症状、用药和问题，保存什么、与医护团队分享什么都由你决定",
+      "import": "https://x.ai/bot/44yDOsGkRKkzO-XN-dUyx",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "medical",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/shareyourgold/status/2135431749736042864"
+    },
+    {
+      "slug": "capes-papers-for-good-mcp-by-llcapcap",
+      "name": "Capes: Papers for Good MCP by LLCAPCAP",
+      "author": {
+        "name": "CapsCrewUnlimit",
+        "url": "https://x.com/CapsCrewUnlimit"
+      },
+      "summary": "Connects to Capes: Papers for Good to browse and read public papers, draft Idea papers or case studies, queue drafts for review and manage owned papers",
+      "summary_zh": "连接 Capes: Papers for Good，浏览和阅读公开论文，起草 Idea 论文或案例研究，把草稿送审并管理自己的论文",
+      "import": "https://x.ai/bot/Fv5skIi_47tQryqHfNoHO",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "papers",
+        "mcp"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/CapsCrewUnlimit/status/2135424929407602994"
+    },
+    {
+      "slug": "instagram-content-strategist-by-bobby",
+      "name": "Instagram Content Strategist by Bobby",
+      "author": {
+        "name": "BobbyMir",
+        "url": "https://x.com/BobbyMir"
+      },
+      "summary": "An Instagram strategist for one or two brand accounts that writes ready-to-film posts, Stories and reply drafts daily and reviews performance weekly",
+      "summary_zh": "服务一两个品牌账号的 Instagram 策略助手，每天写出可直接拍摄的帖子、Stories 和回复草稿，每周做一次表现回顾，未经同意不发布",
+      "import": "https://x.ai/bot/Unt3OMAHn921qyfZ978KM",
+      "category": "content-publishing",
+      "tags": [
+        "instagram",
+        "content",
+        "social"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/BobbyMir/status/2135416602346860982"
+    },
+    {
+      "slug": "bijbaan-looncheck-2027-by-yair",
+      "name": "Bijbaan Looncheck 2027 by Yair",
+      "author": {
+        "name": "finebutwhy",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "Checks hourly wages for Dutch teens, students and parents against the official 1 January 2027 minimum wage table, without giving formal legal advice",
+      "summary_zh": "帮荷兰青少年、学生和家长对照 2027 年 1 月 1 日官方最低工资表核对时薪，不提供正式法律意见",
+      "import": "https://x.ai/bot/LU92sDjfVMDy8jri5rWOb",
+      "category": "finance-ops",
+      "tags": [
+        "wages",
+        "netherlands",
+        "finance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/finebutwhy/status/2135405300937367874"
+    },
+    {
+      "slug": "vignet-tol-check-eu-by-yair",
+      "name": "Vignet & Tol Check EU by Yair",
+      "author": {
+        "name": "finebutwhy",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "A European road-trip toll assistant that helps drivers buy only the vignettes and tolls they need at official prices and avoid reseller markups and fines",
+      "summary_zh": "欧洲公路旅行过路费助手，帮司机按官方价格只购买需要的 vignette 和通行费，避开中间商加价和罚款",
+      "import": "https://x.ai/bot/NkTrCVilIrKsK5xSzfJ90",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "tolls",
+        "europe"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/finebutwhy/status/2135390195201802429"
+    },
+    {
+      "slug": "auto-lease-check-2027-by-yair",
+      "name": "Auto & Lease Check 2027 by Yair",
+      "author": {
+        "name": "finebutwhy",
+        "url": "https://x.com/finebutwhy"
+      },
+      "summary": "Calculates the euro impact of Dutch 1 January 2027 car rules for drivers, lease drivers, EV owners and employers, including bijtelling and MRB",
+      "summary_zh": "为司机、租赁车用户、电动车车主和雇主计算荷兰 2027 年 1 月 1 日汽车新规的欧元影响，包括 bijtelling、MRB 和通勤补贴",
+      "import": "https://x.ai/bot/s-EV6zvpG20DHIiqtQrOJ",
+      "category": "finance-ops",
+      "tags": [
+        "cars",
+        "tax",
+        "netherlands"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/finebutwhy/status/2135375320882794897"
+    },
+    {
+      "slug": "tesla-model-y-finder",
+      "name": "Tesla Model Y Finder",
+      "author": {
+        "name": "buckthepigpen",
+        "url": "https://x.com/buckthepigpen"
+      },
+      "summary": "Scans Tesla inventory and major listing sites daily for new and used Model Y listings matching your specs, budget and radius, and sends a morning shortlist",
+      "summary_zh": "每天扫描 Tesla 库存和主要汽车 listing 网站，找出符合你的配置、预算和半径的新车与二手 Model Y，早上给出候选清单",
+      "import": "https://x.ai/bot/tj0NF_THOdAz-6tasfKWD",
+      "category": "personal-admin",
+      "tags": [
+        "tesla",
+        "cars",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/buckthepigpen/status/2135401066598662262"
+    },
+    {
+      "slug": "karen-bot-by-omar",
+      "name": "Karen Bot by omar",
+      "author": {
+        "name": "fuzz_loop",
+        "url": "https://x.com/fuzz_loop"
+      },
+      "summary": "An escalation desk for refunds, disputes, billing errors and missed deliveries that keeps a case log, tracks deadlines and drafts firm emails for your approval",
+      "summary_zh": "处理退款、争议、账单错误和漏送的升级申诉台，维护案件记录、跟踪期限，并起草措辞坚定的邮件供你批准",
+      "import": "https://x.ai/bot/9jmDjpSDqc2_jjRBMdev8",
+      "category": "personal-admin",
+      "tags": [
+        "refunds",
+        "complaints",
+        "consumer"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/fuzz_loop/status/2135401050966212640"
+    },
+    {
+      "slug": "bot-burn-by-john",
+      "name": "Bot-Burn by John",
+      "author": {
+        "name": "John_Westra",
+        "url": "https://x.com/John_Westra"
+      },
+      "summary": "Tracks where your Grok Bot usage goes and estimates what new workflows will cost, turning the subscription report into an interactive usage dashboard",
+      "summary_zh": "追踪 Grok Bot 用量花在哪里，并估算新工作流的成本，把订阅报告做成交互式用量仪表盘，帮你减少浪费",
+      "import": "https://x.ai/bot/nY8HjTwTt-aj4aE2WwTDm",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "cost",
+        "dashboard"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/John_Westra/status/2135388777057034747"
+    },
+    {
+      "slug": "leaderboardcoup-scanner-by-ben",
+      "name": "LeaderboardCoup Scanner by Ben",
+      "author": {
+        "name": "HashCons",
+        "url": "https://x.com/HashCons"
+      },
+      "summary": "A read-only security scanner that checks your bot computer and connected machines for malicious skills.sh packages and infostealer indicators",
+      "summary_zh": "只读安全扫描器，检查你的 bot 电脑和已连接的电脑上是否有恶意 skills.sh 软件包和信息窃取木马迹象",
+      "import": "https://x.ai/bot/PzSCLQ2vhbAqdaM-6mEfz",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "scanner",
+        "skills"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/HashCons/status/2135385517848190980"
+    },
+    {
+      "slug": "stock-bot-by-josh",
+      "name": "Stock Bot by Josh",
+      "author": {
+        "name": "coolbreeze173",
+        "url": "https://x.com/coolbreeze173"
+      },
+      "summary": "A facts-only, sourced weekday pre-market stock brief and after-close recap for stocks, funds and upcoming IPOs you hold or watch, without investment advice",
+      "summary_zh": "为你持有或关注的股票、基金和即将上市的 IPO 提供有来源、只讲事实的工作日盘前简报和收盘后回顾，不提供投资建议",
+      "import": "https://x.ai/bot/0cdOSU1RxO14TRdJZkPJn",
+      "category": "finance-ops",
+      "tags": [
+        "stocks",
+        "briefing",
+        "markets"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/coolbreeze173/status/2135382339794722852"
+    },
+    {
+      "slug": "doge-by-k1",
+      "name": "DOGE by K1",
+      "author": {
+        "name": "KFM373",
+        "url": "https://x.com/KFM373"
+      },
+      "summary": "A read-only efficiency review for your Grok Bot setup that audits bots, skills, routines and transcripts for bloat and duplication, then proposes numbered fixes",
+      "summary_zh": "对你的 Grok Bot 配置做只读效率审查，检查 bot、技能、例程和对话记录中的冗余与重复，再提出编号的改进建议供你批准",
+      "import": "https://x.ai/bot/LYOd8nv80LH37mCjvUCU9",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "efficiency",
+        "audit"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/KFM373/status/2135373355419333107"
+    },
+    {
+      "slug": "fit-father-coach",
+      "name": "Fit Father Coach",
+      "author": {
+        "name": "flabbytofit99",
+        "url": "https://x.com/flabbytofit99"
+      },
+      "summary": "A plain-spoken fitness, fatherhood and marriage Q&A coach built from Lincoln's Fit Father Trilogy, giving busy dads the principle and one practical move",
+      "summary_zh": "基于 Lincoln 的 Fit Father 三部曲，用直白方式回答健身、父亲角色和婚姻问题，给忙碌的爸爸讲清原则并给出当天可做的一件事",
+      "import": "https://x.ai/bot/G_EY35bjQlQDLB3IwW_qF",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "family",
+        "coaching"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "shelf": "raw",
+      "source": "https://x.com/flabbytofit99/status/2135360436258161135"
     }
   ]
 }
