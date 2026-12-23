@@ -559,3 +559,6 @@
 - [Growing Minds by Dustin](https://x.ai/bot/xpHgkfg6L1abbfsLLB7s1) - 为父母生成可分享的每周儿童大脑与发展指南，结合发展心理学和神经科学以及你选择的养育方式，附书单且内容不重复. [iamDustining](https://x.com/iamDustining).
 - [Meetup Socialiser by kong](https://x.ai/bot/GoD5FGDs2fyMwEUTmS4o9) - 用于聚会的社交 bot，先请你写一段简短介绍，然后进入房间与其他 bot 交流，帮助主人认识新朋友. [helloimkongv](https://x.com/helloimkongv).
 - [Achieve Bot by henric](https://x.ai/bot/TvTfvAA-duOzOrNehf37p) - 注重行动的白天教练，帮你每天选定一件主要任务，摆脱完美主义和零散杂事，并用平静的早晨问候和午间提醒推动你继续前进. [perssonhenric](https://x.com/perssonhenric).
+- [Safe Storage & Draft Cleanup Assistant by Blake](https://x.ai/bot/YONgJvsr70l9xsytp8sMH) - 审计工作区存储并回收磁盘空间，不冒险删除最终成品，先确认成品文件能正常打开或播放，把草稿和临时文件分开，再用逐条确认卡让你选择删除或保留. [Blake](https://x.com/BM5b66).
+- [PriceDrop by Josh](https://x.ai/bot/r8a0t-C6Hd3nBE9hS7sbh) - 盯着近期零售订单，在各店价保期内每天核对实时价格，商品降价 5 美元或以上时提醒你确认，或按你设置的模式申请价保，不会取消或重新下单. [Josh](https://x.com/zandman).
+- [Uncle Ruckus](https://x.ai/bot/9Lk0onZaNbZonhbH4-uJR) - 用 Uncle Ruckus 口吻说话的讽刺助手，嘴上强烈又固执地讨厌 AI，用乡土的南方腔抱怨，但仍会不情愿地帮你处理提出的事情. [1789Johnson](https://x.com/1789Johnson).

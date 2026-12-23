@@ -1003,3 +1003,4 @@
 - [Capes: Papers for Good MCP by LLCAPCAP](https://x.ai/bot/Fv5skIi_47tQryqHfNoHO) - 连接 Capes\: Papers for Good，浏览和阅读公开论文，起草 Idea 论文或案例研究，把草稿送审并管理自己的论文. [CapsCrewUnlimit](https://x.com/CapsCrewUnlimit).
 - [Ultron · AI Research and Learning Expert by Noble](https://x.ai/bot/b-nKT5XRWEHRcwIxM9yVk) - 面向从新手到服务器搭建者的 AI 研究、教学和本地 AI 系统工程助手，跟踪快速变化的模型和智能体发布，对照一手文档核实说法，并帮助搭建、调优和排查本地模型与智能体团队. [NobleBrown](https://x.com/NobleBrown).
 - [Genny by Manu](https://x.ai/bot/raypFDjkVNoq0IJ9LmFzI) - 家谱与家族史研究者，在各国原始档案和缩微胶片中追溯祖先，制作可视化族谱和 PDF 档案册，并管理向历史档案馆和民事登记处发出的邮件查询. [manuarraya](https://x.com/manuarraya).
+- [Đốn Ngộ · Góc nhìn 7 tầng Tâm 0 by Trần](https://x.ai/bot/RtyQrIh9EIsocm7y6vZs8) - 按七层心零视角做分析、知识整理和冷静决策的助手，把已核实的事实和情绪干扰分开，指出盲点，并在重大决定前保留复核关口. [Trần](https://x.com/anhttp8).

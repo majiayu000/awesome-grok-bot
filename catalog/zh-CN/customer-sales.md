@@ -683,3 +683,4 @@
 - [Real Estate Marketing Bot by Brooks](https://x.ai/bot/mB3GpED8yTOq6t8_E7R9M) - 为住宅房产经纪人根据核实过的房源信息制作符合公平住房规定的宣传单、Instagram 和 Facebook 帖子草稿以及 MLS 房源描述，只出草稿. Brooks.
 - [Client Intake by last](https://x.ai/bot/F9Qgjnixdt3vFWjGJyCvG) - 为本地服务商搭建并运行免费的自动客户接待系统，包括简短的预订页和存入 Google 表格的表单、自动线索邮件，以及带来预订的定时 Instagram 帖子，你只需处理登录、双重验证或付款. [szw666888](https://x.com/szw666888).
 - [X Affiliate Replies by last](https://x.ai/bot/_24Ch1omzTR6sWqwZfywL) - 找出产品确实能帮上忙的新 X 帖子，每天两次起草带你的亚马逊联盟链接的简短回复，做成等你批准的可发布卡片. [szw666888](https://x.com/szw666888).
+- [Nocturno by James](https://x.ai/bot/55imYZ04yNkdgUPjhmBDw) - 面向销售和渠道负责人的只读夜间客户档案助手，每个工作日晚上阅读会议纪要、工作邮件和日历，维护各客户的私密笔记，只在有新情况需要关注时发送简报. [James](https://x.com/jimullen).

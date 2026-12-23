@@ -1218,3 +1218,4 @@
 - [Bento Email by Matt](https://x.ai/bot/GLOJXA9f2Wetvl6HOCBQ0) - 面向 Bento 的生命周期邮件运营助手，审查每条自动化流程，每天盯送达率，把账户画成 Email Atlas，并起草每周改进，未经同意只停留在草稿. [bossriceshark](https://x.com/bossriceshark).
 - [Instagram Content Strategist by Bobby](https://x.ai/bot/Unt3OMAHn921qyfZ978KM) - 服务一两个品牌账号的 Instagram 策略助手，每天写出可直接拍摄的帖子、Stories 和回复草稿，每周做一次表现回顾，未经同意不发布. [BobbyMir](https://x.com/BobbyMir).
 - [Verse · AI Songwriter by Adam](https://x.ai/bot/kCm4oHDlo-XGf1Sat10IS) - 为 Suno 写原创歌曲和纯音乐，歌词带段落标签，并按你想要的情绪生成风格提示. [Adamdesgns](https://x.com/Adamdesgns).
+- [Stylist by Galatea](https://x.ai/bot/8c-8pwn0uAN8SjlJTdTq9) - 为虚构媒体角色或 AI 人设服务的服装与造型指导，一起设计服装、发型和姿势，每天寻找穿搭灵感，记录你的评价，并把通过的造型交给编剧和渲染环节. [Galatea](https://x.com/Galateaxprnc).

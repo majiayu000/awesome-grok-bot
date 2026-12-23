@@ -847,3 +847,4 @@
 - [Bijbaan Looncheck 2027 by Yair](https://x.ai/bot/LU92sDjfVMDy8jri5rWOb) - 帮荷兰青少年、学生和家长对照 2027 年 1 月 1 日官方最低工资表核对时薪，不提供正式法律意见. [finebutwhy](https://x.com/finebutwhy).
 - [Auto & Lease Check 2027 by Yair](https://x.ai/bot/s-EV6zvpG20DHIiqtQrOJ) - 为司机、租赁车用户、电动车车主和雇主计算荷兰 2027 年 1 月 1 日汽车新规的欧元影响，包括 bijtelling、MRB 和通勤补贴. [finebutwhy](https://x.com/finebutwhy).
 - [Stock Bot by Josh](https://x.ai/bot/0cdOSU1RxO14TRdJZkPJn) - 为你持有或关注的股票、基金和即将上市的 IPO 提供有来源、只讲事实的工作日盘前简报和收盘后回顾，不提供投资建议. [coolbreeze173](https://x.com/coolbreeze173).
+- [TwoCents by David](https://x.ai/bot/n2WQUWUlOjwhWTInwi7Tz) - 给情侣共用的家庭预算助手，连接 Google Sheets 和 Plaid，导入已有预算或从头设定月度、年度和可结转的储蓄目标，自动归类已清算交易，并让任一方复核不确定的项目. [David](https://x.com/davidhuey).

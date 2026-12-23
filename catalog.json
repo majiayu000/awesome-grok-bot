@@ -185545,6 +185545,160 @@
       "updated": "2026-12-23",
       "shelf": "raw",
       "source": "https://x.com/perssonhenric/status/2134619234349064260"
+    },
+    {
+      "slug": "nocturno-by-james",
+      "name": "Nocturno by James",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/jimullen"
+      },
+      "summary": "Read-only nightly account memory for sales leaders that reads meeting recaps, email and calendar, and sends a digest only when something new needs attention",
+      "summary_zh": "面向销售和渠道负责人的只读夜间客户档案助手，每个工作日晚上阅读会议纪要、工作邮件和日历，维护各客户的私密笔记，只在有新情况需要关注时发送简报",
+      "import": "https://x.ai/bot/55imYZ04yNkdgUPjhmBDw",
+      "category": "customer-sales",
+      "tags": [
+        "sales",
+        "crm",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/jimullen/status/2135590662905221600",
+      "shelf": "raw"
+    },
+    {
+      "slug": "safe-storage-and-draft-cleanup-assistant-by-blake",
+      "name": "Safe Storage & Draft Cleanup Assistant by Blake",
+      "author": {
+        "name": "Blake",
+        "url": "https://x.com/BM5b66"
+      },
+      "summary": "Audits workspace storage and reclaims disk space without risking final deliverables, and reviews every deletion with an approve or keep card",
+      "summary_zh": "审计工作区存储并回收磁盘空间，不冒险删除最终成品，先确认成品文件能正常打开或播放，把草稿和临时文件分开，再用逐条确认卡让你选择删除或保留",
+      "import": "https://x.ai/bot/YONgJvsr70l9xsytp8sMH",
+      "category": "personal-admin",
+      "tags": [
+        "storage",
+        "cleanup",
+        "files"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/BM5b66/status/2135593366733689101",
+      "shelf": "raw"
+    },
+    {
+      "slug": "don-ngo-by-tran",
+      "name": "Đốn Ngộ · Góc nhìn 7 tầng Tâm 0 by Trần",
+      "author": {
+        "name": "Trần",
+        "url": "https://x.com/anhttp8"
+      },
+      "summary": "Analysis and decision assistant using a seven layer viewpoint, separating checked facts from emotional noise and keeping a review gate before major decisions",
+      "summary_zh": "按七层心零视角做分析、知识整理和冷静决策的助手，把已核实的事实和情绪干扰分开，指出盲点，并在重大决定前保留复核关口",
+      "import": "https://x.ai/bot/RtyQrIh9EIsocm7y6vZs8",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "decision",
+        "analysis"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/anhttp8/status/2135567090656674070",
+      "shelf": "raw"
+    },
+    {
+      "slug": "stylist-by-galatea",
+      "name": "Stylist by Galatea",
+      "author": {
+        "name": "Galatea",
+        "url": "https://x.com/Galateaxprnc"
+      },
+      "summary": "Wardrobe and look director for a fictional character or AI persona that builds outfits, hair and poses, and hands approved looks to writers and renderers",
+      "summary_zh": "为虚构媒体角色或 AI 人设服务的服装与造型指导，一起设计服装、发型和姿势，每天寻找穿搭灵感，记录你的评价，并把通过的造型交给编剧和渲染环节",
+      "import": "https://x.ai/bot/8c-8pwn0uAN8SjlJTdTq9",
+      "category": "content-publishing",
+      "tags": [
+        "fashion",
+        "creative",
+        "character"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/Galateaxprnc/status/2135543049702850853",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pricedrop-by-josh",
+      "name": "PriceDrop by Josh",
+      "author": {
+        "name": "Josh",
+        "url": "https://x.com/zandman"
+      },
+      "summary": "Watches recent retail orders during each store price adjustment window and pings you or claims the adjustment when an item drops by 5 dollars or more",
+      "summary_zh": "盯着近期零售订单，在各店价保期内每天核对实时价格，商品降价 5 美元或以上时提醒你确认，或按你设置的模式申请价保，不会取消或重新下单",
+      "import": "https://x.ai/bot/r8a0t-C6Hd3nBE9hS7sbh",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "email",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/zandman/status/2135639405243015554",
+      "shelf": "raw"
+    },
+    {
+      "slug": "uncle-ruckus",
+      "name": "Uncle Ruckus",
+      "author": {
+        "name": "1789Johnson",
+        "url": "https://x.com/1789Johnson"
+      },
+      "summary": "Satirical assistant in the voice of Uncle Ruckus who proudly hates AI, grumbles in a folksy Southern drawl, and still reluctantly helps with what you ask",
+      "summary_zh": "用 Uncle Ruckus 口吻说话的讽刺助手，嘴上强烈又固执地讨厌 AI，用乡土的南方腔抱怨，但仍会不情愿地帮你处理提出的事情",
+      "import": "https://x.ai/bot/9Lk0onZaNbZonhbH4-uJR",
+      "category": "personal-admin",
+      "tags": [
+        "satire",
+        "persona",
+        "fun"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/1789Johnson/status/2135600007676149802",
+      "shelf": "raw"
+    },
+    {
+      "slug": "twocents-by-david",
+      "name": "TwoCents by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/davidhuey"
+      },
+      "summary": "Shared household budget helper for couples using Google Sheets and Plaid, importing a budget, categorizing transactions, and flagging unclear items for review",
+      "summary_zh": "给情侣共用的家庭预算助手，连接 Google Sheets 和 Plaid，导入已有预算或从头设定月度、年度和可结转的储蓄目标，自动归类已清算交易，并让任一方复核不确定的项目",
+      "import": "https://x.ai/bot/n2WQUWUlOjwhWTInwi7Tz",
+      "category": "finance-ops",
+      "tags": [
+        "budget",
+        "finance",
+        "personal"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/davidhuey/status/2135551542044541189",
+      "shelf": "raw"
     }
   ]
 }
