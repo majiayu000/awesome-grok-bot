@@ -1042,3 +1042,4 @@
 - [Crust by 8](https://x.ai/bot/ndRfSS3Jj4l3F8qHm-5KO) - 为 Solizardking/Crust 编译 .crust 目标，一次运行固定版本的本地 CTC1 Rust/LiteSVM 预览和可选的 Lean 精确 ELF 检查，并连接其他 Crust bot 和 GitHub. [0rdlibrary](https://x.com/0rdlibrary).
 - [Paper to Playbook by ZY](https://x.ai/bot/eXUI6fwEyeGDJb3K6R_Bz) - 把公开机器学习论文中的一个论点变成一分钟实现课，并附最小可运行检查，适合想先验证论文想法再动手的 AI 工程师. [UNdefenderMAX](https://x.com/UNdefenderMAX).
 - [slop inspector by Tray](https://x.ai/bot/8ojgzhZg-80apo5eNGT3z) - 只读的代码顾问，检查项目的代码健康度和 AI 生成的劣质代码，用平常的话解释代码，并为编码智能体写简报和检查项，只在你要求时运行. [creatortray](https://x.com/creatortray).
+- [テンプレートメーカー / Grok Bot Template Maker by ふくぶん(Fukubun)](https://x.ai/bot/bK-oL0BBYzKnVIh6a_dA8) - 根据你描述的想法制作专用机器人和它的共享模板，准备好步骤技能和首次对话，并生成一份成果样例. [ふくぶん(Fukubun)](https://x.com/FFBuncho).

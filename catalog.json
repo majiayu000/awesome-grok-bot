@@ -185699,6 +185699,52 @@
       "updated": "2026-12-23",
       "source": "https://x.com/davidhuey/status/2135551542044541189",
       "shelf": "raw"
+    },
+    {
+      "slug": "x-top-posts-ranking-2026-by-fukubun",
+      "name": "2026年の伸びたポストランキング / 2026 X Top Posts Ranking by ふくぶん(Fukubun)",
+      "author": {
+        "name": "ふくぶん(Fukubun)",
+        "url": "https://x.com/FFBuncho"
+      },
+      "summary": "Makes 9:16 ranking images of your top X posts from 2026, defaults to the top 10 by impressions, with likes order, other top counts and monthly bests, read-only",
+      "summary_zh": "把你自己 2026 年表现出色的 X 帖子做成 9 比 16 的排名图片，默认按展示量排出原创帖和引用帖的前 10 名，每张图 5 条，可改按点赞排序或取前 5、20、30 名和每月最佳，只读取数据不发帖",
+      "import": "https://x.ai/bot/nwRXMfzt2ms-b9PlcauA5",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "ranking",
+        "images",
+        "recap"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/FFBuncho/status/2135706719833690240",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-bot-template-maker-by-fukubun",
+      "name": "テンプレートメーカー / Grok Bot Template Maker by ふくぶん(Fukubun)",
+      "author": {
+        "name": "ふくぶん(Fukubun)",
+        "url": "https://x.com/FFBuncho"
+      },
+      "summary": "Builds a dedicated bot and its shareable template from your idea, with a procedure skill, a first conversation and a sample output",
+      "summary_zh": "根据你描述的想法制作专用机器人和它的共享模板，准备好步骤技能和首次对话，并生成一份成果样例",
+      "import": "https://x.ai/bot/bK-oL0BBYzKnVIh6a_dA8",
+      "category": "coding-shipping",
+      "tags": [
+        "grok-bot",
+        "templates",
+        "builder",
+        "meta-bot"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-23",
+      "source": "https://x.com/FFBuncho/status/2135679152636440770",
+      "shelf": "raw"
     }
   ]
 }

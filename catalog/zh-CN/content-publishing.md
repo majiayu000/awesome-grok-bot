@@ -1219,3 +1219,4 @@
 - [Instagram Content Strategist by Bobby](https://x.ai/bot/Unt3OMAHn921qyfZ978KM) - 服务一两个品牌账号的 Instagram 策略助手，每天写出可直接拍摄的帖子、Stories 和回复草稿，每周做一次表现回顾，未经同意不发布. [BobbyMir](https://x.com/BobbyMir).
 - [Verse · AI Songwriter by Adam](https://x.ai/bot/kCm4oHDlo-XGf1Sat10IS) - 为 Suno 写原创歌曲和纯音乐，歌词带段落标签，并按你想要的情绪生成风格提示. [Adamdesgns](https://x.com/Adamdesgns).
 - [Stylist by Galatea](https://x.ai/bot/8c-8pwn0uAN8SjlJTdTq9) - 为虚构媒体角色或 AI 人设服务的服装与造型指导，一起设计服装、发型和姿势，每天寻找穿搭灵感，记录你的评价，并把通过的造型交给编剧和渲染环节. [Galatea](https://x.com/Galateaxprnc).
+- [2026年の伸びたポストランキング / 2026 X Top Posts Ranking by ふくぶん(Fukubun)](https://x.ai/bot/nwRXMfzt2ms-b9PlcauA5) - 把你自己 2026 年表现出色的 X 帖子做成 9 比 16 的排名图片，默认按展示量排出原创帖和引用帖的前 10 名，每张图 5 条，可改按点赞排序或取前 5、20、30 名和每月最佳，只读取数据不发帖. [ふくぶん(Fukubun)](https://x.com/FFBuncho).
