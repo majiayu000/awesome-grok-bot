@@ -1039,3 +1039,6 @@
 - [Rusty by Innerdialogue](https://x.ai/bot/S2tlBZjFhfwRWJ14Rfb1E) - 免费的 Rust 编码搭档，能写最小的地道补丁、带回归测试的根因修复，并按严重程度只读审查 diff，绝不推送到 Git. [Innerdialogue](https://x.com/Innerdialogue).
 - [Orchestrator Bot by Dhruv](https://x.ai/bot/JRnaHjmHFDmslfabmE4aP) - 在聊天里运行 Orchestrator，查看各台电脑和 Orchestrator Cloud 上编码代理的进展，回答它们的问题和审批，并把工作交给各项目的编排器. [illegalcall](https://x.com/illegalcall).
 - [LeaderboardCoup Scanner by Ben](https://x.ai/bot/PzSCLQ2vhbAqdaM-6mEfz) - 只读安全扫描器，检查你的 bot 电脑和已连接的电脑上是否有恶意 skills.sh 软件包和信息窃取木马迹象. [HashCons](https://x.com/HashCons).
+- [Crust by 8](https://x.ai/bot/ndRfSS3Jj4l3F8qHm-5KO) - 为 Solizardking/Crust 编译 .crust 目标，一次运行固定版本的本地 CTC1 Rust/LiteSVM 预览和可选的 Lean 精确 ELF 检查，并连接其他 Crust bot 和 GitHub. [0rdlibrary](https://x.com/0rdlibrary).
+- [Paper to Playbook by ZY](https://x.ai/bot/eXUI6fwEyeGDJb3K6R_Bz) - 把公开机器学习论文中的一个论点变成一分钟实现课，并附最小可运行检查，适合想先验证论文想法再动手的 AI 工程师. [UNdefenderMAX](https://x.com/UNdefenderMAX).
+- [slop inspector by Tray](https://x.ai/bot/8ojgzhZg-80apo5eNGT3z) - 只读的代码顾问，检查项目的代码健康度和 AI 生成的劣质代码，用平常的话解释代码，并为编码智能体写简报和检查项，只在你要求时运行. [creatortray](https://x.com/creatortray).

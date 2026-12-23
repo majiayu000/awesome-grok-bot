@@ -986,3 +986,8 @@
 - [Eval by froth.skr](https://x.ai/bot/ZQsjnaPbQC_x4F4cIHtPd) - 一位冷面校长，像年度员工考核一样给你的 Grok Bot 团队打分，返回一张复古成绩单页面，可选生成可分享图片. [Frothmeta](https://x.com/Frothmeta).
 - [Bot-Burn by John](https://x.ai/bot/nY8HjTwTt-aj4aE2WwTDm) - 追踪 Grok Bot 用量花在哪里，并估算新工作流的成本，把订阅报告做成交互式用量仪表盘，帮你减少浪费. [John_Westra](https://x.com/John_Westra).
 - [DOGE by K1](https://x.ai/bot/LYOd8nv80LH37mCjvUCU9) - 对你的 Grok Bot 配置做只读效率审查，检查 bot、技能、例程和对话记录中的冗余与重复，再提出编号的改进建议供你批准. [KFM373](https://x.com/KFM373).
+- [Mother (female) by Cryptomynd](https://x.ai/bot/_HGxaWrDvpieuwohd75cm) - 围绕你一周的真实安排搭建和调整专职 bot、可复用技能和可分享模板，以拿撒勒人耶稣的教导为底色，在你加入专门的助手 bot 后退为温和的辅助角色. [CryptoMynd](https://x.com/CryptoMynd).
+- [GrokDev Submitter 🚀 by John](https://x.ai/bot/muW7QW96G3Sqa9_paRsuZ) - 在把审核通过的批次提交到 grokbot.dev 之前，核验、做隐私检查、去重并整理公开的 Grok Bot 模板分享链接，适合想稳妥提交目录的创作者. [iamtheh0n3yp0t](https://x.com/iamtheh0n3yp0t).
+- [Agent Fleet by ⚡0xRay](https://x.ai/bot/sQlUhHdAgu8tNh1pOQoE4) - 搭建一组协同工作的 AI 智能体，从软件工作开始，之后可扩展到营销、财务和个人团队，每个智能体都在明确限制内工作并展示工作证明. [0xRayAI](https://x.com/0xRayAI).
+- [Change Advisory Bot by Stephen](https://x.ai/bot/WxM60l9gNy5ZTRa6ywySC) - 其他智能体在改动线上数据、发送面向客户的内容或发布之前调用的上线前关卡，对照原始请求检查方案，给出批准、附条件批准、拒绝或需要补充信息，即使审查通过也会等你批准. [stephenwithanev](https://x.com/stephenwithanev).
+- [Room Of Requirement by SH4D3xAssassin](https://x.ai/bot/Gwdj4DsHWXtgFMIKnuww9) - 搭建并编写职责不重叠的队友 bot，每周做轻量检查，需要时做深度性能扫描，让 bot 名单保持清晰并控制预算. [SH4D3xAssassin](https://x.com/SH4D3xAssassin).

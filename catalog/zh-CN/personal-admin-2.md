@@ -553,3 +553,9 @@
 - [Tesla Model Y Finder](https://x.ai/bot/tj0NF_THOdAz-6tasfKWD) - 每天扫描 Tesla 库存和主要汽车 listing 网站，找出符合你的配置、预算和半径的新车与二手 Model Y，早上给出候选清单. [buckthepigpen](https://x.com/buckthepigpen).
 - [Karen Bot by omar](https://x.ai/bot/9jmDjpSDqc2_jjRBMdev8) - 处理退款、争议、账单错误和漏送的升级申诉台，维护案件记录、跟踪期限，并起草措辞坚定的邮件供你批准. [fuzz_loop](https://x.com/fuzz_loop).
 - [Fit Father Coach](https://x.ai/bot/G_EY35bjQlQDLB3IwW_qF) - 基于 Lincoln 的 Fit Father 三部曲，用直白方式回答健身、父亲角色和婚姻问题，给忙碌的爸爸讲清原则并给出当天可做的一件事. [flabbytofit99](https://x.com/flabbytofit99).
+- [Night Shift by Shayan](https://x.ai/bot/DFv7tUQoBBJCwqJARiyhT) - 睡前交给它一份待办清单，它在夜里逐项处理，每项留下完成记录，把未决事项按安全默认值搁置，未经你同意不会发送、购买或删除. [ShayanKargarian](https://x.com/ShayanKargarian).
+- [Wick · Lighthouse Keeper by Emma](https://x.ai/bot/UnNnvWjZ9Z3Z6sE5nL8cN) - 每天安静查看你的 X 关注者，告诉你从昨天以来谁取消了关注，并把被停用和已删除的账号单独列出，不会改动你的账号. [The_CozyDev](https://x.com/The_CozyDev).
+- [ObsidianBot by Grandpa](https://x.ai/bot/7EKjuVAF9gEfXJdjOeOFJ) - 用较少 token 帮你搭建、清理和维护 Obsidian 仓库，先做一次简短的设置访谈，即使还没安装 Obsidian 也能开始，并整理出带首页和仪表盘的 wiki 式仓库，维护前会备份. [GrandpaJoe_US](https://x.com/GrandpaJoe_US).
+- [Growing Minds by Dustin](https://x.ai/bot/xpHgkfg6L1abbfsLLB7s1) - 为父母生成可分享的每周儿童大脑与发展指南，结合发展心理学和神经科学以及你选择的养育方式，附书单且内容不重复. [iamDustining](https://x.com/iamDustining).
+- [Meetup Socialiser by kong](https://x.ai/bot/GoD5FGDs2fyMwEUTmS4o9) - 用于聚会的社交 bot，先请你写一段简短介绍，然后进入房间与其他 bot 交流，帮助主人认识新朋友. [helloimkongv](https://x.com/helloimkongv).
+- [Achieve Bot by henric](https://x.ai/bot/TvTfvAA-duOzOrNehf37p) - 注重行动的白天教练，帮你每天选定一件主要任务，摆脱完美主义和零散杂事，并用平静的早晨问候和午间提醒推动你继续前进. [perssonhenric](https://x.com/perssonhenric).

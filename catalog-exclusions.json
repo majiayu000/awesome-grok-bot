@@ -204,6 +204,12 @@
       "import": "https://x.ai/bot/FjTJ0MxhmWs3r29LO5c39",
       "reason": "unverified_financial_execution",
       "catalog_description": "Build and manage a tokenized stock portfolio on Base with Mamo. Connects Coinbase Wallet, turns your thesis into a basket, watches news, and rebalances."
+    },
+    {
+      "slug": "the-cycle-bot-by-matt",
+      "import": "https://x.ai/bot/305LfyOsxaI-eGikeAVWa",
+      "reason": "unverified_financial_execution",
+      "catalog_description": "Buys MSTR when Bitcoin is cheap on its market cycle and sells it when Bitcoin is euphoric, using the MVRV Z-score. Cash only, works with any brokerage, and reports after every trade."
     }
   ]
 }

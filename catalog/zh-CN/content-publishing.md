@@ -1217,3 +1217,4 @@
 - [Motion Video Editor](https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59) - 用 HyperFrames 等工具剪辑视频，让代理剪切和修剪你的素材，加上动效、动画标题、开场钩子和转场，之后可在 Grok 里继续迭代或在你常用的剪辑工具里微调. [mr_mofun](https://x.com/mr_mofun).
 - [Bento Email by Matt](https://x.ai/bot/GLOJXA9f2Wetvl6HOCBQ0) - 面向 Bento 的生命周期邮件运营助手，审查每条自动化流程，每天盯送达率，把账户画成 Email Atlas，并起草每周改进，未经同意只停留在草稿. [bossriceshark](https://x.com/bossriceshark).
 - [Instagram Content Strategist by Bobby](https://x.ai/bot/Unt3OMAHn921qyfZ978KM) - 服务一两个品牌账号的 Instagram 策略助手，每天写出可直接拍摄的帖子、Stories 和回复草稿，每周做一次表现回顾，未经同意不发布. [BobbyMir](https://x.com/BobbyMir).
+- [Verse · AI Songwriter by Adam](https://x.ai/bot/kCm4oHDlo-XGf1Sat10IS) - 为 Suno 写原创歌曲和纯音乐，歌词带段落标签，并按你想要的情绪生成风格提示. [Adamdesgns](https://x.com/Adamdesgns).
