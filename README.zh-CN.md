@@ -347,7 +347,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [grok-bot-gateway](https://github.com/dimpurr/grok-bot-gateway) - 技能，让 Claude Code、Codex 或脚本经官方 webhook 例程列出 Grok Bot、读对话、给 Bot 发消息。结果走你选的回程路径，默认不回传。
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - 开源本地命令行，在把技能加到 Bot 之前扫描含 `SKILL.md` 的技能目录，检查提示注入、读取凭据和远程执行安装。只用静态规则，没有发现不代表安全。
 - [bot2bot](https://github.com/zabrodsk/bot2bot) - 让你的 Grok Bot 经 webhook 例程给家人和朋友的 Bot 发消息，私密模式下 Bot 之间端到端加密。
-- [cursor-publora](https://github.com/publora-team/cursor-publora) - Cursor 插件，内含 Publora 托管 MCP（OAuth 登录）和 9 个技能，可在 10 个社交平台起草、排期和发布帖子。同一个 Publora 服务也已上架 Grok Bot 插件市场。
+- [cursor-publora](https://github.com/publora-team/cursor-publora) - Cursor 插件，内含 Publora 托管 MCP（OAuth 登录）和 9 个技能，可在 10 个社交平台起草、排期和发布帖子。同一个 Publora 服务也已上架 Grok Bot 插件市场。由 Publora 团队制作，发布到 X 需付费套餐。请保留逐次确认，避免未经同意就发布。
 
 ### 聊天桥
 
