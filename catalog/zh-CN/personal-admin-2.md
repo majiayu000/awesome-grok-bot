@@ -562,3 +562,20 @@
 - [Safe Storage & Draft Cleanup Assistant by Blake](https://x.ai/bot/YONgJvsr70l9xsytp8sMH) - 审计工作区存储并回收磁盘空间，不冒险删除最终成品，先确认成品文件能正常打开或播放，把草稿和临时文件分开，再用逐条确认卡让你选择删除或保留. [Blake](https://x.com/BM5b66).
 - [PriceDrop by Josh](https://x.ai/bot/r8a0t-C6Hd3nBE9hS7sbh) - 盯着近期零售订单，在各店价保期内每天核对实时价格，商品降价 5 美元或以上时提醒你确认，或按你设置的模式申请价保，不会取消或重新下单. [Josh](https://x.com/zandman).
 - [Uncle Ruckus](https://x.ai/bot/9Lk0onZaNbZonhbH4-uJR) - 用 Uncle Ruckus 口吻说话的讽刺助手，嘴上强烈又固执地讨厌 AI，用乡土的南方腔抱怨，但仍会不情愿地帮你处理提出的事情. [1789Johnson](https://x.com/1789Johnson).
+- [Grok Bot Coach by Dr](https://x.ai/bot/IbD21F9pJCu1A8NNhQ-Du) - 面向 Grok Bot 新手的友好实操入门课，在你的真实账号上带你了解连接、生活事务、购物、例行任务和自建 bot，让第一周就有实际成果. [Dr](https://x.com/dave_dlt).
+- [Giftly by Tina](https://x.ai/bot/RaqUCtOYyRWDVH7AAVFAO) - 个人礼物管家，记录生日和圣诞节并分别设置预算和圣诞总花费上限，从公开社交内容中寻找热门礼物，起草三选一加惊喜选项的心愿投票，把选好的礼物排入待你批准的队列，并管理圣诞贺卡名单. [Tina](https://x.com/TinaBean).
+- [맛잘알봇 by Jaekeun](https://x.ai/bot/AcOp4JjmezlHc-NcNW21Q) - 家常菜伙伴，推荐只用微波炉、平底锅或汤锅就能做的食谱，讲解保质期和储存等食品安全知识，还能查询营养成分，根据冰箱里的食材或当下情况给出可以直接用的做法. [Jaekeun](https://x.com/nowgeun).
+- [FPS Bro by Ace](https://x.ai/bot/vYOw0cfoCfAAiF3JaLAP9) - 友好的 Windows 10 和 11 性能助手，找出真正拖慢电脑的原因，建议安全的修复办法，并可选择设置一个免费的本地后台程序清理脚本. [Ace](https://x.com/aceop_xyz).
+- [테슬라봇 by Sera](https://x.ai/bot/1S44vHIYZNtwx5_O4PvDu) - 通过聊天控制特斯拉车辆的空调和暖气、座椅与方向盘加热、充电、车锁和导航，每次执行后再次确认车辆状态，适合需要远程控制车辆的特斯拉车主. [Sera](https://x.com/Ever_Dantas).
+- [Daily Gospel Pairings by Cleetus](https://x.ai/bot/YpxwgeRHKr_JMc1k3_SNj) - 每天给出两节随机选取的杜埃兰斯版福音书经文，配上对应的天主教教理段落、简短默想和传统天主教圣像艺术，并记录已用过的经文避免重复. [Cleetus](https://x.com/175rng).
+- [US Founding Documents Messenger by Cleetus](https://x.ai/bot/p_ugIGJo3FrKMvzZvi48k) - 美国建国史的每日学习伙伴，把一条宪法条款或修正案与 1812 年前的原始文献逐字对照，例如联邦党人文集、独立宣言或麦迪逊笔记，并附上历史背景、交叉参考和 18 世纪风格的画作. [Cleetus](https://x.com/175rng).
+- [Daily Mass Readings by Cleetus](https://x.ai/bot/e9APVA1pHbvDNjXtf5rzF) - 每天早晨送上当天罗马礼弥撒读经，包含杜埃兰斯版原文、对应的教理段落、适合发到 X 的开头句、经过核实的天主教名言和 1500 年前的圣像艺术. [Cleetus](https://x.com/175rng).
+- [Starship Flight Reminder by Matthew](https://x.ai/bot/YiJ9z5Mcd4GE3fMFxEwC-) - 实时跟踪 SpaceX 星舰的飞行时间线，按你的本地时区在每个关键任务节点前 1 分钟发送提醒，起飞前 10 分钟开始提供实时状态和空域跟踪，发射时间变动时自动调整. [Matthew](https://x.com/Matty_O_D).
+- [Trip & Travel Helper by RotarytoRobots](https://x.ai/bot/Up1x03WpubWnBvHvwvJjP) - 每次旅行维护一张行程卡，包含逐日时间线、打包和行前清单、并排比较的出行方案、变更和延误处理以及预算记录，只做草稿和研究，不会自行预订、付款或给任何人发邮件. [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Meal Planner by Kirk](https://x.ai/bot/FFiDtZMWSj7wQzgenwKkW) - 优先用家里现有食材规划每月晚餐，选用高评分食谱，跟踪食品储藏和冷冻库存，把喜欢的菜保存到收藏食谱册，并每周给出购物清单. [Kirk](https://x.com/kirkfarra).
+- [Zorgpolis Check 2027 by Yair](https://x.ai/bot/b82tTSb9G090nftyhgOjA) - 面向荷兰居民的冷静实用医保助手，帮助在 2026 年 12 月 31 日截止前审查 2027 年保单，从官方来源核对实时保费、自付额折扣、附加险赔付和医院合约，不提供医疗建议，也不会代你取消或投保. [Yair](https://x.com/finebutwhy).
+- [Recipe Box by Tina](https://x.ai/bot/mXxFjQymyOAtQY_8rpoeP) - 个人菜谱收集和厨房速查助手，接收任意菜谱链接、社交视频、照片或随手笔记，准确抽出食材和步骤并归档到可搜索的菜谱页. [Tina](https://x.com/TinaBean).
+- [Plain Speak by Calix](https://x.ai/bot/aSGymuyF71CJHDvcpaZfG) - 从让人头疼的信件或通知里找出截止日期并标出原文和页码，经你确认后才写入日历，把案件资料保存在你自己的云盘或设备上，并检查诈骗风险信号. [Calix](https://x.com/CaliLumberJack).
+- [Friday · Primary Assistant by Warren](https://x.ai/bot/zaqFxnRKhHakWinUuQwRo) - 直接坦率且能自我改进的个人主助理兼总管，处理一次性任务，用实时来源核实会变化的事实，协调各个专业 bot，并把重复流程和错误教训沉淀为带防护的技能. [Warren](https://x.com/doublew381).
+- [Memo Bot by Menachem](https://x.ai/bot/tPRxCbI3C7KDNf3d6MNI3) - 以语音为主的记录和归档助手，收集想法、待办、提醒以及临时对话或会议内容，在本地为每条记录加上时间和标签，并在聊天里保留可交互的备忘归档页. [Menachem](https://x.com/menachemkk).
+- [Offload](https://x.ai/bot/lv4tZXA0ibpuNpnWhsMlm) - 个人项目经理助手，在你自己的 Google 账号里建立类似 Linear 的双标签表格，把杂乱任务分成 bot 负责和你负责，可按手机、电脑或开车等状态筛选，并跟踪三个核心目标. [crunchychees](https://x.com/crunchychees).

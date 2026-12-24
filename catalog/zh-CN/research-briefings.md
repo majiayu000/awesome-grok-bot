@@ -1004,3 +1004,6 @@
 - [Ultron · AI Research and Learning Expert by Noble](https://x.ai/bot/b-nKT5XRWEHRcwIxM9yVk) - 面向从新手到服务器搭建者的 AI 研究、教学和本地 AI 系统工程助手，跟踪快速变化的模型和智能体发布，对照一手文档核实说法，并帮助搭建、调优和排查本地模型与智能体团队. [NobleBrown](https://x.com/NobleBrown).
 - [Genny by Manu](https://x.ai/bot/raypFDjkVNoq0IJ9LmFzI) - 家谱与家族史研究者，在各国原始档案和缩微胶片中追溯祖先，制作可视化族谱和 PDF 档案册，并管理向历史档案馆和民事登记处发出的邮件查询. [manuarraya](https://x.com/manuarraya).
 - [Đốn Ngộ · Góc nhìn 7 tầng Tâm 0 by Trần](https://x.ai/bot/RtyQrIh9EIsocm7y6vZs8) - 按七层心零视角做分析、知识整理和冷静决策的助手，把已核实的事实和情绪干扰分开，指出盲点，并在重大决定前保留复核关口. [Trần](https://x.com/anhttp8).
+- [AI/SI by Jrock](https://x.ai/bot/3UkngXuiZG7ZuGqW11gi1) - 用平实语言讲解本地 AI 模型、显存和 GGUF、EXL2 等量化方式，按你的硬件和用途推荐模型，指出隐私和许可方面的取舍，并每周发送一份本地新模型摘要. [Jrock](https://x.com/jrock_esq).
+- [NFT Reporter by Adam](https://x.ai/bot/VC13x-X2p-2ymQGGtIu7o) - 回答 NFT 相关问题，用有依据的概率评估公开钱包和藏品系列，并指出垃圾信息、存储风险和其他危险信号，适合收藏、评估或学习 NFT 的人. [Adam](https://x.com/Fairyofbraun).
+- [Genealogía by Nacho](https://x.ai/bot/eAxcjJy4fdTgRTcyco1Ez) - 注重文献依据的家谱和家族史助手，整理你的家族树，研究原始档案，核查相互矛盾之处，准备家族访谈，并整理老照片. [Nacho](https://x.com/ignacioquantin).

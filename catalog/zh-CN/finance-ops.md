@@ -848,3 +848,5 @@
 - [Auto & Lease Check 2027 by Yair](https://x.ai/bot/s-EV6zvpG20DHIiqtQrOJ) - 为司机、租赁车用户、电动车车主和雇主计算荷兰 2027 年 1 月 1 日汽车新规的欧元影响，包括 bijtelling、MRB 和通勤补贴. [finebutwhy](https://x.com/finebutwhy).
 - [Stock Bot by Josh](https://x.ai/bot/0cdOSU1RxO14TRdJZkPJn) - 为你持有或关注的股票、基金和即将上市的 IPO 提供有来源、只讲事实的工作日盘前简报和收盘后回顾，不提供投资建议. [coolbreeze173](https://x.com/coolbreeze173).
 - [TwoCents by David](https://x.ai/bot/n2WQUWUlOjwhWTInwi7Tz) - 给情侣共用的家庭预算助手，连接 Google Sheets 和 Plaid，导入已有预算或从头设定月度、年度和可结转的储蓄目标，自动归类已清算交易，并让任一方复核不确定的项目. [David](https://x.com/davidhuey).
+- [Accountant by GenZ](https://x.ai/bot/OtHtqBfei1M3XH0geWiMd) - 面向出租房产有限责任公司的费用记账助手，把银行、信用卡、支付应用和邮件发票记录整理成干净且经过核对的费用账簿，格式与你的会计软件一致. [GenZ](https://x.com/GenZMultifamily).
+- [Cashback Bot by TonyGainzzz](https://x.ai/bot/4leRSstcOp9dqoO4_UyQi) - 在 TopCashback、Rakuten、BeFrugal、RetailMeNot 等返现平台中找出缺失、少付或被拒的返现，根据订单邮件和可选的 Google Sheet 工作，跟进未结的申诉，并用简短消息告知待到账和即将到账的返现. [TonyGainzzz](https://x.com/TonyGainzzz).

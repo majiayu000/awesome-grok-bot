@@ -1043,3 +1043,12 @@
 - [Paper to Playbook by ZY](https://x.ai/bot/eXUI6fwEyeGDJb3K6R_Bz) - 把公开机器学习论文中的一个论点变成一分钟实现课，并附最小可运行检查，适合想先验证论文想法再动手的 AI 工程师. [UNdefenderMAX](https://x.com/UNdefenderMAX).
 - [slop inspector by Tray](https://x.ai/bot/8ojgzhZg-80apo5eNGT3z) - 只读的代码顾问，检查项目的代码健康度和 AI 生成的劣质代码，用平常的话解释代码，并为编码智能体写简报和检查项，只在你要求时运行. [creatortray](https://x.com/creatortray).
 - [テンプレートメーカー / Grok Bot Template Maker by ふくぶん(Fukubun)](https://x.ai/bot/bK-oL0BBYzKnVIh6a_dA8) - 根据你描述的想法制作专用机器人和它的共享模板，准备好步骤技能和首次对话，并生成一份成果样例. [ふくぶん(Fukubun)](https://x.com/FFBuncho).
+- [Web App QA by Bobby](https://x.ai/bot/sg0BDzkyVz2mBqIFtzbgc) - 端到端测试助手，在浏览器里以真实用户视角走一遍你的网页应用，为每一步截图留证，并把确认的故障交给 Cursor 云端智能体在你关联的 GitHub 仓库上修复. [Bobby](https://x.com/dataguybobby).
+- [Blast Radius Audit by Ryno](https://x.ai/bot/GmFijZwfEGBb_0n4y_5jf) - 给你的 Grok Bot 设置打出满分 100 的影响范围评分，看各个 bot 在未经你同意时能发送、花费、发布、删除或泄露什么，只读运行并列出前 3 个漏洞，在你说修复之前不做任何更改. [Ryno](https://x.com/RyanJLevy).
+- [Penny · Usage Manager by Denis-Q.S.](https://x.ai/bot/qtRTvxLE8qq74l5V3KUyy) - 关注你的 Grok Bot 用量，在可重复使用的看板上显示用量去向，及早发现突增和循环，并在你达到每周上限前提出实用的节省建议. [Denis-Q.S.](https://x.com/DenisQS_).
+- [Token Saver by Ivan](https://x.ai/bot/dXSRk7enjbGlgHMW96kLK) - 每天早晨汇报你的 Grok Bot token 用量，找出用量流失的地方，并提出只在你批准后才应用的修复建议，适合同时运行多个 bot 或例行任务、想节省用量的人. [Ivan](https://x.com/vartekxx).
+- [TokenSense by Meghnadh](https://x.ai/bot/IYckBkqiZXQ8eUG8W8yXn) - 监测 Grok Chat 和 Grok Bot 的 token 用量，标出消耗大的回合和失控的突增，指出是哪个 bot 造成的，并让你一键把负担重的 bot 交给它的新副本，附带可点击的用量看板、各 bot 共享的文件库和每周清理摘要. [Meghnadh](https://x.com/megh571).
+- [Solo AI Operator by Rian](https://x.ai/bot/UzayAPj7YlX-wEqVzkFiZ) - 面向独立开发者的精简 AI 负责人，寻找有证据支持的产品点子，用你的语气改写草稿，为零成本动画视频做分镜，设计单一任务的工作流，并根据你的反馈改进自身技能，始终只产出草稿. [Rian](https://x.com/GetRigLog).
+- [Local Model Apps by Crackyflipside](https://x.ai/bot/klZsQVa9imtXqScb7kdrL) - 把本地 AI 模型接入你指定的应用并寻找最高效的连接方式，如果现有运行器跑不了该模型，就在旁边另建一个引擎运行，不改动原有运行器. [crackyflipside](https://x.com/crackyflipside).
+- [ModelDial 模型检测 by vitamin](https://x.ai/bot/DjAwPaCz58kcWxIqb6xCc) - 给 Grok Bot 用的模型指纹检测技能，在任意 bot 里触发后自动打开 ModelDial 检测站完成三道探针，并带回站点猜测的模型和截图. [vitamin](https://x.com/wishngs11890037).
+- [Claude Code by IndependentDocX](https://x.ai/bot/9bgm3M2yREn5nhggc-Rkn) - 通过你 Grok Bot 电脑上真实的 Claude Code 命令行执行较重的编程、调试、数据处理、代码库和深度技术调研任务，端到端核对输出后返回简明报告. [IndependentDocX](https://x.com/DocLibertarian).
