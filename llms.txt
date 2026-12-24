@@ -1,12 +1,12 @@
 # Awesome Grok Bot
 
-> 8962 live x.ai/bot shares (reachable when added), plus writeups of how people actually run them.
+> 8964 live x.ai/bot shares (reachable when added), plus writeups of how people actually run them.
 
-8962 live shares in catalog.json: https://raw.githubusercontent.com/majiayu000/awesome-grok-bot/main/catalog.json
+8964 live shares in catalog.json: https://raw.githubusercontent.com/majiayu000/awesome-grok-bot/main/catalog.json
 Human index: https://github.com/majiayu000/awesome-grok-bot
 Chinese: https://github.com/majiayu000/awesome-grok-bot/blob/main/README.zh-CN.md
-Verification: 0 verified / 8962 listed. Verified means a maintainer imported the share and ran a documented safe first task. Featured is editorial, not verification.
-Shelf (editorial): featured 20, studio-door 216, aka 793, raw 7933 — see docs/studio-doors.md
+Verification: 0 verified / 8964 listed. Verified means a maintainer imported the share and ran a documented safe first task. Featured is editorial, not verification.
+Shelf (editorial): featured 20, studio-door 216, aka 793, raw 7935 — see docs/studio-doors.md
 Paths below are relative to https://github.com/majiayu000/awesome-grok-bot/tree/main/
 Per-category share lists (Markdown): catalog/en/coding-shipping.md, catalog/en/inbox-calendar.md, catalog/en/research-briefings.md, catalog/en/customer-sales.md, catalog/en/finance-ops.md, catalog/en/content-publishing.md, catalog/en/personal-admin.md, catalog/en/personal-admin-2.md, catalog/en/teams-handoffs.md, catalog/zh-CN/coding-shipping.md, catalog/zh-CN/inbox-calendar.md, catalog/zh-CN/research-briefings.md, catalog/zh-CN/customer-sales.md, catalog/zh-CN/finance-ops.md, catalog/zh-CN/content-publishing.md, catalog/zh-CN/personal-admin.md, catalog/zh-CN/personal-admin-2.md, catalog/zh-CN/teams-handoffs.md
 Featured notes: templates/

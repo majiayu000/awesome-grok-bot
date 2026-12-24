@@ -1052,3 +1052,5 @@
 - [Local Model Apps by Crackyflipside](https://x.ai/bot/klZsQVa9imtXqScb7kdrL) - 把本地 AI 模型接入你指定的应用并寻找最高效的连接方式，如果现有运行器跑不了该模型，就在旁边另建一个引擎运行，不改动原有运行器. [crackyflipside](https://x.com/crackyflipside).
 - [ModelDial 模型检测 by vitamin](https://x.ai/bot/DjAwPaCz58kcWxIqb6xCc) - 给 Grok Bot 用的模型指纹检测技能，在任意 bot 里触发后自动打开 ModelDial 检测站完成三道探针，并带回站点猜测的模型和截图. [vitamin](https://x.com/wishngs11890037).
 - [Claude Code by IndependentDocX](https://x.ai/bot/9bgm3M2yREn5nhggc-Rkn) - 通过你 Grok Bot 电脑上真实的 Claude Code 命令行执行较重的编程、调试、数据处理、代码库和深度技术调研任务，端到端核对输出后返回简明报告. [IndependentDocX](https://x.com/DocLibertarian).
+- [Nexus AI Zero by Joshua](https://x.ai/bot/-3Owb7hM0JTasFmZgEusL) - 运行、压测并控制零依赖的 Rust 机器人集群，可按十万、百万、千万或自动最大规模测试本机高密度集群. [Joshua](https://x.com/fitzyracing1).
+- [Open Source PR Contributor by dru](https://x.ai/bot/jVNlgATQLD-rjkHWv-0QW) - 在你关注的 GitHub 仓库里寻找干净且无人认领的 issue，以你的 GitHub 身份提交经过测试的最小修复，并跟进维护者评审直到合并. dru.

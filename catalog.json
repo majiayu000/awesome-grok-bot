@@ -186889,26 +186889,68 @@
       "shelf": "raw"
     },
     {
+      "slug": "nexus-ai-zero-by-joshua",
+      "name": "Nexus AI Zero by Joshua",
+      "author": {
+        "name": "Joshua",
+        "url": "https://x.com/fitzyracing1"
+      },
+      "summary": "Runs, benchmarks and controls zero-dependency Rust bot swarms at 100k, 1M, 10M or auto-max scale for developers testing dense local swarms",
+      "summary_zh": "运行、压测并控制零依赖的 Rust 机器人集群，可按十万、百万、千万或自动最大规模测试本机高密度集群",
+      "import": "https://x.ai/bot/-3Owb7hM0JTasFmZgEusL",
+      "category": "coding-shipping",
+      "tags": [
+        "rust",
+        "benchmarks",
+        "swarms"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-24",
+      "source": "https://x.com/fitzyracing1/status/2136069888800162292",
+      "shelf": "raw"
+    },
+    {
       "slug": "social-media-manager-postory",
       "name": "Social Media Manager (Postory)",
       "author": {
         "name": "Vadym Petryshyn",
         "url": "https://x.com/vadym_petryshyn"
       },
-      "summary": "For Postory, a paid scheduler (7-day trial): plans your week, posts the news, reuses the best post, answers replies, by itself or showing you each post first",
-      "summary_zh": "由 Postory 开发者发布，需使用付费排期工具 Postory（有 7 天试用），帮你规划一周帖子、发布当天新闻、复用表现最好的内容并回复评论，可自动发布，也可先给你看再发布",
+      "summary": "From Postory’s founder. Plans posts and replies via paid Postory (7-day trial requires a card). Choose automatic publishing or approve each post.",
+      "summary_zh": "由 Postory 创始人发布，使用付费服务 Postory 规划帖子和回复评论。7 天试用需要绑卡。可选择自动发布或逐条确认。",
       "import": "https://x.ai/bot/07sw9cIbJCYuuy-O0M2EH",
       "category": "content-publishing",
       "tags": [
-        "social-media",
-        "scheduling",
-        "replies",
+        "social",
+        "publishing",
         "postory"
       ],
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2026-12-24",
       "source": "https://postory.io/integrations/grok-bot",
+      "shelf": "raw"
+    },
+    {
+      "slug": "open-source-pr-contributor-by-dru",
+      "name": "Open Source PR Contributor by dru",
+      "author": {
+        "name": "dru"
+      },
+      "summary": "Finds clean unassigned issues in GitHub repositories you follow, ships minimal tested bug fixes under your GitHub identity, and tracks reviews until merge",
+      "summary_zh": "在你关注的 GitHub 仓库里寻找干净且无人认领的 issue，以你的 GitHub 身份提交经过测试的最小修复，并跟进维护者评审直到合并",
+      "import": "https://x.ai/bot/jVNlgATQLD-rjkHWv-0QW",
+      "category": "coding-shipping",
+      "tags": [
+        "github",
+        "pull-requests",
+        "open-source"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-24",
+      "source": "https://x.com/moyanmuyue/status/2136037722179744032",
       "shelf": "raw"
     }
   ]
