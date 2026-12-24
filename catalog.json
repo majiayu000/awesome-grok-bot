@@ -186917,8 +186917,8 @@
         "name": "Vadym Petryshyn",
         "url": "https://x.com/vadym_petryshyn"
       },
-      "summary": "Plans your week, reuses best posts, handles replies, writes a daily news post and reports numbers through Postory, asking once before publishing",
-      "summary_zh": "通过 Postory 规划一周内容、复用表现最好的帖子、处理回复、撰写每日新闻帖并汇报数据，开始时会问一次是自行发布还是先给你看",
+      "summary": "From Postory’s founder. Plans posts and replies via paid Postory (7-day trial requires a card). Choose automatic publishing or approve each post.",
+      "summary_zh": "由 Postory 创始人发布，使用付费服务 Postory 规划帖子和回复评论。7 天试用需要绑卡。可选择自动发布或逐条确认。",
       "import": "https://x.ai/bot/07sw9cIbJCYuuy-O0M2EH",
       "category": "content-publishing",
       "tags": [
@@ -186929,7 +186929,7 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2026-12-24",
-      "source": "https://x.com/vadym_petryshyn/status/2136061911095533932",
+      "source": "https://postory.io/integrations/grok-bot",
       "shelf": "raw"
     },
     {
