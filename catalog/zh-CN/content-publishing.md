@@ -1235,3 +1235,4 @@
 - [Shotcraft Director by Shayan](https://x.ai/bot/OXXpM_efkrWeQPp_Ko32Z) - 把产品链接、截图或简短介绍变成电影感宣传片方案，给出 4 到 7 个镜头、带文案和音效提示的分时分镜、动画预览，以及可选的 Remotion 项目. Shayan.
 - [Content Repurposer 🎬 by John](https://x.ai/bot/P1aZtUY6AWYfMGqzLnTg_) - 把公开的 YouTube 视频、播客、网络研讨会或文字稿变成可直接发布的内容包，包括 LinkedIn 帖子、X 长帖、带时间戳的引语核对表和通讯 PDF. John.
 - [Crosspost social by Cinema](https://x.ai/bot/h-s7sjsceyc2DdaLCzfi4) - 每晚把当天的 Instagram Stories 拼成一条带声音的竖屏 9 比 16 视频，并把 Stories 和 Reels 同步发到 X，使用免费 Buffer 账号和 HikerAPI 密钥，无需登录 Instagram. [Cinema](https://x.com/SenseiStudiosDP).
+- [Social Media Manager (Postory)](https://x.ai/bot/07sw9cIbJCYuuy-O0M2EH) - 通过 Postory 规划一周内容、复用表现最好的帖子、处理回复、撰写每日新闻帖并汇报数据，开始时会问一次是自行发布还是先给你看. [Vadym Petryshyn](https://x.com/vadym_petryshyn).
