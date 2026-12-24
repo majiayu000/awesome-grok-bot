@@ -210,6 +210,18 @@
       "import": "https://x.ai/bot/305LfyOsxaI-eGikeAVWa",
       "reason": "unverified_financial_execution",
       "catalog_description": "Buys MSTR when Bitcoin is cheap on its market cycle and sells it when Bitcoin is euphoric, using the MVRV Z-score. Cash only, works with any brokerage, and reports after every trade."
+    },
+    {
+      "slug": "banana-predict-trader-by-kisel",
+      "import": "https://x.ai/bot/Bcvzx01VSRUeY--BfCbn7",
+      "reason": "unverified_financial_execution",
+      "catalog_description": "Finds mispriced Polymarket markets on the Banana Predict terminal, reads their resolution rules, and places your complete single-market orders. It also sets TP/SL exits, vets traders to copy, alerts you on fills, and tops up or withdraws through Banana Predict."
+    },
+    {
+      "slug": "banana-predict-desk-by-zaika",
+      "import": "https://x.ai/bot/4-6mguNVChBxXhfs5hJXV",
+      "reason": "unverified_financial_execution",
+      "catalog_description": "Finds mispriced Polymarket markets on the Banana Predict terminal, vets copyable wallets, runs the 4-check edge gate, and executes approved single-market orders with TP/SL exits within your risk caps."
     }
   ]
 }

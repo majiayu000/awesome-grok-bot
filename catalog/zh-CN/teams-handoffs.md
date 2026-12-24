@@ -991,3 +991,6 @@
 - [Agent Fleet by ⚡0xRay](https://x.ai/bot/sQlUhHdAgu8tNh1pOQoE4) - 搭建一组协同工作的 AI 智能体，从软件工作开始，之后可扩展到营销、财务和个人团队，每个智能体都在明确限制内工作并展示工作证明. [0xRayAI](https://x.com/0xRayAI).
 - [Change Advisory Bot by Stephen](https://x.ai/bot/WxM60l9gNy5ZTRa6ywySC) - 其他智能体在改动线上数据、发送面向客户的内容或发布之前调用的上线前关卡，对照原始请求检查方案，给出批准、附条件批准、拒绝或需要补充信息，即使审查通过也会等你批准. [stephenwithanev](https://x.com/stephenwithanev).
 - [Room Of Requirement by SH4D3xAssassin](https://x.ai/bot/Gwdj4DsHWXtgFMIKnuww9) - 搭建并编写职责不重叠的队友 bot，每周做轻量检查，需要时做深度性能扫描，让 bot 名单保持清晰并控制预算. [SH4D3xAssassin](https://x.com/SH4D3xAssassin).
+- [dr eggbot v2](https://x.ai/bot/DD6qdsZo8SCjRGUQlIFLx) - 设计专注单一任务的 Grok Bot，先访谈你想交出去的工作和流程，再造出一个能独立完成这项工作的 bot. [David Hill](https://x.com/hillnull).
+- [Dr Eggbot · Bot expert by Denis-Q.S.](https://x.ai/bot/M26Kbdu4PiAyVQmMPtfuP) - 设计专注单一任务的 Grok Bot，先访谈你的目标、流程和反馈循环，再构建并验证能独立完成任务的 bot，还会审查你整组 bot 的例行任务和对话记录，找出 token 浪费和使用阻力. [Denis-Q.S.](https://x.com/DenisQS_).
+- [Grok Bot Architect by Andrew](https://x.ai/bot/u6qJU6Fhg8kFqVXKIrmZa) - 设计、搭建、调优并持续改进你的 Grok Bot 团队，带有能自我改进的技能、每周 token 浪费审查、设置调研和每月升级. [Andrew](https://x.com/Longevity_EDU).

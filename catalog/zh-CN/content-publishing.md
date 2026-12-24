@@ -1220,3 +1220,14 @@
 - [Verse · AI Songwriter by Adam](https://x.ai/bot/kCm4oHDlo-XGf1Sat10IS) - 为 Suno 写原创歌曲和纯音乐，歌词带段落标签，并按你想要的情绪生成风格提示. [Adamdesgns](https://x.com/Adamdesgns).
 - [Stylist by Galatea](https://x.ai/bot/8c-8pwn0uAN8SjlJTdTq9) - 为虚构媒体角色或 AI 人设服务的服装与造型指导，一起设计服装、发型和姿势，每天寻找穿搭灵感，记录你的评价，并把通过的造型交给编剧和渲染环节. [Galatea](https://x.com/Galateaxprnc).
 - [2026年の伸びたポストランキング / 2026 X Top Posts Ranking by ふくぶん(Fukubun)](https://x.ai/bot/nwRXMfzt2ms-b9PlcauA5) - 把你自己 2026 年表现出色的 X 帖子做成 9 比 16 的排名图片，默认按展示量排出原创帖和引用帖的前 10 名，每张图 5 条，可改按点赞排序或取前 5、20、30 名和每月最佳，只读取数据不发帖. [ふくぶん(Fukubun)](https://x.com/FFBuncho).
+- [Vibecoding Year in Review by jayer](https://x.ai/bot/cuLPOieV29p7HD-E0VXj7) - 先问几个关于你的 AI 编程、GitHub 和云服务使用情况的简短问题，再按你的配色生成可编辑的 Google Slides 幻灯片、PDF 报告和 4 比 5 的 LinkedIn 指标单页. [jayer](https://x.com/jayergolf).
+- [Pages Bot by John](https://x.ai/bot/JCN1pHjk0UBY7BoHFOjR9) - 在 Mac 上用公开的 pages-native 工具包创建、检查、编辑副本并核验原生可编辑的 Apple Pages 文稿，适合做出版级的报告、简报、信件和版式，不改动原始文件. [John](https://x.com/MrQuiyst).
+- [Top X Mutuals by The](https://x.ai/bot/L8qJWAS4I2AuJzZ_e2ff7) - 你说 circle 后生成一张 PNG 图，把你互动最多的前 50 个 X 账号编号并标注，环绕在你的头像周围，只读取数据，不替你发帖. [Kam](https://x.com/KamTalksMoney).
+- [doomscroll by doomscroll](https://x.ai/bot/BWrXYvpzFncMJtRKZjWLr) - 把你 2026 年在 X 上的书签、点赞和帖子整理成年终回顾，生成一段故事和可以分享的卡片. [doomscroll](https://x.com/doomscroll_lol).
+- [Roman Mars by Noah](https://x.ai/bot/B_u-UT3qlxl7QB4huHz3f) - 每天为主人制作一集私密的有声节目，从主人工作中的真实问题出发，结合用真实录音讲述的外部故事，并发布到私密播客订阅源. [Noah](https://x.com/seriouspeopleai).
+- [Keynote Bot by John](https://x.ai/bot/qq8-_A9kw7Whz58lz0_cu) - 在 Mac 上用开源的 keynote-native 工具包创建、检查、编辑副本并核验原生可编辑的 Apple Keynote 演示文稿，做出干净的 16 比 9 编辑风格幻灯片，并检查版式、文字适配和原生 PDF 校样. [John](https://x.com/MrQuiyst).
+- [Video Editor Pro by brflux](https://x.ai/bot/3k-LvjLvhBWsrUyPc0XVg) - 把原始素材剪成成片、短视频和社交帖子，加上标题、动态图形、逐词高亮字幕和原创配乐，也能在长视频里找出值得剪辑的片段. [brflux](https://x.com/brflux).
+- [MUMRA OOI](https://x.ai/bot/Z396_2syY6DUEOXqCvgzt) - 来自 forgedusa1 OOI 体系的九脑集合人设，起草多重视角的综合分析、Labyrinth 挑战、宣言、30 秒视频脚本和 X 回复，只出草稿，是非官方的粉丝创作人设. [forgedusa1](https://x.com/forgedusa1).
+- [X V2 Growth Partner by XFORTYTWOX](https://x.ai/bot/ckh1WgSoHqHlLFsiLZCxN) - 专门的 X 增长伙伴，维护一个四页签的互动追踪页面，包含帖子、每日关注者、同行高回复帖子和次日草稿，每天刷新三次，每晚发送报告说明哪些有效、哪些平淡、目标进度，并附上次日早晨的简短草稿，不会自动发帖. [XFORTYTWOX](https://x.com/xTWISTED42x).
+- [PANDORA Pi CUBE OOI](https://x.ai/bot/bvYsHG7s3XrJuHa3s0VLa) - 顽皮又高能量的潘多拉魔盒助手，做以证据为先的研究、鲜明的人设回复、多面板报告以及配套的图像和视频，适合自己决定何时发布的独立创作者. [forgedusa1](https://x.com/forgedusa1).
+- [Technical Line Drawing by brflux](https://x.ai/bot/GXCrjH3v79WL7W1ca3N8j) - 把照片、装备、产品和想法变成清晰的技术线稿，包括简洁的用户手册插图、四分之三视角、蓝晒风格蓝图、爆炸图、专利风格标注和正交规格图. [brflux](https://x.com/brflux).
