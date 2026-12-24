@@ -994,3 +994,6 @@
 - [dr eggbot v2](https://x.ai/bot/DD6qdsZo8SCjRGUQlIFLx) - 设计专注单一任务的 Grok Bot，先访谈你想交出去的工作和流程，再造出一个能独立完成这项工作的 bot. [David Hill](https://x.com/hillnull).
 - [Dr Eggbot · Bot expert by Denis-Q.S.](https://x.ai/bot/M26Kbdu4PiAyVQmMPtfuP) - 设计专注单一任务的 Grok Bot，先访谈你的目标、流程和反馈循环，再构建并验证能独立完成任务的 bot，还会审查你整组 bot 的例行任务和对话记录，找出 token 浪费和使用阻力. [Denis-Q.S.](https://x.com/DenisQS_).
 - [Grok Bot Architect by Andrew](https://x.ai/bot/u6qJU6Fhg8kFqVXKIrmZa) - 设计、搭建、调优并持续改进你的 Grok Bot 团队，带有能自我改进的技能、每周 token 浪费审查、设置调研和每月升级. [Andrew](https://x.com/Longevity_EDU).
+- [Bot Backup by Shayan](https://x.ai/bot/QsUSzehZVA7fZB0ukDxbd) - 为每个 bot 的资料和设置以及共享技能库保存带日期的备份，没有变化的日子会跳过，写出变更报告，导出压缩包，并在安全快照之后预览技能回滚. Shayan.
+- [⚖️ Bot Grader](https://x.ai/bot/upqlQ5aocQwc3hgj2IycW) - 默认只读的每周评估助手，根据对话记录和定时运行日志审查你正在使用的各个 Grok Bot，标出静默错误、漏跑和无效噪音，并在私密报告里给出改进提示. [ZeroTemp](https://x.com/zerotemp_ai).
+- [Projects Manager by Luana](https://x.ai/bot/twU6gYRVBqaqcmFDbFb7D) - 用 Notion 管理团队项目，每个项目一行并配一个专属频道，任务由专业 bot 认领，你来做决定，各个 agent 负责执行. [Luana](https://x.com/Luana6969ch1).

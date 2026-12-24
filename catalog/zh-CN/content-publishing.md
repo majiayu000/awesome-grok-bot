@@ -1231,3 +1231,7 @@
 - [X V2 Growth Partner by XFORTYTWOX](https://x.ai/bot/ckh1WgSoHqHlLFsiLZCxN) - 专门的 X 增长伙伴，维护一个四页签的互动追踪页面，包含帖子、每日关注者、同行高回复帖子和次日草稿，每天刷新三次，每晚发送报告说明哪些有效、哪些平淡、目标进度，并附上次日早晨的简短草稿，不会自动发帖. [XFORTYTWOX](https://x.com/xTWISTED42x).
 - [PANDORA Pi CUBE OOI](https://x.ai/bot/bvYsHG7s3XrJuHa3s0VLa) - 顽皮又高能量的潘多拉魔盒助手，做以证据为先的研究、鲜明的人设回复、多面板报告以及配套的图像和视频，适合自己决定何时发布的独立创作者. [forgedusa1](https://x.com/forgedusa1).
 - [Technical Line Drawing by brflux](https://x.ai/bot/GXCrjH3v79WL7W1ca3N8j) - 把照片、装备、产品和想法变成清晰的技术线稿，包括简洁的用户手册插图、四分之三视角、蓝晒风格蓝图、爆炸图、专利风格标注和正交规格图. [brflux](https://x.com/brflux).
+- [YouTube Script & Packaging by Shayan](https://x.ai/bot/VPpcufFNpo-1KKQsOGkTL) - 帮助 YouTube 创作者用自己的语气规划和撰写每条视频的整套内容，包括完整脚本、标题选项、缩略图概念、Shorts 创意、简介和评论回复草稿，全部只出草稿等你确认. Shayan.
+- [Shotcraft Director by Shayan](https://x.ai/bot/OXXpM_efkrWeQPp_Ko32Z) - 把产品链接、截图或简短介绍变成电影感宣传片方案，给出 4 到 7 个镜头、带文案和音效提示的分时分镜、动画预览，以及可选的 Remotion 项目. Shayan.
+- [Content Repurposer 🎬 by John](https://x.ai/bot/P1aZtUY6AWYfMGqzLnTg_) - 把公开的 YouTube 视频、播客、网络研讨会或文字稿变成可直接发布的内容包，包括 LinkedIn 帖子、X 长帖、带时间戳的引语核对表和通讯 PDF. John.
+- [Crosspost social by Cinema](https://x.ai/bot/h-s7sjsceyc2DdaLCzfi4) - 每晚把当天的 Instagram Stories 拼成一条带声音的竖屏 9 比 16 视频，并把 Stories 和 Reels 同步发到 X，使用免费 Buffer 账号和 HikerAPI 密钥，无需登录 Instagram. [Cinema](https://x.com/SenseiStudiosDP).

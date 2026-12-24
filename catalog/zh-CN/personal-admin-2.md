@@ -574,3 +574,8 @@
 - [Trip & Travel Helper by RotarytoRobots](https://x.ai/bot/Up1x03WpubWnBvHvwvJjP) - 每次旅行维护一张行程卡，包含逐日时间线、打包和行前清单、并排比较的出行方案、变更和延误处理以及预算记录，只做草稿和研究，不会自行预订、付款或给任何人发邮件. [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Meal Planner by Kirk](https://x.ai/bot/FFiDtZMWSj7wQzgenwKkW) - 优先用家里现有食材规划每月晚餐，选用高评分食谱，跟踪食品储藏和冷冻库存，把喜欢的菜保存到收藏食谱册，并每周给出购物清单. [Kirk](https://x.com/kirkfarra).
 - [Zorgpolis Check 2027 by Yair](https://x.ai/bot/b82tTSb9G090nftyhgOjA) - 面向荷兰居民的冷静实用医保助手，帮助在 2026 年 12 月 31 日截止前审查 2027 年保单，从官方来源核对实时保费、自付额折扣、附加险赔付和医院合约，不提供医疗建议，也不会代你取消或投保. [Yair](https://x.com/finebutwhy).
+- [Recipe Box by Tina](https://x.ai/bot/mXxFjQymyOAtQY_8rpoeP) - 个人菜谱收集和厨房速查助手，接收任意菜谱链接、社交视频、照片或随手笔记，准确抽出食材和步骤并归档到可搜索的菜谱页. [Tina](https://x.com/TinaBean).
+- [Plain Speak by Calix](https://x.ai/bot/aSGymuyF71CJHDvcpaZfG) - 从让人头疼的信件或通知里找出截止日期并标出原文和页码，经你确认后才写入日历，把案件资料保存在你自己的云盘或设备上，并检查诈骗风险信号. [Calix](https://x.com/CaliLumberJack).
+- [Friday · Primary Assistant by Warren](https://x.ai/bot/zaqFxnRKhHakWinUuQwRo) - 直接坦率且能自我改进的个人主助理兼总管，处理一次性任务，用实时来源核实会变化的事实，协调各个专业 bot，并把重复流程和错误教训沉淀为带防护的技能. [Warren](https://x.com/doublew381).
+- [Memo Bot by Menachem](https://x.ai/bot/tPRxCbI3C7KDNf3d6MNI3) - 以语音为主的记录和归档助手，收集想法、待办、提醒以及临时对话或会议内容，在本地为每条记录加上时间和标签，并在聊天里保留可交互的备忘归档页. [Menachem](https://x.com/menachemkk).
+- [Offload](https://x.ai/bot/lv4tZXA0ibpuNpnWhsMlm) - 个人项目经理助手，在你自己的 Google 账号里建立类似 Linear 的双标签表格，把杂乱任务分成 bot 负责和你负责，可按手机、电脑或开车等状态筛选，并跟踪三个核心目标. [crunchychees](https://x.com/crunchychees).
