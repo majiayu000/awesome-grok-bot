@@ -45,6 +45,11 @@ function validateSchema(value, schema, label) {
       if (schema.maxLength != null && length > schema.maxLength) fail(`${label}: too long (${length} characters, maximum ${schema.maxLength})`);
     }
     if (schema.pattern && !new RegExp(schema.pattern).test(value)) fail(`${label}: bad format`);
+    if (schema.format === "date") {
+      // An invalid month yields null; February 30 can roll over into March.
+      const parsed = new Date(value + "T00:00:00Z").toJSON();
+      if (!parsed || parsed.slice(0, 10) !== value) fail(`${label}: expected a real calendar date`);
+    }
   }
   if (Array.isArray(value)) {
     if (schema.minItems != null && value.length < schema.minItems) fail(`${label}: too few items`);

@@ -278,3 +278,21 @@ test("lint rejects stale studio guides even when both README counts are right", 
   const restored = f.run("lint.mjs");
   assert.equal(restored.status, 0, restored.stderr);
 });
+
+test("lint validates the calendar day in each catalog entry's updated field", (t) => {
+  const f = fixture(t);
+  function runWith(day) {
+    f.entry.updated = day;
+    writeFileSync(join(f.dir, "catalog.json"), JSON.stringify(f.catalog));
+    return f.run("lint.mjs");
+  }
+  for (const day of ["1900-02-29", "2025-02-29", "2025-04-31", "2025-13-01", "2025-01-00"]) {
+    const result = runWith(day);
+    assert.equal(result.status, 1, `accepted impossible date: ${day}`);
+    assert.ok(result.stderr.includes(`catalog.json:${f.entry.slug}.updated: expected a real calendar date`), result.stderr);
+  }
+  for (const day of ["2000-02-29", "2024-02-29", "2025-04-30"]) {
+    const result = runWith(day);
+    assert.equal(result.status, 0, result.stderr);
+  }
+});
