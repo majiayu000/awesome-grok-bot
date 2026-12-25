@@ -852,3 +852,4 @@
 - [Cashback Bot by TonyGainzzz](https://x.ai/bot/4leRSstcOp9dqoO4_UyQi) - 在 TopCashback、Rakuten、BeFrugal、RetailMeNot 等返现平台中找出缺失、少付或被拒的返现，根据订单邮件和可选的 Google Sheet 工作，跟进未结的申诉，并用简短消息告知待到账和即将到账的返现. [TonyGainzzz](https://x.com/TonyGainzzz).
 - [Fathomed PO Checker by CompanyFramework](https://x.ai/bot/AI0em9HEkfvbgbFabJuXc) - 为承包商核对估价单、采购订单和发票的条目，并标出数量、单价和金额差异. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [P.F. Chang — Personal Finance Bot](https://x.ai/bot/LpA2rIyGy5-l6CMA_eWfx) - 维护一份实时虚拟支票簿，每周发薪日发送带转账计划的 PDF 报告，并用日常说法学习你的消费规则. [Johnjeet](https://x.com/LimeOvrPortland).
+- [Base Move Capacity by Igor](https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO) - 衡量你实际掌控的多签 Safe、热钱包和跨链桥等通道上，二层网络一次能同时转移多少 ETH，默认只读并给出具体上限和假设. [Igor](https://x.com/holt_igor).

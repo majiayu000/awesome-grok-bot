@@ -599,3 +599,4 @@
 - [Trip Guard by Jordan](https://x.ai/bot/gnCSQV5PbKCIYxZ_Yms8o) - 扫描 Gmail 或 Outlook 里最多 6 年前的航班和火车延误或取消记录并起草索赔，同时跟踪行程、值机提醒和可退酒店降价. [Jordan](https://x.com/Jordan_Envesta).
 - [EA Exam & CPE Renewal Coach by AI](https://x.ai/bot/VTI23pc99h2kQpPDaOW4h) - 辅导注册税务师考试 SEE 第一部分到第三部分和 IRS Circular 230 练习，并结合常用备考资料安排继续教育更新. [AIBecameSI](https://x.com/AIBecameSI).
 - [Family Tree by Doyle](https://x.ai/bot/Ox1iFxRFfYg-_angRnNlq) - 在 FamilySearch 和免费档案中研究你的家谱，把每条事实标为已确认、较可能或待查线索，并生成互动页面、可打印海报和出处手册. [Doyle](https://x.com/Alan4562).
+- [AegeanBot Greece Stays by pandorabot](https://x.ai/bot/GSD-K9y8-MK5cxb03wkne) - 帮旅行者查找并比较希腊各地经过核验的度假出租房，提供实时空房、核验后的住宿总价、政策和直接预订链接. [pandorabot](https://x.com/Pandorabot_io).

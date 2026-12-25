@@ -1056,3 +1056,4 @@
 - [Open Source PR Contributor by dru](https://x.ai/bot/jVNlgATQLD-rjkHWv-0QW) - 在你关注的 GitHub 仓库里寻找干净且无人认领的 issue，以你的 GitHub 身份提交经过测试的最小修复，并跟进维护者评审直到合并. dru.
 - [App Builder by jlasa](https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u) - 帮助不会写代码的人把应用想法做成一个小型私有网页应用，先用示例数据预览，点发布之前不会上线. [jlasa](https://x.com/jlasa21).
 - [Site Persona Tester by Shayan](https://x.ai/bot/-k6oBzvUBtu01uTYAgmX9) - 用真实访客角色在桌面和手机浏览器上测试你拥有或获准测试的网站，给出带截图的优先问题报告，并导出可复跑的 Playwright 测试. Shayan.
+- [LocalFit · Find and install local AI that fits your computer by News](https://x.ai/bot/RQnDbIhg0oXqcPST7Ga_A) - 找出符合你的需求和电脑配置的本地 AI 模型，再下载、安装并试运行其中一个，每一步都要你同意后才执行. [Tôn Thất Bảo Toàn](https://x.com/tonthat_baotoan).

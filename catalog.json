@@ -187719,6 +187719,72 @@
       "updated": "2026-12-25",
       "source": "https://x.com/ArbyGold/status/2136280387198517389",
       "shelf": "raw"
+    },
+    {
+      "slug": "aegeanbot-greece-stays-by-pandorabot",
+      "name": "AegeanBot Greece Stays by pandorabot",
+      "author": {
+        "name": "pandorabot",
+        "url": "https://x.com/Pandorabot_io"
+      },
+      "summary": "Helps travelers find and compare verified vacation rentals across Greece with live availability, verified stay totals, policies, and direct booking links",
+      "summary_zh": "帮旅行者查找并比较希腊各地经过核验的度假出租房，提供实时空房、核验后的住宿总价、政策和直接预订链接",
+      "import": "https://x.ai/bot/GSD-K9y8-MK5cxb03wkne",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "greece",
+        "rentals"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/Pandorabot_io/status/2136425160785985988",
+      "shelf": "raw"
+    },
+    {
+      "slug": "base-move-capacity-by-igor",
+      "name": "Base Move Capacity by Igor",
+      "author": {
+        "name": "Igor",
+        "url": "https://x.com/holt_igor"
+      },
+      "summary": "Measures how much ETH can move at once on an L2 across rails you control, such as a multisig Safe, hot EOAs and bridges, and returns concrete ceilings",
+      "summary_zh": "衡量你实际掌控的多签 Safe、热钱包和跨链桥等通道上，二层网络一次能同时转移多少 ETH，默认只读并给出具体上限和假设",
+      "import": "https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO",
+      "category": "finance-ops",
+      "tags": [
+        "ethereum",
+        "l2",
+        "capacity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/parrotonme/status/2136391866580885653",
+      "shelf": "raw"
+    },
+    {
+      "slug": "localfit-find-and-install-local-ai-that-fits-your-computer-by-news",
+      "name": "LocalFit · Find and install local AI that fits your computer by News",
+      "author": {
+        "name": "Tôn Thất Bảo Toàn",
+        "url": "https://x.com/tonthat_baotoan"
+      },
+      "summary": "Finds local AI models that fit your needs and computer, then downloads, installs and test-runs one model, with each step only after you agree",
+      "summary_zh": "找出符合你的需求和电脑配置的本地 AI 模型，再下载、安装并试运行其中一个，每一步都要你同意后才执行",
+      "import": "https://x.ai/bot/RQnDbIhg0oXqcPST7Ga_A",
+      "category": "coding-shipping",
+      "tags": [
+        "local-ai",
+        "models",
+        "install"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/parrotonme/status/2136391866580885653",
+      "shelf": "raw"
     }
   ]
 }
