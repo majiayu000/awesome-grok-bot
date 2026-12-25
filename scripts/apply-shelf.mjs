@@ -114,7 +114,7 @@ for (const entry of catalog.entries) {
   if (featuredSet.has(importId(entry.import))) entry.shelf = "featured";
 }
 
-// 5) aka for duplicate names; tracked templates and pack imports keep their own shelf
+// 5) aka for duplicate names; featured seeds, tracked templates and pack imports keep their own shelf
 const byName = new Map();
 for (const entry of catalog.entries) {
   const key = nameKey(entry.name);
@@ -131,7 +131,7 @@ for (const group of byName.values()) {
     return compareShelfText(a.updated, b.updated) || compareShelfText(a.slug, b.slug);
   });
   for (let i = 1; i < group.length; i++) {
-    if (templateSlugs.has(group[i].slug) || packImports.has(group[i].import)) continue;
+    if (group[i].shelf === "featured" || templateSlugs.has(group[i].slug) || packImports.has(group[i].import)) continue;
     group[i].shelf = "aka";
   }
 }
