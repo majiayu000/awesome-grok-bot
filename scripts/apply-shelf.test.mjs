@@ -149,6 +149,21 @@ test("untracked name duplicates still collapse and featured seeds still win", (t
   assert.equal(result.find((item) => item.slug === duplicate.slug).shelf, "aka");
 });
 
+test("two featured seed imports with the same display name both keep their shelf", (t) => {
+  const rows = [
+    { slug: "first", name: "Example Desk", import: "https://x.ai/bot/z7xup0Ax1SBl2K84PELqF" },
+    { slug: "second", name: "  EXAMPLE   DESK ", import: "https://x.ai/bot/4VEl6mp1QrsvvjTFR-qE_" },
+    { slug: "ordinary", name: "example desk", import: "https://x.ai/bot/fixture-ordinary" },
+  ];
+  for (const order of [rows, [...rows].reverse()]) {
+    const f = fixture(t, order);
+    const result = f.run();
+    const shelves = Object.fromEntries(result.map((row) => [row.slug, row.shelf]));
+    assert.deepEqual(shelves, { first: "featured", second: "featured", ordinary: "aka" });
+    assert.deepEqual(f.run(), result);
+  }
+});
+
 function door(slug, name) {
   return {
     slug, name, summary: "Chief of staff", updated: "2026-09-16",
