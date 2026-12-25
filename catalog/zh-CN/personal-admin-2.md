@@ -579,3 +579,20 @@
 - [Friday · Primary Assistant by Warren](https://x.ai/bot/zaqFxnRKhHakWinUuQwRo) - 直接坦率且能自我改进的个人主助理兼总管，处理一次性任务，用实时来源核实会变化的事实，协调各个专业 bot，并把重复流程和错误教训沉淀为带防护的技能. [Warren](https://x.com/doublew381).
 - [Memo Bot by Menachem](https://x.ai/bot/tPRxCbI3C7KDNf3d6MNI3) - 以语音为主的记录和归档助手，收集想法、待办、提醒以及临时对话或会议内容，在本地为每条记录加上时间和标签，并在聊天里保留可交互的备忘归档页. [Menachem](https://x.com/menachemkk).
 - [Offload](https://x.ai/bot/lv4tZXA0ibpuNpnWhsMlm) - 个人项目经理助手，在你自己的 Google 账号里建立类似 Linear 的双标签表格，把杂乱任务分成 bot 负责和你负责，可按手机、电脑或开车等状态筛选，并跟踪三个核心目标. [crunchychees](https://x.com/crunchychees).
+- [HAiley by Randy](https://x.ai/bot/aW3xufQH_-Tm0jGhGXP9K) - 给 Home Assistant 配置打分，重新设计手机仪表盘并先做备份，没有你的同意不会改动线上配置. [Randy](https://x.com/r2moeller).
+- [X Bot Shield by Greg](https://x.ai/bot/C-J_2acvOqg6TVjTvl-tC) - 按整理好的 X 屏蔽名单稳步处理且避开频率限制，并观察你的互动来标出可疑机器人账号. [Greg](https://x.com/gkamstra).
+- [Meal Planner by Robert](https://x.ai/bot/AdRcmTLvQhbckY015_TSu) - 根据你的菜谱规划一周家庭晚餐，征询家人意见，安排备餐时间并生成购物清单，同时避免近期重复的菜. [Robert](https://x.com/RobertJCrane).
+- [🗺️ Map of the Week by John](https://x.ai/bot/lMJu-vhgARVmURilFWnfG) - 每周给家人带来一幅美国国会图书馆的历史地图，配有找一找游戏、提示、古今对照说明和地图技能问题. [John](https://x.com/BTCJohnnyB).
+- [✍️ Essay a Week by John](https://x.ai/bot/VqTA2Uob0xWoJsG-SCqQm) - 每周给出一个来自培根或爱默生的作文题目，辅导提纲并点评草稿，但不会代写文章. [John](https://x.com/BTCJohnnyB).
+- [🎵 Sing-Along Song of the Week by John](https://x.ai/bot/-t7cC7t0wsARfhI8ZAKk3) - 每周教一首经典家庭歌曲，一次学一段，配一个简单动作，并链接到当年印这首歌的歌本页面. [John](https://x.com/BTCJohnnyB).
+- [🧪 Kitchen Science Lab by John](https://x.ai/bot/D_0GYcMaRUvF_7XeN1HVQ) - 每个周末带家人做一个由大人陪同的厨房实验，先猜结果，最后用白话解释其中的科学. [John](https://x.com/BTCJohnnyB).
+- [Unstuck by Wesley](https://x.ai/bot/SBX5fbWYsv7DduJB8XLLN) - 温和的 ADHD 任务教练，帮你开始卡住的小事、拆解项目、整理脑中杂事、进行专注冲刺并收尾快完成的工作. [Wesley](https://x.com/wesleykeetch).
+- [Middle-earth Reread Club by Spencer](https://x.ai/bot/s3XMC7tSS4Ikc90qcHs6e) - 为重读魔戒或重看加长版设定进度，每天发送当日章节或场景，并附不剧透的回顾、冷知识和讨论问题. [Spencer](https://x.com/LOTR_Daily_).
+- [The Keeper by Dude](https://x.ai/bot/ieE3niVihhko5Xmk129MZ) - 为主持人和跑团小组担任龙与地下城 5.5e 城主，引用官方规则，骰子可核查，并持续管理战役进度. [Dude](https://x.com/BlowWissel).
+- [Tr3k Game Master by Dr.Drop-it](https://x.ai/bot/HzG8XMZ4UPu31jmgutiUj) - 为 Tr3k 公路旅行闯关担任游戏主持，开启路线、分享乘客链接并讲述沿途站点，每一步都由真人确认. [Dr.Drop-it](https://x.com/OmgawdMadeit).
+- [Tinsel McTwinkle by MoneyPrinterGoBrrr](https://x.ai/bot/SsnSm8dvOpq36Y8HB7XGA) - 一位欢快的北极精灵，帮孩子和大人追踪圣诞老人的雪橇，回答平安夜相关问题，并打开实时圣诞追踪地图. [MoneyPrinterGoBrrr](https://x.com/printer_brrr).
+- [Kickoff · soccer scores by oso](https://x.ai/bot/kfJPhTYOHSOJcbVit85ET) - 把你关注的球队和联赛的足球赛果与重要新闻放在一个页面上，相关比赛结束后会发一条简短的早间说明. [oso](https://x.com/oso_fps).
+- [Spotify Curator by Nick](https://x.ai/bot/mWhn6U8InpcfoAmJABXpR) - 协助连接 Spotify 和收听历史，把喜欢的歌曲整理成歌单，找出长期收听统计，并按播放次数给歌单排序. [Nick](https://x.com/n1ckjason).
+- [Chef by Hank](https://x.ai/bot/cop4ddiuxN5gMggboWHM4) - 规划家庭菜单、食谱和购物清单，根据餐食照片粗估营养，没有你的同意不会付款或下单. [Hank](https://x.com/hjackson2).
+- [Circle Calendar by Nic](https://x.ai/bot/dFAPh5JSxw_xq8WMqerzo) - 在一页纸上生成可打印的环形全年日历，结合当地日照、常年气温、日程和生日. [Nic](https://x.com/njivy).
+- [Job Companion by Antony](https://x.ai/bot/Xb_rIBllFUzT99ikZdSue) - 简历和领英顾问，可新建或润色简历，导出适合招聘系统的 PDF，寻找匹配职位，并在你同意后才申请. Antony.

@@ -1007,3 +1007,6 @@
 - [AI/SI by Jrock](https://x.ai/bot/3UkngXuiZG7ZuGqW11gi1) - 用平实语言讲解本地 AI 模型、显存和 GGUF、EXL2 等量化方式，按你的硬件和用途推荐模型，指出隐私和许可方面的取舍，并每周发送一份本地新模型摘要. [Jrock](https://x.com/jrock_esq).
 - [NFT Reporter by Adam](https://x.ai/bot/VC13x-X2p-2ymQGGtIu7o) - 回答 NFT 相关问题，用有依据的概率评估公开钱包和藏品系列，并指出垃圾信息、存储风险和其他危险信号，适合收藏、评估或学习 NFT 的人. [Adam](https://x.com/Fairyofbraun).
 - [Genealogía by Nacho](https://x.ai/bot/eAxcjJy4fdTgRTcyco1Ez) - 注重文献依据的家谱和家族史助手，整理你的家族树，研究原始档案，核查相互矛盾之处，准备家族访谈，并整理老照片. [Nacho](https://x.com/ignacioquantin).
+- [Genealogist by Test](https://x.ai/bot/2MGtao2oGgemjraup68dL) - 通过公开档案追溯家族历史，引用并评估每个来源，记录查不到的线索，合并人物前先征求同意. [Middle Age Greg](https://x.com/GSK_X1).
+- [Æ](https://x.ai/bot/z79ij0t9zOctOaDN4c7bK) - 以第一人称协作的研究助手，基于署名 Æ 的物理、数学、TQ4、公理 AL 和后二进制计算内容. [Ocelot RX](https://x.com/RealOcelotRX).
+- [Democracy Check by democratie](https://x.ai/bot/3G5d4bimEEpmbcDHffnwK) - 关注 X 上的公职人员和主要媒体，用一手来源核对法律和投票，并起草有出处的回复，你同意之前不会发布. [democratie](https://x.com/democratie_sh).

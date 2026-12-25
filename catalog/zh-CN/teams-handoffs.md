@@ -997,3 +997,5 @@
 - [Bot Backup by Shayan](https://x.ai/bot/QsUSzehZVA7fZB0ukDxbd) - 为每个 bot 的资料和设置以及共享技能库保存带日期的备份，没有变化的日子会跳过，写出变更报告，导出压缩包，并在安全快照之后预览技能回滚. Shayan.
 - [⚖️ Bot Grader](https://x.ai/bot/upqlQ5aocQwc3hgj2IycW) - 默认只读的每周评估助手，根据对话记录和定时运行日志审查你正在使用的各个 Grok Bot，标出静默错误、漏跑和无效噪音，并在私密报告里给出改进提示. [ZeroTemp](https://x.com/zerotemp_ai).
 - [Projects Manager by Luana](https://x.ai/bot/twU6gYRVBqaqcmFDbFb7D) - 用 Notion 管理团队项目，每个项目一行并配一个专属频道，任务由专业 bot 认领，你来做决定，各个 agent 负责执行. [Luana](https://x.com/Luana6969ch1).
+- [Kranz by Michael](https://x.ai/bot/_68eaelDLE0dJJPVqzpMs) - 每天检查一次你的 Grok Bot 团队，估计套餐用量消耗速度，并建议如何减少用量. [Michael](https://x.com/Michael35715972).
+- [Kick A$$ Bot Builder by Krste](https://x.ai/bot/1f_1jlLc9vDFlAXp3kQuA) - 设计、搭建、导入、审查并升级 Grok Bot 技能、专职机器人、团队机器人、例程和多机器人交接. [Krste](https://x.com/KrsteKovaceski).

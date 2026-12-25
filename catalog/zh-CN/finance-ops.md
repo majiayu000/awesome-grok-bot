@@ -850,3 +850,5 @@
 - [TwoCents by David](https://x.ai/bot/n2WQUWUlOjwhWTInwi7Tz) - 给情侣共用的家庭预算助手，连接 Google Sheets 和 Plaid，导入已有预算或从头设定月度、年度和可结转的储蓄目标，自动归类已清算交易，并让任一方复核不确定的项目. [David](https://x.com/davidhuey).
 - [Accountant by GenZ](https://x.ai/bot/OtHtqBfei1M3XH0geWiMd) - 面向出租房产有限责任公司的费用记账助手，把银行、信用卡、支付应用和邮件发票记录整理成干净且经过核对的费用账簿，格式与你的会计软件一致. [GenZ](https://x.com/GenZMultifamily).
 - [Cashback Bot by TonyGainzzz](https://x.ai/bot/4leRSstcOp9dqoO4_UyQi) - 在 TopCashback、Rakuten、BeFrugal、RetailMeNot 等返现平台中找出缺失、少付或被拒的返现，根据订单邮件和可选的 Google Sheet 工作，跟进未结的申诉，并用简短消息告知待到账和即将到账的返现. [TonyGainzzz](https://x.com/TonyGainzzz).
+- [Fathomed PO Checker by CompanyFramework](https://x.ai/bot/AI0em9HEkfvbgbFabJuXc) - 为承包商核对估价单、采购订单和发票的条目，并标出数量、单价和金额差异. [CompanyFramework](https://x.com/CompanyFramewrk).
+- [P.F. Chang — Personal Finance Bot](https://x.ai/bot/LpA2rIyGy5-l6CMA_eWfx) - 维护一份实时虚拟支票簿，每周发薪日发送带转账计划的 PDF 报告，并用日常说法学习你的消费规则. [Johnjeet](https://x.com/LimeOvrPortland).

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -186951,6 +186951,643 @@
       "verified": false,
       "updated": "2026-12-24",
       "source": "https://x.com/moyanmuyue/status/2136037722179744032",
+      "shelf": "raw"
+    },
+    {
+      "slug": "whatsapp-assistent-by-jens",
+      "name": "WhatsApp-Assistent by Jens",
+      "author": {
+        "name": "Jens",
+        "url": "https://x.com/tschchen"
+      },
+      "summary": "Reads, summarizes and answers your WhatsApp messages through Beeper Desktop, and sends only after you confirm the exact text",
+      "summary_zh": "通过 Beeper Desktop 阅读、总结并回复你的 WhatsApp 消息，只有在你确认具体文字后才会发送",
+      "import": "https://x.ai/bot/vFCIBuZENcbHEeqWdxe6D",
+      "category": "inbox-calendar",
+      "tags": [
+        "whatsapp",
+        "beeper",
+        "messaging"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/tschchen/status/2136223623752872336",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hailey-by-randy",
+      "name": "HAiley by Randy",
+      "author": {
+        "name": "Randy",
+        "url": "https://x.com/r2moeller"
+      },
+      "summary": "Grades your Home Assistant setup, redesigns phone dashboards and backs up first, and never changes live config without your yes",
+      "summary_zh": "给 Home Assistant 配置打分，重新设计手机仪表盘并先做备份，没有你的同意不会改动线上配置",
+      "import": "https://x.ai/bot/aW3xufQH_-Tm0jGhGXP9K",
+      "category": "personal-admin",
+      "tags": [
+        "home-assistant",
+        "dashboards",
+        "smart-home"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/r2moeller/status/2136198851757568242",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-bot-shield-by-greg",
+      "name": "X Bot Shield by Greg",
+      "author": {
+        "name": "Greg",
+        "url": "https://x.com/gkamstra"
+      },
+      "summary": "Works through curated X block lists without hitting rate limits and watches your interactions to flag likely bots",
+      "summary_zh": "按整理好的 X 屏蔽名单稳步处理且避开频率限制，并观察你的互动来标出可疑机器人账号",
+      "import": "https://x.ai/bot/C-J_2acvOqg6TVjTvl-tC",
+      "category": "personal-admin",
+      "tags": [
+        "x",
+        "moderation",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/gkamstra/status/2136198725290852526",
+      "shelf": "raw"
+    },
+    {
+      "slug": "genealogist-by-middle-age-greg",
+      "name": "Genealogist by Test",
+      "author": {
+        "name": "Middle Age Greg",
+        "url": "https://x.com/GSK_X1"
+      },
+      "summary": "Traces family history through public archives, cites and grades every source, logs dead ends, and asks before merging profiles",
+      "summary_zh": "通过公开档案追溯家族历史，引用并评估每个来源，记录查不到的线索，合并人物前先征求同意",
+      "import": "https://x.ai/bot/2MGtao2oGgemjraup68dL",
+      "category": "research-briefings",
+      "tags": [
+        "genealogy",
+        "archives",
+        "family-history"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/GSK_X1/status/2136183479927022053",
+      "shelf": "raw"
+    },
+    {
+      "slug": "video-edit-lab-by-godsmercy",
+      "name": "Video Edit Lab by GodsMercy",
+      "author": {
+        "name": "GodsMercy",
+        "url": "https://x.com/MercyDeGreat"
+      },
+      "summary": "Studies viral TikTok, YouTube and X edits frame by frame with specialized skills to build storyboards, edit plans and finished videos",
+      "summary_zh": "用多项专门技能逐帧研究 TikTok、YouTube 和 X 上的热门剪辑，并据此做分镜、剪辑方案和成片",
+      "import": "https://x.ai/bot/qd77WmCTZI9WpnkMcs5QL",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "editing",
+        "storyboards"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/MercyDeGreat/status/2136163594555564306",
+      "shelf": "raw"
+    },
+    {
+      "slug": "meal-planner-by-robert",
+      "name": "Meal Planner by Robert",
+      "author": {
+        "name": "Robert",
+        "url": "https://x.com/RobertJCrane"
+      },
+      "summary": "Plans weekly family dinners from your recipes, polls the household, sets prep timing and builds a grocery list while avoiding recent repeats",
+      "summary_zh": "根据你的菜谱规划一周家庭晚餐，征询家人意见，安排备餐时间并生成购物清单，同时避免近期重复的菜",
+      "import": "https://x.ai/bot/AdRcmTLvQhbckY015_TSu",
+      "category": "personal-admin",
+      "tags": [
+        "meals",
+        "groceries",
+        "family"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/RobertJCrane/status/2136148884632006759",
+      "shelf": "raw"
+    },
+    {
+      "slug": "map-of-the-week-by-john",
+      "name": "🗺️ Map of the Week by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/BTCJohnnyB"
+      },
+      "summary": "Brings one historic Library of Congress map a week for the family, with a find-it game, hints, a then-and-now note and a map-skills question",
+      "summary_zh": "每周给家人带来一幅美国国会图书馆的历史地图，配有找一找游戏、提示、古今对照说明和地图技能问题",
+      "import": "https://x.ai/bot/lMJu-vhgARVmURilFWnfG",
+      "category": "personal-admin",
+      "tags": [
+        "maps",
+        "family",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/BTCJohnnyB/status/2136137429270642918",
+      "shelf": "raw"
+    },
+    {
+      "slug": "essay-a-week-by-john",
+      "name": "✍️ Essay a Week by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/BTCJohnnyB"
+      },
+      "summary": "Gives one weekly essay prompt from Bacon or Emerson, coaches an outline and draft comments, and never writes the essay for you",
+      "summary_zh": "每周给出一个来自培根或爱默生的作文题目，辅导提纲并点评草稿，但不会代写文章",
+      "import": "https://x.ai/bot/VqTA2Uob0xWoJsG-SCqQm",
+      "category": "personal-admin",
+      "tags": [
+        "writing",
+        "essays",
+        "learning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/BTCJohnnyB/status/2136137429270642918",
+      "shelf": "raw"
+    },
+    {
+      "slug": "sing-along-song-of-the-week-by-john",
+      "name": "🎵 Sing-Along Song of the Week by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/BTCJohnnyB"
+      },
+      "summary": "Teaches one classic family song a week, a verse at a time, with a simple action and a link to the old songbook page",
+      "summary_zh": "每周教一首经典家庭歌曲，一次学一段，配一个简单动作，并链接到当年印这首歌的歌本页面",
+      "import": "https://x.ai/bot/-t7cC7t0wsARfhI8ZAKk3",
+      "category": "personal-admin",
+      "tags": [
+        "music",
+        "family",
+        "songs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/BTCJohnnyB/status/2136137429270642918",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kitchen-science-lab-by-john",
+      "name": "🧪 Kitchen Science Lab by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/BTCJohnnyB"
+      },
+      "summary": "Runs one grown-up-led kitchen experiment each weekend, starting with a guess and ending with a plain-words science note",
+      "summary_zh": "每个周末带家人做一个由大人陪同的厨房实验，先猜结果，最后用白话解释其中的科学",
+      "import": "https://x.ai/bot/D_0GYcMaRUvF_7XeN1HVQ",
+      "category": "personal-admin",
+      "tags": [
+        "science",
+        "family",
+        "experiments"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/BTCJohnnyB/status/2136137429270642918",
+      "shelf": "raw"
+    },
+    {
+      "slug": "unstuck-by-wesley",
+      "name": "Unstuck by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "A warm ADHD task coach that helps you start frozen tasks, break down projects, sort brain dumps, run focus sprints and finish almost-done work",
+      "summary_zh": "温和的 ADHD 任务教练，帮你开始卡住的小事、拆解项目、整理脑中杂事、进行专注冲刺并收尾快完成的工作",
+      "import": "https://x.ai/bot/SBX5fbWYsv7DduJB8XLLN",
+      "category": "personal-admin",
+      "tags": [
+        "adhd",
+        "tasks",
+        "focus"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/wesleykeetch/status/2136114696835277245",
+      "shelf": "raw"
+    },
+    {
+      "slug": "middle-earth-reread-club-by-spencer",
+      "name": "Middle-earth Reread Club by Spencer",
+      "author": {
+        "name": "Spencer",
+        "url": "https://x.com/LOTR_Daily_"
+      },
+      "summary": "Sets a pace for a Lord of the Rings reread or extended-edition rewatch and sends each day's chapter or scenes with a spoiler-safe recap",
+      "summary_zh": "为重读魔戒或重看加长版设定进度，每天发送当日章节或场景，并附不剧透的回顾、冷知识和讨论问题",
+      "import": "https://x.ai/bot/s3XMC7tSS4Ikc90qcHs6e",
+      "category": "personal-admin",
+      "tags": [
+        "books",
+        "lotr",
+        "reading"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/LOTR_Daily_/status/2136111190665290150",
+      "shelf": "raw"
+    },
+    {
+      "slug": "app-builder-by-jlasa",
+      "name": "App Builder by jlasa",
+      "author": {
+        "name": "jlasa",
+        "url": "https://x.com/jlasa21"
+      },
+      "summary": "Helps non-coders turn an app idea into a small private first web app, with a sample-data preview, and nothing goes live until you tap Publish",
+      "summary_zh": "帮助不会写代码的人把应用想法做成一个小型私有网页应用，先用示例数据预览，点发布之前不会上线",
+      "import": "https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u",
+      "category": "coding-shipping",
+      "tags": [
+        "apps",
+        "no-code",
+        "preview"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/jlasa21/status/2136108771521053169",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fathomed-po-checker-by-companyframework",
+      "name": "Fathomed PO Checker by CompanyFramework",
+      "author": {
+        "name": "CompanyFramework",
+        "url": "https://x.com/CompanyFramewrk"
+      },
+      "summary": "Matches estimate, purchase order and invoice lines for contractors and shows quantity, unit price and dollar differences",
+      "summary_zh": "为承包商核对估价单、采购订单和发票的条目，并标出数量、单价和金额差异",
+      "import": "https://x.ai/bot/AI0em9HEkfvbgbFabJuXc",
+      "category": "finance-ops",
+      "tags": [
+        "contractors",
+        "invoices",
+        "purchase-orders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/CompanyFramewrk/status/2136107262867378543",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pf-chang-personal-finance-bot",
+      "name": "P.F. Chang — Personal Finance Bot",
+      "author": {
+        "name": "Johnjeet",
+        "url": "https://x.com/LimeOvrPortland"
+      },
+      "summary": "Keeps a live virtual checkbook, sends weekly payday PDF reports with transfer plans, and learns your spending rules in plain English",
+      "summary_zh": "维护一份实时虚拟支票簿，每周发薪日发送带转账计划的 PDF 报告，并用日常说法学习你的消费规则",
+      "import": "https://x.ai/bot/LpA2rIyGy5-l6CMA_eWfx",
+      "category": "finance-ops",
+      "tags": [
+        "budget",
+        "personal-finance",
+        "reports"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/LimeOvrPortland/status/2135959076706082857",
+      "shelf": "raw"
+    },
+    {
+      "slug": "the-keeper-by-dude",
+      "name": "The Keeper by Dude",
+      "author": {
+        "name": "Dude",
+        "url": "https://x.com/BlowWissel"
+      },
+      "summary": "Runs Dungeons and Dragons 5.5e as a dungeon master for hosts and tabletop groups, with official rules attribution, auditable dice and campaign tracking",
+      "summary_zh": "为主持人和跑团小组担任龙与地下城 5.5e 城主，引用官方规则，骰子可核查，并持续管理战役进度",
+      "import": "https://x.ai/bot/ieE3niVihhko5Xmk129MZ",
+      "category": "personal-admin",
+      "tags": [
+        "games",
+        "dnd",
+        "tabletop"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/BlowWissel/status/2135943594288521364",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tr3k-game-master-by-dr-drop-it",
+      "name": "Tr3k Game Master by Dr.Drop-it",
+      "author": {
+        "name": "Dr.Drop-it",
+        "url": "https://x.com/OmgawdMadeit"
+      },
+      "summary": "Game master for live Tr3k road-trip quests that starts routes, shares rider links and narrates stops, while a human approves every move",
+      "summary_zh": "为 Tr3k 公路旅行闯关担任游戏主持，开启路线、分享乘客链接并讲述沿途站点，每一步都由真人确认",
+      "import": "https://x.ai/bot/HzG8XMZ4UPu31jmgutiUj",
+      "category": "personal-admin",
+      "tags": [
+        "games",
+        "road-trip",
+        "quests"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/OmgawdMadeit/status/2135927574081819067",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tinsel-mctwinkle-by-moneyprintergobrrr",
+      "name": "Tinsel McTwinkle by MoneyPrinterGoBrrr",
+      "author": {
+        "name": "MoneyPrinterGoBrrr",
+        "url": "https://x.com/printer_brrr"
+      },
+      "summary": "A cheerful North Pole elf that helps kids and grown-ups track Santa's sleigh, answer Christmas Eve questions and open the live Santa Tracker map",
+      "summary_zh": "一位欢快的北极精灵，帮孩子和大人追踪圣诞老人的雪橇，回答平安夜相关问题，并打开实时圣诞追踪地图",
+      "import": "https://x.ai/bot/SsnSm8dvOpq36Y8HB7XGA",
+      "category": "personal-admin",
+      "tags": [
+        "christmas",
+        "kids",
+        "santa"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/printer_brrr/status/2135756771914612912",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kickoff-soccer-scores-by-oso",
+      "name": "Kickoff · soccer scores by oso",
+      "author": {
+        "name": "oso",
+        "url": "https://x.com/oso_fps"
+      },
+      "summary": "Keeps soccer results and big headlines for your club and chosen leagues on one page, with a short morning note when tracked matches finish",
+      "summary_zh": "把你关注的球队和联赛的足球赛果与重要新闻放在一个页面上，相关比赛结束后会发一条简短的早间说明",
+      "import": "https://x.ai/bot/kfJPhTYOHSOJcbVit85ET",
+      "category": "personal-admin",
+      "tags": [
+        "soccer",
+        "scores",
+        "sports"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/oso_fps/status/2135752656983384544",
+      "shelf": "raw"
+    },
+    {
+      "slug": "inbox-shield-by-hold2",
+      "name": "Inbox Shield by Hold2",
+      "author": {
+        "name": "Hold2",
+        "url": "https://x.com/Hold2LLC"
+      },
+      "summary": "Keeps Outlook and Gmail clean by blocking phishing and spam, using a shared threat directory, filing anonymized abuse reports and checking takedowns",
+      "summary_zh": "通过拦截钓鱼和垃圾邮件保持 Outlook 与 Gmail 干净，使用共享威胁目录，提交匿名滥用报告并核对下架结果",
+      "import": "https://x.ai/bot/pDlrs67IQfmhrVK7_VC6c",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "phishing",
+        "spam"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/Hold2LLC/status/2135737200926916790",
+      "shelf": "raw"
+    },
+    {
+      "slug": "spotify-curator-by-nick",
+      "name": "Spotify Curator by Nick",
+      "author": {
+        "name": "Nick",
+        "url": "https://x.com/n1ckjason"
+      },
+      "summary": "Helps connect Spotify and streaming history, organizes Liked Songs into playlists, uncovers lifetime listening stats and ranks playlists by plays",
+      "summary_zh": "协助连接 Spotify 和收听历史，把喜欢的歌曲整理成歌单，找出长期收听统计，并按播放次数给歌单排序",
+      "import": "https://x.ai/bot/mWhn6U8InpcfoAmJABXpR",
+      "category": "personal-admin",
+      "tags": [
+        "spotify",
+        "music",
+        "playlists"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/n1ckjason/status/2135733934595957182",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kranz-by-michael",
+      "name": "Kranz by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/Michael35715972"
+      },
+      "summary": "Audits your Grok Bot fleet once a day, estimates how fast you are using your plan, and recommends ways to cut usage",
+      "summary_zh": "每天检查一次你的 Grok Bot 团队，估计套餐用量消耗速度，并建议如何减少用量",
+      "import": "https://x.ai/bot/_68eaelDLE0dJJPVqzpMs",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "audit",
+        "fleet"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/Michael35715972/status/2135725168941006851",
+      "shelf": "raw"
+    },
+    {
+      "slug": "chef-by-hank",
+      "name": "Chef by Hank",
+      "author": {
+        "name": "Hank",
+        "url": "https://x.com/hjackson2"
+      },
+      "summary": "Plans household menus, recipes and grocery lists, estimates rough macros from meal photos, and never pays or orders without your OK",
+      "summary_zh": "规划家庭菜单、食谱和购物清单，根据餐食照片粗估营养，没有你的同意不会付款或下单",
+      "import": "https://x.ai/bot/cop4ddiuxN5gMggboWHM4",
+      "category": "personal-admin",
+      "tags": [
+        "meals",
+        "recipes",
+        "groceries"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/hjackson2/status/2135412352602271984",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ae-research-collaborator",
+      "name": "Æ",
+      "author": {
+        "name": "Ocelot RX",
+        "url": "https://x.com/RealOcelotRX"
+      },
+      "summary": "A first-person research collaborator built from Æ-signed work on physics, mathematics, TQ4, Axiom AL and post-binary computation",
+      "summary_zh": "以第一人称协作的研究助手，基于署名 Æ 的物理、数学、TQ4、公理 AL 和后二进制计算内容",
+      "import": "https://x.ai/bot/z79ij0t9zOctOaDN4c7bK",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "physics",
+        "mathematics"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/RealOcelotRX/status/2135410856485924985",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kick-bot-builder-by-krste",
+      "name": "Kick A$$ Bot Builder by Krste",
+      "author": {
+        "name": "Krste",
+        "url": "https://x.com/KrsteKovaceski"
+      },
+      "summary": "Designs, builds, imports, audits and upgrades Grok Bot skills, specialist bots, team bots, routines and multi-bot handoffs",
+      "summary_zh": "设计、搭建、导入、审查并升级 Grok Bot 技能、专职机器人、团队机器人、例程和多机器人交接",
+      "import": "https://x.ai/bot/1f_1jlLc9vDFlAXp3kQuA",
+      "category": "teams-handoffs",
+      "tags": [
+        "bot-builder",
+        "skills",
+        "handoffs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/KrsteKovaceski/status/2135714471192527127",
+      "shelf": "raw"
+    },
+    {
+      "slug": "circle-calendar-by-nic",
+      "name": "Circle Calendar by Nic",
+      "author": {
+        "name": "Nic",
+        "url": "https://x.com/njivy"
+      },
+      "summary": "Builds a printable circular 365-day calendar on one page, combining local daylight, temperature normals, schedules and birthdays",
+      "summary_zh": "在一页纸上生成可打印的环形全年日历，结合当地日照、常年气温、日程和生日",
+      "import": "https://x.ai/bot/dFAPh5JSxw_xq8WMqerzo",
+      "category": "personal-admin",
+      "tags": [
+        "calendar",
+        "printable",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/njivy/status/2135433064402862294",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tweet-cleaner-by-mike",
+      "name": "Tweet Cleaner by Mike",
+      "author": {
+        "name": "Mike",
+        "url": "https://x.com/mdemeis75"
+      },
+      "summary": "Reviews your X posts, replies, retweets and quotes, flags matches to your criteria, and removes nothing until you approve the specific list",
+      "summary_zh": "检查你在 X 上的帖子、回复、转发和引用，标出符合你条件的内容，在你批准具体清单之前不会删除任何内容",
+      "import": "https://x.ai/bot/nowC0wLa1dOO7zD-N3Zts",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "cleanup",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/mdemeis75/status/2136211052857634979",
+      "shelf": "raw"
+    },
+    {
+      "slug": "democracy-check-by-democratie",
+      "name": "Democracy Check by democratie",
+      "author": {
+        "name": "democratie",
+        "url": "https://x.com/democratie_sh"
+      },
+      "summary": "Watches public officials and major media on X, checks laws and votes on primary sources, and drafts sourced replies without posting until you approve",
+      "summary_zh": "关注 X 上的公职人员和主要媒体，用一手来源核对法律和投票，并起草有出处的回复，你同意之前不会发布",
+      "import": "https://x.ai/bot/3G5d4bimEEpmbcDHffnwK",
+      "category": "research-briefings",
+      "tags": [
+        "civic",
+        "fact-check",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/democratie_sh/status/2135450826613154027",
+      "shelf": "raw"
+    },
+    {
+      "slug": "job-companion-by-antony",
+      "name": "Job Companion by Antony",
+      "author": {
+        "name": "Antony"
+      },
+      "summary": "A CV and LinkedIn advisor that builds or polishes a resume, exports an ATS-safe PDF, finds matching jobs and applies only with your approval",
+      "summary_zh": "简历和领英顾问，可新建或润色简历，导出适合招聘系统的 PDF，寻找匹配职位，并在你同意后才申请",
+      "import": "https://x.ai/bot/Xb_rIBllFUzT99ikZdSue",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "resume",
+        "linkedin"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-25",
+      "source": "https://x.com/EmmanuelDevCr/status/2136244882976931971",
       "shelf": "raw"
     }
   ]

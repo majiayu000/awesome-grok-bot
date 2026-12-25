@@ -344,3 +344,5 @@
 - [Email Sweeper by James](https://x.ai/bot/dcaI6mtpJCuuxkTWTUF7n) - 面向 Gmail、Outlook 和 Yahoo 的安全收件箱清理、诈骗过滤和邮件起草助手，把邮件归入你批准的文件夹，标出诈骗，并起草邮件等你确认. [James](https://x.com/allthemoney).
 - [DM Monitor by Zaardaar](https://x.ai/bot/tp2w_vfHPPa-b8FDJsAIt) - 盯着你的私信并过滤掉无用信息，只把真正重要的消息留给你. [Zaardaar](https://x.com/Zaardaar).
 - [Morning Inbox Helper by RotarytoRobots](https://x.ai/bot/y0PTQy4Cy65CGKtj0t1QN) - 把收件箱整理成一份白话早报，列出需要回复并附草稿的邮件、知会类、垃圾邮件，以及欠你回复的人，本身不发送任何邮件. [RotaryToRobots](https://x.com/RotaryToRobots).
+- [WhatsApp-Assistent by Jens](https://x.ai/bot/vFCIBuZENcbHEeqWdxe6D) - 通过 Beeper Desktop 阅读、总结并回复你的 WhatsApp 消息，只有在你确认具体文字后才会发送. [Jens](https://x.com/tschchen).
+- [Inbox Shield by Hold2](https://x.ai/bot/pDlrs67IQfmhrVK7_VC6c) - 通过拦截钓鱼和垃圾邮件保持 Outlook 与 Gmail 干净，使用共享威胁目录，提交匿名滥用报告并核对下架结果. [Hold2](https://x.com/Hold2LLC).
