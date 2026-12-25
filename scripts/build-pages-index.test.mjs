@@ -125,6 +125,34 @@ test("standalone builds reject a string verification flag before writing", (t) =
   }
 });
 
+test("standalone builds count every listed share on exactly one editorial shelf", (t) => {
+  const f = fixture(t);
+  const shelves = ["featured", "solid", "studio-door", "aka", "raw"];
+  const entries = shelves.map((shelf) => ({
+    slug: shelf, name: shelf, shelf, verified: false, tags: [],
+    import: `https://x.ai/bot/fixture-${shelf}`, category: "personal-admin", summary: "Example",
+  }));
+  f.write("catalog.json", JSON.stringify({ entries }));
+  const built = f.run();
+  assert.equal(built.status, 0, built.stderr);
+  const index = JSON.parse(f.read("docs/catalog-index.json"));
+  assert.deepEqual(index.shelves, Object.fromEntries(shelves.map((shelf) => [shelf, 1])));
+  assert.equal(index.count, shelves.length);
+  assert.equal(f.run("--check").status, 0);
+
+  const published = [...outputs, "docs/browse/personal-admin.html"];
+  const before = published.map(f.read);
+  for (const invalid of ["raww", undefined, null, ["raw"]]) {
+    f.write("catalog.json", JSON.stringify({ entries: [{ ...entries[0], shelf: invalid }] }));
+    for (const args of [[], ["--check"]]) {
+      const result = f.run(...args);
+      assert.equal(result.status, 1, `invalid shelf ${JSON.stringify(invalid)}: ${result.stdout}`);
+      assert.match(result.stderr, /catalog\.json:featured: expected a known editorial shelf/);
+      assert.deepEqual(published.map(f.read), before);
+    }
+  }
+});
+
 test("each generated output is checked independently", (t) => {
   const f = fixture(t);
   for (const path of outputs) {

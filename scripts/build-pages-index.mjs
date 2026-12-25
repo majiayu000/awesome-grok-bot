@@ -28,7 +28,10 @@ let verified = 0;
 
 const entries = catalog.entries.map((e) => {
   if (typeof e.verified !== "boolean") throw new Error(`catalog.json:${e.slug}: verified must be a boolean`);
-  if (e.shelf in shelves) shelves[e.shelf]++;
+  if (typeof e.shelf !== "string" || !Object.hasOwn(shelves, e.shelf)) {
+    throw new Error(`catalog.json:${e.slug}: expected a known editorial shelf`);
+  }
+  shelves[e.shelf]++;
   categories[e.category] = (categories[e.category] || 0) + 1;
   if (e.verified) verified++;
   return {
