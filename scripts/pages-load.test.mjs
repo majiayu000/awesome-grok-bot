@@ -506,3 +506,38 @@ test("catalog search matches canonical Unicode spellings without folding accents
   assert.deepEqual(errors, []);
   assert.equal(requests.length, 1);
 });
+
+test("an unusable row preserves the whole static snapshot until a valid retry", async () => {
+  const { $, requests, controls } = openPage();
+  const row = (i) => ({
+    name: "Desk " + String(i).padStart(3, "0"), slug: "desk-" + i, tags: [],
+    category: "personal-admin", shelf: "raw", verified: false,
+  });
+  const rows = Array.from({ length: 201 }, (_, i) => row(i));
+  for (const id of ["count", "verified", "snapshotDate"]) $(id).textContent = "static " + id;
+  for (const id of ["featuredGrid", "doorsGrid"]) $(id).innerHTML = "static " + id;
+  for (const id of ["featuredBlock", "doorsBlock"]) $(id).hidden = false;
+
+  // A broken first card used to replace counts and remove both highlights
+  // before throwing. A broken card beyond page one could survive boot.
+  for (const [i, bad] of [[0, { tags: "notes" }], [200, { tags: "notes" }], [200, { tags: ["notes", 2] }], [0, { name: 7 }]]) {
+    const entries = rows.map((entry, n) => n === i ? { ...entry, ...bad } : entry);
+    requests.at(-1).resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+    await tick();
+    assert.equal(controls.hidden, true);
+    assert.match($("stats").textContent, /Failed/);
+    for (const id of ["count", "verified", "snapshotDate"]) assert.equal($(id).textContent, "static " + id);
+    for (const id of ["featuredGrid", "doorsGrid"]) assert.equal($(id).innerHTML, "static " + id);
+    for (const id of ["featuredBlock", "doorsBlock"]) assert.equal($(id).hidden, false);
+    assert.equal($("allGrid").innerHTML, "static catalog");
+    assert.equal($("retryBtn").hidden, false);
+    $("retryBtn").fire();
+  }
+
+  requests.at(-1).resolve({ ok: true, json: async () => ({ count: 1, entries: [row(1)] }) });
+  await tick();
+  assert.equal(controls.hidden, false);
+  assert.equal($("retryBtn").hidden, true);
+  assert.equal($("count").textContent, "1");
+  assert.match($("allGrid").textContent, /Desk 001/);
+});

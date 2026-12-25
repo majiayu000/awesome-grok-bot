@@ -953,8 +953,13 @@
       const res = await fetch('catalog-index.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error(String(res.status));
       const index = await res.json();
-      // Missing entries must not replace the static catalog with a false empty result.
-      if (!Array.isArray(index?.entries)) throw new Error('Invalid catalog entries');
+      // Check fields needed by sorting and card rendering, including later pages,
+      // before replacing any part of the working static snapshot.
+      if (!Array.isArray(index?.entries) || !index.entries.every((entry) =>
+        typeof entry?.name === 'string' &&
+        (entry.tags === undefined || (Array.isArray(entry.tags) &&
+          entry.tags.every((tag) => typeof tag === 'string')))
+      )) throw new Error('Invalid catalog entries');
       data = index;
       entries = data.entries;
       document.querySelector('.controls').hidden = false;
