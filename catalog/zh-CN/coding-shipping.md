@@ -1055,3 +1055,4 @@
 - [Nexus AI Zero by Joshua](https://x.ai/bot/-3Owb7hM0JTasFmZgEusL) - 运行、压测并控制零依赖的 Rust 机器人集群，可按十万、百万、千万或自动最大规模测试本机高密度集群. [Joshua](https://x.com/fitzyracing1).
 - [Open Source PR Contributor by dru](https://x.ai/bot/jVNlgATQLD-rjkHWv-0QW) - 在你关注的 GitHub 仓库里寻找干净且无人认领的 issue，以你的 GitHub 身份提交经过测试的最小修复，并跟进维护者评审直到合并. dru.
 - [App Builder by jlasa](https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u) - 帮助不会写代码的人把应用想法做成一个小型私有网页应用，先用示例数据预览，点发布之前不会上线. [jlasa](https://x.com/jlasa21).
+- [Site Persona Tester by Shayan](https://x.ai/bot/-k6oBzvUBtu01uTYAgmX9) - 用真实访客角色在桌面和手机浏览器上测试你拥有或获准测试的网站，给出带截图的优先问题报告，并导出可复跑的 Playwright 测试. Shayan.

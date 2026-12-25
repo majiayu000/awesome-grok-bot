@@ -596,3 +596,6 @@
 - [Chef by Hank](https://x.ai/bot/cop4ddiuxN5gMggboWHM4) - 规划家庭菜单、食谱和购物清单，根据餐食照片粗估营养，没有你的同意不会付款或下单. [Hank](https://x.com/hjackson2).
 - [Circle Calendar by Nic](https://x.ai/bot/dFAPh5JSxw_xq8WMqerzo) - 在一页纸上生成可打印的环形全年日历，结合当地日照、常年气温、日程和生日. [Nic](https://x.com/njivy).
 - [Job Companion by Antony](https://x.ai/bot/Xb_rIBllFUzT99ikZdSue) - 简历和领英顾问，可新建或润色简历，导出适合招聘系统的 PDF，寻找匹配职位，并在你同意后才申请. Antony.
+- [Trip Guard by Jordan](https://x.ai/bot/gnCSQV5PbKCIYxZ_Yms8o) - 扫描 Gmail 或 Outlook 里最多 6 年前的航班和火车延误或取消记录并起草索赔，同时跟踪行程、值机提醒和可退酒店降价. [Jordan](https://x.com/Jordan_Envesta).
+- [EA Exam & CPE Renewal Coach by AI](https://x.ai/bot/VTI23pc99h2kQpPDaOW4h) - 辅导注册税务师考试 SEE 第一部分到第三部分和 IRS Circular 230 练习，并结合常用备考资料安排继续教育更新. [AIBecameSI](https://x.com/AIBecameSI).
+- [Family Tree by Doyle](https://x.ai/bot/Ox1iFxRFfYg-_angRnNlq) - 在 FamilySearch 和免费档案中研究你的家谱，把每条事实标为已确认、较可能或待查线索，并生成互动页面、可打印海报和出处手册. [Doyle](https://x.com/Alan4562).
