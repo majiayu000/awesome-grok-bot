@@ -103,8 +103,10 @@ for (const entry of catalog.entries) {
 
 // 2) studio-door heuristics on name + summaries
 for (const entry of catalog.entries) {
-  const hay = `${entry.name}\n${entry.summary || ""}\n${entry.summary_zh || ""}`;
-  if (STUDIO_DOOR_RE.test(hay)) entry.shelf = "studio-door";
+  // A cue must occur in one field; the end of a title is not the start of a summary.
+  if ([entry.name, entry.summary, entry.summary_zh].some((field) =>
+    typeof field === "string" && STUDIO_DOOR_RE.test(field)
+  )) entry.shelf = "studio-door";
 }
 
 // 3) optional light solid — skipped (leave raw unless clearly safe elsewhere)

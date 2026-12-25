@@ -100,6 +100,22 @@ test("pack-linked imports are protected without a template directory", (t) => {
   assert.equal(result.find((item) => item.slug === "life-ktzplw").shelf, "studio-door");
 });
 
+test("studio-door cues must be contained within one catalog field", (t) => {
+  const rows = [
+    ["split-title", "Ground", "Control when your plants are watered.", ""],
+    ["split-summary", "Garden notes", "Keep notes about the ground", "Control 是卡片的标题。"],
+    ["in-title", "Ground Control", "Collect notes.", ""],
+    ["in-summary", "Volunteer notes", "Use the front desk to route questions.", ""],
+    ["in-translation", "Shift guide", "Collect handoffs.", "整理 front desk 的交接记录。"],
+  ].map(([slug, name, summary, summary_zh]) => ({
+    slug, name, summary, summary_zh, import: `https://x.ai/bot/fixture-${slug}`,
+  }));
+  const f = fixture(t, rows);
+  const result = f.run();
+  assert.deepEqual(result.map((row) => row.shelf), ["raw", "raw", "studio-door", "studio-door", "studio-door"]);
+  assert.deepEqual(f.run(), result);
+});
+
 test("generic studio, command and mission-control words do not promote shares", (t) => {
   const slugs = ["pet-ad-studio", "countdown-starship", "dbs", "songwriter", "life-ktzplw"];
   const f = fixture(t, slugs.map(entry));
