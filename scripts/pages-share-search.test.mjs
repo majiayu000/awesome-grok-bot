@@ -49,6 +49,22 @@ test("find one complete README Markdown share without relaxing filters or ID cas
   assert.deepEqual(search("**" + plain), []);
 });
 
+test("a pasted Markdown link accepts escaped brackets inside its label", () => {
+  const link = entries[0].import;
+  for (const label of [String.raw`Brief \] notes`, String.raw`Queue \[west\]`, String.raw`Path \\ and \]`]) {
+    const markdown = "[" + label + "](" + link + ")";
+    assert.deepEqual(search(markdown), ["first"]);
+    assert.deepEqual(search("**" + markdown + "**"), ["first"]);
+    assert.deepEqual(search(markdown, "coding-shipping"), []);
+    assert.deepEqual(search(markdown, "", "raw"), []);
+    assert.deepEqual(search(markdown.replace(link, entries[1].import)), ["second"]);
+    assert.deepEqual(search(markdown + " " + markdown), []);
+  }
+  assert.deepEqual(search("[unescaped] note](" + link + ")"), []);
+  assert.deepEqual(search("[outer [inner]](" + link + ")"), []);
+  assert.deepEqual(search("[first\\\nsecond](" + link + ")"), []);
+});
+
 test("tracking suffixes cannot turn multiple pasted tokens into a single share", () => {
   const first = entries[0].import;
   const second = entries[1].import;
