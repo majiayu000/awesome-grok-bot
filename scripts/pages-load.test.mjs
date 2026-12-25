@@ -476,3 +476,33 @@ test("catalog text chooses its direction independently of the interface and byli
   assert.equal(errors.length, 0);
   assert.equal(requests.length, 1);
 });
+
+test("catalog search matches canonical Unicode spellings without folding accents or share IDs", async () => {
+  const { $, requests, errors } = openPage();
+  const entries = [
+    { slug: "first", name: "Código.Gamer", summary_zh: "ボット整備", tags: ["résumé-guide", "équipe"] },
+    { slug: "second", name: "Cafe\u0301 Desk", summary: "떡이" },
+    { slug: "third", name: "Cafe Desk" },
+  ].map((row) => ({
+    ...row, shelf: "raw", category: "personal-admin", verified: false, import: "https://x.ai/bot/" + row.slug,
+  }));
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (q) => {
+    $("q").value = q;
+    $("q").fire("input");
+    return $("allGrid").innerHTML;
+  };
+  assert.match(search("CÓDIGO.GAMER".normalize("NFD")), /Código\.Gamer/);
+  assert.match(search("ボット整備".normalize("NFD")), /matched-summary[^>]*>ボット整備/);
+  assert.match(search("떡이".normalize("NFD")), /Cafe\u0301 Desk/);
+  assert.doesNotMatch(search("Café Desk"), /third/);
+  assert.match(search("Café Desk"), /Cafe\u0301 Desk/);
+  assert.doesNotMatch(search("Cafe Desk"), /second/);
+  assert.match(search("résumé guide".normalize("NFD")), /Código\.Gamer/);
+  assert.match(search("équipe résumé guide".normalize("NFD")), /Código\.Gamer/);
+  assert.equal(search("https://x.ai/bot/FIRST"), "");
+  assert.match(search("https://x.ai/bot/first"), /Código\.Gamer/);
+  assert.deepEqual(errors, []);
+  assert.equal(requests.length, 1);
+});

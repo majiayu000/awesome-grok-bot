@@ -711,7 +711,7 @@
     // A complete compound tag such as code-review can also be typed as code review.
     const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
     const labelCategory = Array.from($('category').options ?? []).find(
-      (option) => option.value && option.text.toLowerCase() === labelQuery
+      (option) => option.value && foldText(option.text) === labelQuery
     )?.value;
     // Consume complete, distinct tags in any order. Try both spellings of
     // a compound, and backtrack if a short tag shares a prefix with it.
@@ -728,7 +728,7 @@
       if (e.import === shareUrl) return true;
       if (link) return false;
       if (compoundTag && Array.isArray(e.tags) &&
-          e.tags.some((tag) => typeof tag === 'string' && tag.toLowerCase() === compoundTag)) return true;
+          e.tags.some((tag) => typeof tag === 'string' && foldText(tag) === compoundTag)) return true;
       // The search input is single-line. Separate fields so "raw" followed
       // by "content-publishing" cannot invent a match for "raw content".
       // Keep the existing ordered tag phrases inside their own field.
@@ -743,14 +743,15 @@
       if (labelCategory || !compoundTag || !Array.isArray(e.tags) ||
           e.tags.length < 2 || e.tags.length > 4) return false;
       return matchesTags(labelQuery, e.tags.filter((tag) => typeof tag === 'string' && tag)
-        .map((tag) => tag.toLowerCase()));
+        .map(foldText));
     });
   }
 
   // Typed text rarely has the typographic apostrophes, dashes or 𝕏 used in
   // catalog copy (and phones do the opposite), so compare both sides alike.
   function foldText(value) {
-    return String(value || '').toLowerCase()
+    // NFC keeps accents distinct but matches equivalent composed/decomposed input.
+    return String(value || '').normalize('NFC').toLowerCase()
       .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/𝕏/gu, 'x');
   }
 
