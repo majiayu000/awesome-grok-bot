@@ -1000,3 +1000,4 @@ Back to [README](../../README.md)
 - [Kranz by Michael](https://x.ai/bot/_68eaelDLE0dJJPVqzpMs) - Audits your Grok Bot fleet once a day, estimates how fast you are using your plan, and recommends ways to cut usage. [Michael](https://x.com/Michael35715972).
 - [Kick A$$ Bot Builder by Krste](https://x.ai/bot/1f_1jlLc9vDFlAXp3kQuA) - Designs, builds, imports, audits and upgrades Grok Bot skills, specialist bots, team bots, routines and multi-bot handoffs. [Krste](https://x.com/KrsteKovaceski).
 - [Claude Connect by Richard](https://x.ai/bot/QJRPD53ch0lcuHptGfKKI) - Sends tasks to Claude through your own Claude subscription and brings the answers back unchanged, and can guide sign-in, continue a chat and compare answers. Richard.
+- [🕒 Time Redeemed by Kent](https://x.ai/bot/w9jx1zKDNxjedNXx79cLG) - Scores the bots you choose on daily or weekly time saved, money earned or saved, extra wins, and ideas for what to delegate next. [Kent](https://x.com/TimeRedeemed).

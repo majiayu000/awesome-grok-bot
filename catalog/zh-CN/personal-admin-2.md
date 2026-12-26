@@ -608,3 +608,4 @@
 - [HUMBLED. Recovery Rhythm by Tasha](https://x.ai/bot/v-rjaxDpgIzPCIZuu2f9E) - 受 HUMBLED 启发的温和康复陪伴，每天早上发送感恩提醒，周一给出重点和日记提示，周日晚上做一周回顾。 [Tasha](https://x.com/humbledmaine).
 - [Follow Cleanup by Ajah](https://x.ai/bot/EqfMGnnpc2MfXgoghzX8N) - 整理你在 X 上关注的账号，找出不活跃、空白、已停用和像机器人的账号，经你确认名单后再缓慢取关。 [Ajah](https://x.com/ajah_elube).
 - [VA Assistant (Beta)](https://x.ai/bot/AXnhLSqFI8vcpbQxaHcuL) - 面向退伍军人的个人 VA 健康助手测试版，把 VA Blue Button 记录整理到私人 Drive 文件夹，检查用药相互作用，并跟进预约、里程报销和福利。 [MN Stripes inc.](https://x.com/mn_inc).
+- [Boxing Day Survival Bot 🎁 by Adele](https://x.ai/bot/5qX_ke9HBpQACYSnx26TY) - 温暖又好笑的节礼日陪伴助手，帮你安排剩菜、应对第二轮家庭聚会、独自过一天，或者安心躺在沙发上休息。 [Adele](https://x.com/AdeleRoberts).

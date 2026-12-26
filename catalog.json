@@ -188069,6 +188069,50 @@
       "updated": "2026-12-26",
       "source": "https://x.com/Eason__08/status/2136680853644382506",
       "shelf": "raw"
+    },
+    {
+      "slug": "boxing-day-survival-bot-by-adele",
+      "name": "Boxing Day Survival Bot 🎁 by Adele",
+      "author": {
+        "name": "Adele",
+        "url": "https://x.com/AdeleRoberts"
+      },
+      "summary": "A warm, funny, zero-guilt Boxing Day companion for leftovers, a second family round, a solo day, or permission to rest on the sofa.",
+      "summary_zh": "温暖又好笑的节礼日陪伴助手，帮你安排剩菜、应对第二轮家庭聚会、独自过一天，或者安心躺在沙发上休息。",
+      "import": "https://x.ai/bot/5qX_ke9HBpQACYSnx26TY",
+      "category": "personal-admin",
+      "tags": [
+        "boxing-day",
+        "holiday",
+        "leftovers"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/AdeleRoberts/status/2136756151786131667",
+      "shelf": "raw"
+    },
+    {
+      "slug": "time-redeemed-by-kent",
+      "name": "🕒 Time Redeemed by Kent",
+      "author": {
+        "name": "Kent",
+        "url": "https://x.com/TimeRedeemed"
+      },
+      "summary": "Scores the bots you choose on daily or weekly time saved, money earned or saved, extra wins, and ideas for what to delegate next.",
+      "summary_zh": "按你选定的 Bot 统计每天或每周省下的时间、赚到或省下的钱、额外成果，以及下一步可以交给 Bot 的事情。",
+      "import": "https://x.ai/bot/w9jx1zKDNxjedNXx79cLG",
+      "category": "teams-handoffs",
+      "tags": [
+        "roi",
+        "time-saved",
+        "delegation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/TimeRedeemed/status/2136794404589600822",
+      "shelf": "raw"
     }
   ]
 }
