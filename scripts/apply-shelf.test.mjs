@@ -48,7 +48,8 @@ test("tracked Life keeps its own shelf beside a different same-name studio door"
 });
 
 function templateRow(slug, category) {
-  return { slug, category, name: "Desk", import: `https://example.invalid/bot/${slug}`, summary: "Chief of staff", shelf: "raw" };
+  return { slug, category, name: "Desk", import: `https://example.invalid/bot/${slug}`, summary: "Chief of staff", shelf: "raw",
+    first_safe_task: "Summarize a sample note.", approval_boundary: "Ask before writing." };
 }
 
 test("shelf sync checks template identities before writing any output", (t) => {
@@ -78,6 +79,27 @@ test("shelf sync checks template identities before writing any output", (t) => {
       return true;
     });
     assert.deepEqual(snapshot(), before);
+  }
+});
+
+test("shelf sync rejects missing catalog safety notes before replacing template files", (t) => {
+  const first = templateRow("first", "coding-shipping");
+  const last = templateRow("last", "personal-admin");
+  for (const field of ["first_safe_task", "approval_boundary"]) {
+    for (const value of [undefined, " ", false]) {
+      const incomplete = { ...last, [field]: value };
+      const f = fixture(t, [first, incomplete], [first, last]);
+      writeFileSync(join(f.dir, "docs", "studio-doors.md"), "Previous guide");
+      const output = ["catalog.json", "templates/first/entry.json", "templates/last/entry.json", "docs/studio-doors.md"];
+      const snapshot = () => output.map((path) => existsSync(join(f.dir, path)) ? readFileSync(join(f.dir, path), "utf8") : null);
+      const before = snapshot();
+      assert.throws(() => f.run(), (error) => {
+        assert.equal(error.status, 1);
+        assert.ok(error.stderr.toString().includes(`catalog.json:last: template requires non-empty ${field}`));
+        return true;
+      });
+      assert.deepEqual(snapshot(), before);
+    }
   }
 });
 
