@@ -13,10 +13,11 @@ const tick = () => new Promise((resolve) => setImmediate(resolve));
 // Exercise the actual boot, language buttons and filters without opening a share.
 function openPage(language = "en", clock = {}) {
   const elements = new Map();
+  const document = { documentElement: {}, activeElement: null, getElementById: (id) => elements.get(id), querySelector: () => controls };
   for (const [, id, rest] of page.matchAll(/ id="([^"]+)"([^>]*)>/g)) {
     const events = new Map();
     elements.set(id, {
-      value: "", hidden: /\bhidden\b/.test(rest), style: {}, attributes: {}, setAttribute(k, v) { this.attributes[k] = v; }, focus() {},
+      value: "", hidden: /\bhidden\b/.test(rest), style: {}, attributes: {}, setAttribute(k, v) { this.attributes[k] = v; }, focus() { document.activeElement = this; },
       set innerHTML(value) {
         this.markup = value;
         this.textContent = value.replace(/<[^>]+>/g, "");
@@ -44,14 +45,14 @@ function openPage(language = "en", clock = {}) {
   const errors = [];
   runInNewContext(script, {
     navigator: { language }, console: { error: (err) => errors.push(err) },
-    document: { documentElement: {}, getElementById: $, querySelector: () => controls },
+    document,
     fetch: (url, options) => new Promise((resolve, reject) => {
       requests.push({ url, options, resolve, reject });
     }),
     getComputedStyle: () => ({ position: "sticky" }),
     clearTimeout() {}, setTimeout(fn) { fn(); }, ...clock,
   }, { timeout: 1000 });
-  return { $, requests, controls, errors };
+  return { $, requests, controls, errors, document };
 }
 
 test("a match in the other language stays visible without duplicating ordinary results", async () => {
@@ -577,4 +578,47 @@ test("searching a bilingual shelf badge finds the shelf in either language and k
   assert.equal(search(studio), "");
   assert.deepEqual(errors, []);
   assert.equal(requests.length, 1);
+});
+
+test("keyboard retry restores focus to the next useful control without taking it back from the reader", async () => {
+  const { $, requests, document } = openPage();
+  const fail = () => requests.at(-1).resolve({ ok: false, status: 503 });
+  const succeed = () => requests.at(-1).resolve({ ok: true, json: async () => ({ count: 0, entries: [] }) });
+  const retry = $("retryBtn");
+  const search = $("q");
+  const status = $("stats");
+
+  $("langEn").focus();
+  fail();
+  await tick();
+  assert.equal(document.activeElement, $("langEn"), "initial load must not move focus");
+
+  retry.focus();
+  retry.fire();
+  assert.equal(document.activeElement, status, "move off Retry before hiding it");
+  fail();
+  await tick();
+  assert.equal(document.activeElement, retry, "failed retry offers the same action again");
+
+  retry.fire();
+  $("langZh").focus();
+  fail();
+  await tick();
+  assert.equal(document.activeElement, $("langZh"), "do not steal focus after a failed request");
+
+  retry.focus();
+  retry.fire();
+  succeed();
+  await tick();
+  assert.equal(document.activeElement, search, "successful retry returns the reader to the search field");
+
+  const other = openPage();
+  other.requests[0].resolve({ ok: false });
+  await tick();
+  other.$("retryBtn").focus();
+  other.$("retryBtn").fire();
+  other.$("langEn").focus();
+  other.requests[1].resolve({ ok: true, json: async () => ({ entries: [] }) });
+  await tick();
+  assert.equal(other.document.activeElement, other.$("langEn"), "do not steal focus after a successful request");
 });
