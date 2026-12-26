@@ -1241,3 +1241,4 @@
 - [Year Wrapped by American](https://x.ai/bot/aia2OZCp5Rq7FD7zEx_rX) - 把你在 X 上的这一年，以及你选择连接的其他账号，做成可交互的年度回顾页面和可分享的回顾卡片。 [American Nerd](https://x.com/American_N3rd).
 - [Wrapped by Marcelo](https://x.ai/bot/089O6b36X-5v1dP7q0g6e) - 根据你自己的记录生成年度回顾，做成一套可交互卡片和可分享的回顾卡，内容适合公开发布。 [Marcelo Barella](https://x.com/bergamota_mb).
 - [Content Rewards 切片助手 by Li](https://x.ai/bot/9wEO3q7EDRgpsC_IJeZLq) - 运营 Content Rewards 的 YouTube Shorts 切片，从筛选官方原片活动到剪辑、质检、定时发布和播放复盘。 [Li](https://x.com/lucas_builde).
+- [Asia Visual Arbitrage by Jonathan](https://x.ai/bot/iZ-CV7etGZhYeDGuZehwz) - 从中日韩 X 上寻找真正走红的设计视觉格式，逐张检查图片，并把最好的做成可复用的英文复刻蓝图。 Jonathan.
