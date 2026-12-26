@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { runInNewContext } from "node:vm";
 
-// Exercise the page's own filter with the text a browser exposes on <option>.
+// Exercise the page's own filter with the complete label lookup used by both locales.
 const page = readFileSync(new URL("../docs/index.html", import.meta.url), "utf8");
 const script = page.slice(page.lastIndexOf("<script>"));
 const start = script.indexOf("function filterEntries()");
@@ -17,14 +17,10 @@ const entries = [
 ];
 
 function search(q, category = "", shelf = "") {
-  const options = [
-    { value: "", text: "All categories" },
-    { value: "inbox-calendar", text: "Inbox & calendar" },
-    { value: "personal-admin", text: "Personal admin" },
-  ];
-  const fields = { q: { value: q }, category: { value: category, options }, shelf: { value: shelf } };
+  const labels = new Map([["inbox & calendar", "inbox-calendar"], ["personal admin", "personal-admin"]]);
+  const fields = { q: { value: q }, category: { value: category }, shelf: { value: shelf } };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, SHELF_BY_LABEL: new Map(), $: (id) => fields[id],
+    entries, SHELF_BY_LABEL: new Map(), CATEGORY_BY_LABEL: labels, $: (id) => fields[id],
   });
   assert.equal(fields.category.value, category);
   assert.equal(fields.shelf.value, shelf);
