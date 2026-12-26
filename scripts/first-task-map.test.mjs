@@ -100,3 +100,34 @@ test("shorter or mismatched delimiters do not expose rows from a longer code fen
     assert.throws(() => taskMap(entries, example, checks("b")), /Expected one section/);
   }
 });
+
+test("guide generation requires a rendered three-column table header", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "first-task-header-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  for (const name of ["scripts", "docs", "catalog"]) mkdirSync(join(dir, name));
+  for (const script of ["first-task-map.mjs", "markdown-fences.mjs", "summary-markdown.mjs"]) {
+    copyFileSync(new URL(script, import.meta.url), join(dir, "scripts", script));
+  }
+  writeFileSync(join(dir, "catalog.json"), JSON.stringify({ entries: [share("a"), share("b")] }));
+  const guideFiles = ["docs/first-ten-bots.md", "docs/vetting.md"];
+  const sources = [starters("a"), checks("b")];
+  const output = join(dir, "catalog/README.md");
+  const run = () => spawnSync(process.execPath, ["scripts/first-task-map.mjs", "--write"], { cwd: dir, encoding: "utf8" });
+  for (const [target, file] of guideFiles.entries()) {
+    for (const [i, path] of guideFiles.entries()) writeFileSync(join(dir, path), sources[i]);
+    const replaceHeader = (header) => writeFileSync(join(dir, file), sources[target].replace("| Bot | Task | Check |", header));
+    for (const header of ["| Bot | Task |", "| Bot | Task | Check | Extra |"]) {
+      replaceHeader(header);
+      writeFileSync(output, "previous map\n");
+      const result = run();
+      assert.equal(result.status, 1, file + ": malformed header was accepted");
+      assert.match(result.stderr, /three-column task header/);
+      assert.equal(readFileSync(output, "utf8"), "previous map\n");
+    }
+    // GFM permits an escaped pipe in a cell and an omitted final border.
+    replaceHeader("| Bot \\| Share | Task | Check");
+    const valid = run();
+    assert.equal(valid.status, 0, valid.stderr);
+    assert.match(readFileSync(output, "utf8"), /\*\*2\/2\*\*/);
+  }
+});
