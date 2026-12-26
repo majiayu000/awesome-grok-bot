@@ -69,7 +69,7 @@ test("guide generation does not count a table inside a fenced example as first-t
   const dir = mkdtempSync(join(tmpdir(), "first-task-fence-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   for (const name of ["scripts", "docs", "catalog"]) mkdirSync(join(dir, name));
-  for (const script of ["first-task-map.mjs", "summary-markdown.mjs"]) {
+  for (const script of ["first-task-map.mjs", "markdown-fences.mjs", "summary-markdown.mjs"]) {
     copyFileSync(new URL(script, import.meta.url), join(dir, "scripts", script));
   }
   writeFileSync(join(dir, "catalog.json"), JSON.stringify({ entries: [share("a"), share("b")] }));

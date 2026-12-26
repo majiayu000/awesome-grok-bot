@@ -296,3 +296,26 @@ test("lint validates the calendar day in each catalog entry's updated field", (t
     assert.equal(result.status, 0, result.stderr);
   }
 });
+
+test("a fenced catalog example does not count as a navigable share row", (t) => {
+  const f = fixture(t);
+  for (const [readme, fence] of [["README.md", "```"], ["README.zh-CN.md", "~~~~"]]) {
+    // Include a numbered continuation, not just each category's first file.
+    const rel = catalogFilesFor("personal-admin", readme).at(-1);
+    const path = join(f.dir, rel);
+    const original = readFileSync(path, "utf8");
+    const row = original.split("\n").find((line) => line.startsWith("- ["));
+    assert.ok(row, rel);
+    const sample = [fence + "markdown", row, fence].join("\n");
+
+    writeFileSync(path, original.replace(row, () => sample));
+    const hidden = f.run("lint.mjs");
+    assert.equal(hidden.status, 1, rel + ": code example counted as a share");
+    assert.match(hidden.stderr, /catalog\/personal-admin: .* list lines, expected/);
+
+    writeFileSync(path, original.replace(row, () => sample + "\n\n" + row));
+    const visible = f.run("lint.mjs");
+    assert.equal(visible.status, 0, visible.stderr);
+    writeFileSync(path, original);
+  }
+});
