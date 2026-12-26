@@ -319,3 +319,38 @@ test("a fenced catalog example does not count as a navigable share row", (t) => 
     writeFileSync(path, original);
   }
 });
+
+test("README catalog navigation and counts must appear outside fenced examples", (t) => {
+  const f = fixture(t);
+  for (const [name, fence] of [["README.md", "```"], ["README.zh-CN.md", "~~~~"]]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const lines = source.split("\n");
+    const zh = name === "README.zh-CN.md";
+    const header = zh ? "| 分类 | 收录数 |" : "| Category | Listed |";
+    const start = lines.indexOf(header);
+    assert.ok(start >= 0);
+    let end = start + 1;
+    while (lines[end]?.startsWith("|")) end++;
+    const table = lines.slice(start, end).join("\n");
+    const link = catalogLinkLine("inbox-calendar", name, f.catalog.entries.filter((e) => e.category === "inbox-calendar").length);
+    const status = lines.find((line) => line.includes(zh ? "条已核验 /" : "verified /"));
+    const studio = lines.find((line) => /^(Studio doors \(|工作室门（)/.test(line));
+    const sample = (body) => [fence + "markdown", body, fence].join("\n");
+    for (const [body, diagnostic] of [
+      [link, /catalog link/], [table, /category table/],
+      [status, /review status/], [studio, /studio-door summary/],
+    ]) {
+      assert.ok(body && source.includes(body), name + ": missing fixture");
+      writeFileSync(path, source.replace(body, () => sample(body)));
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name + ": fenced example counted");
+      assert.match(result.stderr, diagnostic);
+    }
+    // Examples may repeat genuine headings and data without making those ambiguous.
+    writeFileSync(path, source + "\n" + sample(["## Inbox & calendar", link, "", table].join("\n")));
+    const visible = f.run("lint.mjs");
+    assert.equal(visible.status, 0, visible.stderr);
+    writeFileSync(path, source);
+  }
+});
