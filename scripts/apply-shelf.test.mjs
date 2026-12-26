@@ -103,6 +103,35 @@ test("shelf sync rejects missing catalog safety notes before replacing template 
   }
 });
 
+test("shelf sync cannot silently retarget a tracked template to a different share", (t) => {
+  const first = templateRow("first", "coding-shipping");
+  const last = templateRow("last", "personal-admin");
+  const changed = { ...last, import: last.import + "-replacement" };
+  for (const [source, tracked] of [
+    [changed, last], [last, changed],
+    [{ ...last, import: undefined }, last], [last, { ...last, import: undefined }],
+    [{ ...last, import: "" }, { ...last, import: "" }],
+  ]) {
+    const f = fixture(t, [first, source], [first, tracked]);
+    writeFileSync(join(f.dir, "docs", "studio-doors.md"), "Previous guide");
+    const out = ["catalog.json", "templates/first/entry.json", "templates/last/entry.json", "docs/studio-doors.md"];
+    const snapshot = () => out.map((file) => existsSync(join(f.dir, file)) ? readFileSync(join(f.dir, file), "utf8") : null);
+    const before = snapshot();
+    assert.throws(() => f.run(), (err) => {
+      assert.equal(err.status, 1);
+      assert.match(err.stderr.toString(), /templates\/last\/entry\.json: template and catalog must identify the same share/);
+      return true;
+    });
+    assert.deepEqual(snapshot(), before);
+  }
+  // Maintainers can deliberately rebind both records and still sync editorial fields.
+  const f = fixture(t, [changed], [{ ...changed, summary: "Previous text" }]);
+  const [synced] = f.run();
+  assert.equal(synced.import, changed.import);
+  assert.equal(synced.summary, changed.summary);
+  assert.deepEqual(JSON.parse(readFileSync(join(f.dir, "templates/last/entry.json"), "utf8")), synced);
+});
+
 test("same-name templates in different categories still sync by slug", (t) => {
   const rows = [templateRow("first", "coding-shipping"), templateRow("last", "personal-admin")];
   const f = fixture(t, rows, rows.map((row) => ({ ...row, summary: "Old text" })));

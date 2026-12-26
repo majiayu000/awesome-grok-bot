@@ -158,6 +158,10 @@ for (const slug of templateSlugs) {
   }
   if (entry?.slug !== slug) throw new Error(`${file}: expected slug ${slug}`);
   const row = templates.get(file);
+  // The slug locates the directory; the import identifies the share its notes describe.
+  if (typeof row.import !== "string" || !row.import.trim() || entry.import !== row.import) {
+    throw new Error(`${file}: template and catalog must identify the same share before shelf sync`);
+  }
   for (const field of ["first_safe_task", "approval_boundary"]) {
     if (typeof row[field] !== "string" || !row[field].trim()) {
       throw new Error(`catalog.json:${slug}: template requires non-empty ${field}`);
