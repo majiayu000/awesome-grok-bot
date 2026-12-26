@@ -157,6 +157,12 @@ for (const slug of templateSlugs) {
     throw new Error(`${file}: cannot read template JSON`);
   }
   if (entry?.slug !== slug) throw new Error(`${file}: expected slug ${slug}`);
+  const row = templates.get(file);
+  for (const field of ["first_safe_task", "approval_boundary"]) {
+    if (typeof row[field] !== "string" || !row[field].trim()) {
+      throw new Error(`catalog.json:${slug}: template requires non-empty ${field}`);
+    }
+  }
 }
 
 writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
