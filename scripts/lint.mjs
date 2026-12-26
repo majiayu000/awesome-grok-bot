@@ -215,7 +215,8 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const text = readFileSync(join(root, readmeName), "utf8");
   checkMarkdownSize(readmeName, text);
   const catalogLines = new Map();
-  const lines = text.split("\n");
+  // Examples are not navigation, category counts, or visible review summaries.
+  const lines = outsideFenceLines(text);
   if (lines.some((line) => line.startsWith("- [") && line.includes("](https://x.ai/bot/") && catalogImports.has(catalogLineImport(line)))) {
     fail(`${readmeName}: catalog entries belong in catalog/, not the README`);
   }
@@ -279,12 +280,11 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const chinese = readmeName === "README.zh-CN.md";
   const header = chinese ? "| 分类 | 收录数 |" : "| Category | Listed |";
   const total = `| **${chinese ? "合计" : "Total"}** | **${catalog.entries.length}** |`;
-  const tableLines = text.split("\n");
-  const start = tableLines.indexOf(header);
+  const start = lines.indexOf(header);
   const rows = [];
-  for (let i = start + 2; tableLines[i]?.startsWith("|"); i++) rows.push(tableLines[i]);
-  if (start < 0 || tableLines.lastIndexOf(header) !== start ||
-      !/^\|(?:\s*:?-+:?\s*\|){2}$/.test(tableLines[start + 1]) ||
+  for (let i = start + 2; lines[i]?.startsWith("|"); i++) rows.push(lines[i]);
+  if (start < 0 || lines.lastIndexOf(header) !== start ||
+      !/^\|(?:\s*:?-+:?\s*\|){2}$/.test(lines[start + 1]) ||
       rows.length !== Object.keys(CATEGORY_META).length + 1 || rows.at(-1) !== total) {
     fail(`${readmeName}: expected one category table ending in ${total}`);
   }
@@ -297,7 +297,7 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const status = readmeName === "README.md"
     ? `**${verified} verified / ${catalog.entries.length} listed**`
     : `**${verified} 条已核验 / ${catalog.entries.length} 条已收录**`;
-  if (!text.includes(status)) fail(`${readmeName}: missing or stale review status: ${status}`);
+  if (!lines.some((line) => line.includes(status))) fail(`${readmeName}: missing or stale review status: ${status}`);
 
   const studioDoorCount = catalog.entries.filter((entry) => entry.shelf === "studio-door").length;
   const studioDoors = readmeName === "README.md"
