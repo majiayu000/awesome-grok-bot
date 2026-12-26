@@ -394,3 +394,29 @@ test("check never mutates missing, stale or obsolete browse pages; build only pr
   assert.match(f.read(second), /Added/);
   assert.equal(f.run("--check").status, 0);
 });
+
+test("standalone builds do not emit rows the Pages search loader cannot render", (t) => {
+  const f = fixture(t);
+  const rows = ["first", "last"].map((slug) => ({
+    slug, name: slug, category: "personal-admin", shelf: "raw", verified: false,
+    import: `https://x.ai/bot/fixture-${slug}`, tags: ["notes"],
+  }));
+  f.write("catalog.json", JSON.stringify({ entries: rows }));
+  assert.equal(f.run().status, 0);
+  assert.equal(f.run("--check").status, 0);
+  const published = [...outputs, "docs/browse/personal-admin.html"];
+  const before = published.map(f.read);
+  for (const [changes, reason] of [
+    [{ name: 42 }, /catalog\.json:last: name must be a string/],
+    [{ tags: ["notes", 42] }, /catalog\.json:last: tags must be an array of strings/],
+    [{ tags: "notes" }, /catalog\.json:last: tags must be an array of strings/],
+  ]) {
+    f.write("catalog.json", JSON.stringify({ entries: [rows[0], { ...rows[1], ...changes }] }));
+    for (const args of [[], ["--check"]]) {
+      const result = f.run(...args);
+      assert.equal(result.status, 1, result.stdout);
+      assert.match(result.stderr, reason);
+      assert.deepEqual(published.map(f.read), before);
+    }
+  }
+});
