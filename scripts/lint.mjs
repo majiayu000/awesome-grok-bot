@@ -3,6 +3,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
+import { outsideFenceLines } from "./markdown-fences.mjs";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
@@ -249,7 +250,7 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
     for (const rel of catalogFilesFor(category, readmeName)) {
       const catalogText = readFileSync(join(root, rel), "utf8");
       checkMarkdownSize(rel, catalogText);
-      for (const [index, line] of catalogText.split("\n").entries()) {
+      for (const [index, line] of outsideFenceLines(catalogText).entries()) {
         if (!line.startsWith("- [")) continue;
         listed++;
         const url = catalogLineImport(line);
