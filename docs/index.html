@@ -555,6 +555,15 @@
     },
   };
 
+  // Full badges and their translated names identify the same shelf in either UI language.
+  const SHELF_BY_LABEL = new Map();
+  for (const { shelves } of Object.values(I18N)) {
+    for (const [id, label] of Object.entries(shelves)) {
+      SHELF_BY_LABEL.set(foldText(label), id);
+      if (label.startsWith(id + ' ')) SHELF_BY_LABEL.set(foldText(label.slice(id.length + 1)), id);
+    }
+  }
+
   const SHELF_ORDER = ['featured', 'solid', 'studio-door', 'aka', 'raw'];
   // aka is the demoted duplicate tier and sorts after raw, matching scripts/apply-shelf.mjs.
   const SHELF_RANK = { featured: 0, solid: 1, 'studio-door': 2, raw: 3, aka: 4 };
@@ -709,6 +718,7 @@
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    const labelShelf = SHELF_BY_LABEL.get(labelQuery);
     // A complete compound tag such as code-review can also be typed as code review.
     const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
     const labelCategory = Array.from($('category').options ?? []).find(
@@ -728,6 +738,7 @@
       if (!q) return true;
       if (e.import === shareUrl) return true;
       if (link) return false;
+      if (labelShelf && e.shelf === labelShelf) return true;
       if (compoundTag && Array.isArray(e.tags) &&
           e.tags.some((tag) => typeof tag === 'string' && foldText(tag) === compoundTag)) return true;
       // The search input is single-line. Separate fields so "raw" followed

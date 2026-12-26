@@ -19,7 +19,7 @@ const entries = [
 function search(q, category = "", shelf = "", pool = entries) {
   const fields = { q, category, shelf };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries: pool, $: (id) => ({ value: fields[id] }),
+    entries: pool, SHELF_BY_LABEL: new Map(), $: (id) => ({ value: fields[id] }),
   });
   return Array.from(matches, (e) => e.slug);
 }
