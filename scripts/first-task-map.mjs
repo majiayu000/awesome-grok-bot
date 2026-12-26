@@ -5,10 +5,28 @@ import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 const file = (name) => new URL(`../${name}`, import.meta.url);
 const read = (name) => readFileSync(file(name), "utf8");
 
+// Fenced examples are not rendered guide headings or table rows. Keep a
+// blank line in their place so the existing contiguous-table check still works.
+function visibleGuide(markdown) {
+  let fence = "";
+  return markdown.replaceAll("\r\n", "\n").split("\n").map((line) => {
+    const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
+    if (fence) {
+      if (marker && marker[1].startsWith(fence) && /^[ \t]*$/.test(marker[2])) fence = "";
+      return "";
+    }
+    if (marker && (marker[1][0] === "~" || !marker[2].includes("`"))) {
+      fence = marker[1];
+      return "";
+    }
+    return line;
+  }).join("\n");
+}
+
 // Only the first column of the guide's table identifies a share. Never use a
 // name match, an example URL in a task, or text elsewhere in the document.
 function guideRows(markdown, heading, known) {
-  const sections = markdown.split(/^## /m).slice(1).filter((s) => s.startsWith(`${heading}\n`));
+  const sections = visibleGuide(markdown).split(/^## /m).slice(1).filter((s) => s.startsWith(`${heading}\n`));
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);
   const lines = sections[0].split("\n");
   const rows = lines.filter((line) => line.startsWith("|"));
@@ -35,8 +53,8 @@ function guideRows(markdown, heading, known) {
 
 export function taskMap(entries, starters, checks) {
   const known = new Set(entries.map((entry) => entry.import));
-  const first = guideRows(starters.replaceAll("\r\n", "\n"), "Choose a starter / 选一个开始", known);
-  const review = guideRows(checks.replaceAll("\r\n", "\n"), "Run a documented first task", known);
+  const first = guideRows(starters, "Choose a starter / 选一个开始", known);
+  const review = guideRows(checks, "Run a documented first task", known);
   return entries.filter((entry) => entry.shelf === "featured").map((entry) => ({
     slug: entry.slug, name: entry.name, share: entry.import,
     starterRow: first.get(entry.import) ?? null,

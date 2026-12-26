@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import test from "node:test";
 import { readMap, renderMap, taskMap } from "./first-task-map.mjs";
 
@@ -59,4 +62,41 @@ test("a row outside the task table cannot silently keep its row number", () => {
   }
   const intro = starters("a", "b").replace("| Bot |", "A short introduction.\r\n\r\n| Bot |");
   assert.equal(taskMap(entries, intro, checks("b"))[1].starterRow, 2);
+});
+
+
+test("guide generation does not count a table inside a fenced example as first-task evidence", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "first-task-fence-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  for (const name of ["scripts", "docs", "catalog"]) mkdirSync(join(dir, name));
+  for (const script of ["first-task-map.mjs", "summary-markdown.mjs"]) {
+    copyFileSync(new URL(script, import.meta.url), join(dir, "scripts", script));
+  }
+  writeFileSync(join(dir, "catalog.json"), JSON.stringify({ entries: [share("a"), share("b")] }));
+  writeFileSync(join(dir, "docs/vetting.md"), checks("b"));
+  const guidePath = join(dir, "docs/first-ten-bots.md");
+  const outputPath = join(dir, "catalog/README.md");
+  const run = () => spawnSync(process.execPath, ["scripts/first-task-map.mjs", "--write"], { cwd: dir, encoding: "utf8" });
+  for (const [open, close] of [["```markdown", "```"], ["  ~~~~markdown", " ~~~~~  "]]) {
+    const example = starters("a").split("\r\n\r\n## More")[0];
+    // The table is syntactically valid, but not a rendered table in this guide.
+    writeFileSync(guidePath, example.replace("| Bot |", open + "\r\n| Bot |") + "\r\n" + close);
+    writeFileSync(outputPath, "existing map\n");
+    const invalid = run();
+    assert.equal(invalid.status, 1, "fenced-only table must not grant coverage");
+    assert.equal(readFileSync(outputPath, "utf8"), "existing map\n");
+
+    // A whole illustrative section can share the real heading's spelling.
+    writeFileSync(guidePath, [open, example, close, starters("b")].join("\r\n"));
+    const valid = run();
+    assert.equal(valid.status, 0, valid.stderr);
+    assert.match(readFileSync(outputPath, "utf8"), /\*\*1\/2\*\*/);
+  }
+});
+
+test("shorter or mismatched delimiters do not expose rows from a longer code fence", () => {
+  for (const close of ["```", "~~~~", "````not-a-close"]) {
+    const example = ["````md", close, starters("a")].join("\n");
+    assert.throws(() => taskMap(entries, example, checks("b")), /Expected one section/);
+  }
 });
