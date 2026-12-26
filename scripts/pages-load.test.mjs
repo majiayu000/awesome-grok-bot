@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { runInNewContext } from "node:vm";
+import { browsePages } from "./browse-pages.mjs";
 
 const page = readFileSync(new URL("../docs/index.html", import.meta.url), "utf8");
 const start = page.lastIndexOf("<script>");
@@ -621,4 +622,53 @@ test("keyboard retry restores focus to the next useful control without taking it
   other.requests[1].resolve({ ok: true, json: async () => ({ entries: [] }) });
   await tick();
   assert.equal(other.document.activeElement, other.$("langEn"), "do not steal focus after a successful request");
+});
+
+test("the category names on the static browse links work in either search language", async () => {
+  const { $, requests } = openPage("zh-CN");
+  const entries = [
+    { name: "Handoff desk", slug: "desk", category: "teams-handoffs", shelf: "featured" },
+    { name: "团队与交接指南", slug: "guide", category: "personal-admin", shelf: "raw" },
+    { name: "Unrelated", slug: "other", category: "personal-admin", shelf: "raw" },
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const options = () => $("category").options.filter(o => o.value);
+  // Use the names a visitor sees in the generated category navigation.
+  const { links } = browsePages(options().map(({ value }) => ({
+    category: value, import: "https://x.ai/bot/" + value, name: "Fixture",
+  })));
+  const listed = new Map(Array.from(links.matchAll(/href="browse\/([a-z-]+)\.html">[^<]+ \/ ([^<]+) \(\d+\)<\/a>/g),
+    ([, id, label]) => [id, label]));
+  assert.equal(listed.size, 8);
+  const zh = listed.get("teams-handoffs");
+  const grid = () => $("allGrid").textContent;
+  const search = (value) => { $("q").value = value; $("q").fire("input"); };
+  search(zh);
+  assert.match(grid(), /Handoff desk/);
+  assert.match(grid(), /团队与交接指南/); // keep literal matches outside the category
+  assert.doesNotMatch(grid(), /Unrelated/);
+  assert.deepEqual(options().map(o => o.text), options().map(o => listed.get(o.value)));
+  assert.match($("allGrid").innerHTML, /class="tag">团队与交接</);
+  $("langEn").fire();
+  assert.match(grid(), /Handoff desk/);
+  assert.match($("allGrid").innerHTML, /class="tag">Teams &amp; handoffs</);
+  search("  TEAMS   & HANDOFFS  ");
+  assert.match(grid(), /Handoff desk/);
+  $("langZh").fire();
+  assert.match(grid(), /Handoff desk/);
+  search("团队与");
+  assert.doesNotMatch(grid(), /Handoff desk/);
+  assert.match(grid(), /团队与交接指南/);
+  search(zh);
+  $("shelf").value = "raw";
+  $("shelf").fire("change");
+  assert.doesNotMatch(grid(), /Handoff desk/);
+  assert.match(grid(), /团队与交接指南/);
+  $("shelf").value = "";
+  $("category").value = "personal-admin";
+  $("category").fire("change");
+  assert.doesNotMatch(grid(), /Handoff desk/);
+  assert.match(grid(), /团队与交接指南/);
+  assert.equal(requests.length, 1);
 });

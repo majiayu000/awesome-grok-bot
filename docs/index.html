@@ -536,14 +536,14 @@
       footerSitemap: '站点地图',
       footerDisclosure: '这是社区维护的非官方目录，与 xAI 无关联，也未获其认可。Grok 是 xAI 的商标。',
       cats: {
-        'coding-shipping': 'Coding & shipping',
-        'inbox-calendar': 'Inbox & calendar',
-        'research-briefings': 'Research & briefings',
-        'customer-sales': 'Customer & sales',
-        'finance-ops': 'Finance & ops',
-        'content-publishing': 'Content & publishing',
-        'personal-admin': 'Personal admin',
-        'teams-handoffs': 'Teams & handoffs',
+        'coding-shipping': '开发与交付',
+        'inbox-calendar': '收件箱与日历',
+        'research-briefings': '研究与简报',
+        'customer-sales': '客户与销售',
+        'finance-ops': '财务与运营',
+        'content-publishing': '内容与发布',
+        'personal-admin': '个人事务',
+        'teams-handoffs': '团队与交接',
       },
       shelves: {
         featured: 'featured 精选',
@@ -555,9 +555,11 @@
     },
   };
 
-  // Full badges and their translated names identify the same shelf in either UI language.
+  // Search category and shelf labels from either language, independent of the current UI.
   const SHELF_BY_LABEL = new Map();
-  for (const { shelves } of Object.values(I18N)) {
+  const CATEGORY_BY_LABEL = new Map();
+  for (const { shelves, cats } of Object.values(I18N)) {
+    for (const [id, label] of Object.entries(cats)) CATEGORY_BY_LABEL.set(foldText(label), id);
     for (const [id, label] of Object.entries(shelves)) {
       SHELF_BY_LABEL.set(foldText(label), id);
       if (label.startsWith(id + ' ')) SHELF_BY_LABEL.set(foldText(label.slice(id.length + 1)), id);
@@ -721,9 +723,7 @@
     const labelShelf = SHELF_BY_LABEL.get(labelQuery);
     // A complete compound tag such as code-review can also be typed as code review.
     const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
-    const labelCategory = Array.from($('category').options ?? []).find(
-      (option) => option.value && foldText(option.text) === labelQuery
-    )?.value;
+    const labelCategory = CATEGORY_BY_LABEL.get(labelQuery);
     // Consume complete, distinct tags in any order. Try both spellings of
     // a compound, and backtrack if a short tag shares a prefix with it.
     const matchesTags = (phrase, tags) => tags.some((tag) => {

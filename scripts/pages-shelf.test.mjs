@@ -18,7 +18,7 @@ function display(entries) {
   const $ = (id) => fields[id] ??= {};
   const t = () => ({ showing: (n, total) => n + "/" + total, truncated: (s) => " " + s });
   const render = runInNewContext(code + "\nrender", {
-    data: {}, entries, $, t, SHELF_BY_LABEL: new Map(), SHELF_RANK: {}, cardHTML: (e) => e.slug + "\n",
+    data: {}, entries, $, t, SHELF_BY_LABEL: new Map(), CATEGORY_BY_LABEL: new Map(), SHELF_RANK: {}, cardHTML: (e) => e.slug + "\n",
   });
   return (shelf = "", category = "", q = "") => {
     $("shelf").value = shelf;
