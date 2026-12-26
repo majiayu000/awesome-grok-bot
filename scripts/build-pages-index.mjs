@@ -31,6 +31,11 @@ const entries = catalog.entries.map((e) => {
   if (typeof e.shelf !== "string" || !Object.hasOwn(shelves, e.shelf)) {
     throw new Error(`catalog.json:${e.slug}: expected a known editorial shelf`);
   }
+  // Keep the generated index compatible with Pages boot's all-row render check.
+  if (typeof e.name !== "string") throw new Error(`catalog.json:${e.slug}: name must be a string`);
+  if (e.tags !== undefined && (!Array.isArray(e.tags) || e.tags.some((tag) => typeof tag !== "string"))) {
+    throw new Error(`catalog.json:${e.slug}: tags must be an array of strings`);
+  }
   shelves[e.shelf]++;
   categories[e.category] = (categories[e.category] || 0) + 1;
   if (e.verified) verified++;
