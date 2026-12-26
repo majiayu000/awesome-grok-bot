@@ -24,7 +24,7 @@ function search(q, category = "", shelf = "") {
   ];
   const fields = { q: { value: q }, category: { value: category, options }, shelf: { value: shelf } };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, $: (id) => fields[id],
+    entries, SHELF_BY_LABEL: new Map(), $: (id) => fields[id],
   });
   assert.equal(fields.category.value, category);
   assert.equal(fields.shelf.value, shelf);

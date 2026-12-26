@@ -541,3 +541,40 @@ test("an unusable row preserves the whole static snapshot until a valid retry", 
   assert.equal($("count").textContent, "1");
   assert.match($("allGrid").textContent, /Desk 001/);
 });
+
+test("searching a bilingual shelf badge finds the shelf in either language and keeps text hits", async () => {
+  const { $, requests, errors } = openPage("zh-CN");
+  const entries = [
+    { name: "Pinned pick", slug: "pick", shelf: "featured", category: "coding-shipping" },
+    { name: "Studio desk", slug: "door", shelf: "studio-door", category: "personal-admin" },
+    { name: "精选专栏", slug: "column", shelf: "raw", category: "personal-admin" },
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const badge = (grid) => $(grid).innerHTML.match(/<span class="tag shelf-[^"]+">([^<]+)<\/span>/)[1];
+  const [featured, studio] = [badge("featuredGrid"), badge("doorsGrid")];
+  const search = (q) => {
+    $("q").value = q;
+    $("q").fire("input");
+    return $("allGrid").textContent;
+  };
+  assert.match(search(featured), /Pinned pick/);
+  assert.match(search(studio), /Studio desk/);
+  assert.match(search("工作室门"), /Studio desk/);
+  $("langEn").fire();
+  assert.match($("allGrid").textContent, /Studio desk/);
+  assert.match(search("  FEATURED   精选 "), /Pinned pick/);
+  const picks = search("精选");
+  assert.match(picks, /Pinned pick/);
+  assert.match(picks, /精选专栏/);
+  assert.doesNotMatch(picks, /Studio desk/);
+  assert.doesNotMatch(search("工作室"), /Studio desk/);
+  $("category").value = "personal-admin";
+  $("category").fire("change");
+  assert.doesNotMatch(search(featured), /Pinned pick/);
+  $("shelf").value = "raw";
+  $("shelf").fire("change");
+  assert.equal(search(studio), "");
+  assert.deepEqual(errors, []);
+  assert.equal(requests.length, 1);
+});
