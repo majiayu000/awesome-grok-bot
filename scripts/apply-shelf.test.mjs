@@ -267,3 +267,22 @@ test("the English studio guide keeps its order on a Chinese-language host", (t) 
   f.run("zh_CN.UTF-8");
   assert.equal(guide(), expected);
 });
+
+test("the linked studio guide survives a refresh as the shelf shrinks to zero", (t) => {
+  const rows = Array.from({ length: 81 }, (_, i) => door(`desk-${i}`, `Desk ${i}`));
+  const f = fixture(t, rows);
+  const guidePath = join(f.dir, "docs", "studio-doors.md");
+  for (const count of [81, 80, 1, 0]) {
+    const kept = rows.slice(0, count);
+    writeFileSync(join(f.dir, "catalog.json"), JSON.stringify({ entries: kept }));
+    f.run();
+    assert.ok(existsSync(guidePath), `missing linked guide at ${count} doors`);
+    const guide = readFileSync(guidePath, "utf8");
+    assert.ok(guide.includes(`Count: **${count}**.`));
+    const links = guide.split("\n").filter((line) => line.startsWith("- ["))
+      .map((line) => line.match(/^- \[[^\]]+\]\(([^)]+)\)/)?.[1]).sort();
+    assert.deepEqual(links, kept.map((row) => row.import).sort());
+    f.run();
+    assert.equal(readFileSync(guidePath, "utf8"), guide);
+  }
+});

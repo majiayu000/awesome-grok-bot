@@ -306,10 +306,10 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   if (!lines.includes(studioDoors)) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
 }
 
-// apply-shelf generates a separate guide above 80 doors. The README count
-// alone cannot catch a stale row or a same-name link to a different share.
+// The READMEs link to this guide even for an empty shelf. Their count alone
+// cannot catch a missing guide or a same-name link to a different share.
 const doors = catalog.entries.filter((entry) => entry.shelf === "studio-door");
-if (doors.length > 80) {
+{
   const guide = "docs/studio-doors.md";
   let text;
   try {
