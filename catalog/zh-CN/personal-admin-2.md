@@ -604,3 +604,7 @@
 - [Socratic Tutor by Jacob](https://x.ai/bot/56YmN50zU_VC4Vi_cQHSr) - 面向技术科目或一本书的引导式苏格拉底辅导。缺的定义会直接讲，推理部分每次只问一个问题。 [Jacob Meyers](https://x.com/jacob_meyers35).
 - [Guide Islam by Marwan](https://x.ai/bot/Zk0Z1OpH4sWNWY-bBY36L) - 法语助手，依据古兰经、可靠圣训和经核实的学者意见学习伊斯兰，也可选用本地研究资料库。 [Marwan](https://x.com/mrwnbnk).
 - [Family Archive by TechOperator](https://x.ai/bot/Jt-Ka_BX0WixZi7vh_hys) - 只读的家庭照片整理助手，从硬盘、文件夹或云存储中查找、查看、去重、修复、配文并分享照片。 [TechOperator](https://x.com/TechOperator).
+- [X Scam Checker by Tasha](https://x.ai/bot/MdPPe8EarBw2FkKh6ayPR) - 粘贴 X 主页链接或账号，根据公开资料和近期帖子检查冒充、情感诈骗、抽奖和假客服等风险信号，无需登录 X。 [Tasha](https://x.com/humbledmaine).
+- [HUMBLED. Recovery Rhythm by Tasha](https://x.ai/bot/v-rjaxDpgIzPCIZuu2f9E) - 受 HUMBLED 启发的温和康复陪伴，每天早上发送感恩提醒，周一给出重点和日记提示，周日晚上做一周回顾。 [Tasha](https://x.com/humbledmaine).
+- [Follow Cleanup by Ajah](https://x.ai/bot/EqfMGnnpc2MfXgoghzX8N) - 整理你在 X 上关注的账号，找出不活跃、空白、已停用和像机器人的账号，经你确认名单后再缓慢取关。 [Ajah](https://x.com/ajah_elube).
+- [VA Assistant (Beta)](https://x.ai/bot/AXnhLSqFI8vcpbQxaHcuL) - 面向退伍军人的个人 VA 健康助手测试版，把 VA Blue Button 记录整理到私人 Drive 文件夹，检查用药相互作用，并跟进预约、里程报销和福利。 [MN Stripes inc.](https://x.com/mn_inc).
