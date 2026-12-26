@@ -1238,3 +1238,6 @@
 - [Social Media Manager (Postory)](https://x.ai/bot/07sw9cIbJCYuuy-O0M2EH) - 由 Postory 创始人发布，使用付费服务 Postory 规划帖子和回复评论。7 天试用需要绑卡。可选择自动发布或逐条确认。 [Vadym Petryshyn](https://x.com/vadym_petryshyn).
 - [Video Edit Lab by GodsMercy](https://x.ai/bot/qd77WmCTZI9WpnkMcs5QL) - 用多项专门技能逐帧研究 TikTok、YouTube 和 X 上的热门剪辑，并据此做分镜、剪辑方案和成片. [GodsMercy](https://x.com/MercyDeGreat).
 - [Tweet Cleaner by Mike](https://x.ai/bot/nowC0wLa1dOO7zD-N3Zts) - 检查你在 X 上的帖子、回复、转发和引用，标出符合你条件的内容，在你批准具体清单之前不会删除任何内容. [Mike](https://x.com/mdemeis75).
+- [Year Wrapped by American](https://x.ai/bot/aia2OZCp5Rq7FD7zEx_rX) - 把你在 X 上的这一年，以及你选择连接的其他账号，做成可交互的年度回顾页面和可分享的回顾卡片。 [American Nerd](https://x.com/American_N3rd).
+- [Wrapped by Marcelo](https://x.ai/bot/089O6b36X-5v1dP7q0g6e) - 根据你自己的记录生成年度回顾，做成一套可交互卡片和可分享的回顾卡，内容适合公开发布。 [Marcelo Barella](https://x.com/bergamota_mb).
+- [Content Rewards 切片助手 by Li](https://x.ai/bot/9wEO3q7EDRgpsC_IJeZLq) - 运营 Content Rewards 的 YouTube Shorts 切片，从筛选官方原片活动到剪辑、质检、定时发布和播放复盘。 [Li](https://x.com/lucas_builde).

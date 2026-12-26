@@ -853,3 +853,4 @@
 - [Fathomed PO Checker by CompanyFramework](https://x.ai/bot/AI0em9HEkfvbgbFabJuXc) - 为承包商核对估价单、采购订单和发票的条目，并标出数量、单价和金额差异. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [P.F. Chang — Personal Finance Bot](https://x.ai/bot/LpA2rIyGy5-l6CMA_eWfx) - 维护一份实时虚拟支票簿，每周发薪日发送带转账计划的 PDF 报告，并用日常说法学习你的消费规则. [Johnjeet](https://x.com/LimeOvrPortland).
 - [Base Move Capacity by Igor](https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO) - 衡量你实际掌控的多签 Safe、热钱包和跨链桥等通道上，二层网络一次能同时转移多少 ETH，默认只读并给出具体上限和假设. [Igor](https://x.com/holt_igor).
+- [Undercut by Jrock](https://x.ai/bot/AvBJo7pJoc6IKWh_0RKcd) - 上传一张账单，看看你附近的新客户付多少钱，并拿到压价的具体话术。是否去谈由你决定。 Jrock.

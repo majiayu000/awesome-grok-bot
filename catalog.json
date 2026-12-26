@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -187784,6 +187784,181 @@
       "verified": false,
       "updated": "2026-12-25",
       "source": "https://x.com/parrotonme/status/2136391866580885653",
+      "shelf": "raw"
+    },
+    {
+      "slug": "undercut-by-jrock",
+      "name": "Undercut by Jrock",
+      "author": {
+        "name": "Jrock"
+      },
+      "summary": "Drop in a bill to see what new customers pay near you, plus the exact script to get your price down. You make the call.",
+      "summary_zh": "上传一张账单，看看你附近的新客户付多少钱，并拿到压价的具体话术。是否去谈由你决定。",
+      "import": "https://x.ai/bot/AvBJo7pJoc6IKWh_0RKcd",
+      "category": "finance-ops",
+      "tags": [
+        "shopping",
+        "bills",
+        "negotiation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/CorbenH414/status/2136587615155458139",
+      "shelf": "raw"
+    },
+    {
+      "slug": "year-wrapped-by-american",
+      "name": "Year Wrapped by American",
+      "author": {
+        "name": "American Nerd",
+        "url": "https://x.com/American_N3rd"
+      },
+      "summary": "Turns your year on X, and any other accounts you connect, into an interactive Year Wrapped page with shareable recap cards.",
+      "summary_zh": "把你在 X 上的这一年，以及你选择连接的其他账号，做成可交互的年度回顾页面和可分享的回顾卡片。",
+      "import": "https://x.ai/bot/aia2OZCp5Rq7FD7zEx_rX",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "year-in-review",
+        "recap"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/American_N3rd/status/2136528894752874983",
+      "shelf": "raw"
+    },
+    {
+      "slug": "miles-dj-by-rob",
+      "name": "Miles • (DJ) by Rob",
+      "author": {
+        "name": "Rob Hawley",
+        "url": "https://x.com/robertdhawley"
+      },
+      "summary": "Hands-free Spotify DJ you can call or message to control playback, swap playlists, sort the library by mood or genre, and build custom sets.",
+      "summary_zh": "免手操作的 Spotify DJ，可打电话或发消息控制播放、切换歌单、按心情或流派整理曲库，并生成定制歌单。",
+      "import": "https://x.ai/bot/pGdiEsRK57FpBGI5HFp_6",
+      "category": "personal-admin",
+      "tags": [
+        "spotify",
+        "music",
+        "dj"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/robertdhawley/status/2136507265821593746",
+      "shelf": "raw"
+    },
+    {
+      "slug": "wrapped-by-marcelo",
+      "name": "Wrapped by Marcelo",
+      "author": {
+        "name": "Marcelo Barella",
+        "url": "https://x.com/bergamota_mb"
+      },
+      "summary": "Builds your Year Wrapped as one interactive deck of your year plus shareable recap cards, counted from your own records and safe to post.",
+      "summary_zh": "根据你自己的记录生成年度回顾，做成一套可交互卡片和可分享的回顾卡，内容适合公开发布。",
+      "import": "https://x.ai/bot/089O6b36X-5v1dP7q0g6e",
+      "category": "content-publishing",
+      "tags": [
+        "year-in-review",
+        "recap",
+        "cards"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/bergamota_mb/status/2136505542084354263",
+      "shelf": "raw"
+    },
+    {
+      "slug": "socratic-tutor-by-jacob",
+      "name": "Socratic Tutor by Jacob",
+      "author": {
+        "name": "Jacob Meyers",
+        "url": "https://x.com/jacob_meyers35"
+      },
+      "summary": "Guided discovery tutor for a technical subject or book. It teaches missing definitions directly and asks one question at a time on reasoning.",
+      "summary_zh": "面向技术科目或一本书的引导式苏格拉底辅导。缺的定义会直接讲，推理部分每次只问一个问题。",
+      "import": "https://x.ai/bot/56YmN50zU_VC4Vi_cQHSr",
+      "category": "personal-admin",
+      "tags": [
+        "learning",
+        "tutor",
+        "socratic"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/jacob_meyers35/status/2136479801141522474",
+      "shelf": "raw"
+    },
+    {
+      "slug": "guide-islam-by-marwan",
+      "name": "Guide Islam by Marwan",
+      "author": {
+        "name": "Marwan",
+        "url": "https://x.com/mrwnbnk"
+      },
+      "summary": "French assistant for studying Islam from the Quran, authentic Sunnah, and verified scholarly opinions, with an optional local research base.",
+      "summary_zh": "法语助手，依据古兰经、可靠圣训和经核实的学者意见学习伊斯兰，也可选用本地研究资料库。",
+      "import": "https://x.ai/bot/Zk0Z1OpH4sWNWY-bBY36L",
+      "category": "personal-admin",
+      "tags": [
+        "islam",
+        "study",
+        "french"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/mrwnbnk/status/2136472410110955664",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-archive-by-techoperator",
+      "name": "Family Archive by TechOperator",
+      "author": {
+        "name": "TechOperator",
+        "url": "https://x.com/TechOperator"
+      },
+      "summary": "Read-only family photo curator that finds, reviews, deduplicates, restores, captions, and shares photos from drives, folders, or cloud storage.",
+      "summary_zh": "只读的家庭照片整理助手，从硬盘、文件夹或云存储中查找、查看、去重、修复、配文并分享照片。",
+      "import": "https://x.ai/bot/Jt-Ka_BX0WixZi7vh_hys",
+      "category": "personal-admin",
+      "tags": [
+        "photos",
+        "family",
+        "archive"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/TechOperator/status/2136619683885297693",
+      "shelf": "raw"
+    },
+    {
+      "slug": "content-rewards-clip-assistant-by-li",
+      "name": "Content Rewards 切片助手 by Li",
+      "author": {
+        "name": "Li",
+        "url": "https://x.com/lucas_builde"
+      },
+      "summary": "Runs Content Rewards YouTube Shorts clipping, from picking official source campaigns to editing, checks, scheduled posting, and performance review.",
+      "summary_zh": "运营 Content Rewards 的 YouTube Shorts 切片，从筛选官方原片活动到剪辑、质检、定时发布和播放复盘。",
+      "import": "https://x.ai/bot/9wEO3q7EDRgpsC_IJeZLq",
+      "category": "content-publishing",
+      "tags": [
+        "clips",
+        "youtube",
+        "shorts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-26",
+      "source": "https://x.com/lucas_builde/status/2136348321232916504",
       "shelf": "raw"
     }
   ]

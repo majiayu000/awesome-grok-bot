@@ -600,3 +600,7 @@
 - [EA Exam & CPE Renewal Coach by AI](https://x.ai/bot/VTI23pc99h2kQpPDaOW4h) - 辅导注册税务师考试 SEE 第一部分到第三部分和 IRS Circular 230 练习，并结合常用备考资料安排继续教育更新. [AIBecameSI](https://x.com/AIBecameSI).
 - [Family Tree by Doyle](https://x.ai/bot/Ox1iFxRFfYg-_angRnNlq) - 在 FamilySearch 和免费档案中研究你的家谱，把每条事实标为已确认、较可能或待查线索，并生成互动页面、可打印海报和出处手册. [Doyle](https://x.com/Alan4562).
 - [AegeanBot Greece Stays by pandorabot](https://x.ai/bot/GSD-K9y8-MK5cxb03wkne) - 帮旅行者查找并比较希腊各地经过核验的度假出租房，提供实时空房、核验后的住宿总价、政策和直接预订链接. [pandorabot](https://x.com/Pandorabot_io).
+- [Miles • (DJ) by Rob](https://x.ai/bot/pGdiEsRK57FpBGI5HFp_6) - 免手操作的 Spotify DJ，可打电话或发消息控制播放、切换歌单、按心情或流派整理曲库，并生成定制歌单。 [Rob Hawley](https://x.com/robertdhawley).
+- [Socratic Tutor by Jacob](https://x.ai/bot/56YmN50zU_VC4Vi_cQHSr) - 面向技术科目或一本书的引导式苏格拉底辅导。缺的定义会直接讲，推理部分每次只问一个问题。 [Jacob Meyers](https://x.com/jacob_meyers35).
+- [Guide Islam by Marwan](https://x.ai/bot/Zk0Z1OpH4sWNWY-bBY36L) - 法语助手，依据古兰经、可靠圣训和经核实的学者意见学习伊斯兰，也可选用本地研究资料库。 [Marwan](https://x.com/mrwnbnk).
+- [Family Archive by TechOperator](https://x.ai/bot/Jt-Ka_BX0WixZi7vh_hys) - 只读的家庭照片整理助手，从硬盘、文件夹或云存储中查找、查看、去重、修复、配文并分享照片。 [TechOperator](https://x.com/TechOperator).
