@@ -5,7 +5,7 @@
  * Featured always wins. Template and pack entries are never demoted by name.
  * Syncs templates entry.json when present.
  */
-import { existsSync, readdirSync, readFileSync, writeFileSync, statSync, unlinkSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
@@ -184,30 +184,23 @@ const studioEntries = catalog.entries
   .filter((e) => e.shelf === "studio-door")
   .sort((a, b) => compareShelfText(a.name, b.name) || compareShelfText(a.slug, b.slug));
 
-if (studioEntries.length > 80) {
-  const lines = [
-    "# Studio doors",
-    "",
-    "Editorial `shelf: studio-door` shares — orchestrators, installers, front desks, and crew hubs.",
-    "Reachable is not the same as safe. `verified` is a separate maintainer flag.",
-    "",
-    `Generated from [catalog.json](../catalog.json). Count: **${studioEntries.length}**.`,
-    "",
-  ];
-  for (const e of studioEntries) {
-    lines.push(
-      `- [${escapeMarkdownLinkLabel(e.name)}](${e.import}) - ${punctuate(escapeMarkdownSummary(e.summary))}`
-    );
-  }
-  lines.push("");
-  writeFileSync(studioPath, lines.join("\n"));
-} else {
-  try {
-    unlinkSync(studioPath);
-  } catch {
-    // absent is fine
-  }
+// Both READMEs and discovery metadata link to this guide at every shelf size.
+const lines = [
+  "# Studio doors",
+  "",
+  "Editorial `shelf: studio-door` shares — orchestrators, installers, front desks, and crew hubs.",
+  "Reachable is not the same as safe. `verified` is a separate maintainer flag.",
+  "",
+  `Generated from [catalog.json](../catalog.json). Count: **${studioEntries.length}**.`,
+  "",
+];
+for (const e of studioEntries) {
+  lines.push(
+    `- [${escapeMarkdownLinkLabel(e.name)}](${e.import}) - ${punctuate(escapeMarkdownSummary(e.summary))}`
+  );
 }
+lines.push("");
+writeFileSync(studioPath, lines.join("\n"));
 
 console.log(
   JSON.stringify(
@@ -215,7 +208,7 @@ console.log(
       total: catalog.entries.length,
       counts,
       templatesSynced: templates.size,
-      studioDoorsDoc: studioEntries.length > 80,
+      studioDoorsDoc: true,
       missingFeatured,
     },
     null,
