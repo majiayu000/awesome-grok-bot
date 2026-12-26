@@ -951,8 +951,16 @@
     });
     $('stats').setAttribute('role', 'status');
     $('stats').setAttribute('tabindex', '-1');
-    $('retryBtn').addEventListener('click', () => {
-      if (loadFailed) boot();
+    $('retryBtn').addEventListener('click', async () => {
+      if (!loadFailed) return;
+      // Retry disappears while loading; keep a keyboard user's place on the live status.
+      const ownFocus = document.activeElement === $('retryBtn');
+      if (ownFocus) $('stats').focus({ preventScroll: true });
+      await boot();
+      // The user may have navigated elsewhere while the request was pending.
+      if (ownFocus && document.activeElement === $('stats')) {
+        $(loadFailed ? 'retryBtn' : 'q').focus();
+      }
     });
     $('langEn').addEventListener('click', () => { locale = 'en'; applyI18n(); });
     $('langZh').addEventListener('click', () => { locale = 'zh'; applyI18n(); });
