@@ -55,10 +55,10 @@ Catalog snapshot · 2026-12-26 · **0 verified / 9015 listed**
   - [CLIs and SDKs](#clis-and-sdks)
   - [Chat bridges](#chat-bridges)
   - [Skill packs and playbooks](#skill-packs-and-playbooks)
-  - [Indexes](#indexes)
   - [Open-source alternatives](#open-source-alternatives)
 - [Tutorials](#tutorials)
 - [Reviews](#reviews)
+- [Community share galleries](#related)
 
 ## How to use
 
