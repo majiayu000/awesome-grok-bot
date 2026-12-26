@@ -16,6 +16,10 @@ function guideRows(markdown, heading, known) {
   if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){3}$/.test(rows[1])) {
     throw new Error(`Expected a task table: ${heading}`);
   }
+  // GFM treats the entire block as prose if the header and delimiter widths differ.
+  const header = rows[0].trimEnd().split(/(?<!\\)\|/).slice(1);
+  if (header.at(-1) === "") header.pop(); // optional closing pipe
+  if (header.length !== 3) throw new Error(`Expected a three-column task header: ${heading}`);
   // A break ends the Markdown table; later pipe rows have no row number in it.
   const start = lines.indexOf(rows[0]);
   if (rows.some((row, i) => lines[start + i] !== row)) {
