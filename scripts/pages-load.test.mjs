@@ -708,3 +708,36 @@ test("whole verification labels search explicit flags in either language, never 
   assert.deepEqual(search("已核验"), ["planner"]);
   assert.equal(requests.length, 1);
 });
+
+test("partial search distinguishes missing rows from an actual catalog-wide miss", async () => {
+  const row = { slug: "agenda", name: "Agenda", category: "inbox-calendar", shelf: "raw", verified: false };
+  for (const entries of [[row], []]) {
+    const { $, requests, controls } = openPage();
+    requests[0].resolve({ ok: true, json: async () => ({ count: 3, entries }) });
+    await tick();
+    assert.equal(controls.hidden, false);
+    assert.match($("stats").textContent, new RegExp(`Searched ${entries.length} of 3`));
+    if (entries.length) assert.match($("allGrid").textContent, /Agenda/);
+    $("q").value = "not in subset";
+    $("q").fire("input");
+    assert.equal($("empty").hidden, false);
+    assert.match($("stats").textContent, /Matches: 0\./);
+    assert.match($("empty").textContent, /No matches among the loaded shares/);
+    $("langZh").fire();
+    assert.match($("stats").textContent, new RegExp(`仅搜索了已加载的 ${entries.length} 条，共 3 条`));
+    assert.match($("empty").textContent, /已加载的分享中没有匹配/);
+    $("clearBtn").fire();
+    assert.equal($("empty").hidden, entries.length > 0);
+    assert.equal(requests.length, 1);
+  }
+
+  for (const entries of [[row], []]) {
+    const { $, requests } = openPage();
+    requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+    await tick();
+    $("q").value = "not in catalog";
+    $("q").fire("input");
+    assert.equal($("stats").textContent, `Matches: 0 / ${entries.length}`);
+    assert.equal($("empty").textContent, "No matches. Try another query or clear filters.");
+  }
+});
