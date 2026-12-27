@@ -2,7 +2,7 @@
 
 Short checklist for GitHub discovery. Product is **live `x.ai/bot` shares**, not prompt dumps. Do not claim `verified` until the flag is true in `catalog.json`. Do not auto-post to X or submit directories unless a human asks.
 
-**Audit snapshot (2026-10-03, Asia/Shanghai):** catalog **3109** (featured 20 / studio-door 148 / aka 205 / raw 2736); `verified` **0**; stars **55**; Homepage **set** to Pages; Topics include `grokbot`, `ai-agents`, `directory`, `cursor`, `llm`; Pages live with title/meta/OG/sitemap; `llms.txt` aligned; `robots.txt` added under `docs/`. Baseline plan (historical): `/workspace/downloads/awesome-grok-bot-seo-growth-plan.md`.
+**Audit snapshot (2026-10-03, Asia/Shanghai):** catalog **3109** (featured 20 / studio-door 148 / aka 205 / raw 2736); `verified` **0**; stars **55**; Homepage **set** to Pages; Topics include `grokbot`, `ai-agents`, `directory`, `cursor`, `llm`; Pages live with title/meta/OG/sitemap; `llms.txt` aligned; `robots.txt` added under `docs/`.
 
 ---
 
@@ -50,7 +50,11 @@ Do **not** invent verified, rewrite the link wall, or point readers at competito
 
 ## Recommended bot pack (Add these)
 
-Install pack for humans: `/workspace/downloads/seo-bot-crew-install.md`.
+This is a manual roster. Each link below opens one share; there is no pack installer.
+
+1. Pick the role for the job you want to try. In the public share preview, read its instructions, skills and routines before deciding whether to add it.
+2. If you add it, leave connectors disconnected and pause any routines. Start with one of the read-only prompts below. If it asks for more access, stop the trial and note what it requested.
+3. Review the answer before passing a short brief to another role. You do not need to add every bot. See the [first-task checklist](https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/vetting.md) for how to record a trial.
 
 | Role | Share | Job |
 | --- | --- | --- |
@@ -66,8 +70,8 @@ Install pack for humans: `/workspace/downloads/seo-bot-crew-install.md`.
 **SEO & AEO Desk**
 
 ```
-只读审计 https://github.com/majiayu000/awesome-grok-bot（本地可对照 /workspace/awesome-grok-bot）。
-目标：为「Grok Bot / x.ai/bot live shares / awesome Grok Bot catalog」列 10 个 EN+中文意图词，标出本仓相对 kyd Pages 的内容缺口，并给 5 条可写的落地页/README 小节标题。
+只读查看公开仓库 https://github.com/majiayu000/awesome-grok-bot 的 README.md、README.zh-CN.md 和 llms.txt。
+目标：为「Grok Bot / x.ai/bot live shares / awesome Grok Bot catalog」列 10 个 EN+中文意图词，根据读到的页面指出尚未回答的读者问题，并给 5 条可写的落地页/README 小节标题。
 禁止：声称 verified、发 X、提交任何目录站、改文件。输出中文清单即可。
 ```
 
