@@ -7,6 +7,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { CATEGORY_META, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
+import { outsideFenceLines } from "./markdown-fences.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
@@ -18,16 +19,18 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const zh = readmeName === "README.zh-CN.md";
   const original = readFileSync(join(root, readmeName), "utf8");
   const lines = original.split("\n");
+  // Use rendered lines for discovery, but preserve the original README text.
+  const visible = outsideFenceLines(original);
   const out = [];
   for (let i = 0; i < lines.length; i++) {
     out.push(lines[i]);
-    const category = headings.get(lines[i]);
+    const category = visible[i] && headings.get(lines[i]);
     if (!category) continue;
     let j = i + 1;
-    while (j < lines.length && !lines[j].startsWith("## ")) j++;
+    while (j < lines.length && !visible[j].startsWith("## ")) j++;
     const body = lines.slice(i + 1, j);
-    const entries = body.filter((l) => l.startsWith("- ["));
-    if (entries.length === 0) continue; // already split
+    const entries = body.filter((_, offset) => visible[i + 1 + offset].startsWith("- ["));
+    if (entries.length === 0) continue; // no visible inline list
     const heading = CATEGORY_META[category].heading;
     const label = `${readmeName}: ${heading}`;
     const [rel, ...parts] = catalogFilesFor(category, readmeName);
