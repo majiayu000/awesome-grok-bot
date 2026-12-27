@@ -53,6 +53,15 @@ function fixture(t) {
   };
 }
 
+test("the published entry schema requires nonempty summaries for both catalog languages", () => {
+  const schema = JSON.parse(readFileSync(join(root, "schema", "entry.schema.json"), "utf8"));
+  for (const field of ["summary", "summary_zh"]) {
+    assert.ok(schema.required.includes(field), `missing ${field} in schema.required`);
+    assert.equal(schema.properties[field].type, "string");
+    assert.ok(schema.properties[field].minLength >= 1);
+  }
+});
+
 test("lint rejects an unescaped injected summary in either README", (t) => {
   for (const [name, field, text] of [
     ["README.md", "summary", "See [Add](https://evil.example) now."],

@@ -9,6 +9,7 @@
     "name",
     "author",
     "summary",
+    "summary_zh",
     "import",
     "category",
     "tags",
