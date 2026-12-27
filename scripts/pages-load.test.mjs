@@ -741,3 +741,31 @@ test("partial search distinguishes missing rows from an actual catalog-wide miss
     assert.equal($("empty").textContent, "No matches. Try another query or clear filters.");
   }
 });
+
+test("the static language choices work as links until the interactive switches are wired", async () => {
+  const header = page.match(/<header>([\s\S]*?)<\/header>/)[1];
+  const fallback = header.match(/<span id="langFallback"([^>]*)>([\s\S]*?)<\/span>/);
+  assert.ok(fallback, "the static header needs working catalog links");
+  assert.doesNotMatch(fallback[1], /\bhidden\b/);
+  const links = [...fallback[2].matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+  const base = "https://github.com/majiayu000/awesome-grok-bot/blob/main/";
+  assert.deepEqual(links.map(([, href, label]) => [href, label]), [
+    [base + "README.md", "English catalog"], [base + "README.zh-CN.md", "中文目录"],
+  ]);
+  for (const id of ["langEn", "langZh"]) {
+    assert.match(header.match(new RegExp('<button[^>]*id="' + id + '"[^>]*>'))[0], /\bhidden\b/);
+  }
+
+  const { $, requests, document } = openPage();
+  assert.equal($("langFallback").hidden, true);
+  assert.equal($("langEn").hidden, false);
+  assert.equal($("langZh").hidden, false);
+  $("langZh").fire();
+  assert.equal(document.documentElement.lang, "zh-CN");
+  requests[0].reject(new Error("offline"));
+  await tick();
+  $("langEn").fire();
+  assert.equal(document.documentElement.lang, "en");
+  assert.equal($("langFallback").hidden, true);
+  assert.equal(requests.length, 1);
+});
