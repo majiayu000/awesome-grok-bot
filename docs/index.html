@@ -465,6 +465,7 @@
       doorsTitle: 'Studio doors',
       allTitle: 'All matches',
       empty: 'No matches. Try another query or clear filters.',
+      emptyPartial: 'No matches among the loaded shares. Browse by category to check the rest.',
       loading: 'Loading catalog…',
       err: 'Failed to load search. You can still browse the catalog.',
       retry: 'Retry search',
@@ -476,6 +477,7 @@
       previous: 'Previous',
       next: 'Next',
       showing: (n, total) => `Matches: ${n} / ${total}`,
+      showingPartial: (n, loaded, total) => `Matches: ${n}. Searched ${loaded} of ${total} catalog entries.`,
       truncated: (shelves) => ` (partially shown shelves, this page / matches: ${shelves})`,
       footerSource: 'Source:',
       footerCatalog: 'Catalog is CC0; product honesty: live shares only. Index regenerated from',
@@ -518,6 +520,7 @@
       doorsTitle: '工作室门',
       allTitle: '全部匹配',
       empty: '没有匹配。换个关键词或清空筛选。',
+      emptyPartial: '已加载的分享中没有匹配。请按分类浏览其余条目。',
       loading: '正在加载目录…',
       err: '无法加载搜索索引，仍可浏览目录。',
       retry: '重试加载',
@@ -529,6 +532,7 @@
       previous: '上一页',
       next: '下一页',
       showing: (n, total) => `匹配 ${n} / ${total}`,
+      showingPartial: (n, loaded, total) => `匹配 ${n} 条。仅搜索了已加载的 ${loaded} 条，共 ${total} 条。`,
       truncated: (shelves) => `（未全部显示的货架，本页 / 匹配：${shelves}）`,
       footerSource: '来源：',
       footerCatalog: '目录采用 CC0，仅收录可访问的分享。索引生成自',
@@ -690,7 +694,6 @@
       $('prev' + end).textContent = i.previous;
       $('next' + end).textContent = i.next;
     }
-    $('empty').textContent = i.empty;
     $('langEn').setAttribute('aria-pressed', locale === 'en' ? 'true' : 'false');
     $('langZh').setAttribute('aria-pressed', locale === 'zh' ? 'true' : 'false');
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : 'en';
@@ -902,6 +905,8 @@
     }
     const sliced = shelfWindow(pool, MAX, pageIndex);
     $('allGrid').innerHTML = sliced.map((e) => cardHTML(e)).join('');
+    const partial = Number.isSafeInteger(data.count) && data.count > entries.length;
+    $('empty').textContent = partial ? t().emptyPartial : t().empty;
     $('empty').hidden = matched.length > 0;
 
     const painted = countsByShelf([...featuredPainted, ...strip, ...sliced]);
@@ -909,7 +914,8 @@
     const truncated = [...totals.keys()]
       .sort(compareShelves)
       .filter((id) => (painted.get(id) || 0) < totals.get(id));
-    let stats = t().showing(matched.length, entries.length);
+    let stats = partial ? t().showingPartial(matched.length, entries.length, data.count)
+      : t().showing(matched.length, entries.length);
     if (truncated.length) {
       const detail = truncated.map((id) => `${id} ${painted.get(id) || 0}/${totals.get(id)}`).join(', ');
       stats += t().truncated(detail);
