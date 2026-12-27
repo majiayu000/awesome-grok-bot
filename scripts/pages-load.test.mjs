@@ -410,7 +410,8 @@ test("the footer keeps source links and localizes the community disclosure befor
   const footer = page.match(/<footer id="footer">([\s\S]*?)<\/footer>/)[1];
   assert.match(footer, /Not affiliated with or endorsed by xAI/);
   assert.deepEqual([...footer.matchAll(/href="([^"]+)"/g)].map((m) => m[1]), [
-    "https://github.com/majiayu000/awesome-grok-bot", "seo.md", "sitemap.xml",
+    "https://github.com/majiayu000/awesome-grok-bot",
+    "https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/seo.md", "sitemap.xml",
   ]);
   const { $, requests } = openPage("zh-CN");
   assert.match($("footerDisclosure").textContent, /非官方.*与 xAI 无关联.*商标/);
