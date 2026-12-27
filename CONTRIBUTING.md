@@ -36,9 +36,9 @@ PR a live `https://x.ai/bot/…` URL, a category, and one sentence in each langu
 1. Fork the repo.
 2. In `catalog.json`, append to `entries` with both `summary` (English) and `summary_zh` (Chinese). Leave `shelf` as `raw` and `verified` as `false`. Set the top-level `generated` field to the source snapshot date (`YYYY-MM-DD`).
 3. Follow the category's **last** full-list link in each README. Append the matching row in that language. Personal admin currently ends in [English part 2](catalog/en/personal-admin-2.md) and [Chinese part 2](catalog/zh-CN/personal-admin-2.md). Lint caps each file at 480,000 bytes.
-4. Update the category total in both READMEs: the table row and the `Full list (N shares)` / `完整列表（N 条）` line. Leave the generated snapshots to the build.
+4. In each README, update the category’s table row and its `Full list (N shares)` / `完整列表（N 条）` line to match that category’s count. Set the table’s grand total (`Total` / `合计`) to the length of `catalog.json`’s `entries` array. The build updates the snapshot banners separately.
 5. PROFILE.md / SETUP.md only if you have extra setup notes (featured style). Then also add `templates/<kebab-slug>/entry.json` that deep-equals the catalog object. Template dirs must include non-empty `first_safe_task` and `approval_boundary`. Follow [docs/entry-spec.md](docs/entry-spec.md).
-6. Run `npm run build:pages` **before** `npm test`. The build refreshes both README snapshots and the other [generated files](#categories). It does not split Markdown files or update category totals. The test command runs the same checks as CI, including catalog lint and the generated-file check.
+6. Run `npm run build:pages` **before** `npm test`. The build refreshes both README snapshots and the other [generated files](#categories). It does not split Markdown files or update the three hand-written counts in step 4. The test command runs the same checks as CI, including catalog lint and the generated-file check.
 7. Review the diff, commit the catalog changes and generated files together, then open a PR.
 
 PR title format: Add BotName. Do not start the title with Add Awesome.
