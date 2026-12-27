@@ -346,3 +346,4 @@
 - [Morning Inbox Helper by RotarytoRobots](https://x.ai/bot/y0PTQy4Cy65CGKtj0t1QN) - 把收件箱整理成一份白话早报，列出需要回复并附草稿的邮件、知会类、垃圾邮件，以及欠你回复的人，本身不发送任何邮件. [RotaryToRobots](https://x.com/RotaryToRobots).
 - [WhatsApp-Assistent by Jens](https://x.ai/bot/vFCIBuZENcbHEeqWdxe6D) - 通过 Beeper Desktop 阅读、总结并回复你的 WhatsApp 消息，只有在你确认具体文字后才会发送. [Jens](https://x.com/tschchen).
 - [Inbox Shield by Hold2](https://x.ai/bot/pDlrs67IQfmhrVK7_VC6c) - 通过拦截钓鱼和垃圾邮件保持 Outlook 与 Gmail 干净，使用共享威胁目录，提交匿名滥用报告并核对下架结果. [Hold2](https://x.com/Hold2LLC).
+- [Inbox Triage by Wesley](https://x.ai/bot/IsCz2DCy2J0wgbZhG6bFT) - 适合 ADHD 的收件箱分拣，归档噪音但不删除，指出最先该处理的一封邮件，标出今天需要你处理的几封，并把简短回复存进草稿。 [Wesley](https://x.com/wesleykeetch).

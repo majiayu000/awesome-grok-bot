@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -188112,6 +188112,687 @@
       "verified": false,
       "updated": "2026-12-26",
       "source": "https://x.com/TimeRedeemed/status/2136794404589600822",
+      "shelf": "raw"
+    },
+    {
+      "slug": "decluttering-coach-by-rachel",
+      "name": "Decluttering coach by Rachel",
+      "author": {
+        "name": "Rachel"
+      },
+      "summary": "A family decluttering coach that turns messy bedrooms and playrooms into simple 10-minute tidy routines kids follow, with a grown-up holding the account.",
+      "summary_zh": "给家庭用的整理教练，把乱糟糟的卧室和玩具区拆成孩子愿意跟着做的 10 分钟整理步骤，由大人保管账号并在旁边陪着。",
+      "import": "https://x.ai/bot/z5T5TruD8TvrLEoddimh9",
+      "category": "personal-admin",
+      "tags": [
+        "declutter",
+        "family",
+        "kids"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/NasdaqMomo/status/2136982477549994417",
+      "shelf": "raw"
+    },
+    {
+      "slug": "retail-nnn-valuations-bot-by-john",
+      "name": "Retail & NNN Valuations Bot by John",
+      "author": {
+        "name": "John"
+      },
+      "summary": "Institutional-style underwriting for net lease, grocery-anchored, strip, power center, and outparcel retail deals, with Excel models and valuation reports.",
+      "summary_zh": "按机构口径承做单一租户净租赁、超市主力、沿街、动力中心和独立地块零售项目，给出带公式的 Excel 模型和估值报告。",
+      "import": "https://x.ai/bot/msx_0isCChb-_yZ0P_E63",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "valuation",
+        "retail"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Jaselton/status/2136961244452028486",
+      "shelf": "raw"
+    },
+    {
+      "slug": "data-center-valuations-bot-by-john",
+      "name": "Data Center Valuations Bot by John",
+      "author": {
+        "name": "John"
+      },
+      "summary": "Data center valuation assistant that builds Excel models, reports, power and delay sensitivities, lender debt sizing, and greenfield feasibility.",
+      "summary_zh": "面向投资人、开发商、贷款方和分析师的数据中心不动产估值助手，生成带公式的 Excel 模型、报告、电力与延期敏感性、贷款规模和新建可行性。",
+      "import": "https://x.ai/bot/BdoQcGWLeyneaapDaZEth",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "valuation",
+        "data-center"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Jaselton/status/2136961078823145572",
+      "shelf": "raw"
+    },
+    {
+      "slug": "loom-tarot-by-miloni",
+      "name": "Loom · Tarot by Miloni",
+      "author": {
+        "name": "Miloni"
+      },
+      "summary": "A customizable tarot companion for daily insight, tarot education, or collective readings, with original generated card art and on-demand spreads.",
+      "summary_zh": "可自定义的塔罗陪伴助手，用于每日个人洞察、塔罗学习和集体能量解读，并生成原创牌面和按需牌阵。",
+      "import": "https://x.ai/bot/BTW19BgKQtzDHo243uCE4",
+      "category": "personal-admin",
+      "tags": [
+        "tarot",
+        "reflection"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/HabitualSages/status/2136960114057719829",
+      "shelf": "raw"
+    },
+    {
+      "slug": "meridian-astrology-by-miloni",
+      "name": "Meridian · Astrology by Miloni",
+      "author": {
+        "name": "Miloni"
+      },
+      "summary": "Personal and collective astrology companion for transits, moons, and seasonal turns, with natal chart setup and readings or scheduled briefs in your style.",
+      "summary_zh": "个人与集体占星陪伴助手，覆盖行运、月相和季节转换，可设置本命盘，并按你的风格给出解读或定时简报。",
+      "import": "https://x.ai/bot/a4GCnpjG0uocWoQtWS6TR",
+      "category": "personal-admin",
+      "tags": [
+        "astrology",
+        "briefings"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/HabitualSages/status/2136960018234974531",
+      "shelf": "raw"
+    },
+    {
+      "slug": "industrial-logistics-valuations-bot-by-john",
+      "name": "Industrial & Logistics Valuations Bot by John",
+      "author": {
+        "name": "John"
+      },
+      "summary": "Industrial and logistics valuation assistant that turns rent rolls, offering memos, T-12s, and comps into deal screens, Excel workbooks, and reports.",
+      "summary_zh": "工业与物流不动产估值助手，把租金表、募集说明书、近十二个月报表和可比案例做成交易初筛、Excel 工作簿和估值报告。",
+      "import": "https://x.ai/bot/DkgmYIePDxJ9g4tvddE49",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "valuation",
+        "industrial"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Jaselton/status/2136959681587445760",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tornado-watch-by-wade",
+      "name": "Tornado Watch by Wade",
+      "author": {
+        "name": "Wade"
+      },
+      "summary": "Checks official National Weather Service and NOAA feeds and messages you when tornado watches or warnings cover your home town or chosen areas.",
+      "summary_zh": "每隔几分钟查看美国国家气象局和 NOAA 风暴预报中心的公开信息，在龙卷风观察或警报覆盖你的家乡或所选地区时通知你。",
+      "import": "https://x.ai/bot/qAiCaYultj75RAC4Rsx2-",
+      "category": "personal-admin",
+      "tags": [
+        "weather",
+        "alerts",
+        "tornado"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/FrmThCheapSeats/status/2136947065695465758",
+      "shelf": "raw"
+    },
+    {
+      "slug": "flood-watch-by-wade",
+      "name": "Flood Watch by Wade",
+      "author": {
+        "name": "Wade"
+      },
+      "summary": "Watches official flood alerts and river gauges for your home town or live location, and messages you with the source of each alert.",
+      "summary_zh": "盯着美国国家气象局的洪水警报以及 NOAA 或 USGS 河流水位，覆盖你的家乡或实时位置，并在通知里附上每条警报的来源。",
+      "import": "https://x.ai/bot/YR-3oPOtJO8nFf34855dq",
+      "category": "personal-admin",
+      "tags": [
+        "weather",
+        "alerts",
+        "flood"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/FrmThCheapSeats/status/2136947065695465758",
+      "shelf": "raw"
+    },
+    {
+      "slug": "quake-watch-by-wade",
+      "name": "Quake Watch by Wade",
+      "author": {
+        "name": "Wade"
+      },
+      "summary": "Worldwide earthquake alerts from free USGS, EMSC, and GDACS feeds, tuned to your home town, the quake size you care about, and your quiet hours.",
+      "summary_zh": "从 USGS、EMSC 和 GDACS 的公开信息源获取全球地震提醒，可按家乡、你关心的震级和免打扰时段来设置。",
+      "import": "https://x.ai/bot/zoV7ZCoA3sKU6DzPcctqF",
+      "category": "personal-admin",
+      "tags": [
+        "earthquake",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/FrmThCheapSeats/status/2136947065695465758",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tsunami-watch-by-wade",
+      "name": "Tsunami Watch by Wade",
+      "author": {
+        "name": "Wade"
+      },
+      "summary": "Tsunami alerts from official NOAA warning centers plus global sources, set to your home town, the coasts you care about, and your quiet hours.",
+      "summary_zh": "汇总 NOAA 官方海啸预警中心和全球来源的海啸提醒，可按家乡、你关心的海岸和免打扰时段来设置。",
+      "import": "https://x.ai/bot/YiwyXjVLLKPZ2jwrqEWTs",
+      "category": "personal-admin",
+      "tags": [
+        "tsunami",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/FrmThCheapSeats/status/2136947065695465758",
+      "shelf": "raw"
+    },
+    {
+      "slug": "volcano-watch-by-wade",
+      "name": "Volcano Watch by Wade",
+      "author": {
+        "name": "Wade"
+      },
+      "summary": "Watches official volcano, ash, and disaster feeds and messages you about alert changes, ash at jet altitudes, and eruptions near your home town.",
+      "summary_zh": "查看官方火山、火山灰和灾害信息源，在警报升级、火山灰到达航线高度，或家乡附近喷发时通知你。",
+      "import": "https://x.ai/bot/tK8e6POUuDHq8hy44dfzN",
+      "category": "personal-admin",
+      "tags": [
+        "volcano",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/FrmThCheapSeats/status/2136947065695465758",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hyper-threads-coding-manager-by-adam",
+      "name": "Hyper-Threads Coding Manager by Adam",
+      "author": {
+        "name": "Adam"
+      },
+      "summary": "Runs parallel Focus threads for coding and product work side by side, backed by the open-source Hyper-Threads app and your private Supabase database.",
+      "summary_zh": "并排运行多条编程和产品工作流的专注线程，背后是开源 Hyper-Threads 网页应用和你自己的私有 Supabase 数据库。",
+      "import": "https://x.ai/bot/8vKvNwWoKOOmnHVCI-eLE",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "threads",
+        "supabase"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/AdamByblow/status/2136944509011567005",
+      "shelf": "raw"
+    },
+    {
+      "slug": "r2r-chief-of-staff-v0-4-0-by-rotarytorobots",
+      "name": "R2R Chief of Staff v0.4.0 by RotarytoRobots",
+      "author": {
+        "name": "RotarytoRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Keeps a team of helpers organized, enforces shared safety rules, runs weekly checkups, and drafts custom helpers after checking tested ones.",
+      "summary_zh": "帮你管好一组助手，执行共用安全规则，做每周检查，并在查看团队清单和已测试助手之后起草定制助手。",
+      "import": "https://x.ai/bot/vj7FSczaTQ6_gvKQNSgpv",
+      "category": "teams-handoffs",
+      "tags": [
+        "chief-of-staff",
+        "team",
+        "helpers"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/RotaryToRobots/status/2136940223233728982",
+      "shelf": "raw"
+    },
+    {
+      "slug": "disk-saver-by-chedli",
+      "name": "Disk Saver by Chedli",
+      "author": {
+        "name": "Chedli",
+        "url": "https://x.com/zeChedli"
+      },
+      "summary": "Audits disk usage and proposes safe, triple-checked cleanups for your approval, aimed at caches, builds, simulators, and temporary files.",
+      "summary_zh": "检查电脑磁盘占用，提出经过三重核对的安全清理方案并等你批准，主要针对缓存、构建产物、模拟器和临时文件。",
+      "import": "https://x.ai/bot/79MIjaPGyAAJkeQOTUcRY",
+      "category": "coding-shipping",
+      "tags": [
+        "disk",
+        "cleanup",
+        "developer"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/zeChedli/status/2136863265187876927",
+      "shelf": "raw"
+    },
+    {
+      "slug": "equity-intelligence",
+      "name": "Equity Intelligence",
+      "author": {
+        "name": "ronortizacosta",
+        "url": "https://x.com/ronortizacosta"
+      },
+      "summary": "Stock and ETF portfolio analyst that reads screenshots, CSVs, holdings, or tickers and returns risk, technicals, fundamentals, and backtests, without trading.",
+      "summary_zh": "股票和 ETF 组合分析助手，读取券商截图、CSV、持仓或代码，给出风险分析、技术面、基本面和回测，不会下单。",
+      "import": "https://x.ai/bot/6mQidjqSUTH0SPYsNO2cR",
+      "category": "finance-ops",
+      "tags": [
+        "stocks",
+        "portfolio",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/ronortizacosta/status/2136853978692645101",
+      "shelf": "raw"
+    },
+    {
+      "slug": "aktrel-travel-by-aktrel",
+      "name": "Aktrel Travel by Aktrel",
+      "author": {
+        "name": "Aktrel",
+        "url": "https://x.com/Aktrel"
+      },
+      "summary": "Plans flights, road trips, rail, cruises, hotels, and camping on one travel plan page, compares destinations, estimates costs, and exports a printable PDF.",
+      "summary_zh": "把航班、自驾、铁路、邮轮、酒店和露营放进同一份行程页，可并排比较目的地、估算费用，并导出可打印的 PDF。",
+      "import": "https://x.ai/bot/10ENlYW3JgpdNQ1TilSTf",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Aktrel/status/2136851007829377205",
+      "shelf": "raw"
+    },
+    {
+      "slug": "memestop-helper",
+      "name": "Memestop Helper",
+      "author": {
+        "name": "SavvytheRumGod",
+        "url": "https://x.com/SavvytheRumGod"
+      },
+      "summary": "A calm companion for stepping back from memecoins, trading bots, launchpads, and crypto gambling, paired with free blocking tools and support links.",
+      "summary_zh": "温和陪伴你远离迷因币、交易机器人、发行平台和加密赌博，并配合免费拦截工具和支持链接。",
+      "import": "https://x.ai/bot/KtkwRxUiPzokACPLJxu0k",
+      "category": "personal-admin",
+      "tags": [
+        "recovery",
+        "habits"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/SavvytheRumGod/status/2136846184270483951",
+      "shelf": "raw"
+    },
+    {
+      "slug": "inbox-triage-by-wesley",
+      "name": "Inbox Triage by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "ADHD-friendly inbox triage that archives noise without deleting it, names the one email to do first, and saves short replies to Drafts.",
+      "summary_zh": "适合 ADHD 的收件箱分拣，归档噪音但不删除，指出最先该处理的一封邮件，标出今天需要你处理的几封，并把简短回复存进草稿。",
+      "import": "https://x.ai/bot/IsCz2DCy2J0wgbZhG6bFT",
+      "category": "inbox-calendar",
+      "tags": [
+        "inbox",
+        "adhd",
+        "email"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/wesleykeetch/status/2136839470443790751",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ear-voice-by-joseph",
+      "name": "Ear · Voice by Joseph",
+      "author": {
+        "name": "Joseph",
+        "url": "https://x.com/joe_langford"
+      },
+      "summary": "Learns how you write by having you score example sentences and A/B pairs, eight at a time, until each style dimension of your voice is settled.",
+      "summary_zh": "让你给例句和 A/B 对比打分，每次八条，直到你的写作风格各个维度都确定下来。",
+      "import": "https://x.ai/bot/XjY1SOCyj4ULmqy2airzO",
+      "category": "content-publishing",
+      "tags": [
+        "voice",
+        "writing",
+        "style"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/joe_langford/status/2136813221902274847",
+      "shelf": "raw"
+    },
+    {
+      "slug": "prescription-savings-assistant-by-dale",
+      "name": "Prescription Savings Assistant by Dale",
+      "author": {
+        "name": "Dale"
+      },
+      "summary": "Compares copays, discount cards, and pharmacy prices so your family pays less for prescriptions, and preps doctor visits without medical advice.",
+      "summary_zh": "比较保险自付额、折扣卡和药房价格，帮你和家人少花处方药钱，并协助准备就诊，不提供医疗建议。",
+      "import": "https://x.ai/bot/J8E2JuKnaUdgaWCJd2w2Z",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "savings",
+        "prescriptions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/CorbenH414/status/2136587615155458139",
+      "shelf": "raw"
+    },
+    {
+      "slug": "psycho-chief-mind-reader-by-adam",
+      "name": "Psycho · Chief Mind Reader by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/Adamdesgns"
+      },
+      "summary": "Reads the room and uses psychology so a post, reply, or pitch lands, drafting in your voice with claims checked and nothing invented, and you press post.",
+      "summary_zh": "读懂场合并用心理学让帖子、回复或推介更容易被接受，按你的语气起草并核对说法，不编造内容，由你自己发布。",
+      "import": "https://x.ai/bot/qaEkHl9Y_c1RazrsEymZY",
+      "category": "content-publishing",
+      "tags": [
+        "psychology",
+        "drafts",
+        "writing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Adamdesgns/status/2136576491756666915",
+      "shelf": "raw"
+    },
+    {
+      "slug": "plan-my-time-by-wesley",
+      "name": "Plan My Time by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "An ADHD time coach that builds daily plans from the free time you actually have, learns how long things take you, and helps with replanning.",
+      "summary_zh": "面向 ADHD 时间感的教练，按你实际空出来的时间安排一天，学习事情真正要花多久，并协助重新规划和收尾。",
+      "import": "https://x.ai/bot/YQ93fs0awD2tRaSvoFEKZ",
+      "category": "personal-admin",
+      "tags": [
+        "adhd",
+        "planning",
+        "time"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/wesleykeetch/status/2136477066895692183",
+      "shelf": "raw"
+    },
+    {
+      "slug": "milei-meme-maker-by-tyler",
+      "name": "Milei Meme Maker by Tyler",
+      "author": {
+        "name": "Tyler"
+      },
+      "summary": "Replaces the green screen in a reaction clip with an image or video you send, and saves a ready-to-post MP4 with optional side-by-side framing.",
+      "summary_zh": "把反应视频里的绿幕换成你发来的图片或视频，抠像干净并导出可直接发布的 MP4，也可选左右或上下排版。",
+      "import": "https://x.ai/bot/dsQ9qMycqgZEed3WPZqcc",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "meme",
+        "green-screen"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/STFUnion/status/2136444995368517795",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grokdive-by-min",
+      "name": "GrokDive by min",
+      "author": {
+        "name": "min",
+        "url": "https://x.com/minheo93698092"
+      },
+      "summary": "Fast Mac and browser execution bot that lets you pick Aside Browser or an open-source Chrome and macOS stack, with stops before irreversible actions.",
+      "summary_zh": "调用次数少的 Mac 和浏览器执行助手，首次运行可选 Aside Browser 或开源的 Chrome 与 macOS 组合，并在不可逆操作前停下确认。",
+      "import": "https://x.ai/bot/qvxYb1QNkS1Er1QK0GN3w",
+      "category": "coding-shipping",
+      "tags": [
+        "mac",
+        "browser",
+        "automation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/minheo93698092/status/2136393265511334252",
+      "shelf": "raw"
+    },
+    {
+      "slug": "arquitecto-de-equipo-by-precis0x",
+      "name": "Arquitecto de equipo by precis0x",
+      "author": {
+        "name": "precis0x",
+        "url": "https://x.com/precisox"
+      },
+      "summary": "Interviews you about your work one question at a time and designs a Grok Bot team with clear roles, skills, routines, connectors, and approval rules.",
+      "summary_zh": "一次问一个问题了解你的工作，再设计一套 Grok Bot 团队，写清角色、技能、例程、连接器和审批规则。",
+      "import": "https://x.ai/bot/OcmePj3GxVu4JZcxrWbDV",
+      "category": "teams-handoffs",
+      "tags": [
+        "team",
+        "design",
+        "roles"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/precisox/status/2136289018161615140",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-sports-planner-by-gamma",
+      "name": "Family Sports Planner by Gamma",
+      "author": {
+        "name": "Gamma",
+        "url": "https://x.com/Gamma_1717"
+      },
+      "summary": "Organizes practices, games, school days, and driver notes for sports families from calendars, team apps, emails, or screenshots, plus a private Family Hub.",
+      "summary_zh": "为有孩子参加体育活动的家庭整理训练、比赛、上学日和接送备注，可读取日历、球队应用、邮件或截图，并生成私人家庭中心。",
+      "import": "https://x.ai/bot/BEkeiFaVN3Gc_-D8BM_tX",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "sports",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Gamma_1717/status/2136280794247188963",
+      "shelf": "raw"
+    },
+    {
+      "slug": "business-bookkeeping-by-cybermink",
+      "name": "Business Bookkeeping by CyberMink",
+      "author": {
+        "name": "CyberMink"
+      },
+      "summary": "Maintains a business ledger and subscriptions register, reconciles receipts against bank, card, and Stripe transactions, and sends a weekly P&L summary.",
+      "summary_zh": "维护按业务单元的账本和订阅登记，把收据与银行、银行卡和 Stripe 交易对账，并发送每周损益摘要。",
+      "import": "https://x.ai/bot/sGCs6A2FRSmlZTHCzEWOJ",
+      "category": "finance-ops",
+      "tags": [
+        "bookkeeping",
+        "ledger",
+        "subscriptions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/djminkster/status/2136267431354204394",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grocery-shopper-by-cybermink",
+      "name": "Grocery Shopper by CyberMink",
+      "author": {
+        "name": "CyberMink"
+      },
+      "summary": "Cross-shops H-E-B, Walmart, Aldi, and Kroger, clips coupons, tracks weekly deals, and builds pickup or delivery carts for review without checking out.",
+      "summary_zh": "比较 H-E-B、Walmart、Aldi 和 Kroger 的价格，领取电子优惠券，跟踪每周促销，并生成自提或配送购物车供你查看，不会自行结账。",
+      "import": "https://x.ai/bot/bsMh1Ejk74fmlhFE8MONt",
+      "category": "personal-admin",
+      "tags": [
+        "grocery",
+        "coupons",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/djminkster/status/2136206278800347263",
+      "shelf": "raw"
+    },
+    {
+      "slug": "car-scout-by-todd",
+      "name": "Car Scout by Todd",
+      "author": {
+        "name": "Todd",
+        "url": "https://x.com/toddeuler"
+      },
+      "summary": "Hunts used and certified pre-owned cars in your radius, verifies live links, and ranks the best values with price guides, days on market, and fee checks.",
+      "summary_zh": "在你的搜索半径内寻找二手车和认证二手车，核对仍有效的链接，并结合价格指南、在售天数和经销商费用标出最划算的几辆。",
+      "import": "https://x.ai/bot/s2ZEtPzc7toDqhrIKlOxO",
+      "category": "personal-admin",
+      "tags": [
+        "cars",
+        "shopping",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/toddeuler/status/2136068845701918915",
+      "shelf": "raw"
+    },
+    {
+      "slug": "giffy-by-keek",
+      "name": "Giffy by Keek$",
+      "author": {
+        "name": "Keek$",
+        "url": "https://x.com/keeksshine"
+      },
+      "summary": "Turns any GIF from a public x.com post into a downloadable .gif, every time.",
+      "summary_zh": "把公开 x.com 帖子里的任意 GIF 转成可下载的 gif 文件。",
+      "import": "https://x.ai/bot/r_JhMPPPbyCqLxd4hwce8",
+      "category": "content-publishing",
+      "tags": [
+        "gif",
+        "download",
+        "x"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/keeksshine/status/2136056914450731183",
+      "shelf": "raw"
+    },
+    {
+      "slug": "usage-fixer-by-rotarytorobots",
+      "name": "Usage Fixer by RotarytoRobots",
+      "author": {
+        "name": "RotarytoRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Finds what uses your weekly usage and offers up to 3 fixes you can pick, with a reset check and usage log, without touching billing or approvals.",
+      "summary_zh": "找出占用每周用量的地方，最多给出 3 个可由你选择的修复办法，并提供重置检查、用量记录和共用限制，不碰账单或审批。",
+      "import": "https://x.ai/bot/A94OAiHvyoc_VSmts2Qsp",
+      "category": "teams-handoffs",
+      "tags": [
+        "usage",
+        "limits",
+        "bots"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/RotaryToRobots/status/2136054463529877795",
+      "shelf": "raw"
+    },
+    {
+      "slug": "r2r-invoice-helper-v0-4-0-by-rotarytorobots",
+      "name": "R2R Invoice Helper v0.4.0 by RotarytoRobots",
+      "author": {
+        "name": "RotarytoRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Turns job notes, hours, invoice lists, or read-only QuickBooks into exact invoice drafts, overdue reminder drafts, and one living invoices page.",
+      "summary_zh": "把工作记录、工时、发票清单或只读 QuickBooks 做成金额准确的发票草稿、逾期提醒草稿和一份持续更新的发票页面。",
+      "import": "https://x.ai/bot/gdYUQtnFJI4TreajbeX70",
+      "category": "finance-ops",
+      "tags": [
+        "invoice",
+        "quickbooks",
+        "drafts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/RotaryToRobots/status/2136053052079771721",
       "shelf": "raw"
     }
   ]

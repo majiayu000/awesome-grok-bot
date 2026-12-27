@@ -1057,3 +1057,6 @@
 - [App Builder by jlasa](https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u) - 帮助不会写代码的人把应用想法做成一个小型私有网页应用，先用示例数据预览，点发布之前不会上线. [jlasa](https://x.com/jlasa21).
 - [Site Persona Tester by Shayan](https://x.ai/bot/-k6oBzvUBtu01uTYAgmX9) - 用真实访客角色在桌面和手机浏览器上测试你拥有或获准测试的网站，给出带截图的优先问题报告，并导出可复跑的 Playwright 测试. Shayan.
 - [LocalFit · Find and install local AI that fits your computer by News](https://x.ai/bot/RQnDbIhg0oXqcPST7Ga_A) - 找出符合你的需求和电脑配置的本地 AI 模型，再下载、安装并试运行其中一个，每一步都要你同意后才执行. [Tôn Thất Bảo Toàn](https://x.com/tonthat_baotoan).
+- [Hyper-Threads Coding Manager by Adam](https://x.ai/bot/8vKvNwWoKOOmnHVCI-eLE) - 并排运行多条编程和产品工作流的专注线程，背后是开源 Hyper-Threads 网页应用和你自己的私有 Supabase 数据库。 Adam.
+- [Disk Saver by Chedli](https://x.ai/bot/79MIjaPGyAAJkeQOTUcRY) - 检查电脑磁盘占用，提出经过三重核对的安全清理方案并等你批准，主要针对缓存、构建产物、模拟器和临时文件。 [Chedli](https://x.com/zeChedli).
+- [GrokDive by min](https://x.ai/bot/qvxYb1QNkS1Er1QK0GN3w) - 调用次数少的 Mac 和浏览器执行助手，首次运行可选 Aside Browser 或开源的 Chrome 与 macOS 组合，并在不可逆操作前停下确认。 [min](https://x.com/minheo93698092).

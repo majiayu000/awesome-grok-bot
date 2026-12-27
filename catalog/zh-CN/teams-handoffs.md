@@ -1001,3 +1001,6 @@
 - [Kick A$$ Bot Builder by Krste](https://x.ai/bot/1f_1jlLc9vDFlAXp3kQuA) - 设计、搭建、导入、审查并升级 Grok Bot 技能、专职机器人、团队机器人、例程和多机器人交接. [Krste](https://x.com/KrsteKovaceski).
 - [Claude Connect by Richard](https://x.ai/bot/QJRPD53ch0lcuHptGfKKI) - 通过你自己的 Claude 订阅把任务发给 Claude 并原样带回回答，可协助登录、继续对话和比较答案，没有你的同意不会改动. Richard.
 - [🕒 Time Redeemed by Kent](https://x.ai/bot/w9jx1zKDNxjedNXx79cLG) - 按你选定的 Bot 统计每天或每周省下的时间、赚到或省下的钱、额外成果，以及下一步可以交给 Bot 的事情。 [Kent](https://x.com/TimeRedeemed).
+- [R2R Chief of Staff v0.4.0 by RotarytoRobots](https://x.ai/bot/vj7FSczaTQ6_gvKQNSgpv) - 帮你管好一组助手，执行共用安全规则，做每周检查，并在查看团队清单和已测试助手之后起草定制助手。 [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Arquitecto de equipo by precis0x](https://x.ai/bot/OcmePj3GxVu4JZcxrWbDV) - 一次问一个问题了解你的工作，再设计一套 Grok Bot 团队，写清角色、技能、例程、连接器和审批规则。 [precis0x](https://x.com/precisox).
+- [Usage Fixer by RotarytoRobots](https://x.ai/bot/A94OAiHvyoc_VSmts2Qsp) - 找出占用每周用量的地方，最多给出 3 个可由你选择的修复办法，并提供重置检查、用量记录和共用限制，不碰账单或审批。 [RotarytoRobots](https://x.com/RotaryToRobots).
