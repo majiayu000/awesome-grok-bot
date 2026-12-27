@@ -349,6 +349,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [bot2bot](https://github.com/zabrodsk/bot2bot) - 让你的 Grok Bot 经 webhook 例程给家人和朋友的 Bot 发消息，私密模式下 Bot 之间端到端加密。
 - [cursor-publora](https://github.com/publora-team/cursor-publora) - Cursor 插件，内含 Publora 托管 MCP（OAuth 登录）和 9 个技能，可在 10 个社交平台起草、排期和发布帖子。同一个 Publora 服务也已上架 Grok Bot 插件市场。由 Publora 团队制作，发布到 X 需付费套餐。请保留逐次确认，避免未经同意就发布。
 - [grokbot-dock](https://github.com/lucioamor/grokbot-dock) - 命令行、插件和 MCP 服务器，让 Codex、Claude Code、Grok Build 等本地代理向 Grok Bot 提问，回复收进共享的 Drive 收件箱（npx grokbot-dock init）。
+- [sato-agent](https://github.com/satohubai/sato-agent) - 把 Grok Bot 变成链上智能体，在主人设定的限额内兑换代币、跨链转账、购买礼品卡和进行 x402 支付，还可按需开启 Hyperliquid 永续合约交易。
 
 ### 聊天桥
 
