@@ -314,20 +314,23 @@ test("lint validates the calendar day in each catalog entry's updated field", (t
   }
 });
 
-test("a fenced catalog example does not count as a navigable share row", (t) => {
+test("a fenced or commented catalog example does not count as a navigable share row", (t) => {
   const f = fixture(t);
-  for (const [readme, fence] of [["README.md", "```"], ["README.zh-CN.md", "~~~~"]]) {
+  for (const [readme, open, close] of [
+    ["README.md", "```markdown", "```"], ["README.zh-CN.md", "~~~~markdown", "~~~~"],
+    ["README.md", "<!-- archived", "-->"], ["README.zh-CN.md", "   <!-- 存档", "-->"],
+  ]) {
     // Include a numbered continuation, not just each category's first file.
     const rel = catalogFilesFor("personal-admin", readme).at(-1);
     const path = join(f.dir, rel);
     const original = readFileSync(path, "utf8");
     const row = original.split("\n").find((line) => line.startsWith("- ["));
     assert.ok(row, rel);
-    const sample = [fence + "markdown", row, fence].join("\n");
+    const sample = [open, row, close].join("\n");
 
     writeFileSync(path, original.replace(row, () => sample));
     const hidden = f.run("lint.mjs");
-    assert.equal(hidden.status, 1, rel + ": code example counted as a share");
+    assert.equal(hidden.status, 1, rel + ": hidden example counted as a share");
     assert.match(hidden.stderr, /catalog\/personal-admin: .* list lines, expected/);
 
     writeFileSync(path, original.replace(row, () => sample + "\n\n" + row));

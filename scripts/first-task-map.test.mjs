@@ -150,3 +150,18 @@ test("row numbers come only from the named section, not the next H1 or H2", () =
     .replace("## Choose a starter / 选一个开始", "  ##\tChoose a starter / 选一个开始 ##");
   assert.equal(taskMap(entries, nested, checks("b"))[0].starterRow, 1);
 });
+
+test("commented-out task tables cannot grant coverage or move visible row numbers", () => {
+  const section = (md) => md.split("\r\n\r\n## More")[0];
+  const hidden = (md) => section(md).replace("| Bot |", "  <!-- parked example\r\n| Bot |") + "\r\n-->";
+  assert.throws(() => taskMap(entries, hidden(starters("a")), checks("b")), /Expected a task table/);
+  assert.throws(() => taskMap(entries, starters("a"), hidden(checks("b"))), /Expected a task table/);
+
+  // Fences printed in a comment cannot hide the real section after it.
+  const example = ["<!-- old table", "```md", section(starters("a")), "-->"].join("\r\n");
+  // Likewise, a comment opener printed in a fence is not a real comment.
+  const code = ["~~~md", "<!-- example", "~~~", "<!-- marker -->"].join("\r\n");
+  const rows = taskMap(entries, [example, code, starters("b")].join("\r\n"), checks("c"));
+  assert.equal(rows[0].starterRow, null);
+  assert.equal(rows[1].starterRow, 1);
+});
