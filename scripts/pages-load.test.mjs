@@ -770,3 +770,42 @@ test("the static language choices work as links until the interactive switches a
   assert.equal($("langFallback").hidden, true);
   assert.equal(requests.length, 1);
 });
+
+test("search accepts both keyboard widths for catalog text but preserves share IDs and display text", async () => {
+  const { $, requests } = openPage();
+  const row = (slug, name, summary_zh, id, category = "personal-admin") => ({
+    slug, name, summary: "Sample notes", summary_zh, category, shelf: "raw",
+    import: "https://x.ai/bot/" + id, verified: false,
+  });
+  const entries = [
+    row("east", "East desk", "每周报告（QA）：第２期", "Mixed_F7"),
+    row("west", "West desk", "每周报告(QA):第2期", "mixed_F7", "coding-shipping"),
+    row("units", "Area in m²", "面积单位", "Units"),
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (q) => {
+    $("q").value = q;
+    $("q").fire("input");
+    return Array.from($("allGrid").innerHTML.matchAll(/<h3[^>]*><a[^>]*>([^<]+)<\/a>/g), m => m[1]);
+  };
+  for (const locale of ["langEn", "langZh"]) {
+    $(locale).fire();
+    for (const phrase of ["每周报告(QA):第2期", "每周报告（ｑａ）：第２期"]) {
+      assert.deepEqual(search(phrase), ["East desk", "West desk"]);
+      assert.match($("allGrid").innerHTML, /每周报告（QA）：第２期/);
+    }
+    $("category").value = "coding-shipping";
+    $("category").fire("change");
+    assert.deepEqual(search("每周报告（QA）"), ["West desk"]);
+    $("category").value = "";
+    $("category").fire("change");
+    assert.deepEqual(search("Ｅａｓｔ　ｄｅｓｋ"), ["East desk"]);
+    assert.deepEqual(search("m2"), [], "keep distinct units and other compatibility characters");
+    assert.deepEqual(search("https://x.ai/bot/Mixed_F7"), ["East desk"]);
+    assert.deepEqual(search("https://x.ai/bot/mixed_F7"), ["West desk"]);
+    assert.deepEqual(search("https://x.ai/bot/Ｍixed_F7"), []);
+    assert.deepEqual(search("Ｍixed_F7"), []);
+  }
+  assert.equal(requests.length, 1);
+});
