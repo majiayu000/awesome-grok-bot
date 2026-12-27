@@ -9,9 +9,22 @@ const read = (name) => readFileSync(file(name), "utf8");
 // Only the first column of the guide's table identifies a share. Never use a
 // name match, an example URL in a task, or text elsewhere in the document.
 function guideRows(markdown, heading, known) {
-  const sections = outsideFenceLines(markdown).join("\n").split(/^## /m).slice(1).filter((s) => s.startsWith(`${heading}\n`));
+  // A sibling H2 or a new top-level section ends the task guide. Tables
+  // below it belong to that section, even if there was no table above.
+  const sections = [];
+  let current;
+  for (const line of outsideFenceLines(markdown)) {
+    const boundary = /^ {0,3}(#{1,2})(?:[ \t]+(.*)|$)/.exec(line);
+    if (boundary) {
+      const title = (boundary[2] || "").replace(/[ \t]+#+[ \t]*$/, "").trim();
+      current = boundary[1] === "##" && title === heading ? [] : null;
+      if (current) sections.push(current);
+    } else if (current) {
+      current.push(line);
+    }
+  }
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);
-  const lines = sections[0].split("\n");
+  const [lines] = sections;
   const rows = lines.filter((line) => line.startsWith("|"));
   if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){3}$/.test(rows[1])) {
     throw new Error(`Expected a task table: ${heading}`);
