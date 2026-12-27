@@ -318,7 +318,7 @@ const doors = catalog.entries.filter((entry) => entry.shelf === "studio-door");
     fail(`${guide}: cannot read generated studio guide`);
   }
   checkMarkdownSize(guide, text);
-  const lines = text.split(/\r?\n/);
+  const lines = outsideFenceLines(text);
   const counts = lines.filter((line) => line.startsWith("Generated from "));
   if (counts.length !== 1 || counts[0] !== `Generated from [catalog.json](../catalog.json). Count: **${doors.length}**.`) {
     fail(`${guide}: missing or stale studio-door count`);

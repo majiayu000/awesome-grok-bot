@@ -270,12 +270,15 @@ test("lint rejects stale studio guides even when both README counts are right", 
   const text = readFileSync(path, "utf8");
   const [first, second] = text.split("\n").filter((line) => line.startsWith("- ["));
   const another = f.catalog.entries.find((e) => e.shelf !== "studio-door");
-  assert.ok(first && second && another);
+  const count = text.split(/\r?\n/).find((line) => line.startsWith("Generated from "));
+  assert.ok(first && second && another && count);
   for (const edited of [
     text.replace(/Count: \*\*\d+\*\*/, "Count: **0**"),
     text.replace(first, () => second),
     text.replace(first, () => first.replace(/\]\([^)]+\) - /, `](${another.import}) - `)),
     text.replace(first, () => first + " (outdated)"),
+    text.replace(first, () => ["```markdown", first, "```"].join("\n")),
+    text.replace(count, () => ["~~~~markdown", count, "~~~~"].join("\n")),
     "",
   ]) {
     writeFileSync(path, edited);
@@ -283,6 +286,11 @@ test("lint rejects stale studio guides even when both README counts are right", 
     assert.equal(result.status, 1, "stale studio guide passed lint");
     assert.match(result.stderr, /docs\/studio-doors\.md:/);
   }
+  // A literal example may repeat the visible count and row without duplicating either.
+  writeFileSync(path, text + ["", "~~~markdown", count, first, "~~~", ""].join("\n"));
+  const example = f.run("lint.mjs");
+  assert.equal(example.status, 0, example.stderr);
+
   writeFileSync(path, text);
   const restored = f.run("lint.mjs");
   assert.equal(restored.status, 0, restored.stderr);
