@@ -781,8 +781,10 @@
   // Typed text rarely has the typographic apostrophes, dashes or 𝕏 used in
   // catalog copy (and phones do the opposite), so compare both sides alike.
   function foldText(value) {
-    // NFC keeps accents distinct but matches equivalent composed/decomposed input.
-    return String(value || '').normalize('NFC').toLowerCase()
+    // A CJK keyboard may enter fullwidth ASCII, such as （QA） instead of (QA).
+    // Fold only that width range and its space: general NFKC would conflate m² with m2.
+    return String(value || '').replace(/[！-～]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
+      .replace(/\u3000/g, ' ').normalize('NFC').toLowerCase()
       .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/𝕏/gu, 'x');
   }
 
