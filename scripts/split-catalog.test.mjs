@@ -16,7 +16,7 @@ function fixture(t, chinese = inline) {
   const dir = mkdtempSync(join(tmpdir(), "split-catalog-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   mkdirSync(join(dir, "scripts"));
-  for (const script of ["catalog-files.mjs", "split-catalog.mjs"]) {
+  for (const script of ["catalog-files.mjs", "markdown-fences.mjs", "split-catalog.mjs"]) {
     copyFileSync(new URL(script, import.meta.url), join(dir, "scripts", script));
   }
   const put = (file, data) => writeFileSync(join(dir, file), data);
@@ -76,4 +76,44 @@ test("ambiguous input in either language stops migration before writes", (t) => 
     assert.deepEqual(f.snapshot(), before);
     assert.ok(!existsSync(join(f.dir, "catalog")));
   }
+});
+
+test("fenced and commented examples are not catalog sections", (t) => {
+  // The extra heading closes the fake category before the example ends.
+  for (const [open, close] of [["````md", "````"], ["  ~~~md", "  ~~~"], ["<!-- example", "-->"]]) {
+    const example = [open, inline, close, ""].join("\n");
+    const only = fixture(t, example);
+    only.put("README.md", example);
+    const before = only.snapshot();
+    assert.equal(only.run().status, 0);
+    assert.deepEqual(only.snapshot(), before, "a documentation-only example was migrated");
+
+    const f = fixture(t, example);
+    f.put("README.md", example + "\n" + inline);
+    const result = f.run();
+    assert.equal(result.status, 0, result.stderr);
+    assert.ok(f.read("README.md").startsWith(example + "\n## Inbox & calendar\n\nFull list (2 shares)"));
+    assert.equal(f.read("README.zh-CN.md"), example);
+    assert.ok(f.read(en).includes(rows[0].replace("](templates/", "](../../templates/")));
+    assert.ok(!existsSync(join(f.dir, zh)));
+  }
+});
+
+test("a real category containing only an example is left intact", (t) => {
+  const source = ["## Inbox & calendar", "", "```md", ...rows, "```", "", "## Next", ""].join("\n");
+  const f = fixture(t, source);
+  f.put("README.md", source);
+  const before = f.snapshot();
+  assert.equal(f.run().status, 0);
+  assert.deepEqual(f.snapshot(), before);
+});
+
+test("an example's fake boundary cannot hide mixed content from preflight", (t) => {
+  const source = inline.replace("## Next", "```md\n## Example\n```\nRetain this note.\n\n## Next");
+  const f = fixture(t, source);
+  const before = f.snapshot();
+  const result = f.run();
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /mixed content/);
+  assert.deepEqual(f.snapshot(), before);
 });
