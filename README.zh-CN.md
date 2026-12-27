@@ -340,7 +340,8 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [foreman](https://github.com/Archive228/foreman) - 零依赖命令行，用 git 里的 AGENT.md 对照现有 Grok Bot 班组，并写出夜班卡住任务的交接报告。
 - [grok-bot-usage](https://github.com/Kargatharaakash/grok-bot-usage) - 零依赖的 `gbu` 命令，一次列出多个 Cursor 账号的 Grok Bot 周用量和按需花费。
 - [coolify-cursor-plugin](https://github.com/coollabsio/coolify-cursor-plugin) - Coolify 官方插件，把 Cursor 或 Grok Bot 接到实例 `/mcp`，让机器人查看服务器、应用、发布和日志。
-- [grok-bot-mcp](https://github.com/Kargatharaakash/grok-bot-mcp) - 零依赖 MCP，让 Claude 或 Cursor 经本机网关列出、发消息、读 Grok Bot 对话。 - [offhand-plugin](https://github.com/offhandapp/offhand-plugin) - 免费的托管远程 MCP 服务器，让 Grok Bot 按名字把任务交给 Muse、ChatGPT、Claude 或 Codex，并读回对方的 done 或 blocked 结果；Grok Bot 在自己的检查时接手任务，配好 webhook routine 后可立即开始。由 Offhand 团队制作。
+- [grok-bot-mcp](https://github.com/Kargatharaakash/grok-bot-mcp) - 零依赖 MCP，让 Claude 或 Cursor 经本机网关列出、发消息、读 Grok Bot 对话。
+- [offhand-plugin](https://github.com/offhandapp/offhand-plugin) - 免费的托管远程 MCP 服务器，让 Grok Bot 按名字把任务交给 Muse、ChatGPT、Claude 或 Codex，并读回对方的 done 或 blocked 结果；Grok Bot 在自己的检查时接手任务，配好 webhook routine 后可立即开始。由 Offhand 团队制作。
 - [Grok Usage Menu Bar](https://github.com/diegocp01/grok_bot_usage_menu_bar) - 原生 macOS 菜单栏小工具，看每周 Grok Bot 余量和重置倒计时。
 - [Convoy](https://github.com/Deploy-Forward/convoy) - 公开 MCP 加 hop 命令行。Grok Bot 当指挥，自带的 harness CLI 去干活。
 - [grokbot-openai](https://github.com/owenisas/grokbot-openai) - 用与官方相同的登录在本机提供 OpenAI 兼容接口给其他工具调用。
