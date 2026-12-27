@@ -82,6 +82,11 @@ count/section anchors; every generated llms.txt count line must occur exactly on
 Restore missing markers before publishing. If `catalog.generated` is omitted,
 the index keeps an empty date and the published views mark it as unavailable.
 
+If a Featured name or shelf membership changes, or you edit either first-task guide table,
+regenerate the separate [Featured first-task index](catalog/README.md) with
+`node scripts/first-task-map.mjs --write` before `npm test`. The Pages build
+does not update this index.
+
 Commit generated `docs/browse/` pages and deletions with the homepage and
 sitemap. Keep hand-written files out of this directory. See the [Pages
 checklist](docs/seo.md#github-pages-maintainers) for the static page budgets.

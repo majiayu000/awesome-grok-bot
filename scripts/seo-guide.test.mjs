@@ -17,3 +17,12 @@ test("the SEO roster points only to shares in the checked-in catalog", () => {
   assert.ok(urls.length > 0, "expected share links in the SEO roster");
   for (const url of urls) assert.ok(catalog.has(url), `Unknown catalog share: ${url}`);
 });
+
+test("the catalog-growth checklist rebuilds snapshots before requiring lint or tests", () => {
+  const routine = guide.split("**Routine when catalog grows**")[1]?.split("**Enable / homepage")[0];
+  assert.ok(routine, "expected the Pages maintainer checklist");
+  const commands = [...routine.matchAll(/`(npm run build:pages|node scripts\/lint\.mjs|npm run lint|npm test)`/g)]
+    .map((match) => match[1]);
+  assert.equal(commands[0], "npm run build:pages", "lint needs the regenerated README counts");
+  assert.ok(commands.includes("npm test"), "check the regenerated outputs before committing");
+});
