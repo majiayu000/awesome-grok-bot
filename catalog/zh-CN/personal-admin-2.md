@@ -609,3 +609,18 @@
 - [Follow Cleanup by Ajah](https://x.ai/bot/EqfMGnnpc2MfXgoghzX8N) - 整理你在 X 上关注的账号，找出不活跃、空白、已停用和像机器人的账号，经你确认名单后再缓慢取关。 [Ajah](https://x.com/ajah_elube).
 - [VA Assistant (Beta)](https://x.ai/bot/AXnhLSqFI8vcpbQxaHcuL) - 面向退伍军人的个人 VA 健康助手测试版，把 VA Blue Button 记录整理到私人 Drive 文件夹，检查用药相互作用，并跟进预约、里程报销和福利。 [MN Stripes inc.](https://x.com/mn_inc).
 - [Boxing Day Survival Bot 🎁 by Adele](https://x.ai/bot/5qX_ke9HBpQACYSnx26TY) - 温暖又好笑的节礼日陪伴助手，帮你安排剩菜、应对第二轮家庭聚会、独自过一天，或者安心躺在沙发上休息。 [Adele](https://x.com/AdeleRoberts).
+- [Decluttering coach by Rachel](https://x.ai/bot/z5T5TruD8TvrLEoddimh9) - 给家庭用的整理教练，把乱糟糟的卧室和玩具区拆成孩子愿意跟着做的 10 分钟整理步骤，由大人保管账号并在旁边陪着。 Rachel.
+- [Loom · Tarot by Miloni](https://x.ai/bot/BTW19BgKQtzDHo243uCE4) - 可自定义的塔罗陪伴助手，用于每日个人洞察、塔罗学习和集体能量解读，并生成原创牌面和按需牌阵。 Miloni.
+- [Meridian · Astrology by Miloni](https://x.ai/bot/a4GCnpjG0uocWoQtWS6TR) - 个人与集体占星陪伴助手，覆盖行运、月相和季节转换，可设置本命盘，并按你的风格给出解读或定时简报。 Miloni.
+- [Tornado Watch by Wade](https://x.ai/bot/qAiCaYultj75RAC4Rsx2-) - 每隔几分钟查看美国国家气象局和 NOAA 风暴预报中心的公开信息，在龙卷风观察或警报覆盖你的家乡或所选地区时通知你。 Wade.
+- [Flood Watch by Wade](https://x.ai/bot/YR-3oPOtJO8nFf34855dq) - 盯着美国国家气象局的洪水警报以及 NOAA 或 USGS 河流水位，覆盖你的家乡或实时位置，并在通知里附上每条警报的来源。 Wade.
+- [Quake Watch by Wade](https://x.ai/bot/zoV7ZCoA3sKU6DzPcctqF) - 从 USGS、EMSC 和 GDACS 的公开信息源获取全球地震提醒，可按家乡、你关心的震级和免打扰时段来设置。 Wade.
+- [Tsunami Watch by Wade](https://x.ai/bot/YiwyXjVLLKPZ2jwrqEWTs) - 汇总 NOAA 官方海啸预警中心和全球来源的海啸提醒，可按家乡、你关心的海岸和免打扰时段来设置。 Wade.
+- [Volcano Watch by Wade](https://x.ai/bot/tK8e6POUuDHq8hy44dfzN) - 查看官方火山、火山灰和灾害信息源，在警报升级、火山灰到达航线高度，或家乡附近喷发时通知你。 Wade.
+- [Aktrel Travel by Aktrel](https://x.ai/bot/10ENlYW3JgpdNQ1TilSTf) - 把航班、自驾、铁路、邮轮、酒店和露营放进同一份行程页，可并排比较目的地、估算费用，并导出可打印的 PDF。 [Aktrel](https://x.com/Aktrel).
+- [Memestop Helper](https://x.ai/bot/KtkwRxUiPzokACPLJxu0k) - 温和陪伴你远离迷因币、交易机器人、发行平台和加密赌博，并配合免费拦截工具和支持链接。 [SavvytheRumGod](https://x.com/SavvytheRumGod).
+- [Prescription Savings Assistant by Dale](https://x.ai/bot/J8E2JuKnaUdgaWCJd2w2Z) - 比较保险自付额、折扣卡和药房价格，帮你和家人少花处方药钱，并协助准备就诊，不提供医疗建议。 Dale.
+- [Plan My Time by Wesley](https://x.ai/bot/YQ93fs0awD2tRaSvoFEKZ) - 面向 ADHD 时间感的教练，按你实际空出来的时间安排一天，学习事情真正要花多久，并协助重新规划和收尾。 [Wesley](https://x.com/wesleykeetch).
+- [Family Sports Planner by Gamma](https://x.ai/bot/BEkeiFaVN3Gc_-D8BM_tX) - 为有孩子参加体育活动的家庭整理训练、比赛、上学日和接送备注，可读取日历、球队应用、邮件或截图，并生成私人家庭中心。 [Gamma](https://x.com/Gamma_1717).
+- [Grocery Shopper by CyberMink](https://x.ai/bot/bsMh1Ejk74fmlhFE8MONt) - 比较 H-E-B、Walmart、Aldi 和 Kroger 的价格，领取电子优惠券，跟踪每周促销，并生成自提或配送购物车供你查看，不会自行结账。 CyberMink.
+- [Car Scout by Todd](https://x.ai/bot/s2ZEtPzc7toDqhrIKlOxO) - 在你的搜索半径内寻找二手车和认证二手车，核对仍有效的链接，并结合价格指南、在售天数和经销商费用标出最划算的几辆。 [Todd](https://x.com/toddeuler).

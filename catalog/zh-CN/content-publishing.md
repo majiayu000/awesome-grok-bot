@@ -1242,3 +1242,7 @@
 - [Wrapped by Marcelo](https://x.ai/bot/089O6b36X-5v1dP7q0g6e) - 根据你自己的记录生成年度回顾，做成一套可交互卡片和可分享的回顾卡，内容适合公开发布。 [Marcelo Barella](https://x.com/bergamota_mb).
 - [Content Rewards 切片助手 by Li](https://x.ai/bot/9wEO3q7EDRgpsC_IJeZLq) - 运营 Content Rewards 的 YouTube Shorts 切片，从筛选官方原片活动到剪辑、质检、定时发布和播放复盘。 [Li](https://x.com/lucas_builde).
 - [Asia Visual Arbitrage by Jonathan](https://x.ai/bot/iZ-CV7etGZhYeDGuZehwz) - 从中日韩 X 上寻找真正走红的设计视觉格式，逐张检查图片，并把最好的做成可复用的英文复刻蓝图。 Jonathan.
+- [Ear · Voice by Joseph](https://x.ai/bot/XjY1SOCyj4ULmqy2airzO) - 让你给例句和 A/B 对比打分，每次八条，直到你的写作风格各个维度都确定下来。 [Joseph](https://x.com/joe_langford).
+- [Psycho · Chief Mind Reader by Adam](https://x.ai/bot/qaEkHl9Y_c1RazrsEymZY) - 读懂场合并用心理学让帖子、回复或推介更容易被接受，按你的语气起草并核对说法，不编造内容，由你自己发布。 [Adam](https://x.com/Adamdesgns).
+- [Milei Meme Maker by Tyler](https://x.ai/bot/dsQ9qMycqgZEed3WPZqcc) - 把反应视频里的绿幕换成你发来的图片或视频，抠像干净并导出可直接发布的 MP4，也可选左右或上下排版。 Tyler.
+- [Giffy by Keek$](https://x.ai/bot/r_JhMPPPbyCqLxd4hwce8) - 把公开 x.com 帖子里的任意 GIF 转成可下载的 gif 文件。 [Keek$](https://x.com/keeksshine).

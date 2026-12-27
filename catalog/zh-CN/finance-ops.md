@@ -854,3 +854,9 @@
 - [P.F. Chang — Personal Finance Bot](https://x.ai/bot/LpA2rIyGy5-l6CMA_eWfx) - 维护一份实时虚拟支票簿，每周发薪日发送带转账计划的 PDF 报告，并用日常说法学习你的消费规则. [Johnjeet](https://x.com/LimeOvrPortland).
 - [Base Move Capacity by Igor](https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO) - 衡量你实际掌控的多签 Safe、热钱包和跨链桥等通道上，二层网络一次能同时转移多少 ETH，默认只读并给出具体上限和假设. [Igor](https://x.com/holt_igor).
 - [Undercut by Jrock](https://x.ai/bot/AvBJo7pJoc6IKWh_0RKcd) - 上传一张账单，看看你附近的新客户付多少钱，并拿到压价的具体话术。是否去谈由你决定。 Jrock.
+- [Retail & NNN Valuations Bot by John](https://x.ai/bot/msx_0isCChb-_yZ0P_E63) - 按机构口径承做单一租户净租赁、超市主力、沿街、动力中心和独立地块零售项目，给出带公式的 Excel 模型和估值报告。 John.
+- [Data Center Valuations Bot by John](https://x.ai/bot/BdoQcGWLeyneaapDaZEth) - 面向投资人、开发商、贷款方和分析师的数据中心不动产估值助手，生成带公式的 Excel 模型、报告、电力与延期敏感性、贷款规模和新建可行性。 John.
+- [Industrial & Logistics Valuations Bot by John](https://x.ai/bot/DkgmYIePDxJ9g4tvddE49) - 工业与物流不动产估值助手，把租金表、募集说明书、近十二个月报表和可比案例做成交易初筛、Excel 工作簿和估值报告。 John.
+- [Equity Intelligence](https://x.ai/bot/6mQidjqSUTH0SPYsNO2cR) - 股票和 ETF 组合分析助手，读取券商截图、CSV、持仓或代码，给出风险分析、技术面、基本面和回测，不会下单。 [ronortizacosta](https://x.com/ronortizacosta).
+- [Business Bookkeeping by CyberMink](https://x.ai/bot/sGCs6A2FRSmlZTHCzEWOJ) - 维护按业务单元的账本和订阅登记，把收据与银行、银行卡和 Stripe 交易对账，并发送每周损益摘要。 CyberMink.
+- [R2R Invoice Helper v0.4.0 by RotarytoRobots](https://x.ai/bot/gdYUQtnFJI4TreajbeX70) - 把工作记录、工时、发票清单或只读 QuickBooks 做成金额准确的发票草稿、逾期提醒草稿和一份持续更新的发票页面。 [RotarytoRobots](https://x.com/RotaryToRobots).
