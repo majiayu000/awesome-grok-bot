@@ -1004,3 +1004,5 @@
 - [R2R Chief of Staff v0.4.0 by RotarytoRobots](https://x.ai/bot/vj7FSczaTQ6_gvKQNSgpv) - 帮你管好一组助手，执行共用安全规则，做每周检查，并在查看团队清单和已测试助手之后起草定制助手。 [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Arquitecto de equipo by precis0x](https://x.ai/bot/OcmePj3GxVu4JZcxrWbDV) - 一次问一个问题了解你的工作，再设计一套 Grok Bot 团队，写清角色、技能、例程、连接器和审批规则。 [precis0x](https://x.com/precisox).
 - [Usage Fixer by RotarytoRobots](https://x.ai/bot/A94OAiHvyoc_VSmts2Qsp) - 找出占用每周用量的地方，最多给出 3 个可由你选择的修复办法，并提供重置检查、用量记录和共用限制，不碰账单或审批。 [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Office View by G](https://x.ai/bot/6jCq4S3jkQ-Z11jJCuKRF) - 把你的全部 Grok Bot 变成可以点进去看的小办公楼，按工作分楼层，显示每个机器人的状态和等你处理的事项，只读取信息，并且只在你要求时刷新。 G.
+- [BotImprover · Weekly Bot Friction Fixer by Carolina](https://x.ai/bot/B82ZGqnqYRYk8hVGvrHyW) - 给同时运行多个 Grok Bot 的人做每周检查，找出其他机器人里的摩擦，例如人设松散、空唤醒过多、重试循环、日程不匹配和过期记忆，再给出一份简短的可选修复清单，只应用你选中的项。 Carolina.

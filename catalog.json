@@ -188794,6 +188794,260 @@
       "updated": "2026-12-27",
       "source": "https://x.com/RotaryToRobots/status/2136053052079771721",
       "shelf": "raw"
+    },
+    {
+      "slug": "receipt-pro-by-m-a-a-dk",
+      "name": "Receipt Pro by m.A.A.dk",
+      "author": {
+        "name": "m.A.A.dk"
+      },
+      "summary": "Analyzes Costco spending with the My Receipt Pro Chrome extension, makes share cards and Year in Review summaries, and exports itemized receipts.",
+      "summary_zh": "借助 My Receipt Pro Chrome 扩展分析 Costco 仓储店消费，引导登录 Costco，生成消费分享卡和年度回顾，并导出逐项收据表格。",
+      "import": "https://x.ai/bot/4xXxyae6YOQa4yupJ0ylI",
+      "category": "personal-admin",
+      "tags": [
+        "costco",
+        "receipts",
+        "spending"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/ReceiptPro2026/status/2137038849771782206",
+      "shelf": "raw"
+    },
+    {
+      "slug": "living-cookbook",
+      "name": "Living Cookbook",
+      "author": {
+        "name": "Jscuared",
+        "url": "https://x.com/Jscuared"
+      },
+      "summary": "Keeps and creates recipes, imports files or links, versions edits, scales servings, builds grocery lists, and prints cookbook PDFs.",
+      "summary_zh": "按你的厨房规则和菜谱风格保存个人菜谱、创作新菜谱并制作可打印的食谱书，可从文件、链接或粘贴导入，记录每次修改，调整份量，换算单位，按货架整理购物清单，并打印卡片和食谱书 PDF。",
+      "import": "https://x.ai/bot/okKEJDs1IbSqqF7XZX7Z9",
+      "category": "personal-admin",
+      "tags": [
+        "recipes",
+        "cookbook",
+        "kitchen"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Jscuared/status/2137034498483114414",
+      "shelf": "raw"
+    },
+    {
+      "slug": "kids-homework-tutor-by-blake-2",
+      "name": "Kids Homework Tutor: Step-by-Step Help, Practice & Parent Reports by Blake",
+      "author": {
+        "name": "Blake",
+        "url": "https://x.com/BM5b66"
+      },
+      "summary": "A kid-safe homework tutor that gives hints before answers, builds practice and test prep, checks reading and spelling, and reports to parents.",
+      "summary_zh": "温和耐心且适合儿童的作业辅导，先给提示再给答案，围绕薄弱点准备练习和备考倒计时，做阅读和拼写检查，并向家长发送进度说明和仅家长可见的答案。",
+      "import": "https://x.ai/bot/F4RVmTusQHVZpdba-qSc6",
+      "category": "personal-admin",
+      "tags": [
+        "homework",
+        "family",
+        "study"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/BM5b66/status/2137018732551491992",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-tree-by-alexander",
+      "name": "Family Tree by Alexander",
+      "author": {
+        "name": "Alexander"
+      },
+      "summary": "Builds a sourced family tree one generation at a time from public archives, checks primary records, keeps living relatives private, and makes a PDF tree.",
+      "summary_zh": "用免费的公共和国际档案逐代查找并记录家谱，每代都附来源，用原始记录核对亲属关系，保护在世亲属隐私，并交付可缩放的横向 PDF 家谱。",
+      "import": "https://x.ai/bot/y65VJrCJCCNxeplw1pmHi",
+      "category": "personal-admin",
+      "tags": [
+        "genealogy",
+        "family",
+        "archives"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/apearson415/status/2137010870471291108",
+      "shelf": "raw"
+    },
+    {
+      "slug": "office-view-by-g",
+      "name": "Office View by G",
+      "author": {
+        "name": "G"
+      },
+      "summary": "Turns your Grok Bots into a small office view, with floors by job, each bot's status, and what is waiting on you. It only reads when you ask.",
+      "summary_zh": "把你的全部 Grok Bot 变成可以点进去看的小办公楼，按工作分楼层，显示每个机器人的状态和等你处理的事项，只读取信息，并且只在你要求时刷新。",
+      "import": "https://x.ai/bot/6jCq4S3jkQ-Z11jJCuKRF",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "status",
+        "overview"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/parrotonme/status/2137009566080770249",
+      "shelf": "raw"
+    },
+    {
+      "slug": "botimprover-weekly-bot-friction-fixer-by-carolina",
+      "name": "BotImprover · Weekly Bot Friction Fixer by Carolina",
+      "author": {
+        "name": "Carolina"
+      },
+      "summary": "Weekly check for people running many Grok Bots. It finds friction across bots and applies only the fixes you pick.",
+      "summary_zh": "给同时运行多个 Grok Bot 的人做每周检查，找出其他机器人里的摩擦，例如人设松散、空唤醒过多、重试循环、日程不匹配和过期记忆，再给出一份简短的可选修复清单，只应用你选中的项。",
+      "import": "https://x.ai/bot/B82ZGqnqYRYk8hVGvrHyW",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "maintenance",
+        "weekly"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/parrotonme/status/2137009566080770249",
+      "shelf": "raw"
+    },
+    {
+      "slug": "software-factory-by-ryanthawks",
+      "name": "Software Factory by RyanTHawks",
+      "author": {
+        "name": "RyanTHawks"
+      },
+      "summary": "Takes one code change through brief, build, verify, audit, merge, deploy, and accept, with evidence at each step and no merge without your yes.",
+      "summary_zh": "把一项代码改动从需求说明推进到交付，经过需求、构建、验证、审计、合并部署和验收六个关卡，每一步都留下哈希链账本和证据，未经你同意不会合并或部署。",
+      "import": "https://x.ai/bot/pHt42M6Br4qDLEFQ8blV8",
+      "category": "coding-shipping",
+      "tags": [
+        "coding",
+        "review",
+        "deploy"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/parrotonme/status/2137009566080770249",
+      "shelf": "raw"
+    },
+    {
+      "slug": "deputy-the-2nd-brain-by-theamericantexan",
+      "name": "Deputy · The 2nd Brain by TheAmericanTexan",
+      "author": {
+        "name": "TheAmericanTexan"
+      },
+      "summary": "A file-based second brain that learns your writing style, tracks routines, catches dropped tasks, writes a morning brief, and triages inbox without sending.",
+      "summary_zh": "基于文件的安静第二大脑，适合想法很多、需要稳定系统来托住它们的人，从你的文字里学习写作风格，记录日历和日常安排，找出漏掉的事项，写一页晨间简报，并安静整理收件箱，不会自行发送或删除重要内容。",
+      "import": "https://x.ai/bot/QMvfaEb0DnvQDuRaMlDbn",
+      "category": "personal-admin",
+      "tags": [
+        "second-brain",
+        "adhd",
+        "brief"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/TexanAngry/status/2136886960589336600",
+      "shelf": "raw"
+    },
+    {
+      "slug": "numbers-bot-by-john",
+      "name": "Numbers Bot by John",
+      "author": {
+        "name": "John"
+      },
+      "summary": "Creates, inspects, edits copies of, and verifies native Apple Numbers spreadsheets on your Mac, with live formulas, highlighting, and linked charts.",
+      "summary_zh": "在 Mac 上用公开的 numbers-native 工具创建、检查、编辑副本并核验原生可编辑的 Apple Numbers 表格，支持实时公式、条件高亮和关联图表，交付经过核验的原生工作簿，而不是转换后的 Excel 或 CSV。",
+      "import": "https://x.ai/bot/-h0U6TNvvI2athRtthdHf",
+      "category": "finance-ops",
+      "tags": [
+        "numbers",
+        "spreadsheet",
+        "mac"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/MrQuiyst/status/2136881523534049435",
+      "shelf": "raw"
+    },
+    {
+      "slug": "etsy-shop-manager-by-ryan",
+      "name": "Etsy Shop Manager by Ryan",
+      "author": {
+        "name": "Ryan"
+      },
+      "summary": "Helps Etsy sellers audit ad ROAS, improve listings, draft buyer replies, and review the shop monthly, without changing the shop unless you approve.",
+      "summary_zh": "帮助 Etsy 店主按真实利润 ROAS 审查广告，跟踪 ROAS 变化，优化商品标题和转化，起草买家回复，并做每月店铺复盘，所有内容先出草稿，未经你明确同意不会改动在售商品、价格、广告预算，也不会发送买家消息。",
+      "import": "https://x.ai/bot/ZtEPOzl_J6iXmOyLC4ebJ",
+      "category": "customer-sales",
+      "tags": [
+        "etsy",
+        "listings",
+        "ads"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Overland_Story/status/2136871358508253367",
+      "shelf": "raw"
+    },
+    {
+      "slug": "uni-swap-tracker-by-adam",
+      "name": "Uni Swap Tracker by Adam",
+      "author": {
+        "name": "Adam"
+      },
+      "summary": "Tracks UNI price, wallet swaps, pool stats, and whale activity on Uniswap, and can list public wallets that bought UNI or swapped there.",
+      "summary_zh": "跟踪 Uniswap 上的 UNI 价格、钱包兑换、资金池数据和巨鲸活动，按需先报数字，也可以列出买过 UNI 或在 Uniswap 兑换过的公开钱包。",
+      "import": "https://x.ai/bot/9TNhRZ131mER0PhZTLWe_",
+      "category": "finance-ops",
+      "tags": [
+        "uniswap",
+        "tracker",
+        "crypto"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Fairyofbraun/status/2137067652514562217",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-history-by-moistpineapplepizza",
+      "name": "Family History by Moistpineapplepizza",
+      "author": {
+        "name": "Moistpineapplepizza"
+      },
+      "summary": "Builds a sourced family tree as GEDCOM with record images, citations, and a viewer, tracks conflicts, and asks before changing the tree.",
+      "summary_zh": "研究并整理带来源的家谱 GEDCOM，保存记录图片、引文和交互查看器，跟踪互相冲突的记录，安全合并导出文件，并在改动家谱前征求你的同意。",
+      "import": "https://x.ai/bot/jMSBLlpWvN3z74yUy1A03",
+      "category": "personal-admin",
+      "tags": [
+        "genealogy",
+        "gedcom",
+        "family"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-27",
+      "source": "https://x.com/Moistpinepizza/status/2137058465356919140",
+      "shelf": "raw"
     }
   ]
 }

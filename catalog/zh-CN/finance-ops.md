@@ -860,3 +860,5 @@
 - [Equity Intelligence](https://x.ai/bot/6mQidjqSUTH0SPYsNO2cR) - 股票和 ETF 组合分析助手，读取券商截图、CSV、持仓或代码，给出风险分析、技术面、基本面和回测，不会下单。 [ronortizacosta](https://x.com/ronortizacosta).
 - [Business Bookkeeping by CyberMink](https://x.ai/bot/sGCs6A2FRSmlZTHCzEWOJ) - 维护按业务单元的账本和订阅登记，把收据与银行、银行卡和 Stripe 交易对账，并发送每周损益摘要。 CyberMink.
 - [R2R Invoice Helper v0.4.0 by RotarytoRobots](https://x.ai/bot/gdYUQtnFJI4TreajbeX70) - 把工作记录、工时、发票清单或只读 QuickBooks 做成金额准确的发票草稿、逾期提醒草稿和一份持续更新的发票页面。 [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Numbers Bot by John](https://x.ai/bot/-h0U6TNvvI2athRtthdHf) - 在 Mac 上用公开的 numbers-native 工具创建、检查、编辑副本并核验原生可编辑的 Apple Numbers 表格，支持实时公式、条件高亮和关联图表，交付经过核验的原生工作簿，而不是转换后的 Excel 或 CSV。 John.
+- [Uni Swap Tracker by Adam](https://x.ai/bot/9TNhRZ131mER0PhZTLWe_) - 跟踪 Uniswap 上的 UNI 价格、钱包兑换、资金池数据和巨鲸活动，按需先报数字，也可以列出买过 UNI 或在 Uniswap 兑换过的公开钱包。 Adam.

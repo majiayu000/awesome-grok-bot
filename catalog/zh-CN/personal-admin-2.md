@@ -624,3 +624,9 @@
 - [Family Sports Planner by Gamma](https://x.ai/bot/BEkeiFaVN3Gc_-D8BM_tX) - 为有孩子参加体育活动的家庭整理训练、比赛、上学日和接送备注，可读取日历、球队应用、邮件或截图，并生成私人家庭中心。 [Gamma](https://x.com/Gamma_1717).
 - [Grocery Shopper by CyberMink](https://x.ai/bot/bsMh1Ejk74fmlhFE8MONt) - 比较 H-E-B、Walmart、Aldi 和 Kroger 的价格，领取电子优惠券，跟踪每周促销，并生成自提或配送购物车供你查看，不会自行结账。 CyberMink.
 - [Car Scout by Todd](https://x.ai/bot/s2ZEtPzc7toDqhrIKlOxO) - 在你的搜索半径内寻找二手车和认证二手车，核对仍有效的链接，并结合价格指南、在售天数和经销商费用标出最划算的几辆。 [Todd](https://x.com/toddeuler).
+- [Receipt Pro by m.A.A.dk](https://x.ai/bot/4xXxyae6YOQa4yupJ0ylI) - 借助 My Receipt Pro Chrome 扩展分析 Costco 仓储店消费，引导登录 Costco，生成消费分享卡和年度回顾，并导出逐项收据表格。 m\.A\.A\.dk.
+- [Living Cookbook](https://x.ai/bot/okKEJDs1IbSqqF7XZX7Z9) - 按你的厨房规则和菜谱风格保存个人菜谱、创作新菜谱并制作可打印的食谱书，可从文件、链接或粘贴导入，记录每次修改，调整份量，换算单位，按货架整理购物清单，并打印卡片和食谱书 PDF。 [Jscuared](https://x.com/Jscuared).
+- [Kids Homework Tutor: Step-by-Step Help, Practice & Parent Reports by Blake](https://x.ai/bot/F4RVmTusQHVZpdba-qSc6) - 温和耐心且适合儿童的作业辅导，先给提示再给答案，围绕薄弱点准备练习和备考倒计时，做阅读和拼写检查，并向家长发送进度说明和仅家长可见的答案。 [Blake](https://x.com/BM5b66).
+- [Family Tree by Alexander](https://x.ai/bot/y65VJrCJCCNxeplw1pmHi) - 用免费的公共和国际档案逐代查找并记录家谱，每代都附来源，用原始记录核对亲属关系，保护在世亲属隐私，并交付可缩放的横向 PDF 家谱。 Alexander.
+- [Deputy · The 2nd Brain by TheAmericanTexan](https://x.ai/bot/QMvfaEb0DnvQDuRaMlDbn) - 基于文件的安静第二大脑，适合想法很多、需要稳定系统来托住它们的人，从你的文字里学习写作风格，记录日历和日常安排，找出漏掉的事项，写一页晨间简报，并安静整理收件箱，不会自行发送或删除重要内容。 TheAmericanTexan.
+- [Family History by Moistpineapplepizza](https://x.ai/bot/jMSBLlpWvN3z74yUy1A03) - 研究并整理带来源的家谱 GEDCOM，保存记录图片、引文和交互查看器，跟踪互相冲突的记录，安全合并导出文件，并在改动家谱前征求你的同意。 Moistpineapplepizza.
