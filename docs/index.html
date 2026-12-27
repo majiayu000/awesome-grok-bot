@@ -150,8 +150,12 @@
         <span class="pill"><strong id="count">9049</strong>&nbsp;<span id="countLabel">listed</span></span>
         <span class="pill"><strong id="verified">0</strong>&nbsp;<span id="verifiedLabel">verified</span></span>
         <span class="pill"><span id="snapshotLabel">Snapshot</span>&nbsp;<span id="snapshotDate">2026-12-27</span></span>
-        <button type="button" class="lang" id="langEn" aria-pressed="true">EN</button>
-        <button type="button" class="lang" id="langZh" aria-pressed="false">中文</button>
+        <span id="langFallback">
+          <a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/README.md" lang="en" hreflang="en">English catalog</a> ·
+          <a href="https://github.com/majiayu000/awesome-grok-bot/blob/main/README.zh-CN.md" lang="zh-CN" hreflang="zh-CN">中文目录</a>
+        </span>
+        <button type="button" class="lang" id="langEn" aria-pressed="true" hidden>EN</button>
+        <button type="button" class="lang" id="langZh" aria-pressed="false" hidden>中文</button>
       </div>
     </header>
 
@@ -982,6 +986,10 @@
     });
     $('langEn').addEventListener('click', () => { locale = 'en'; applyI18n(); });
     $('langZh').addEventListener('click', () => { locale = 'zh'; applyI18n(); });
+    // Replace the static language links only once both inline switches work.
+    $('langFallback').hidden = true;
+    $('langEn').hidden = false;
+    $('langZh').hidden = false;
   }
 
   async function boot() {
