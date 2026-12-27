@@ -131,3 +131,22 @@ test("guide generation requires a rendered three-column table header", (t) => {
     assert.match(readFileSync(output, "utf8"), /\*\*2\/2\*\*/);
   }
 });
+
+test("row numbers come only from the named section, not the next H1 or H2", () => {
+  const moveTable = (md, next) => md.replace("| Bot | Task | Check |", next + "\r\n\r\n| Bot | Task | Check |");
+  for (const next of ["# Appendix", "  ##\tAppendix", "#", "   ## Appendix ##"]) {
+    assert.throws(() => taskMap(entries, moveTable(starters("a"), next), checks("b")), /Expected a task table/);
+    assert.throws(() => taskMap(entries, starters("a"), moveTable(checks("b"), next)), /Expected a task table/);
+
+    const after = starters("a").replace("## More", next);
+    const rows = taskMap(entries, after, checks("b"));
+    assert.equal(rows[0].starterRow, 1);
+    assert.equal(rows[3].starterRow, null, "the appendix row is not starter evidence");
+  }
+
+  // A nested subheading stays inside the guide; an indented ATX title
+  // with closing hashes still identifies the guide itself.
+  const nested = moveTable(starters("a"), "### Examples")
+    .replace("## Choose a starter / 选一个开始", "  ##\tChoose a starter / 选一个开始 ##");
+  assert.equal(taskMap(entries, nested, checks("b"))[0].starterRow, 1);
+});
