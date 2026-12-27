@@ -44,7 +44,7 @@ Do **not** invent verified, rewrite the link wall, or point readers at competito
 ## Machines
 
 - Keep [llms.txt](../llms.txt) counts aligned with `catalog.json`.
-- After catalog edits: `node scripts/lint.mjs` must print `OK N entries`.
+- After catalog edits, rebuild the snapshots before checking their counts. See the [contributor checklist](../CONTRIBUTING.md#add-a-bot).
 
 ---
 
@@ -112,13 +112,10 @@ This is a manual roster. Each link below opens one share; there is no pack insta
 
 **Routine when catalog grows**
 
-1. Edit `catalog.json` (+ projection lines in `catalog/en/<category>.md` and `catalog/zh-CN/<category>.md`, + category counts in both READMEs).
-2. `node scripts/lint.mjs` → must print `OK N entries`.
-3. Run `npm run build:pages` then `npm test`. The build removes obsolete generated pages. Keep manual files out of `docs/browse/`; check mode reports drift without writing.
-4. Commit the source changes and all regenerated outputs, including `docs/index.html`, `docs/browse/` (including deletions), `docs/catalog-index.json`, and `docs/sitemap.xml`.
-5. Push `main`; Pages redeploys from `/docs` automatically.
-
-`npm run build:pages` is an alias for the index builder.
+1. Update the source row, the matching English and Chinese catalog volumes, and the hand-written counts in both READMEs. Follow [Add a bot](../CONTRIBUTING.md#add-a-bot) for the exact fields and counts.
+2. Run `npm run build:pages`. This refreshes both README snapshot banners and the Pages outputs, including obsolete page deletions. Keep manual files out of `docs/browse/`.
+3. Run `npm test` before committing. It runs the regression tests, catalog lint (look for `OK N entries`), and the read-only generated-file check. Running lint before the build compares the new catalog size with the old README banners.
+4. Review and commit the source and generated changes together: both README snapshots, both copies of `llms.txt`, and the changed Pages files, including deletions. Pages publishes from `/docs` on `main`.
 
 **Enable / homepage (one-time)**
 
