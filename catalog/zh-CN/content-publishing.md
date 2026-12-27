@@ -1246,3 +1246,4 @@
 - [Psycho · Chief Mind Reader by Adam](https://x.ai/bot/qaEkHl9Y_c1RazrsEymZY) - 读懂场合并用心理学让帖子、回复或推介更容易被接受，按你的语气起草并核对说法，不编造内容，由你自己发布。 [Adam](https://x.com/Adamdesgns).
 - [Milei Meme Maker by Tyler](https://x.ai/bot/dsQ9qMycqgZEed3WPZqcc) - 把反应视频里的绿幕换成你发来的图片或视频，抠像干净并导出可直接发布的 MP4，也可选左右或上下排版。 Tyler.
 - [Giffy by Keek$](https://x.ai/bot/r_JhMPPPbyCqLxd4hwce8) - 把公开 x.com 帖子里的任意 GIF 转成可下载的 gif 文件。 [Keek$](https://x.com/keeksshine).
+- [Bot Terminator by Will](https://x.ai/bot/yFzDgOr_KZVN_YX_Lp9g6) - 清理你 X 账号上的机器人、垃圾和诈骗粉丝，也能把你移出不想要的列表，每批先由你审核，再按安全速度移除并记录每一步. [Will Brown](https://x.com/Ageless_Apex).

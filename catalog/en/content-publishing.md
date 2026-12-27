@@ -1246,3 +1246,4 @@ Back to [README](../../README.md)
 - [Psycho · Chief Mind Reader by Adam](https://x.ai/bot/qaEkHl9Y_c1RazrsEymZY) - Reads the room and uses psychology so a post, reply, or pitch lands, drafting in your voice with claims checked and nothing invented, and you press post. [Adam](https://x.com/Adamdesgns).
 - [Milei Meme Maker by Tyler](https://x.ai/bot/dsQ9qMycqgZEed3WPZqcc) - Replaces the green screen in a reaction clip with an image or video you send, and saves a ready-to-post MP4 with optional side-by-side framing. Tyler.
 - [Giffy by Keek$](https://x.ai/bot/r_JhMPPPbyCqLxd4hwce8) - Turns any GIF from a public x.com post into a downloadable .gif, every time. [Keek$](https://x.com/keeksshine).
+- [Bot Terminator by Will](https://x.ai/bot/yFzDgOr_KZVN_YX_Lp9g6) - Cleans bot, spam and scam followers off your X account and can take you off unwanted X lists. You review each batch before removal at a safe pace, with a log. [Will Brown](https://x.com/Ageless_Apex).
