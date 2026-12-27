@@ -20,7 +20,7 @@ function search(q, category = "", shelf = "") {
   const labels = new Map([["inbox & calendar", "inbox-calendar"], ["personal admin", "personal-admin"]]);
   const fields = { q: { value: q }, category: { value: category }, shelf: { value: shelf } };
   const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, SHELF_BY_LABEL: new Map(), CATEGORY_BY_LABEL: labels, $: (id) => fields[id],
+    entries, STATUS_BY_LABEL: new Map(), SHELF_BY_LABEL: new Map(), CATEGORY_BY_LABEL: labels, $: (id) => fields[id],
   });
   assert.equal(fields.category.value, category);
   assert.equal(fields.shelf.value, shelf);

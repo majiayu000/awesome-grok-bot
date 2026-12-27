@@ -162,7 +162,7 @@
     <div class="controls" role="search" hidden data-reserve>
       <div>
         <label for="q" id="labelQ">Search</label>
-        <input type="search" id="q" placeholder="name, share link, tags…" autocomplete="off" spellcheck="false">
+        <input type="search" id="q" placeholder="name, share link, tags, verified…" autocomplete="off" spellcheck="false">
       </div>
       <div>
         <label for="category" id="labelCat">Category</label>
@@ -458,7 +458,7 @@
       labelQ: 'Search',
       labelCat: 'Category',
       labelShelf: 'Shelf',
-      placeholder: 'name, share link, tags…',
+      placeholder: 'name, share link, tags, verified…',
       clear: 'Clear',
       jumpResults: 'Jump to results',
       featuredTitle: 'Featured',
@@ -511,7 +511,7 @@
       labelQ: '搜索',
       labelCat: '分类',
       labelShelf: '货架',
-      placeholder: '名称、分享链接、标签…',
+      placeholder: '名称、分享链接、标签、已核验…',
       clear: '清空',
       jumpResults: '跳到结果',
       featuredTitle: '精选',
@@ -558,7 +558,12 @@
   // Search category and shelf labels from either language, independent of the current UI.
   const SHELF_BY_LABEL = new Map();
   const CATEGORY_BY_LABEL = new Map();
-  for (const { shelves, cats } of Object.values(I18N)) {
+  const STATUS_BY_LABEL = new Map();
+  for (const strings of Object.values(I18N)) {
+    const { shelves, cats } = strings;
+    for (const key of ['verifiedLabel', 'unverifiedLabel', 'verificationUnknown']) {
+      STATUS_BY_LABEL.set(foldText(strings[key]), key);
+    }
     for (const [id, label] of Object.entries(cats)) CATEGORY_BY_LABEL.set(foldText(label), id);
     for (const [id, label] of Object.entries(shelves)) {
       SHELF_BY_LABEL.set(foldText(label), id);
@@ -613,10 +618,14 @@
     return String(total);
   }
 
+  function verificationKey(entry) {
+    return entry.verified === true ? 'verifiedLabel' : entry.verified === false ? 'unverifiedLabel' : 'verificationUnknown';
+  }
+
   function cardHTML(e, highlight) {
     const i = t();
     const verified = e.verified === true;
-    const status = verified ? i.verifiedLabel : e.verified === false ? i.unverifiedLabel : i.verificationUnknown;
+    const status = i[verificationKey(e)];
     // Search indexes both summaries. Show the matching translation only
     // when the visible card would otherwise give no clue why it matched.
     const summary = summaryOf(e);
@@ -720,6 +729,7 @@
     // The cards show labels like “Inbox & calendar”, not the category slug.
     // Add whole-label matches only, leaving partial and free-text search intact.
     const labelQuery = q.replace(/\s+/g, ' ');
+    const status = STATUS_BY_LABEL.get(labelQuery);
     const labelShelf = SHELF_BY_LABEL.get(labelQuery);
     // A complete compound tag such as code-review can also be typed as code review.
     const compoundTag = labelQuery.includes(' ') ? labelQuery.replaceAll(' ', '-') : '';
@@ -736,6 +746,8 @@
       if (cat && e.category !== cat) return false;
       if (shelf && e.shelf !== shelf) return false;
       if (!q) return true;
+      // Reserve exact badge labels for the catalog flag, regardless of claims in the copy.
+      if (status) return verificationKey(e) === status;
       if (e.import === shareUrl) return true;
       if (link) return false;
       if (labelShelf && e.shelf === labelShelf) return true;

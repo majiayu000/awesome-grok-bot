@@ -672,3 +672,39 @@ test("the category names on the static browse links work in either search langua
   assert.match(grid(), /团队与交接指南/);
   assert.equal(requests.length, 1);
 });
+
+test("whole verification labels search explicit flags in either language, never claims in the copy", async () => {
+  const { $, requests } = openPage();
+  const row = (name, verified, category = "personal-admin", shelf = "raw") => ({
+    name, slug: name, category, shelf, verified, import: "https://x.ai/bot/" + name,
+  });
+  const entries = [
+    { ...row("notes", false), summary: "Verified sources. 已核验来源。" },
+    row("planner", true, "coding-shipping", "featured"),
+    row("unknown", "true"), row("missing", undefined),
+  ];
+  requests[0].resolve({ ok: true, json: async () => ({ count: entries.length, entries }) });
+  await tick();
+  const search = (query) => {
+    $("q").value = query;
+    $("q").fire("input");
+    return Array.from($("allGrid").innerHTML.matchAll(/<h3[^>]*><a[^>]*>([^<]+)<\/a>/g), (m) => m[1]);
+  };
+  for (const locale of ["langEn", "langZh"]) {
+    $(locale).fire();
+    for (const query of [" VERIFIED  ", "已核验"]) assert.deepEqual(search(query), ["planner"]);
+    for (const query of ["unverified", "未核验"]) assert.deepEqual(search(query), ["notes"]);
+    for (const query of ["verification   unknown", "核验状态未知"]) assert.deepEqual(search(query), ["missing", "unknown"]);
+    assert.deepEqual(search("verified sources"), ["notes"]);
+    assert.deepEqual(search("已核验来源"), ["notes"]);
+  }
+  $("category").value = "personal-admin";
+  $("category").fire("change");
+  assert.deepEqual(search("verified"), []);
+  $("category").value = "";
+  $("shelf").value = "featured";
+  $("shelf").fire("change");
+  assert.deepEqual(search("未核验"), []);
+  assert.deepEqual(search("已核验"), ["planner"]);
+  assert.equal(requests.length, 1);
+});
