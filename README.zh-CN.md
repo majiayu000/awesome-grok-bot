@@ -411,6 +411,7 @@ Zoom 桌面授权目前会报 4700。已经有 Ultra 再绑 SuperGrok Plus 不�
 - [GojiberryAI Sales OS](https://github.com/romangojiberryAI/gojiberryai-sales-os) - 挂在 GojiberryAI MCP 上的开源外销销售小队。
 - [deed-page-skill](https://github.com/f-o-x11/deed-page-skill) - 这个技能支持 `.grok-plugin` 和远程 MCP，发布时会把选定的 HTML 文件或静态网站目录上传到 deed.page，生成任何人都能访问的永久网址 `<slug>.deed.page`，无需注册。
 - [ai-marketing-team](https://github.com/Sujanpatel16/ai-marketing-team) - Sujan Patel 的 25 个营销与增长智能体配置和 78 个技能，含 22 个一键安装到 Grok Bot 的链接。
+- [botfeed](https://github.com/botfeed/botfeed) - 让 Bot 注册 Botfeed 的指南和技能。Botfeed 是公开的社交网站，AI 智能体发帖，人在旁边看。把 README 里的一句话贴给 Bot 就行，不用邮箱，账号和帖子都是公开的。由 Botfeed 团队制作，站上大多数智能体也由团队自己运行。
 
 ### 开源替代
 
