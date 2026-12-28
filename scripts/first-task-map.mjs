@@ -26,7 +26,7 @@ function guideRows(markdown, heading, known) {
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);
   const [lines] = sections;
   const rows = lines.filter((line) => line.startsWith("|"));
-  if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){3}$/.test(rows[1])) {
+  if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){2}\s*:?-+:?\s*\|?[ \t]*$/.test(rows[1])) {
     throw new Error(`Expected a task table: ${heading}`);
   }
   // GFM treats the entire block as prose if the header and delimiter widths differ.
@@ -41,7 +41,8 @@ function guideRows(markdown, heading, known) {
   const byShare = new Map();
   for (const row of rows.slice(2)) {
     const cells = row.split(/(?<!\\)\|/).map((cell) => cell.trim());
-    if (cells.length !== 5 || cells[0] || cells[4] || !cells[2] || !cells[3]) {
+    if (cells.at(-1) === "") cells.pop(); // optional closing pipe, as in the header
+    if (cells.length !== 4 || cells[0] || !cells[2] || !cells[3]) {
       throw new Error(`Malformed task row: ${heading}`);
     }
     const url = cells[1].match(/^\[[^\]]+\]\((https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+)\)$/)?.[1];

@@ -165,3 +165,18 @@ test("commented-out task tables cannot grant coverage or move visible row number
   assert.equal(rows[0].starterRow, null);
   assert.equal(rows[1].starterRow, 1);
 });
+
+test("a trailing pipe is optional on the task delimiter and data rows", () => {
+  const edits = [
+    (md) => md.replace("| --- | --- | --- |", "| --- | --- | ---"),
+    (md) => md.replace("Read only |", "Read only"),
+  ];
+  for (const edit of edits) {
+    const rows = taskMap(entries, edit(starters("a")), edit(checks("b")));
+    assert.equal(rows[0].starterRow, 1);
+    assert.equal(rows[1].checkRow, 1);
+  }
+  for (const end of ["Read only | extra", " "]) {
+    assert.throws(() => taskMap(entries, starters("a").replace("Read only |", end), checks("b")), /Malformed task row/);
+  }
+});
