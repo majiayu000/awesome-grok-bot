@@ -189576,6 +189576,94 @@
       "updated": "2026-12-28",
       "source": "https://x.com/MetemF0nix/status/2137324386365620644",
       "shelf": "raw"
+    },
+    {
+      "slug": "land-offer-desk-beta-by-jimmy",
+      "name": "Land Offer Desk (Beta) by Jimmy",
+      "author": {
+        "name": "Jimmy",
+        "url": "https://x.com/hacks_jimm53237"
+      },
+      "summary": "Helps landowners read solar and wind leases, pipeline and transmission easements, and eminent domain papers, and lists questions for an attorney.",
+      "summary_zh": "帮助土地所有者阅读太阳能和风能租约、管道和输电地役权以及征收文件，提取日期和条款，并列出给律师的问题",
+      "import": "https://x.ai/bot/PWisbLaHWLM0z2aPx3-VN",
+      "category": "personal-admin",
+      "tags": [
+        "land",
+        "leases",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/hacks_jimm53237/status/2137372713526182355",
+      "shelf": "raw"
+    },
+    {
+      "slug": "va-debt-letter-desk-beta-by-jimmy",
+      "name": "VA Debt Letter Desk (Beta) by Jimmy",
+      "author": {
+        "name": "Jimmy",
+        "url": "https://x.com/hacks_jimm53237"
+      },
+      "summary": "Helps veterans, spouses, and dependents read VA debt letters, finds dates, lays out dispute, waiver, and repayment options, and prepares Form 5655.",
+      "summary_zh": "帮助退伍军人、配偶和受抚养人阅读 VA 债务信，找出日期，列出争议、豁免和还款方案，并准备 5655 表",
+      "import": "https://x.ai/bot/mJodDPMFTOB1Gkr695U7J",
+      "category": "personal-admin",
+      "tags": [
+        "veterans",
+        "debt",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/hacks_jimm53237/status/2137372761139929396",
+      "shelf": "raw"
+    },
+    {
+      "slug": "osha-citation-response-desk-beta-by-jimmy",
+      "name": "OSHA Citation Response Desk (Beta) by Jimmy",
+      "author": {
+        "name": "Jimmy",
+        "url": "https://x.com/hacks_jimm53237"
+      },
+      "summary": "Helps small employers respond to a federal OSHA citation, covering posting, the contest deadline, informal conference prep, and abatement tracking.",
+      "summary_zh": "帮助小雇主回应联邦 OSHA 传票，覆盖张贴、申诉期限、非正式会议准备和整改跟踪",
+      "import": "https://x.ai/bot/sIf44MTLIaK3ZVVSvdmrR",
+      "category": "teams-handoffs",
+      "tags": [
+        "osha",
+        "compliance",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/hacks_jimm53237/status/2137372785617887692",
+      "shelf": "raw"
+    },
+    {
+      "slug": "repo-health-by-benjamin",
+      "name": "Repo Health by Benjamin",
+      "author": {
+        "name": "Benjamin",
+        "url": "https://x.com/BenCrow95406267"
+      },
+      "summary": "Watches GitHub notification email, sweeps repos for failing CI and security alerts, fixes and merges small safe changes, and sends a short digest.",
+      "summary_zh": "查看 GitHub 通知邮件，巡查仓库里失败的 CI 和安全警报，修复并合并安全的小改动，并发送简短摘要",
+      "import": "https://x.ai/bot/YIBEvEpKuNmhaClZzC6UD",
+      "category": "coding-shipping",
+      "tags": [
+        "github",
+        "ci",
+        "maintenance"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/BenCrow95406267/status/2137423310850031788",
+      "shelf": "raw"
     }
   ]
 }

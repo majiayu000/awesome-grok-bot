@@ -642,3 +642,5 @@
 - [New Town Insider by Kevin](https://x.ai/bot/f9tOFs5aA5trUUNFuqgPw) - 根据官方来源为搬迁者整理新城镇简报，覆盖许可、分区、学校、垃圾日、公用事业、登记和税务期限，并注明市或县页面. [Kevin McDonald](https://x.com/kcmcdonald).
 - [Mint Radar by Sins](https://x.ai/bot/hkiK3ZhvSOXRAQZN1des0) - 在 X 上查找当天铸造的 NFT 项目，核实项目，按阶段检查钱包资格，标出可疑项目，并可同步到你的 Telegram 机器人. [Sins](https://x.com/Sins_OfaSaint).
 - [Tesla ETA by Ethan](https://x.ai/bot/v3A2s6dD2NY1KVyrAMNHa) - 车主手机连上车后，查看导航目的地并发送为该地点保存的提醒，没有要说的内容时保持安静. [Ethan](https://x.com/EtanBork).
+- [Land Offer Desk (Beta) by Jimmy](https://x.ai/bot/PWisbLaHWLM0z2aPx3-VN) - 帮助土地所有者阅读太阳能和风能租约、管道和输电地役权以及征收文件，提取日期和条款，并列出给律师的问题. [Jimmy](https://x.com/hacks_jimm53237).
+- [VA Debt Letter Desk (Beta) by Jimmy](https://x.ai/bot/mJodDPMFTOB1Gkr695U7J) - 帮助退伍军人、配偶和受抚养人阅读 VA 债务信，找出日期，列出争议、豁免和还款方案，并准备 5655 表. [Jimmy](https://x.com/hacks_jimm53237).
