@@ -9,6 +9,7 @@ import { existsSync, readdirSync, readFileSync, writeFileSync, statSync } from "
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
+import { outsideFenceLines } from "./markdown-fences.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalogPath = join(root, "catalog.json");
@@ -85,7 +86,8 @@ const templateSlugs = new Set(
 const packImports = new Set(
   (existsSync(packsDir) ? readdirSync(packsDir) : [])
     .filter((name) => name.endsWith(".md"))
-    .flatMap((name) => readFileSync(join(packsDir, name), "utf8").match(/https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+/g) || [])
+    .flatMap((name) => outsideFenceLines(readFileSync(join(packsDir, name), "utf8"))
+      .flatMap((line) => line.match(/https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+/g) || []))
 );
 
 const featuredSet = new Set(FEATURED_IMPORT_IDS);

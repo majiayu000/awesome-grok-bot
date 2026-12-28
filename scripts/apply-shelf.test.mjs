@@ -16,6 +16,7 @@ function fixture(t, entries, templates = [], pack = "") {
   for (const name of ["scripts", "templates", "packs", "docs"]) mkdirSync(join(dir, name));
   copyFileSync(join(root, "scripts", "apply-shelf.mjs"), join(dir, "scripts", "apply-shelf.mjs"));
   copyFileSync(join(root, "scripts", "summary-markdown.mjs"), join(dir, "scripts", "summary-markdown.mjs"));
+  copyFileSync(join(root, "scripts", "markdown-fences.mjs"), join(dir, "scripts", "markdown-fences.mjs"));
   writeFileSync(join(dir, "catalog.json"), JSON.stringify({ entries }));
   for (const item of templates) {
     mkdirSync(join(dir, "templates", item.slug));
@@ -149,6 +150,24 @@ test("pack-linked imports are protected without a template directory", (t) => {
   const result = f.run();
   assert.equal(result.find((item) => item.slug === life.slug).shelf, "raw");
   assert.equal(result.find((item) => item.slug === "life-ktzplw").shelf, "studio-door");
+});
+
+test("hidden pack examples do not protect duplicate shares from the aka shelf", (t) => {
+  const rows = ["first", "second"].map((slug) => ({
+    slug, name: "Notes", summary: "Collect notes.", updated: "2026-09-16",
+    import: "https://x.ai/bot/fixture-" + slug,
+  }));
+  const link = "[Notes](" + rows[1].import + ")";
+  for (const [pack, expected] of [
+    ["~~~md\n" + link + "\n~~~", "aka"],
+    ["<!-- retired member\n" + link + "\n-->", "aka"],
+    ["~~~md\n" + link + "\n~~~\n" + link, "raw"],
+  ]) {
+    const f = fixture(t, rows, [], pack);
+    const result = f.run();
+    assert.deepEqual(result.map((row) => row.shelf), ["raw", expected]);
+    assert.deepEqual(f.run(), result);
+  }
 });
 
 test("studio-door cues must be contained within one catalog field", (t) => {
