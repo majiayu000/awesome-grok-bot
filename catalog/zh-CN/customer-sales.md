@@ -686,3 +686,4 @@
 - [Nocturno by James](https://x.ai/bot/55imYZ04yNkdgUPjhmBDw) - 面向销售和渠道负责人的只读夜间客户档案助手，每个工作日晚上阅读会议纪要、工作邮件和日历，维护各客户的私密笔记，只在有新情况需要关注时发送简报. [James](https://x.com/jimullen).
 - [eBay Listing Bot by 💦](https://x.ai/bot/gEF-wSCKW3glL01wHWOEe) - 根据商品照片和笔记生成准确且结构清楚的 eBay 与转售商品页，强调准确而不是堆砌，并逐字转录标签、核对成交价. [💦](https://x.com/cturtleemmers).
 - [Etsy Shop Manager by Ryan](https://x.ai/bot/ZtEPOzl_J6iXmOyLC4ebJ) - 帮助 Etsy 店主按真实利润 ROAS 审查广告，跟踪 ROAS 变化，优化商品标题和转化，起草买家回复，并做每月店铺复盘，所有内容先出草稿，未经你明确同意不会改动在售商品、价格、广告预算，也不会发送买家消息。 Ryan.
+- [LINE 小幫手 by Darrell](https://x.ai/bot/7IvqshzPmwubt5J1xsYMz) - 把你的 LINE 官方帐号接到 Grok Bot，朋友在私讯或群组里标记它就能收到回复，支持卡片消息、排程推播，并引导部署到 Cloudflare. [Darrell](https://x.com/darrell_tw_).

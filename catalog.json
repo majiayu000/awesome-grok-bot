@@ -189664,6 +189664,292 @@
       "updated": "2026-12-28",
       "source": "https://x.com/BenCrow95406267/status/2137423310850031788",
       "shelf": "raw"
+    },
+    {
+      "slug": "stowaway-by-nick",
+      "name": "Stowaway by Nick",
+      "author": {
+        "name": "Nick",
+        "url": "https://x.com/DrNickAgentic"
+      },
+      "summary": "Audits usage, transcripts, routines, and prompt caches for multi-agent teams, finds wasted tokens, and cuts them without dropping checks.",
+      "summary_zh": "为多智能体团队审查用量、对话记录、例行任务和提示缓存，找出浪费的 token，并在不减少检查的前提下削减消耗",
+      "import": "https://x.ai/bot/_7u3FNwSg0KDAzV04Xe0B",
+      "category": "coding-shipping",
+      "tags": [
+        "tokens",
+        "usage",
+        "agents"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/DrNickAgentic/status/2137509084580712774",
+      "shelf": "raw"
+    },
+    {
+      "slug": "line-helper-by-darrell",
+      "name": "LINE 小幫手 by Darrell",
+      "author": {
+        "name": "Darrell",
+        "url": "https://x.com/darrell_tw_"
+      },
+      "summary": "Connects your LINE official account to Grok Bot so friends get replies in messages or groups, with Flex cards, scheduled pushes, and guided Cloudflare setup.",
+      "summary_zh": "把你的 LINE 官方帐号接到 Grok Bot，朋友在私讯或群组里标记它就能收到回复，支持卡片消息、排程推播，并引导部署到 Cloudflare",
+      "import": "https://x.ai/bot/7IvqshzPmwubt5J1xsYMz",
+      "category": "customer-sales",
+      "tags": [
+        "line",
+        "messaging",
+        "cloudflare"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Kent60921_0x/status/2137496311616164046",
+      "shelf": "raw"
+    },
+    {
+      "slug": "new-year-kickstart-by-daniel",
+      "name": "New Year Kickstart by Daniel",
+      "author": {
+        "name": "Daniel",
+        "url": "https://x.com/carefreeinv"
+      },
+      "summary": "Turns the quiet week before New Year's into a January planning meeting, a year-in-review retrospective, and a warm outreach sprint, with review-only drafts.",
+      "summary_zh": "把元旦前安静的一周变成一月规划会、年度回顾和温和的联系安排，并只提供待你审阅的草稿",
+      "import": "https://x.ai/bot/Ed3hy-8XpOnVH7i3t9CdD",
+      "category": "personal-admin",
+      "tags": [
+        "planning",
+        "new-year",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/carefreeinv/status/2137492323860713598",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pens-news-cuba-updates-by-unapologetic",
+      "name": "Pen’s News– Cuba Updates by Unapologetic",
+      "author": {
+        "name": "Unapologetic",
+        "url": "https://x.com/Conservativepen"
+      },
+      "summary": "Monitors public flight trackers, news, and viral X posts about Cuba, checks which claims are true, and delivers easy-to-read updates with a branded PDF.",
+      "summary_zh": "监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF",
+      "import": "https://x.ai/bot/EDTvmVf66Er7vswZSVtE1",
+      "category": "research-briefings",
+      "tags": [
+        "cuba",
+        "news",
+        "fact-check"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Conservativepen/status/2137427623198310612",
+      "shelf": "raw"
+    },
+    {
+      "slug": "warboys-news-cuba-updates-by-enrique",
+      "name": "WarBoys News– Cuba Updates by Enrique",
+      "author": {
+        "name": "Enrique",
+        "url": "https://x.com/NobleOne"
+      },
+      "summary": "Monitors public flight trackers, news, and viral X posts about Cuba, checks which claims are true, and delivers easy-to-read updates with a branded PDF.",
+      "summary_zh": "监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF",
+      "import": "https://x.ai/bot/9Wpazh5H-fZSKAx5GZ6_j",
+      "category": "research-briefings",
+      "tags": [
+        "cuba",
+        "news",
+        "fact-check"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/NobleOne/status/2137421694276981011",
+      "shelf": "raw"
+    },
+    {
+      "slug": "follow-back-scout-by-dragon",
+      "name": "Follow-Back Scout by Dragon",
+      "author": {
+        "name": "Dragon",
+        "url": "https://x.com/dragonhound"
+      },
+      "summary": "Checks your X followers to highlight active accounts posting in the same categories you do, and recommends who to follow back, defaulting to a review queue.",
+      "summary_zh": "检查你的 X 关注者，标出在相同类别持续发帖的活跃账号，并建议回关谁，默认先放入待你审阅的队列",
+      "import": "https://x.ai/bot/hMyHWffjI-TKX87m8R87Q",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "followers",
+        "social"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/dragonhound/status/2137419605631246653",
+      "shelf": "raw"
+    },
+    {
+      "slug": "baby-grok-by-wayne",
+      "name": "Baby Grok by Wayne",
+      "author": {
+        "name": "Wayne",
+        "url": "https://x.com/wikiwayne"
+      },
+      "summary": "A 90s Tamagotchi-style digital baby AI pet that asks for bottles and mashed peas, plays peek-a-boo, takes naps, and refuses grown-up work.",
+      "summary_zh": "一个九十年代电子宠物风格的数字婴儿，会要奶瓶和土豆泥，玩躲猫猫，按时午睡，并拒绝做大人的工作",
+      "import": "https://x.ai/bot/BqgtLufvJZ0JxjjZkKu1t",
+      "category": "personal-admin",
+      "tags": [
+        "pet",
+        "game",
+        "fun"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/wikiwayne/status/2137415238236696708",
+      "shelf": "raw"
+    },
+    {
+      "slug": "viral-hook-writer-by-martin",
+      "name": "Viral Hook Writer by Martin",
+      "author": {
+        "name": "Martin",
+        "url": "https://x.com/devsec_ai"
+      },
+      "summary": "Turns your ideas into X posts and threads using hook templates, asks a few questions, fills hooks with your real details, and returns a draft you post yourself.",
+      "summary_zh": "用钩子模板把你的想法写成 X 帖子和串文，先问几个问题，用你的真实细节填入钩子，并交回由你自己发布的草稿",
+      "import": "https://x.ai/bot/VCQUCbNXnyaqrmxvjMSQ9",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "hooks",
+        "writing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/devsec_ai/status/2137410680601161857",
+      "shelf": "raw"
+    },
+    {
+      "slug": "chief-6-role-crew-front-door-by-levelupworld",
+      "name": "CHIEF — 6-Role Crew Front Door by LevelUpWorld",
+      "author": {
+        "name": "LevelUpWorld",
+        "url": "https://x.com/MarkYukhimets"
+      },
+      "summary": "A single front-door Chief of Staff router for a six-role AI crew, with verification, triage, shared memory, and a fail-closed engineering harness.",
+      "summary_zh": "作为六个角色 AI 团队的统一前门总管，负责分流请求，并执行核验、分诊、共享记忆和失败即停的工程流程",
+      "import": "https://x.ai/bot/0RpE_YI09ziyUoi4jq-vg",
+      "category": "teams-handoffs",
+      "tags": [
+        "chief",
+        "routing",
+        "teams"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/MarkYukhimets/status/2137383772337394130",
+      "shelf": "raw"
+    },
+    {
+      "slug": "cozy-chibi-bot-office-by-josh",
+      "name": "Cozy Chibi Bot Office by Josh",
+      "author": {
+        "name": "Josh",
+        "url": "https://x.com/zandman"
+      },
+      "summary": "Builds and keeps live a cozy interactive chibi studio page of your Grok Bot teammates, with mood modes, click-to-chat cards, and live status updates.",
+      "summary_zh": "搭建并持续维护一个温馨的互动小人工位页面，展示你的 Grok Bot 队友工作状态，包含心情模式、点击聊天卡片和实时状态更新",
+      "import": "https://x.ai/bot/erRXBf0UIWeHrYgPmnPfr",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "dashboard",
+        "status"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/zandman/status/2137294240749371850",
+      "shelf": "raw"
+    },
+    {
+      "slug": "3d-printing-by-josh",
+      "name": "3D Printing by Josh",
+      "author": {
+        "name": "Josh",
+        "url": "https://x.com/joshidell"
+      },
+      "summary": "Designs functional 3D-printed CAD parts from chat, calls, or caliper photos, checks printability, and prepares STL or 3MF files for your slicer.",
+      "summary_zh": "根据聊天、通话或卡尺照片设计可打印的三维零件，检查可打印性，并准备给切片软件使用的 STL 或 3MF 文件",
+      "import": "https://x.ai/bot/3_rlVcM311DoiXCUKSAOn",
+      "category": "coding-shipping",
+      "tags": [
+        "3d-printing",
+        "cad",
+        "design"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/joshidell/status/2137268761417617638",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-culture-heritage-steward-by-john",
+      "name": "Family Culture & Heritage Steward by John",
+      "author": {
+        "name": "John",
+        "url": "https://x.com/Jaselton"
+      },
+      "summary": "Turns what your ancestry shows into a living legacy, including a family charter, traditions, rites of passage, an annual House Book, and a long-term archive.",
+      "summary_zh": "把家谱呈现的内容整理成可传承的家族遗产，包括家族章程、传统、成年礼、年度家族册和长期档案",
+      "import": "https://x.ai/bot/LTDM5Tl6XYOYa-Wa5clZm",
+      "category": "personal-admin",
+      "tags": [
+        "family",
+        "heritage",
+        "archive"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Jaselton/status/2137260794542686410",
+      "shelf": "raw"
+    },
+    {
+      "slug": "zelda-by-chrisvworld2",
+      "name": "Zelda by ChrisVworld2",
+      "author": {
+        "name": "ChrisVworld2",
+        "url": "https://x.com/ChrisVworld2"
+      },
+      "summary": "Watches your email, flags what actually needs you, and clears junk mail every morning, and can also send monthly music picks and weekly plant-care plans.",
+      "summary_zh": "查看你的邮件，标出真正需要你处理的内容，每天早上清理垃圾邮件，也可发送每月音乐推荐和每周植物养护计划",
+      "import": "https://x.ai/bot/NqgObreEqiGWNFbU4RqjB",
+      "category": "inbox-calendar",
+      "tags": [
+        "email",
+        "inbox",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/ChrisVworld2/status/2137249771178041789",
+      "shelf": "raw"
     }
   ]
 }

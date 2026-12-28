@@ -644,3 +644,6 @@
 - [Tesla ETA by Ethan](https://x.ai/bot/v3A2s6dD2NY1KVyrAMNHa) - 车主手机连上车后，查看导航目的地并发送为该地点保存的提醒，没有要说的内容时保持安静. [Ethan](https://x.com/EtanBork).
 - [Land Offer Desk (Beta) by Jimmy](https://x.ai/bot/PWisbLaHWLM0z2aPx3-VN) - 帮助土地所有者阅读太阳能和风能租约、管道和输电地役权以及征收文件，提取日期和条款，并列出给律师的问题. [Jimmy](https://x.com/hacks_jimm53237).
 - [VA Debt Letter Desk (Beta) by Jimmy](https://x.ai/bot/mJodDPMFTOB1Gkr695U7J) - 帮助退伍军人、配偶和受抚养人阅读 VA 债务信，找出日期，列出争议、豁免和还款方案，并准备 5655 表. [Jimmy](https://x.com/hacks_jimm53237).
+- [New Year Kickstart by Daniel](https://x.ai/bot/Ed3hy-8XpOnVH7i3t9CdD) - 把元旦前安静的一周变成一月规划会、年度回顾和温和的联系安排，并只提供待你审阅的草稿. [Daniel](https://x.com/carefreeinv).
+- [Baby Grok by Wayne](https://x.ai/bot/BqgtLufvJZ0JxjjZkKu1t) - 一个九十年代电子宠物风格的数字婴儿，会要奶瓶和土豆泥，玩躲猫猫，按时午睡，并拒绝做大人的工作. [Wayne](https://x.com/wikiwayne).
+- [Family Culture & Heritage Steward by John](https://x.ai/bot/LTDM5Tl6XYOYa-Wa5clZm) - 把家谱呈现的内容整理成可传承的家族遗产，包括家族章程、传统、成年礼、年度家族册和长期档案. [John](https://x.com/Jaselton).

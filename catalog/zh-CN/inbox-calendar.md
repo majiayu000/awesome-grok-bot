@@ -347,3 +347,4 @@
 - [WhatsApp-Assistent by Jens](https://x.ai/bot/vFCIBuZENcbHEeqWdxe6D) - 通过 Beeper Desktop 阅读、总结并回复你的 WhatsApp 消息，只有在你确认具体文字后才会发送. [Jens](https://x.com/tschchen).
 - [Inbox Shield by Hold2](https://x.ai/bot/pDlrs67IQfmhrVK7_VC6c) - 通过拦截钓鱼和垃圾邮件保持 Outlook 与 Gmail 干净，使用共享威胁目录，提交匿名滥用报告并核对下架结果. [Hold2](https://x.com/Hold2LLC).
 - [Inbox Triage by Wesley](https://x.ai/bot/IsCz2DCy2J0wgbZhG6bFT) - 适合 ADHD 的收件箱分拣，归档噪音但不删除，指出最先该处理的一封邮件，标出今天需要你处理的几封，并把简短回复存进草稿。 [Wesley](https://x.com/wesleykeetch).
+- [Zelda by ChrisVworld2](https://x.ai/bot/NqgObreEqiGWNFbU4RqjB) - 查看你的邮件，标出真正需要你处理的内容，每天早上清理垃圾邮件，也可发送每月音乐推荐和每周植物养护计划. [ChrisVworld2](https://x.com/ChrisVworld2).

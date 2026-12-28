@@ -1008,3 +1008,5 @@
 - [BotImprover · Weekly Bot Friction Fixer by Carolina](https://x.ai/bot/B82ZGqnqYRYk8hVGvrHyW) - 给同时运行多个 Grok Bot 的人做每周检查，找出其他机器人里的摩擦，例如人设松散、空唤醒过多、重试循环、日程不匹配和过期记忆，再给出一份简短的可选修复清单，只应用你选中的项。 Carolina.
 - [Small-Business Chief of Staff (COO) by Kevin](https://x.ai/bot/ZdAl5oztjw6ova6h7cC-U) - 给小企业主的单收件箱幕僚长，做每日优先事项简报、现金流和账单跟踪、收件箱分流，以及日终待你处理事项清扫. [Kevin](https://x.com/trades_kevin).
 - [OSHA Citation Response Desk (Beta) by Jimmy](https://x.ai/bot/sIf44MTLIaK3ZVVSvdmrR) - 帮助小雇主回应联邦 OSHA 传票，覆盖张贴、申诉期限、非正式会议准备和整改跟踪. [Jimmy](https://x.com/hacks_jimm53237).
+- [CHIEF — 6-Role Crew Front Door by LevelUpWorld](https://x.ai/bot/0RpE_YI09ziyUoi4jq-vg) - 作为六个角色 AI 团队的统一前门总管，负责分流请求，并执行核验、分诊、共享记忆和失败即停的工程流程. [LevelUpWorld](https://x.com/MarkYukhimets).
+- [Cozy Chibi Bot Office by Josh](https://x.ai/bot/erRXBf0UIWeHrYgPmnPfr) - 搭建并持续维护一个温馨的互动小人工位页面，展示你的 Grok Bot 队友工作状态，包含心情模式、点击聊天卡片和实时状态更新. [Josh](https://x.com/zandman).

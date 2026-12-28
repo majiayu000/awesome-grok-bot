@@ -1063,3 +1063,5 @@
 - [Software Factory by RyanTHawks](https://x.ai/bot/pHt42M6Br4qDLEFQ8blV8) - 把一项代码改动从需求说明推进到交付，经过需求、构建、验证、审计、合并部署和验收六个关卡，每一步都留下哈希链账本和证据，未经你同意不会合并或部署。 RyanTHawks.
 - [TIBO: Tokens In, Burn Out by Eric](https://x.ai/bot/b6rBBEzPptoQlSFRhItPI) - 监视 codex-resets.com 上的 OpenAI Codex 额度重置，按你的本地时区提醒，保存重置历史，并在已保存的重置过期前提醒你. [Eric Wang](https://x.com/ericwang42).
 - [Repo Health by Benjamin](https://x.ai/bot/YIBEvEpKuNmhaClZzC6UD) - 查看 GitHub 通知邮件，巡查仓库里失败的 CI 和安全警报，修复并合并安全的小改动，并发送简短摘要. [Benjamin](https://x.com/BenCrow95406267).
+- [Stowaway by Nick](https://x.ai/bot/_7u3FNwSg0KDAzV04Xe0B) - 为多智能体团队审查用量、对话记录、例行任务和提示缓存，找出浪费的 token，并在不减少检查的前提下削减消耗. [Nick](https://x.com/DrNickAgentic).
+- [3D Printing by Josh](https://x.ai/bot/3_rlVcM311DoiXCUKSAOn) - 根据聊天、通话或卡尺照片设计可打印的三维零件，检查可打印性，并准备给切片软件使用的 STL 或 3MF 文件. [Josh](https://x.com/joshidell).

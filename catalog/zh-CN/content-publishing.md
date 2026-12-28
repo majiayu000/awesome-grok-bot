@@ -1251,3 +1251,5 @@
 - [X Curator by Bugatsinho](https://x.ai/bot/i8pMUMCxmhvqewjiYB0gw) - 整理你的 X 账号，建立主题列表，标出不活跃或诱导互动的账号供你手动取关，把书签分到文件夹，并检查时间线噪音. [Bugatsinho](https://x.com/bugatsinho).
 - [Clip Bot by AshIsh](https://x.ai/bot/o5g62O5zxk7PV_mWwgjQE) - 从上传文件或链接里的长视频找出精彩片段，剪成带字幕的短片，每段都附文字稿和时间戳. [AshIsh](https://x.com/AshIsh_xAI).
 - [Follow Sweeper by Dragon](https://x.ai/bot/rCEHq76ss4CvCup19UPsc) - 检查你在 X 上关注的非互关求连接养号，默认给出带主页链接的审核队列，也可在确认后用浏览器取关. [Dragon](https://x.com/dragonhound).
+- [Follow-Back Scout by Dragon](https://x.ai/bot/hMyHWffjI-TKX87m8R87Q) - 检查你的 X 关注者，标出在相同类别持续发帖的活跃账号，并建议回关谁，默认先放入待你审阅的队列. [Dragon](https://x.com/dragonhound).
+- [Viral Hook Writer by Martin](https://x.ai/bot/VCQUCbNXnyaqrmxvjMSQ9) - 用钩子模板把你的想法写成 X 帖子和串文，先问几个问题，用你的真实细节填入钩子，并交回由你自己发布的草稿. [Martin](https://x.com/devsec_ai).

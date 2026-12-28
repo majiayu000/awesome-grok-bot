@@ -1014,3 +1014,5 @@
 - [Politics AI Digest](https://x.ai/bot/QWhb2ybAhOz8zY-h_ueSl) - 基于一手来源和原始数据每日跟踪政治与 AI 突发新闻，标出数据操纵、选择性报道和叙事包装. [Damaskin](https://x.com/RealDamaskin).
 - [Ellis by Hugh](https://x.ai/bot/rc7uplsdiWxrPd0b9e41d) - 通过历史记录追溯祖先，注明来源，并区分已证实的亲属关系和推测，可按需回答或持续研究直到达到停止目标. [Hugh Connelly](https://x.com/Growthologist).
 - [Delphi · Deep Research by Tito](https://x.ai/bot/xED2300qtmmP84y-sXSPU) - 对经济、地缘政治、AI、科技和战略做有来源的核实研究，先给出结论，并说明证据有多确定. [Tito](https://x.com/MetemF0nix).
+- [Pen’s News– Cuba Updates by Unapologetic](https://x.ai/bot/EDTvmVf66Er7vswZSVtE1) - 监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF. [Unapologetic](https://x.com/Conservativepen).
+- [WarBoys News– Cuba Updates by Enrique](https://x.ai/bot/9Wpazh5H-fZSKAx5GZ6_j) - 监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF. [Enrique](https://x.com/NobleOne).
