@@ -40,6 +40,19 @@ test("missing sections, stale links, duplicate and malformed rows do not silentl
   }
 });
 
+test("only a real closing bracket makes a guide label a share link", () => {
+  const label = (md, value) => md.replace("[Example]", () => value);
+  // Escaped brackets belong to the label; an even backslash pair leaves its closing bracket active.
+  for (const valid of ["[Desk \\[QA\\]]", "[Desk\\\\]"]) {
+    const rows = taskMap(entries, label(starters("a"), valid), label(checks("b"), valid));
+    assert.equal(rows[0].starterRow, 1);
+    assert.equal(rows[1].checkRow, 1);
+  }
+  const unclosed = "[Desk\\]";
+  assert.throws(() => taskMap(entries, label(starters("a"), unclosed), checks("b")), /Invalid or duplicate share/);
+  assert.throws(() => taskMap(entries, starters("a"), label(checks("b"), unclosed)), /Invalid or duplicate share/);
+});
+
 test("a name cannot add a table column, line or task link", () => {
   const text = renderMap([{ name: "One | two\n[Example](https://example.org/)" }]);
   assert.ok(text.includes("One \\| two \\[Example\\]\\("));
