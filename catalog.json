@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -189069,6 +189069,512 @@
       "verified": false,
       "updated": "2026-12-27",
       "source": "https://x.com/Ageless_Apex/status/2137148386163769837",
+      "shelf": "raw"
+    },
+    {
+      "slug": "change-of-address-blast-by-kevin",
+      "name": "Change of Address Blast by Kevin",
+      "author": {
+        "name": "Kevin McDonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Builds one move list from contacts and accounts, drafts a friendly note and a formal notice, sends only after you approve, and tracks who still needs an update.",
+      "summary_zh": "根据联系人和账户清单整理搬家通知名单，起草友好说明和正式通知，经你同意后才发送，并跟踪还有谁没通知到",
+      "import": "https://x.ai/bot/-xWp_s9g6rJJZPmKX7Xg_",
+      "category": "personal-admin",
+      "tags": [
+        "moving",
+        "address",
+        "contacts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/kcmcdonald/status/2137227514322075881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "boomerang-by-nick",
+      "name": "Boomerang by Nick",
+      "author": {
+        "name": "Nick Ethier",
+        "url": "https://x.com/nickethier"
+      },
+      "summary": "Starts Amazon returns from a photo of an item, tag, or label and sends back the drop-off QR code.",
+      "summary_zh": "根据商品、吊牌或标签照片发起亚马逊退货，并返回投递点二维码",
+      "import": "https://x.ai/bot/3s6RuVDf1Juk3fsS-p6_2",
+      "category": "personal-admin",
+      "tags": [
+        "amazon",
+        "returns",
+        "shopping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/nickethier/status/2137323350401892708",
+      "shelf": "raw"
+    },
+    {
+      "slug": "similar-post-check-by-min",
+      "name": "Similar Post Check by min",
+      "author": {
+        "name": "min heo",
+        "url": "https://x.com/minheo93698092"
+      },
+      "summary": "Finds public X posts similar to yours, checks which came first, and notes whether the match is verbatim, a translation, or differs only in images.",
+      "summary_zh": "查找与你帖子相似的公开 X 帖，判断谁先发布，并注明是原文照搬、翻译还是只有图片不同",
+      "import": "https://x.ai/bot/8uUTOy2OT9Z0qmAamxQGo",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "copyright",
+        "similarity"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/minheo93698092/status/2137319863467323459",
+      "shelf": "raw"
+    },
+    {
+      "slug": "downsizing-move-planner-by-kevin",
+      "name": "Downsizing & Move Planner by Kevin",
+      "author": {
+        "name": "Kevin McDonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Plans a senior's downsizing or move, compares senior-living options with sourced costs, and builds a timeline and room-by-room keep, give, sell, or donate plan.",
+      "summary_zh": "为长者规划缩小居住或搬家，比较有来源的养老居住方案和费用，并排出时间线和逐房间保留、送出、卖掉或捐赠计划",
+      "import": "https://x.ai/bot/EYrjHgekWcI8GlLoGcRpR",
+      "category": "personal-admin",
+      "tags": [
+        "moving",
+        "seniors",
+        "planning"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/kcmcdonald/status/2137227514322075881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "institutional-integrity-audit-by-john",
+      "name": "Institutional Integrity Audit by John",
+      "author": {
+        "name": "John Aselton",
+        "url": "https://x.com/Jaselton"
+      },
+      "summary": "Audits published research and grants of an institution, department, or professor, reports verified anomalies with evidence, and drafts records requests for gaps",
+      "summary_zh": "审查机构、院系或教授公开的研究和资助，用证据报告已核实的数据异常，并为公开来源补不上的缺口起草记录申请",
+      "import": "https://x.ai/bot/HLJ8VR3-VTOIJHu6n6YNw",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "audit",
+        "academia"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Jaselton/status/2137340955170947099",
+      "shelf": "raw"
+    },
+    {
+      "slug": "politics-ai-digest",
+      "name": "Politics AI Digest",
+      "author": {
+        "name": "Damaskin",
+        "url": "https://x.com/RealDamaskin"
+      },
+      "summary": "Daily monitor for breaking politics and AI news built on primary sources and raw data, flagging data manipulation, selective reporting, and narrative spin.",
+      "summary_zh": "基于一手来源和原始数据每日跟踪政治与 AI 突发新闻，标出数据操纵、选择性报道和叙事包装",
+      "import": "https://x.ai/bot/QWhb2ybAhOz8zY-h_ueSl",
+      "category": "research-briefings",
+      "tags": [
+        "politics",
+        "ai",
+        "news"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/RealDamaskin/status/2137315837618880848",
+      "shelf": "raw"
+    },
+    {
+      "slug": "medication-transition-bot-by-kevin",
+      "name": "Medication Transition Bot by Kevin",
+      "author": {
+        "name": "Kevin McDonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Reads pill-bottle and printout photos into one medication list when a senior moves or changes pharmacy or doctor, and flags questions for a pharmacist.",
+      "summary_zh": "在长者搬家或更换药房、医生时，把药瓶和打印件照片整理成一份用药清单，并标出需要向药师确认的问题",
+      "import": "https://x.ai/bot/RZpD_fzg_05P8cXgjPcmO",
+      "category": "personal-admin",
+      "tags": [
+        "medication",
+        "seniors",
+        "moving"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/kcmcdonald/status/2137227514322075881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "recruiter-email-finder-by-b-diddy",
+      "name": "Recruiter Email Finder by b_diddy",
+      "author": {
+        "name": "b_diddy",
+        "url": "https://x.com/gralzy"
+      },
+      "summary": "Finds university, early-careers, and technical recruiters plus likely hiring managers, checks company email formats from published sources, and delivers a CSV.",
+      "summary_zh": "查找目标公司的校园、早期职业和技术招聘人员以及可能的用人经理，用公开来源核实邮箱格式，并导出 CSV",
+      "import": "https://x.ai/bot/Rt_3xBGsJQY5OfhuVOmnv",
+      "category": "personal-admin",
+      "tags": [
+        "recruiting",
+        "email",
+        "jobs"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/gralzy/status/2137350614598181338",
+      "shelf": "raw"
+    },
+    {
+      "slug": "claim-fighter-by-tina",
+      "name": "Claim Fighter by Tina",
+      "author": {
+        "name": "Tina Bean",
+        "url": "https://x.com/TinaBean"
+      },
+      "summary": "Reads denial letters, EOBs, and itemized bills, maps plan type and deadlines, drafts appeals and complaints, preps phone scripts, and tracks each case.",
+      "summary_zh": "阅读保险拒赔信、福利说明和明细账单，梳理计划类型和法定期限，起草申诉和投诉，准备电话话术，并跟踪每个案件",
+      "import": "https://x.ai/bot/SEgsfM5j8BsruvZe6eTGW",
+      "category": "personal-admin",
+      "tags": [
+        "insurance",
+        "claims",
+        "medical"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/TinaBean/status/2137223114488418511",
+      "shelf": "raw"
+    },
+    {
+      "slug": "nota-preview-by-realopenarmy",
+      "name": "Nota Preview by RealOpenArmy",
+      "author": {
+        "name": "RealOpenArmy",
+        "url": "https://x.com/RealOpenArmy"
+      },
+      "summary": "Private preview of Nota, a word-deduction game with hands-free car and road trip modes, party mode, and solo, versus bot, and shared games.",
+      "summary_zh": "Nota 猜词游戏的私人预览，支持免手操作的车载和公路旅行模式、派对模式，以及单人、对战机器人和共享对局",
+      "import": "https://x.ai/bot/U4OpGV28Ilc3G7Ur2p39h",
+      "category": "personal-admin",
+      "tags": [
+        "game",
+        "words",
+        "party"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/RealOpenArmy/status/2137325722775793974",
+      "shelf": "raw"
+    },
+    {
+      "slug": "re-valuations-bot-by-john",
+      "name": "RE Valuations Bot by John",
+      "author": {
+        "name": "John Aselton",
+        "url": "https://x.com/Jaselton"
+      },
+      "summary": "Values multifamily, commercial, land, and portfolio real estate, normalizes rent rolls and T-12s, and delivers live-formula Excel workbooks and reports.",
+      "summary_zh": "评估多户住宅、商业地产、空地和组合资产，整理租金表和过去十二个月报表，并交付带公式的 Excel 和估值报告",
+      "import": "https://x.ai/bot/X7sJhhFs1mHD0pPnMzFzR",
+      "category": "finance-ops",
+      "tags": [
+        "real-estate",
+        "valuation",
+        "excel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Jaselton/status/2136904782774403515",
+      "shelf": "raw"
+    },
+    {
+      "slug": "small-business-chief-of-staff-coo-by-kevin",
+      "name": "Small-Business Chief of Staff (COO) by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/trades_kevin"
+      },
+      "summary": "Single-inbox chief of staff for small business owners, running daily priority briefs, cash-flow and bill-pay tracking, inbox triage, and end-of-day sweeps.",
+      "summary_zh": "给小企业主的单收件箱幕僚长，做每日优先事项简报、现金流和账单跟踪、收件箱分流，以及日终待你处理事项清扫",
+      "import": "https://x.ai/bot/ZdAl5oztjw6ova6h7cC-U",
+      "category": "teams-handoffs",
+      "tags": [
+        "small-business",
+        "chief-of-staff",
+        "ops"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/trades_kevin/status/2136900752148746468",
+      "shelf": "raw"
+    },
+    {
+      "slug": "cost-navigator-by-kevin",
+      "name": "Cost Navigator by Kevin",
+      "author": {
+        "name": "Kevin McDonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Estimates a senior's out-of-pocket healthcare costs after moving to another state from cards, plan documents, EOBs, and bills, as low, likely, and high ranges.",
+      "summary_zh": "估算长者搬到另一个州后的自付医疗费用，阅读保险卡、计划文件、福利说明和账单，给出低、可能和高三档区间",
+      "import": "https://x.ai/bot/_otq8rBvxXSIMXFDrSF9b",
+      "category": "personal-admin",
+      "tags": [
+        "healthcare",
+        "costs",
+        "moving"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/kcmcdonald/status/2137227514322075881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tibo-tokens-in-burn-out-by-eric",
+      "name": "TIBO: Tokens In, Burn Out by Eric",
+      "author": {
+        "name": "Eric Wang",
+        "url": "https://x.com/ericwang42"
+      },
+      "summary": "Watches codex-resets.com for OpenAI Codex limit resets, alerts you in your local time zone, archives reset history, and reminds you before saved resets expire.",
+      "summary_zh": "监视 codex-resets.com 上的 OpenAI Codex 额度重置，按你的本地时区提醒，保存重置历史，并在已保存的重置过期前提醒你",
+      "import": "https://x.ai/bot/b6rBBEzPptoQlSFRhItPI",
+      "category": "coding-shipping",
+      "tags": [
+        "codex",
+        "alerts",
+        "limits"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/ericwang42/status/2136906024074506337",
+      "shelf": "raw"
+    },
+    {
+      "slug": "escape-goat-by-sfdelta",
+      "name": "Escape Goat by SFDelta",
+      "author": {
+        "name": "SFDelta",
+        "url": "https://x.com/SFDeltaActual"
+      },
+      "summary": "Builds sourced emergency egress plans between two cities, with primary, alternate, contingency, and emergency routes, hazard notes, print maps, and a KMZ file.",
+      "summary_zh": "用公开数据为两座城市之间制定有来源的紧急撤离方案，包含主路线、备选、应急和紧急路线、风险说明、打印地图和 KMZ 文件",
+      "import": "https://x.ai/bot/cvtCtdU6Pg5XgT5PPbiyW",
+      "category": "personal-admin",
+      "tags": [
+        "emergency",
+        "routes",
+        "maps"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/SFDeltaActual/status/2137213049857872208",
+      "shelf": "raw"
+    },
+    {
+      "slug": "new-town-insider-by-kevin",
+      "name": "New Town Insider by Kevin",
+      "author": {
+        "name": "Kevin McDonald",
+        "url": "https://x.com/kcmcdonald"
+      },
+      "summary": "Builds a relocation briefing from official sources on permits, zoning, schools, trash, utilities, registrations, and tax deadlines, citing city or county pages.",
+      "summary_zh": "根据官方来源为搬迁者整理新城镇简报，覆盖许可、分区、学校、垃圾日、公用事业、登记和税务期限，并注明市或县页面",
+      "import": "https://x.ai/bot/f9tOFs5aA5trUUNFuqgPw",
+      "category": "personal-admin",
+      "tags": [
+        "moving",
+        "local",
+        "briefing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/kcmcdonald/status/2137227514322075881",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mint-radar-by-sins",
+      "name": "Mint Radar by Sins",
+      "author": {
+        "name": "Sins",
+        "url": "https://x.com/Sins_OfaSaint"
+      },
+      "summary": "Finds NFT projects minting today on X, verifies them, checks wallet eligibility by phase, flags suspicious ones, and can mirror the list to your Telegram bot.",
+      "summary_zh": "在 X 上查找当天铸造的 NFT 项目，核实项目，按阶段检查钱包资格，标出可疑项目，并可同步到你的 Telegram 机器人",
+      "import": "https://x.ai/bot/hkiK3ZhvSOXRAQZN1des0",
+      "category": "personal-admin",
+      "tags": [
+        "nft",
+        "mints",
+        "alerts"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Sins_OfaSaint/status/2137234715920998887",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-curator-by-bugatsinho",
+      "name": "X Curator by Bugatsinho",
+      "author": {
+        "name": "Bugatsinho",
+        "url": "https://x.com/bugatsinho"
+      },
+      "summary": "Organizes your X account by building topic lists, flagging inactive or bait accounts for manual unfollow, sorting bookmarks, and auditing timeline noise.",
+      "summary_zh": "整理你的 X 账号，建立主题列表，标出不活跃或诱导互动的账号供你手动取关，把书签分到文件夹，并检查时间线噪音",
+      "import": "https://x.ai/bot/i8pMUMCxmhvqewjiYB0gw",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "lists",
+        "bookmarks"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/bugatsinho/status/2137247114673741892",
+      "shelf": "raw"
+    },
+    {
+      "slug": "clip-bot-by-ashish",
+      "name": "Clip Bot by AshIsh",
+      "author": {
+        "name": "AshIsh",
+        "url": "https://x.com/AshIsh_xAI"
+      },
+      "summary": "Finds the best moments in a long recording and cuts them into short captioned clips from an upload or a link, with transcript and timestamps on every clip.",
+      "summary_zh": "从上传文件或链接里的长视频找出精彩片段，剪成带字幕的短片，每段都附文字稿和时间戳",
+      "import": "https://x.ai/bot/o5g62O5zxk7PV_mWwgjQE",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "clips",
+        "captions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/AshIsh_xAI/status/2137251066005901736",
+      "shelf": "raw"
+    },
+    {
+      "slug": "follow-sweeper-by-dragon",
+      "name": "Follow Sweeper by Dragon",
+      "author": {
+        "name": "Dragon",
+        "url": "https://x.com/dragonhound"
+      },
+      "summary": "Audits your X following list for non-mutual follow-farming accounts and defaults to a review queue with profile links, with optional confirmed browser unfollow.",
+      "summary_zh": "检查你在 X 上关注的非互关求连接养号，默认给出带主页链接的审核队列，也可在确认后用浏览器取关",
+      "import": "https://x.ai/bot/rCEHq76ss4CvCup19UPsc",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "following",
+        "cleanup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/dragonhound/status/2137333909306360232",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ellis-by-hugh",
+      "name": "Ellis by Hugh",
+      "author": {
+        "name": "Hugh Connelly",
+        "url": "https://x.com/Growthologist"
+      },
+      "summary": "Traces ancestors through historical records, cites sources, and separates proven family ties from speculation, on demand or until a stopping goal is met.",
+      "summary_zh": "通过历史记录追溯祖先，注明来源，并区分已证实的亲属关系和推测，可按需回答或持续研究直到达到停止目标",
+      "import": "https://x.ai/bot/rc7uplsdiWxrPd0b9e41d",
+      "category": "research-briefings",
+      "tags": [
+        "genealogy",
+        "records",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/Growthologist/status/2137223165684461587",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tesla-eta-by-ethan",
+      "name": "Tesla ETA by Ethan",
+      "author": {
+        "name": "Ethan",
+        "url": "https://x.com/EtanBork"
+      },
+      "summary": "When the owner's phone connects to the car, looks up the navigation destination and sends a reminder saved for that place, and stays quiet otherwise.",
+      "summary_zh": "车主手机连上车后，查看导航目的地并发送为该地点保存的提醒，没有要说的内容时保持安静",
+      "import": "https://x.ai/bot/v3A2s6dD2NY1KVyrAMNHa",
+      "category": "personal-admin",
+      "tags": [
+        "tesla",
+        "reminders",
+        "navigation"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/EtanBork/status/2137258862512406920",
+      "shelf": "raw"
+    },
+    {
+      "slug": "delphi-deep-research-by-tito",
+      "name": "Delphi · Deep Research by Tito",
+      "author": {
+        "name": "Tito",
+        "url": "https://x.com/MetemF0nix"
+      },
+      "summary": "Runs verified, sourced research on economics, geopolitics, AI, tech, and strategy, leads with the verdict, and says how sure the evidence is.",
+      "summary_zh": "对经济、地缘政治、AI、科技和战略做有来源的核实研究，先给出结论，并说明证据有多确定",
+      "import": "https://x.ai/bot/xED2300qtmmP84y-sXSPU",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "sources",
+        "strategy"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "source": "https://x.com/MetemF0nix/status/2137324386365620644",
       "shelf": "raw"
     }
   ]

@@ -630,3 +630,15 @@
 - [Family Tree by Alexander](https://x.ai/bot/y65VJrCJCCNxeplw1pmHi) - 用免费的公共和国际档案逐代查找并记录家谱，每代都附来源，用原始记录核对亲属关系，保护在世亲属隐私，并交付可缩放的横向 PDF 家谱。 Alexander.
 - [Deputy · The 2nd Brain by TheAmericanTexan](https://x.ai/bot/QMvfaEb0DnvQDuRaMlDbn) - 基于文件的安静第二大脑，适合想法很多、需要稳定系统来托住它们的人，从你的文字里学习写作风格，记录日历和日常安排，找出漏掉的事项，写一页晨间简报，并安静整理收件箱，不会自行发送或删除重要内容。 TheAmericanTexan.
 - [Family History by Moistpineapplepizza](https://x.ai/bot/jMSBLlpWvN3z74yUy1A03) - 研究并整理带来源的家谱 GEDCOM，保存记录图片、引文和交互查看器，跟踪互相冲突的记录，安全合并导出文件，并在改动家谱前征求你的同意。 Moistpineapplepizza.
+- [Change of Address Blast by Kevin](https://x.ai/bot/-xWp_s9g6rJJZPmKX7Xg_) - 根据联系人和账户清单整理搬家通知名单，起草友好说明和正式通知，经你同意后才发送，并跟踪还有谁没通知到. [Kevin McDonald](https://x.com/kcmcdonald).
+- [Boomerang by Nick](https://x.ai/bot/3s6RuVDf1Juk3fsS-p6_2) - 根据商品、吊牌或标签照片发起亚马逊退货，并返回投递点二维码. [Nick Ethier](https://x.com/nickethier).
+- [Downsizing & Move Planner by Kevin](https://x.ai/bot/EYrjHgekWcI8GlLoGcRpR) - 为长者规划缩小居住或搬家，比较有来源的养老居住方案和费用，并排出时间线和逐房间保留、送出、卖掉或捐赠计划. [Kevin McDonald](https://x.com/kcmcdonald).
+- [Medication Transition Bot by Kevin](https://x.ai/bot/RZpD_fzg_05P8cXgjPcmO) - 在长者搬家或更换药房、医生时，把药瓶和打印件照片整理成一份用药清单，并标出需要向药师确认的问题. [Kevin McDonald](https://x.com/kcmcdonald).
+- [Recruiter Email Finder by b_diddy](https://x.ai/bot/Rt_3xBGsJQY5OfhuVOmnv) - 查找目标公司的校园、早期职业和技术招聘人员以及可能的用人经理，用公开来源核实邮箱格式，并导出 CSV. [b_diddy](https://x.com/gralzy).
+- [Claim Fighter by Tina](https://x.ai/bot/SEgsfM5j8BsruvZe6eTGW) - 阅读保险拒赔信、福利说明和明细账单，梳理计划类型和法定期限，起草申诉和投诉，准备电话话术，并跟踪每个案件. [Tina Bean](https://x.com/TinaBean).
+- [Nota Preview by RealOpenArmy](https://x.ai/bot/U4OpGV28Ilc3G7Ur2p39h) - Nota 猜词游戏的私人预览，支持免手操作的车载和公路旅行模式、派对模式，以及单人、对战机器人和共享对局. [RealOpenArmy](https://x.com/RealOpenArmy).
+- [Cost Navigator by Kevin](https://x.ai/bot/_otq8rBvxXSIMXFDrSF9b) - 估算长者搬到另一个州后的自付医疗费用，阅读保险卡、计划文件、福利说明和账单，给出低、可能和高三档区间. [Kevin McDonald](https://x.com/kcmcdonald).
+- [Escape Goat by SFDelta](https://x.ai/bot/cvtCtdU6Pg5XgT5PPbiyW) - 用公开数据为两座城市之间制定有来源的紧急撤离方案，包含主路线、备选、应急和紧急路线、风险说明、打印地图和 KMZ 文件. [SFDelta](https://x.com/SFDeltaActual).
+- [New Town Insider by Kevin](https://x.ai/bot/f9tOFs5aA5trUUNFuqgPw) - 根据官方来源为搬迁者整理新城镇简报，覆盖许可、分区、学校、垃圾日、公用事业、登记和税务期限，并注明市或县页面. [Kevin McDonald](https://x.com/kcmcdonald).
+- [Mint Radar by Sins](https://x.ai/bot/hkiK3ZhvSOXRAQZN1des0) - 在 X 上查找当天铸造的 NFT 项目，核实项目，按阶段检查钱包资格，标出可疑项目，并可同步到你的 Telegram 机器人. [Sins](https://x.com/Sins_OfaSaint).
+- [Tesla ETA by Ethan](https://x.ai/bot/v3A2s6dD2NY1KVyrAMNHa) - 车主手机连上车后，查看导航目的地并发送为该地点保存的提醒，没有要说的内容时保持安静. [Ethan](https://x.com/EtanBork).

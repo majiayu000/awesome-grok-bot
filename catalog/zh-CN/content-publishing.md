@@ -1247,3 +1247,7 @@
 - [Milei Meme Maker by Tyler](https://x.ai/bot/dsQ9qMycqgZEed3WPZqcc) - 把反应视频里的绿幕换成你发来的图片或视频，抠像干净并导出可直接发布的 MP4，也可选左右或上下排版。 Tyler.
 - [Giffy by Keek$](https://x.ai/bot/r_JhMPPPbyCqLxd4hwce8) - 把公开 x.com 帖子里的任意 GIF 转成可下载的 gif 文件。 [Keek$](https://x.com/keeksshine).
 - [Bot Terminator by Will](https://x.ai/bot/yFzDgOr_KZVN_YX_Lp9g6) - 清理你 X 账号上的机器人、垃圾和诈骗粉丝，也能把你移出不想要的列表，每批先由你审核，再按安全速度移除并记录每一步. [Will Brown](https://x.com/Ageless_Apex).
+- [Similar Post Check by min](https://x.ai/bot/8uUTOy2OT9Z0qmAamxQGo) - 查找与你帖子相似的公开 X 帖，判断谁先发布，并注明是原文照搬、翻译还是只有图片不同. [min heo](https://x.com/minheo93698092).
+- [X Curator by Bugatsinho](https://x.ai/bot/i8pMUMCxmhvqewjiYB0gw) - 整理你的 X 账号，建立主题列表，标出不活跃或诱导互动的账号供你手动取关，把书签分到文件夹，并检查时间线噪音. [Bugatsinho](https://x.com/bugatsinho).
+- [Clip Bot by AshIsh](https://x.ai/bot/o5g62O5zxk7PV_mWwgjQE) - 从上传文件或链接里的长视频找出精彩片段，剪成带字幕的短片，每段都附文字稿和时间戳. [AshIsh](https://x.com/AshIsh_xAI).
+- [Follow Sweeper by Dragon](https://x.ai/bot/rCEHq76ss4CvCup19UPsc) - 检查你在 X 上关注的非互关求连接养号，默认给出带主页链接的审核队列，也可在确认后用浏览器取关. [Dragon](https://x.com/dragonhound).

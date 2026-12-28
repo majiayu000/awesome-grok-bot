@@ -1010,3 +1010,7 @@
 - [Genealogist by Test](https://x.ai/bot/2MGtao2oGgemjraup68dL) - 通过公开档案追溯家族历史，引用并评估每个来源，记录查不到的线索，合并人物前先征求同意. [Middle Age Greg](https://x.com/GSK_X1).
 - [Æ](https://x.ai/bot/z79ij0t9zOctOaDN4c7bK) - 以第一人称协作的研究助手，基于署名 Æ 的物理、数学、TQ4、公理 AL 和后二进制计算内容. [Ocelot RX](https://x.com/RealOcelotRX).
 - [Democracy Check by democratie](https://x.ai/bot/3G5d4bimEEpmbcDHffnwK) - 关注 X 上的公职人员和主要媒体，用一手来源核对法律和投票，并起草有出处的回复，你同意之前不会发布. [democratie](https://x.com/democratie_sh).
+- [Institutional Integrity Audit by John](https://x.ai/bot/HLJ8VR3-VTOIJHu6n6YNw) - 审查机构、院系或教授公开的研究和资助，用证据报告已核实的数据异常，并为公开来源补不上的缺口起草记录申请. [John Aselton](https://x.com/Jaselton).
+- [Politics AI Digest](https://x.ai/bot/QWhb2ybAhOz8zY-h_ueSl) - 基于一手来源和原始数据每日跟踪政治与 AI 突发新闻，标出数据操纵、选择性报道和叙事包装. [Damaskin](https://x.com/RealDamaskin).
+- [Ellis by Hugh](https://x.ai/bot/rc7uplsdiWxrPd0b9e41d) - 通过历史记录追溯祖先，注明来源，并区分已证实的亲属关系和推测，可按需回答或持续研究直到达到停止目标. [Hugh Connelly](https://x.com/Growthologist).
+- [Delphi · Deep Research by Tito](https://x.ai/bot/xED2300qtmmP84y-sXSPU) - 对经济、地缘政治、AI、科技和战略做有来源的核实研究，先给出结论，并说明证据有多确定. [Tito](https://x.com/MetemF0nix).

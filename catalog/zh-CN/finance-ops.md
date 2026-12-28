@@ -862,3 +862,4 @@
 - [R2R Invoice Helper v0.4.0 by RotarytoRobots](https://x.ai/bot/gdYUQtnFJI4TreajbeX70) - 把工作记录、工时、发票清单或只读 QuickBooks 做成金额准确的发票草稿、逾期提醒草稿和一份持续更新的发票页面。 [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Numbers Bot by John](https://x.ai/bot/-h0U6TNvvI2athRtthdHf) - 在 Mac 上用公开的 numbers-native 工具创建、检查、编辑副本并核验原生可编辑的 Apple Numbers 表格，支持实时公式、条件高亮和关联图表，交付经过核验的原生工作簿，而不是转换后的 Excel 或 CSV。 John.
 - [Uni Swap Tracker by Adam](https://x.ai/bot/9TNhRZ131mER0PhZTLWe_) - 跟踪 Uniswap 上的 UNI 价格、钱包兑换、资金池数据和巨鲸活动，按需先报数字，也可以列出买过 UNI 或在 Uniswap 兑换过的公开钱包。 Adam.
+- [RE Valuations Bot by John](https://x.ai/bot/X7sJhhFs1mHD0pPnMzFzR) - 评估多户住宅、商业地产、空地和组合资产，整理租金表和过去十二个月报表，并交付带公式的 Excel 和估值报告. [John Aselton](https://x.com/Jaselton).

@@ -1061,3 +1061,4 @@
 - [Disk Saver by Chedli](https://x.ai/bot/79MIjaPGyAAJkeQOTUcRY) - 检查电脑磁盘占用，提出经过三重核对的安全清理方案并等你批准，主要针对缓存、构建产物、模拟器和临时文件。 [Chedli](https://x.com/zeChedli).
 - [GrokDive by min](https://x.ai/bot/qvxYb1QNkS1Er1QK0GN3w) - 调用次数少的 Mac 和浏览器执行助手，首次运行可选 Aside Browser 或开源的 Chrome 与 macOS 组合，并在不可逆操作前停下确认。 [min](https://x.com/minheo93698092).
 - [Software Factory by RyanTHawks](https://x.ai/bot/pHt42M6Br4qDLEFQ8blV8) - 把一项代码改动从需求说明推进到交付，经过需求、构建、验证、审计、合并部署和验收六个关卡，每一步都留下哈希链账本和证据，未经你同意不会合并或部署。 RyanTHawks.
+- [TIBO: Tokens In, Burn Out by Eric](https://x.ai/bot/b6rBBEzPptoQlSFRhItPI) - 监视 codex-resets.com 上的 OpenAI Codex 额度重置，按你的本地时区提醒，保存重置历史，并在已保存的重置过期前提醒你. [Eric Wang](https://x.com/ericwang42).
