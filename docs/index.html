@@ -998,7 +998,10 @@
     loadFailed = false;
     applyI18n();
     try {
-      const res = await fetch('catalog-index.json', { cache: 'no-cache' });
+      // A stalled response (including its body) must eventually expose Retry.
+      // Older browsers keep their existing fetch behavior without timeout support.
+      const signal = globalThis.AbortSignal?.timeout?.(120_000);
+      const res = await fetch('catalog-index.json', { cache: 'no-cache', signal });
       if (!res.ok) throw new Error(String(res.status));
       const index = await res.json();
       // Check fields needed by sorting and card rendering, including later pages,
