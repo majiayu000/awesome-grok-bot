@@ -189950,6 +189950,27 @@
       "updated": "2026-12-28",
       "source": "https://x.com/ChrisVworld2/status/2137249771178041789",
       "shelf": "raw"
+    },
+    {
+      "slug": "downalert-alerts",
+      "name": "DownAlert Alerts",
+      "author": {
+        "name": "DownAlert",
+        "url": "https://downalert.ai"
+      },
+      "summary": "Alerts Grok Bot users to outages and recoveries across 71 services, and helps show if the AI model, MCP connector, or infrastructure is failing.",
+      "summary_zh": "向 Grok Bot 用户提醒 71 项服务的故障与恢复，并帮助判断是 AI 模型、MCP 连接器还是基础设施出现故障",
+      "import": "https://x.ai/bot/h19366w12BUEaJayM3Awa",
+      "category": "coding-shipping",
+      "tags": [
+        "monitoring",
+        "status",
+        "outages"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-28",
+      "shelf": "raw"
     }
   ]
 }

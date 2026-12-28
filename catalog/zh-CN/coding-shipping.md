@@ -1065,3 +1065,4 @@
 - [Repo Health by Benjamin](https://x.ai/bot/YIBEvEpKuNmhaClZzC6UD) - 查看 GitHub 通知邮件，巡查仓库里失败的 CI 和安全警报，修复并合并安全的小改动，并发送简短摘要. [Benjamin](https://x.com/BenCrow95406267).
 - [Stowaway by Nick](https://x.ai/bot/_7u3FNwSg0KDAzV04Xe0B) - 为多智能体团队审查用量、对话记录、例行任务和提示缓存，找出浪费的 token，并在不减少检查的前提下削减消耗. [Nick](https://x.com/DrNickAgentic).
 - [3D Printing by Josh](https://x.ai/bot/3_rlVcM311DoiXCUKSAOn) - 根据聊天、通话或卡尺照片设计可打印的三维零件，检查可打印性，并准备给切片软件使用的 STL 或 3MF 文件. [Josh](https://x.com/joshidell).
+- [DownAlert Alerts](https://x.ai/bot/h19366w12BUEaJayM3Awa) - 向 Grok Bot 用户提醒 71 项服务的故障与恢复，并帮助判断是 AI 模型、MCP 连接器还是基础设施出现故障. [DownAlert](https://downalert.ai).
