@@ -117,3 +117,33 @@ test("an example's fake boundary cannot hide mixed content from preflight", (t) 
   assert.match(result.stderr, /mixed content/);
   assert.deepEqual(f.snapshot(), before);
 });
+
+test("migrate CRLF sections without changing the surrounding line endings", (t) => {
+  const crlf = (s) => s.replaceAll("\n", "\r\n");
+  const source = crlf(inline);
+  const f = fixture(t, source);
+  // Also preserve an untouched LF paragraph in an otherwise CRLF checkout.
+  f.put("README.md", "Preface\n\n" + source);
+  const result = f.run();
+  assert.equal(result.status, 0, result.stderr);
+  for (const [name, target, prefix, link] of [
+    ["README.md", en, "Preface\n\n", `Full list (2 shares): [${en}](${en})`],
+    ["README.zh-CN.md", zh, "", `完整列表（2 条）：[${zh}](${zh})`],
+  ]) {
+    assert.equal(f.read(name), prefix + crlf(inline.replace(rows.join("\n"), link)));
+    assert.ok(f.read(target).includes(rows.join("\n").replaceAll("](templates/", "](../../templates/")));
+    assert.ok(!f.read(target).includes("\r"), "generated catalogs use consistent LF");
+  }
+  const before = f.snapshot();
+  assert.equal(f.run().status, 0);
+  assert.deepEqual(f.snapshot(), before);
+});
+
+test("an incomplete CRLF translation blocks the LF migration before writes", (t) => {
+  const f = fixture(t, inline.replace(rows[1], "").replaceAll("\n", "\r\n"));
+  const before = f.snapshot();
+  const result = f.run();
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /complete set/);
+  assert.deepEqual(f.snapshot(), before);
+});

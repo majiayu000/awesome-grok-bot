@@ -24,12 +24,13 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const out = [];
   for (let i = 0; i < lines.length; i++) {
     out.push(lines[i]);
-    const category = visible[i] && headings.get(lines[i]);
+    const category = headings.get(visible[i]);
     if (!category) continue;
     let j = i + 1;
     while (j < lines.length && !visible[j].startsWith("## ")) j++;
     const body = lines.slice(i + 1, j);
-    const entries = body.filter((_, offset) => visible[i + 1 + offset].startsWith("- ["));
+    const entries = body.filter((_, offset) => visible[i + 1 + offset].startsWith("- ["))
+      .map((line) => line.replace(/\r$/, ""));
     if (entries.length === 0) continue; // no visible inline list
     const heading = CATEGORY_META[category].heading;
     const label = `${readmeName}: ${heading}`;
@@ -49,7 +50,9 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
     const back = zh ? "返回 [README](../../README.zh-CN.md)" : "Back to [README](../../README.md)";
     files.set(rel, `# ${heading}\n\n${back}\n\n${entries.join("\n").replaceAll("](templates/", "](../../templates/")}\n`);
     const link = catalogLinkLine(category, readmeName, members.length);
-    out.push("", link, "");
+    // Retain the source heading’s line ending without normalizing untouched text.
+    const cr = lines[i].endsWith("\r") ? "\r" : "";
+    out.push(cr, link + cr, cr);
     i = j - 1;
   }
   const updated = out.join("\n");
