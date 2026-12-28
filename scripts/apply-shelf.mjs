@@ -61,7 +61,7 @@ function importId(url) {
 }
 
 function nameKey(name) {
-  return String(name).trim().toLowerCase().replace(/\s+/g, " ");
+  return String(name).normalize("NFC").trim().toLowerCase().replace(/\s+/g, " ");
 }
 
 function escapeMarkdownLinkLabel(label) {
