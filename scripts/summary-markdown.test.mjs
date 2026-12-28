@@ -87,6 +87,18 @@ test("lint accepts literal summaries with links, HTML, backticks, backslashes an
   assert.ok(result.stdout.includes(`OK ${f.catalog.entries.length} entries`));
 });
 
+test("lint rejects undeclared fields even when their names are inherited by ordinary objects", (t) => {
+  const f = fixture(t);
+  for (const [object, path] of [[f.entry, f.entry.slug], [f.entry.author, `${f.entry.slug}.author`]]) {
+    object.valueOf = "extra metadata";
+    writeFileSync(join(f.dir, "catalog.json"), JSON.stringify(f.catalog));
+    const result = f.run("lint.mjs");
+    assert.equal(result.status, 1, result.stdout);
+    assert.ok(result.stderr.includes(`${path}: unexpected valueOf`), result.stderr);
+    delete object.valueOf;
+  }
+});
+
 test("lint counts summary limits in Unicode code points in both languages", (t) => {
   const f = fixture(t);
   const en = "a".repeat(158) + "🙂.";
