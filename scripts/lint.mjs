@@ -59,15 +59,15 @@ function validateSchema(value, schema, label) {
   }
   if (actualType === "object") {
     for (const key of schema.required || []) {
-      if (!(key in value)) fail(`${label}: missing ${key}`);
+      if (!Object.hasOwn(value, key)) fail(`${label}: missing ${key}`);
     }
     if (schema.additionalProperties === false) {
       for (const key of Object.keys(value)) {
-        if (!(key in (schema.properties || {}))) fail(`${label}: unexpected ${key}`);
+        if (!Object.hasOwn(schema.properties || {}, key)) fail(`${label}: unexpected ${key}`);
       }
     }
     for (const [key, child] of Object.entries(schema.properties || {})) {
-      if (key in value) validateSchema(value[key], child, `${label}.${key}`);
+      if (Object.hasOwn(value, key)) validateSchema(value[key], child, `${label}.${key}`);
     }
   }
 }
