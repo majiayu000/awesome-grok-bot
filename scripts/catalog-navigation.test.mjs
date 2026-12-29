@@ -13,7 +13,7 @@ function checkNavigation(markdown, path, readme, neighbors) {
   const [title, nav = ""] = header.filter((line) => line.trim());
   assert.match(title ?? "", /^# /, path);
   assert.ok(nav.startsWith(readme === "README.md" ? "Back to [README](" : "返回 [README]("), path);
-  const links = Array.from(nav.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g), (match) => match.slice(1));
+  const links = Array.from(nav.matchAll(/(?<!!)\[([^\]]+)\]\(([^)]+)\)/g), (match) => match.slice(1));
   assert.deepEqual(links, [
     ["README", `../../${readme}`],
     ...neighbors.map((name) => [name, name]),
@@ -29,6 +29,16 @@ test("each catalog volume links back to its language and to adjacent parts", () 
         checkNavigation(readFileSync(new URL("../" + path, import.meta.url), "utf8"), path, readme, neighbors);
       }
     }
+  }
+});
+
+test("a next-volume image cannot stand in for the navigation link", () => {
+  const next = "personal-admin-2.md";
+  const link = `[${next}](${next})`;
+  for (const [readme, back] of [["README.md", "Back to"], ["README.zh-CN.md", "返回"]]) {
+    const header = `# Part 1\n\n${back} [README](../../${readme}) · `;
+    checkNavigation(header + link, "part-1.md", readme, [next]);
+    assert.throws(() => checkNavigation(header + "!" + link, "part-1.md", readme, [next]), { code: "ERR_ASSERTION" });
   }
 });
 
