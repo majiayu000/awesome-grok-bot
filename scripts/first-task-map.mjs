@@ -45,7 +45,7 @@ function guideRows(markdown, heading, known) {
     if (cells.length !== 4 || cells[0] || !cells[2] || !cells[3]) {
       throw new Error(`Malformed task row: ${heading}`);
     }
-    const url = cells[1].match(/^\[[^\]]+\]\((https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+)\)$/)?.[1];
+    const url = cells[1].match(/^\[(?:\\[^\r\n]|[^\[\]\\\r\n])+\]\((https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+)\)$/)?.[1];
     if (!url || !known.has(url) || byShare.has(url)) throw new Error(`Invalid or duplicate share: ${heading}`);
     byShare.set(url, byShare.size + 1);
   }
