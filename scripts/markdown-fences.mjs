@@ -1,8 +1,14 @@
-// Blank out fenced examples and block HTML comments without shifting source line numbers.
+// Keep examples, HTML literal blocks and block comments out of navigable Markdown.
 export function outsideFenceLines(markdown) {
   let fence = "";
   let comment = false;
+  let rawHtml = false;
   return markdown.replaceAll("\r\n", "\n").split("\n").map((line) => {
+    // CommonMark type-1 HTML blocks take precedence over Markdown inside them.
+    if (rawHtml || (!fence && !comment && /^ {0,3}<(?:pre|script|style|textarea)(?=[ \t>]|$)/i.test(line))) {
+      rawHtml = !/<\/(?:pre|script|style|textarea)>/i.test(line);
+      return "";
+    }
     if (comment || (!fence && /^ {0,3}<!--/.test(line))) {
       comment = !line.includes("-->");
       return "";
