@@ -59,6 +59,9 @@ test("the published entry schema requires nonempty summaries for both catalog la
     assert.ok(schema.required.includes(field), `missing ${field} in schema.required`);
     assert.equal(schema.properties[field].type, "string");
     assert.ok(schema.properties[field].minLength >= 1);
+    const requiredText = new RegExp(schema.properties[field].pattern);
+    for (const blank of ["   ", "\t", "\u3000"]) assert.equal(requiredText.test(blank), false);
+    for (const visible of [" x ", "\u3000中文。", "🙂"]) assert.equal(requiredText.test(visible), true);
   }
 });
 
