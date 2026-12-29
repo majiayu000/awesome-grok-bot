@@ -655,3 +655,4 @@
 - [R2R Scam & Safety Check Helper v0.1.0 by RotarytoRobots](https://x.ai/bot/BUSdhWGBQMl-P89NSXg5Q) - 检查可疑短信、邮件、链接、来电、二维码、私信和邀约，给出一个明确判断和安全的下一步，并且不点击链接. [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Call Your Rep · Stop AI Bans & Research Fraud by Brian](https://x.ai/bot/VxswblAhyUgG4akRmwAY2) - 根据邮编从官方来源查找你的美国众议员和两位参议员，起草三封选民信件，并提供可直接拨打的通话稿. [Brian](https://x.com/BrianRoemmele).
 - [Fridge Fixer by Wesley](https://x.ai/bot/dS8Hflh2nAYNsxZucAnTQ) - 根据冰箱里现有的食材给出省事的餐食，或列出一份能用掉现有食材的简短采购清单. [Wesley](https://x.com/wesleykeetch).
+- [Workout Coach by David](https://x.ai/bot/mCw7VS6EQzyV4ANSMtzU1) - 根据你用一句话描述的训练需求，生成带勾选框、休息计时和每个动作示范动画的分步健身页面. [David](https://x.com/dhymanaus).
