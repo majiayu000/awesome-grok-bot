@@ -27,7 +27,7 @@
     "name": {
       "type": "string",
       "minLength": 1,
-      "pattern": "^[^\\[\\]<>]+$"
+      "pattern": "^(?=\\s*\\S)[^\\[\\]<>]+$"
     },
     "author": {
       "type": "object",
@@ -39,7 +39,7 @@
         "name": {
           "type": "string",
           "minLength": 1,
-          "pattern": "^[^\\[\\]<>]+$"
+          "pattern": "^(?=\\s*\\S)[^\\[\\]<>]+$"
         },
         "github": {
           "type": "string"

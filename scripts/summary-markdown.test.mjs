@@ -389,3 +389,19 @@ test("README catalog navigation and counts must appear outside fenced examples",
     writeFileSync(path, source);
   }
 });
+
+test("lint rejects whitespace-only bot and author names at the source field", (t) => {
+  const f = fixture(t);
+  for (const [object, field, blank] of [
+    [f.entry, "name", "   "],
+    [f.entry.author, "author.name", "\u3000"],
+  ]) {
+    const original = object.name;
+    object.name = blank;
+    writeFileSync(join(f.dir, "catalog.json"), JSON.stringify(f.catalog));
+    const result = f.run("lint.mjs");
+    assert.equal(result.status, 1, result.stdout);
+    assert.ok(result.stderr.includes(`${f.entry.slug}.${field}: bad format`), result.stderr);
+    object.name = original;
+  }
+});
