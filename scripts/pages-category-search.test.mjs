@@ -6,7 +6,7 @@ import { runInNewContext } from "node:vm";
 // Exercise the page's own filter with the complete label lookup used by both locales.
 const page = readFileSync(new URL("../docs/index.html", import.meta.url), "utf8");
 const script = page.slice(page.lastIndexOf("<script>"));
-const start = script.indexOf("function filterEntries()");
+const start = script.indexOf("const I18N =");
 const end = script.indexOf("function shelfRank(");
 assert.ok(start >= 0 && end > start);
 const entries = [
@@ -16,11 +16,10 @@ const entries = [
   { slug: "planner", name: "Planner", category: "personal-admin", shelf: "featured" },
 ];
 
-function search(q, category = "", shelf = "") {
-  const labels = new Map([["inbox & calendar", "inbox-calendar"], ["personal admin", "personal-admin"]]);
+function search(q, category = "", shelf = "", language = "en") {
   const fields = { q: { value: q }, category: { value: category }, shelf: { value: shelf } };
-  const matches = runInNewContext(script.slice(start, end) + "\nfilterEntries()", {
-    entries, STATUS_BY_LABEL: new Map(), SHELF_BY_LABEL: new Map(), CATEGORY_BY_LABEL: labels, $: (id) => fields[id],
+  const matches = runInNewContext(script.slice(start, end) + "\nentries = input; filterEntries()", {
+    input: entries, navigator: { language }, document: { getElementById: (id) => fields[id] },
   });
   assert.equal(fields.category.value, category);
   assert.equal(fields.shelf.value, shelf);
@@ -41,4 +40,14 @@ test("category label queries respect the current category and shelf", () => {
   assert.deepEqual(search("Inbox & calendar", "", "featured"), ["notes"]);
   assert.deepEqual(search("Inbox & calendar", "personal-admin"), ["other"]);
   assert.deepEqual(search("Personal admin", "inbox-calendar"), []);
+});
+
+test("labels from either language find their category regardless of the UI language", () => {
+  for (const language of ["en", "zh-CN"]) {
+    assert.deepEqual(search("收件箱与日历", "", "", language), ["agenda", "notes"]);
+    assert.deepEqual(search("Inbox & calendar", "", "", language), ["agenda", "notes", "other"]);
+    assert.deepEqual(search("个人事务", "", "featured", language), ["planner"]);
+    assert.deepEqual(search("收件箱与日历", "personal-admin", "", language), []);
+    assert.deepEqual(search("全部分类", "", "", language), []);
+  }
 });
