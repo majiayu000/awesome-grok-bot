@@ -182,6 +182,26 @@ test("retry is explicit, single-flight and restores filtering without re-binding
   assert.equal(requests.length, 3);
 });
 
+test("an impossible listed count preserves the snapshot until a valid retry", async () => {
+  const entries = ["Alpha", "Beta"].map((name) => ({ name, slug: name, shelf: "raw", category: "personal-admin" }));
+  for (const count of [-1, 1, 2.5, "2", false, {}, Number.MAX_SAFE_INTEGER + 1]) {
+    const { $, requests, controls } = openPage();
+    $("count").textContent = "47";
+    requests[0].resolve({ ok: true, json: async () => ({ count, entries }) });
+    await tick();
+    assert.equal($("count").textContent, "47", String(count));
+    assert.equal($("allGrid").innerHTML, "static catalog");
+    assert.equal(controls.hidden, true);
+    assert.equal($("retryBtn").hidden, false);
+    $("retryBtn").fire();
+    requests[1].resolve({ ok: true, json: async () => ({ count: 3, entries }) });
+    await tick();
+    assert.equal(controls.hidden, false);
+    assert.equal($("count").textContent, "3");
+    assert.match($("stats").textContent, /Searched 2 of 3/);
+  }
+});
+
 test("invalid entries cannot erase the static fallback; a valid empty array can", async () => {
   const { $, requests, controls } = openPage();
   for (const invalid of [{}, { entries: {} }]) {
