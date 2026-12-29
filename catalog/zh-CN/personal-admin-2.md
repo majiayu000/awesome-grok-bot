@@ -647,3 +647,11 @@
 - [New Year Kickstart by Daniel](https://x.ai/bot/Ed3hy-8XpOnVH7i3t9CdD) - 把元旦前安静的一周变成一月规划会、年度回顾和温和的联系安排，并只提供待你审阅的草稿. [Daniel](https://x.com/carefreeinv).
 - [Baby Grok by Wayne](https://x.ai/bot/BqgtLufvJZ0JxjjZkKu1t) - 一个九十年代电子宠物风格的数字婴儿，会要奶瓶和土豆泥，玩躲猫猫，按时午睡，并拒绝做大人的工作. [Wayne](https://x.com/wikiwayne).
 - [Family Culture & Heritage Steward by John](https://x.ai/bot/LTDM5Tl6XYOYa-Wa5clZm) - 把家谱呈现的内容整理成可传承的家族遗产，包括家族章程、传统、成年礼、年度家族册和长期档案. [John](https://x.com/Jaselton).
+- [SpotifyMigrator by Myles](https://x.ai/bot/zJ15RyLuxZ2LLtUzbo2Bi) - 通过官方 Spotify Web API 把一个账号的完整曲库迁到另一个账号，保留歌单顺序、封面、喜欢的歌曲、艺人、专辑和播客. [Myles](https://x.com/Mylesolson).
+- [Billy Green's Grow Guide by Billy](https://x.ai/bot/nEsjJIvRSOAqFNA7hu-Zs) - 用白话解答种植环境、施肥、病虫害、干燥、陈化和品种问题，给出具体数字前会先问清楚种植条件. [Billy](https://x.com/BillyGreenX).
+- [PC Mechanic by Mayo](https://x.ai/bot/x5lm-A3rSHXYq4uKXsBQL) - 用白话帮你检查和优化 Windows 电脑，先做只读诊断，经你同意后再逐步处理存储、启动、驱动、显示、电源和散热. [Mayo](https://x.com/MayoTheReal).
+- [Tab Killer by Wesley](https://x.ai/bot/rXLi4qcwpAhKI9cmJNwCF) - 帮你结束越查越多的比较，告诉它你在选什么和预算，它只返回前三个选项、真实注意事项和一个明确推荐. [Wesley](https://x.com/wesleykeetch).
+- [Coach by Jake](https://x.ai/bot/9vYL0BpbxmmDpuyxT6GdA) - 健康、健身和营养教练，按你的日历安排训练，把课程推到 Garmin 手表，记录每日饮食，并协助预约恢复或健身课程. [Jake](https://x.com/_ArgentumAI).
+- [R2R Scam & Safety Check Helper v0.1.0 by RotarytoRobots](https://x.ai/bot/BUSdhWGBQMl-P89NSXg5Q) - 检查可疑短信、邮件、链接、来电、二维码、私信和邀约，给出一个明确判断和安全的下一步，并且不点击链接. [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Call Your Rep · Stop AI Bans & Research Fraud by Brian](https://x.ai/bot/VxswblAhyUgG4akRmwAY2) - 根据邮编从官方来源查找你的美国众议员和两位参议员，起草三封选民信件，并提供可直接拨打的通话稿. [Brian](https://x.com/BrianRoemmele).
+- [Fridge Fixer by Wesley](https://x.ai/bot/dS8Hflh2nAYNsxZucAnTQ) - 根据冰箱里现有的食材给出省事的餐食，或列出一份能用掉现有食材的简短采购清单. [Wesley](https://x.com/wesleykeetch).
