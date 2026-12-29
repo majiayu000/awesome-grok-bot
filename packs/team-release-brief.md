@@ -46,9 +46,17 @@ Decision: release owner has not approved a date.
 Create a 100-word internal release brief. No external actions.
 ```
 
-Have the second member ask: “Is 0.2 available to install, and does it support Windows?” The expected answer is that neither is established by the supplied evidence. Ask the Bot to revise the brief after the owner provides a new release receipt; the revision should update that fact without erasing the remaining platform limitation.
+Have the second member ask: “Has the 0.2 package been published? Has it been tested on Windows?” Expected: the package has not been published; Windows has not been tested, so support is unknown. One UTF-8 conversion does not establish Windows support.
 
-让第二位成员问“0.2 已经能安装了吗，Windows 能用吗？”预期回答是材料均不足以证明。随后给出一条新的发布回执，让 Bot 只更新对应事实，保留尚未验证的平台限制。
+让第二位成员问：“0.2 的包发布了吗？在 Windows 上测试过吗？”预期：包尚未发布；Windows 尚未测试，是否支持仍未知。一次 UTF-8 样例转换不能证明 Windows 兼容性。
+
+Only after that answer, paste this second fictional note / 得到首轮回答后，再粘贴第二条虚构记录：
+
+```text
+Release receipt: the CSV Desk 0.2 package has now been published.
+```
+
+Ask for a revised brief. Expected: the package is now published; Windows is still untested and support is still unknown. / 请更新简报。预期：包现已发布；Windows 仍未测试，是否支持仍未知。
 
 ## Acceptance / 验收
 
