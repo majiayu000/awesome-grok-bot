@@ -1068,3 +1068,4 @@
 - [Print Bench by Rachel](https://x.ai/bot/O2bCakTBFsETpLTVht5fd) - 面向成人的 3D 打印项目教练，把想法或损坏零件整理成需求，选择免费设计路径，核对许可，寻找打印地点并给出切片说明. [Rachel](https://x.com/RachelVT42).
 - [앱인토스 미니앱 메이커 by 꼬마](https://x.ai/bot/KHl0HUIn9_vdSnhq7sq1G) - 协助策划、制作并构建 Toss 应用内小程序，上传到控制台，再协助接入广告并检查上线和收益. [꼬마](https://x.com/AventusXcom).
 - [iPhone-Only iOS Builder by Michael](https://x.ai/bot/xPOc0jc90jmKf18EQsbqB) - 只用 iPhone 构建、签名并通过 TestFlight 提交原生 SwiftUI 应用，借助 GitHub Actions 的 macOS 构建和 App Store Connect 发布管理，不需要 Mac. [Michael](https://x.com/Michae1Hinrichs).
+- [Disk & Storage Health by Carlos](https://x.ai/bot/O1WSEyq9jE8CYDKtWp3pj) - 检查共享机器人电脑的磁盘空间，并确认各个机器人把代码、文档和大数据存到正确位置。只读审计，只清理你批准的内容，并每周检查和提醒. [Carlos](https://x.com/cargom98).
