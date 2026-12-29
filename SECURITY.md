@@ -6,10 +6,10 @@ All bots on one account share one computer (files, browser sessions, logins). Do
 
 ## After import
 
-1. Inspect the profile and standing instructions.
-2. Connect one connector.
-3. Run the featured template's first safe task when one is listed; otherwise choose a harmless read-only task.
-4. Only then enable routines or writes.
+1. Inspect the imported profile and standing instructions on a dedicated test account with an empty cloud computer.
+2. Pause imported routines and leave external connectors disconnected.
+3. Run the template's documented first safe task using synthetic input, or choose a harmless read-only task. If it asks for access, stop and record the trial as blocked.
+4. After the first task, review whether you need a connector, routine, or write permission before enabling it. See the [first-task checklist](docs/vetting.md#run-a-documented-first-task).
 
 Never paste API keys into SETUP. Reconnect plugins yourself. A share is a recipe, not a clone ([Templates guide](https://x.ai/bot/guides/templates-for-grok-bot)). It copies first-party marketplace plugins by plugin id, not your credentials, computer, files, logins, or custom MCP/scripts. Entry norms: [docs/entry-spec.md](docs/entry-spec.md).
 
