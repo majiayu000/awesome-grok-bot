@@ -1011,6 +1011,10 @@
         (entry.tags === undefined || (Array.isArray(entry.tags) &&
           entry.tags.every((tag) => typeof tag === 'string')))
       )) throw new Error('Invalid catalog entries');
+      // A supplied total cannot be smaller than the rows it claims to cover.
+      if (index.count != null && (!Number.isSafeInteger(index.count) || index.count < index.entries.length)) {
+        throw new Error('Invalid catalog count');
+      }
       data = index;
       entries = data.entries;
       document.querySelector('.controls').hidden = false;
