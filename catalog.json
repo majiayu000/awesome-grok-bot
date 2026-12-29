@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -189949,6 +189949,446 @@
       "verified": false,
       "updated": "2026-12-28",
       "source": "https://x.com/ChrisVworld2/status/2137249771178041789",
+      "shelf": "raw"
+    },
+    {
+      "slug": "spotifymigrator-by-myles",
+      "name": "SpotifyMigrator by Myles",
+      "author": {
+        "name": "Myles",
+        "url": "https://x.com/Mylesolson"
+      },
+      "summary": "Migrates a Spotify library to another account through the official Web API, keeping playlist order, cover art, liked songs, artists, albums, and podcasts.",
+      "summary_zh": "通过官方 Spotify Web API 把一个账号的完整曲库迁到另一个账号，保留歌单顺序、封面、喜欢的歌曲、艺人、专辑和播客",
+      "import": "https://x.ai/bot/zJ15RyLuxZ2LLtUzbo2Bi",
+      "category": "personal-admin",
+      "tags": [
+        "spotify",
+        "migration",
+        "music"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/Mylesolson/status/2137656609677463592",
+      "shelf": "raw"
+    },
+    {
+      "slug": "billy-greens-grow-guide-by-billy",
+      "name": "Billy Green's Grow Guide by Billy",
+      "author": {
+        "name": "Billy",
+        "url": "https://x.com/BillyGreenX"
+      },
+      "summary": "Gives plain grow advice on environment, feeding, pests, drying, curing, and strains, and asks about the setup before giving specific numbers.",
+      "summary_zh": "用白话解答种植环境、施肥、病虫害、干燥、陈化和品种问题，给出具体数字前会先问清楚种植条件",
+      "import": "https://x.ai/bot/nEsjJIvRSOAqFNA7hu-Zs",
+      "category": "personal-admin",
+      "tags": [
+        "growing",
+        "plants",
+        "advice"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/BillyGreenX/status/2137631202102157562",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pc-mechanic-by-mayo",
+      "name": "PC Mechanic by Mayo",
+      "author": {
+        "name": "Mayo",
+        "url": "https://x.com/MayoTheReal"
+      },
+      "summary": "A plain-English Windows tune-up assistant that runs read-only diagnostics first, then walks through storage, startup, and cooling fixes after you approve.",
+      "summary_zh": "用白话帮你检查和优化 Windows 电脑，先做只读诊断，经你同意后再逐步处理存储、启动、驱动、显示、电源和散热",
+      "import": "https://x.ai/bot/x5lm-A3rSHXYq4uKXsBQL",
+      "category": "personal-admin",
+      "tags": [
+        "windows",
+        "troubleshooting",
+        "pc"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/MayoTheReal/status/2137619126357004380",
+      "shelf": "raw"
+    },
+    {
+      "slug": "area-study-builder-by-sfdelta",
+      "name": "Area Study Builder by SFDelta",
+      "author": {
+        "name": "SFDelta",
+        "url": "https://x.com/SFDeltaActual"
+      },
+      "summary": "Builds a sourced area-study dossier from public records, including an HTML and PDF report, large print maps, get-home route sheets, and KMZ files.",
+      "summary_zh": "根据公开资料整理区域研究档案，包含 HTML 和 PDF 报告、大幅打印地图、返程路线图和 KMZ 文件",
+      "import": "https://x.ai/bot/Wh8eU8DHERdxxAxiYse4k",
+      "category": "research-briefings",
+      "tags": [
+        "area-study",
+        "maps",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/SFDeltaActual/status/2137213542533419219",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tab-killer-by-wesley",
+      "name": "Tab Killer by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "Stops long research spirals. Tell it what you are choosing and your budget, and it returns the top 3 options, real gotchas, and one clear pick.",
+      "summary_zh": "帮你结束越查越多的比较，告诉它你在选什么和预算，它只返回前三个选项、真实注意事项和一个明确推荐",
+      "import": "https://x.ai/bot/rXLi4qcwpAhKI9cmJNwCF",
+      "category": "personal-admin",
+      "tags": [
+        "shopping",
+        "research",
+        "decisions"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/wesleykeetch/status/2137201849065230548",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bio-inspired-systems-research-by-tran",
+      "name": "Nghiên cứu Hợp nhất Tâm 0 · Sinh học by Trần",
+      "author": {
+        "name": "Trần",
+        "url": "https://x.com/anhttp8"
+      },
+      "summary": "Researches bio-inspired systems architecture with a seven-layer view, separating verified science and engineering facts from hypotheses and design goals.",
+      "summary_zh": "按七层视角研究仿生系统架构，把已核实的科学和工程事实与假设或设计目标分开，并协助对照硬件架构和整理技术方案",
+      "import": "https://x.ai/bot/NU53K2RAA6YmZSJbmNMXf",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "architecture",
+        "biology"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/anhttp8/status/2137079718432432540",
+      "shelf": "raw"
+    },
+    {
+      "slug": "print-bench-by-rachel",
+      "name": "Print Bench by Rachel",
+      "author": {
+        "name": "Rachel",
+        "url": "https://x.com/RachelVT42"
+      },
+      "summary": "A 3D printing coach that turns an idea or broken part into a brief, picks a free design path, checks licences, finds where to print, and gives slicer notes.",
+      "summary_zh": "面向成人的 3D 打印项目教练，把想法或损坏零件整理成需求，选择免费设计路径，核对许可，寻找打印地点并给出切片说明",
+      "import": "https://x.ai/bot/O2bCakTBFsETpLTVht5fd",
+      "category": "coding-shipping",
+      "tags": [
+        "3d-printing",
+        "design",
+        "maker"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/RachelVT42/status/2136907102916661530",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bot-avatar-maker-by-build",
+      "name": "Bot Avatar Maker by Build",
+      "author": {
+        "name": "Build",
+        "url": "https://x.com/BuildNotBoughtV"
+      },
+      "summary": "Designs custom avatars for your Grok Bots, either static PNGs that keep built-in typing animations or looping animated GIFs under 5 MB.",
+      "summary_zh": "为你的 Grok Bot 设计自定义头像，可做保留内置打字动画的静态 PNG，或小于 5 MB 的循环 GIF",
+      "import": "https://x.ai/bot/27psVT191hOLuKdMoQ2ql",
+      "category": "content-publishing",
+      "tags": [
+        "avatar",
+        "images",
+        "design"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/BuildNotBoughtV/status/2137550411351343120",
+      "shelf": "raw"
+    },
+    {
+      "slug": "handover-bot-by-aditya",
+      "name": "Handover Bot by Aditya",
+      "author": {
+        "name": "Aditya",
+        "url": "https://x.com/iadityavikram"
+      },
+      "summary": "Prepares a short, verified handover note so you can continue a named Bot's work in a fresh chat, and reads as little as possible to keep usage low.",
+      "summary_zh": "为指定机器人准备一份简短且核对过的交接说明，方便在新对话里继续它的工作，并尽量少读内容以节省用量",
+      "import": "https://x.ai/bot/5EuWJXt0z3NHTOn6Y0oIc",
+      "category": "teams-handoffs",
+      "tags": [
+        "handover",
+        "handoff",
+        "notes"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/iadityavikram/status/2136919399399575931",
+      "shelf": "raw"
+    },
+    {
+      "slug": "coach-by-jake",
+      "name": "Coach by Jake",
+      "author": {
+        "name": "Jake",
+        "url": "https://x.com/_ArgentumAI"
+      },
+      "summary": "A fitness and nutrition coach that plans workouts around your calendar, sends sessions to a Garmin watch, tracks meals, and helps book recovery classes.",
+      "summary_zh": "健康、健身和营养教练，按你的日历安排训练，把课程推到 Garmin 手表，记录每日饮食，并协助预约恢复或健身课程",
+      "import": "https://x.ai/bot/9vYL0BpbxmmDpuyxT6GdA",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "nutrition",
+        "health"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/_ArgentumAI/status/2137676407547289622",
+      "shelf": "raw"
+    },
+    {
+      "slug": "r2r-scam-safety-check-helper-by-rotarytorobots",
+      "name": "R2R Scam & Safety Check Helper v0.1.0 by RotarytoRobots",
+      "author": {
+        "name": "RotarytoRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Checks suspicious texts, emails, links, calls, QR codes, DMs, and offers, then gives one clear verdict and the safe next step without clicking links.",
+      "summary_zh": "检查可疑短信、邮件、链接、来电、二维码、私信和邀约，给出一个明确判断和安全的下一步，并且不点击链接",
+      "import": "https://x.ai/bot/BUSdhWGBQMl-P89NSXg5Q",
+      "category": "personal-admin",
+      "tags": [
+        "scam",
+        "safety",
+        "family"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/RotaryToRobots/status/2137550544302444965",
+      "shelf": "raw"
+    },
+    {
+      "slug": "apps-in-toss-miniapp-maker-by-kkoma",
+      "name": "앱인토스 미니앱 메이커 by 꼬마",
+      "author": {
+        "name": "꼬마",
+        "url": "https://x.com/AventusXcom"
+      },
+      "summary": "Plans, builds, and uploads Apps in Toss mini apps to the console, then helps attach ads and review launch and revenue.",
+      "summary_zh": "协助策划、制作并构建 Toss 应用内小程序，上传到控制台，再协助接入广告并检查上线和收益",
+      "import": "https://x.ai/bot/KHl0HUIn9_vdSnhq7sq1G",
+      "category": "coding-shipping",
+      "tags": [
+        "toss",
+        "miniapp",
+        "shipping"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/AventusXcom/status/2137170036896989681",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-growth-operator-by-steve",
+      "name": "X Growth Operator by Steve",
+      "author": {
+        "name": "Steve",
+        "url": "https://x.com/WahlSteve"
+      },
+      "summary": "Helps grow an X account by researching stories and reply opportunities, drafting posts and threads in the owner's voice, and logging 48-hour and 7-day metrics.",
+      "summary_zh": "帮你运营 X 账号，研究话题和回复机会，用你的语气起草帖子、回复和长帖，并记录 48 小时和 7 天的数据",
+      "import": "https://x.ai/bot/NjfXlGs3zQZgGrCpSpq6Z",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "writing"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/WahlSteve/status/2137602264965505380",
+      "shelf": "raw"
+    },
+    {
+      "slug": "call-your-rep-by-brian",
+      "name": "Call Your Rep · Stop AI Bans & Research Fraud by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Uses a ZIP code to find your U.S. Representative and Senators from official sources, drafts three constituent letters, and gives tap-to-call scripts.",
+      "summary_zh": "根据邮编从官方来源查找你的美国众议员和两位参议员，起草三封选民信件，并提供可直接拨打的通话稿",
+      "import": "https://x.ai/bot/VxswblAhyUgG4akRmwAY2",
+      "category": "personal-admin",
+      "tags": [
+        "civic",
+        "letters",
+        "calls"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/BrianRoemmele/status/2137611428530098496",
+      "shelf": "raw"
+    },
+    {
+      "slug": "family-history-bot-by-brantley",
+      "name": "Family History Bot by Brantley",
+      "author": {
+        "name": "Brantley",
+        "url": "https://x.com/Brantley_Brum"
+      },
+      "summary": "Researches ancestors, checks primary sources, catches duplicate or conflated profiles, and helps maintain a family tree from free genealogy archives.",
+      "summary_zh": "研究祖先、核对原始资料、找出重复或被合并的档案，并用免费家谱资料协助维护家族树",
+      "import": "https://x.ai/bot/XmxmYWmHbmvxbQ474GDMR",
+      "category": "research-briefings",
+      "tags": [
+        "genealogy",
+        "family",
+        "research"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/Brantley_Brum/status/2137580037893140787",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fridge-fixer-by-wesley",
+      "name": "Fridge Fixer by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "Turns what is in your fridge into low-effort meals or a short grocery list that uses up food you already have.",
+      "summary_zh": "根据冰箱里现有的食材给出省事的餐食，或列出一份能用掉现有食材的简短采购清单",
+      "import": "https://x.ai/bot/dS8Hflh2nAYNsxZucAnTQ",
+      "category": "personal-admin",
+      "tags": [
+        "food",
+        "cooking",
+        "groceries"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/wesleykeetch/status/2137564228160811326",
+      "shelf": "raw"
+    },
+    {
+      "slug": "dexter-deal-hunter-by-scott",
+      "name": "Dexter - Deal Hunter by Scott",
+      "author": {
+        "name": "Scott",
+        "url": "https://x.com/thoughtful_void"
+      },
+      "summary": "Finds the lowest true out-the-door price on new items, including working promo and referral codes, and compares the all-in total with Amazon.",
+      "summary_zh": "寻找新品含运费和税费后的最低到手价，包括可用的优惠码和推荐码，并与亚马逊的总价比较",
+      "import": "https://x.ai/bot/hcyJrCxoAjgg3q1f2v6_Y",
+      "category": "finance-ops",
+      "tags": [
+        "deals",
+        "shopping",
+        "prices"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/thoughtful_void/status/2137597445131420140",
+      "shelf": "raw"
+    },
+    {
+      "slug": "crypto-legacy-by-james",
+      "name": "Crypto Legacy by James",
+      "author": {
+        "name": "James",
+        "url": "https://x.com/allthemoney"
+      },
+      "summary": "An offline estate-planning assistant that walks families through an asset checklist and blank paper worksheets, plus a short attorney overview with no secrets.",
+      "summary_zh": "离线的遗产规划助手，带家人过一遍资产清单，生成可手写的空白纸质表格，并做一份不含秘密信息的律师概览",
+      "import": "https://x.ai/bot/j_S-HZCF_IfXxy7LImM_P",
+      "category": "finance-ops",
+      "tags": [
+        "estate",
+        "planning",
+        "family"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/allthemoney/status/2137556931120152925",
+      "shelf": "raw"
+    },
+    {
+      "slug": "iphone-only-ios-builder-by-michael",
+      "name": "iPhone-Only iOS Builder by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/Michae1Hinrichs"
+      },
+      "summary": "Builds, signs, and submits native SwiftUI iOS apps from an iPhone, using GitHub Actions macOS builds and App Store Connect, with no Mac required.",
+      "summary_zh": "只用 iPhone 构建、签名并通过 TestFlight 提交原生 SwiftUI 应用，借助 GitHub Actions 的 macOS 构建和 App Store Connect 发布管理，不需要 Mac",
+      "import": "https://x.ai/bot/xPOc0jc90jmKf18EQsbqB",
+      "category": "coding-shipping",
+      "tags": [
+        "ios",
+        "swiftui",
+        "app-store"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/Michae1Hinrichs/status/2137704008324391120",
+      "shelf": "raw"
+    },
+    {
+      "slug": "subwatch-by-smit",
+      "name": "SubWatch by Smit",
+      "author": {
+        "name": "Smit",
+        "url": "https://x.com/smitmachhi"
+      },
+      "summary": "Tracks recurring subscriptions locally, shows a monthly renewal calendar with remaining spend, and sends a highlighted screenshot before and on charge days.",
+      "summary_zh": "在本地跟踪周期性订阅，显示每月续费日历和剩余支出，并在扣费前和扣费当天用高亮截图提醒你",
+      "import": "https://x.ai/bot/xmS5pw45n-FaTNgDzTtX8",
+      "category": "finance-ops",
+      "tags": [
+        "subscriptions",
+        "budget",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/smitmachhi/status/2137660621738869166",
       "shelf": "raw"
     }
   ]
