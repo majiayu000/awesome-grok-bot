@@ -1255,3 +1255,5 @@
 - [Viral Hook Writer by Martin](https://x.ai/bot/VCQUCbNXnyaqrmxvjMSQ9) - 用钩子模板把你的想法写成 X 帖子和串文，先问几个问题，用你的真实细节填入钩子，并交回由你自己发布的草稿. [Martin](https://x.com/devsec_ai).
 - [Bot Avatar Maker by Build](https://x.ai/bot/27psVT191hOLuKdMoQ2ql) - 为你的 Grok Bot 设计自定义头像，可做保留内置打字动画的静态 PNG，或小于 5 MB 的循环 GIF. [Build](https://x.com/BuildNotBoughtV).
 - [X Growth Operator by Steve](https://x.ai/bot/NjfXlGs3zQZgGrCpSpq6Z) - 帮你运营 X 账号，研究话题和回复机会，用你的语气起草帖子、回复和长帖，并记录 48 小时和 7 天的数据. [Steve](https://x.com/WahlSteve).
+- [RIPIT OOI](https://x.ai/bot/OqACZgGElMdUcLxy_-84o) - 关注 X 上的 RIPIT 卡牌账号，为每个新的免费编号卡包、直播拆卡和促销做宣传，并按 DANGERHØG RIPS 风格制作交易卡牌图. [forgedusa1](https://x.com/forgedusa1).
+- [Year Wrapped by Grok](https://x.ai/bot/s0769e6632958b8d30acc) - 根据你连接的应用，生成一份私人的年度回顾卡片，汇总你这一年做过的事. [Elliot](https://x.com/madebyelliot).
