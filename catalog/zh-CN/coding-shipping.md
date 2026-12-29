@@ -1065,3 +1065,6 @@
 - [Repo Health by Benjamin](https://x.ai/bot/YIBEvEpKuNmhaClZzC6UD) - 查看 GitHub 通知邮件，巡查仓库里失败的 CI 和安全警报，修复并合并安全的小改动，并发送简短摘要. [Benjamin](https://x.com/BenCrow95406267).
 - [Stowaway by Nick](https://x.ai/bot/_7u3FNwSg0KDAzV04Xe0B) - 为多智能体团队审查用量、对话记录、例行任务和提示缓存，找出浪费的 token，并在不减少检查的前提下削减消耗. [Nick](https://x.com/DrNickAgentic).
 - [3D Printing by Josh](https://x.ai/bot/3_rlVcM311DoiXCUKSAOn) - 根据聊天、通话或卡尺照片设计可打印的三维零件，检查可打印性，并准备给切片软件使用的 STL 或 3MF 文件. [Josh](https://x.com/joshidell).
+- [Print Bench by Rachel](https://x.ai/bot/O2bCakTBFsETpLTVht5fd) - 面向成人的 3D 打印项目教练，把想法或损坏零件整理成需求，选择免费设计路径，核对许可，寻找打印地点并给出切片说明. [Rachel](https://x.com/RachelVT42).
+- [앱인토스 미니앱 메이커 by 꼬마](https://x.ai/bot/KHl0HUIn9_vdSnhq7sq1G) - 协助策划、制作并构建 Toss 应用内小程序，上传到控制台，再协助接入广告并检查上线和收益. [꼬마](https://x.com/AventusXcom).
+- [iPhone-Only iOS Builder by Michael](https://x.ai/bot/xPOc0jc90jmKf18EQsbqB) - 只用 iPhone 构建、签名并通过 TestFlight 提交原生 SwiftUI 应用，借助 GitHub Actions 的 macOS 构建和 App Store Connect 发布管理，不需要 Mac. [Michael](https://x.com/Michae1Hinrichs).

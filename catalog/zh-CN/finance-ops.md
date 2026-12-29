@@ -863,3 +863,6 @@
 - [Numbers Bot by John](https://x.ai/bot/-h0U6TNvvI2athRtthdHf) - 在 Mac 上用公开的 numbers-native 工具创建、检查、编辑副本并核验原生可编辑的 Apple Numbers 表格，支持实时公式、条件高亮和关联图表，交付经过核验的原生工作簿，而不是转换后的 Excel 或 CSV。 John.
 - [Uni Swap Tracker by Adam](https://x.ai/bot/9TNhRZ131mER0PhZTLWe_) - 跟踪 Uniswap 上的 UNI 价格、钱包兑换、资金池数据和巨鲸活动，按需先报数字，也可以列出买过 UNI 或在 Uniswap 兑换过的公开钱包。 Adam.
 - [RE Valuations Bot by John](https://x.ai/bot/X7sJhhFs1mHD0pPnMzFzR) - 评估多户住宅、商业地产、空地和组合资产，整理租金表和过去十二个月报表，并交付带公式的 Excel 和估值报告. [John Aselton](https://x.com/Jaselton).
+- [Dexter - Deal Hunter by Scott](https://x.ai/bot/hcyJrCxoAjgg3q1f2v6_Y) - 寻找新品含运费和税费后的最低到手价，包括可用的优惠码和推荐码，并与亚马逊的总价比较. [Scott](https://x.com/thoughtful_void).
+- [Crypto Legacy by James](https://x.ai/bot/j_S-HZCF_IfXxy7LImM_P) - 离线的遗产规划助手，带家人过一遍资产清单，生成可手写的空白纸质表格，并做一份不含秘密信息的律师概览. [James](https://x.com/allthemoney).
+- [SubWatch by Smit](https://x.ai/bot/xmS5pw45n-FaTNgDzTtX8) - 在本地跟踪周期性订阅，显示每月续费日历和剩余支出，并在扣费前和扣费当天用高亮截图提醒你. [Smit](https://x.com/smitmachhi).
