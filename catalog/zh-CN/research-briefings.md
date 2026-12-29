@@ -1016,3 +1016,6 @@
 - [Delphi · Deep Research by Tito](https://x.ai/bot/xED2300qtmmP84y-sXSPU) - 对经济、地缘政治、AI、科技和战略做有来源的核实研究，先给出结论，并说明证据有多确定. [Tito](https://x.com/MetemF0nix).
 - [Pen’s News– Cuba Updates by Unapologetic](https://x.ai/bot/EDTvmVf66Er7vswZSVtE1) - 监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF. [Unapologetic](https://x.com/Conservativepen).
 - [WarBoys News– Cuba Updates by Enrique](https://x.ai/bot/9Wpazh5H-fZSKAx5GZ6_j) - 监测公开航班追踪、新闻和关于古巴的热门 X 帖子，核对说法是否属实，并给出易读更新和品牌 PDF. [Enrique](https://x.com/NobleOne).
+- [Area Study Builder by SFDelta](https://x.ai/bot/Wh8eU8DHERdxxAxiYse4k) - 根据公开资料整理区域研究档案，包含 HTML 和 PDF 报告、大幅打印地图、返程路线图和 KMZ 文件. [SFDelta](https://x.com/SFDeltaActual).
+- [Nghiên cứu Hợp nhất Tâm 0 · Sinh học by Trần](https://x.ai/bot/NU53K2RAA6YmZSJbmNMXf) - 按七层视角研究仿生系统架构，把已核实的科学和工程事实与假设或设计目标分开，并协助对照硬件架构和整理技术方案. [Trần](https://x.com/anhttp8).
+- [Family History Bot by Brantley](https://x.ai/bot/XmxmYWmHbmvxbQ474GDMR) - 研究祖先、核对原始资料、找出重复或被合并的档案，并用免费家谱资料协助维护家族树. [Brantley](https://x.com/Brantley_Brum).

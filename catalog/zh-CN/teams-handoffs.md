@@ -1010,3 +1010,4 @@
 - [OSHA Citation Response Desk (Beta) by Jimmy](https://x.ai/bot/sIf44MTLIaK3ZVVSvdmrR) - 帮助小雇主回应联邦 OSHA 传票，覆盖张贴、申诉期限、非正式会议准备和整改跟踪. [Jimmy](https://x.com/hacks_jimm53237).
 - [CHIEF — 6-Role Crew Front Door by LevelUpWorld](https://x.ai/bot/0RpE_YI09ziyUoi4jq-vg) - 作为六个角色 AI 团队的统一前门总管，负责分流请求，并执行核验、分诊、共享记忆和失败即停的工程流程. [LevelUpWorld](https://x.com/MarkYukhimets).
 - [Cozy Chibi Bot Office by Josh](https://x.ai/bot/erRXBf0UIWeHrYgPmnPfr) - 搭建并持续维护一个温馨的互动小人工位页面，展示你的 Grok Bot 队友工作状态，包含心情模式、点击聊天卡片和实时状态更新. [Josh](https://x.com/zandman).
+- [Handover Bot by Aditya](https://x.ai/bot/5EuWJXt0z3NHTOn6Y0oIc) - 为指定机器人准备一份简短且核对过的交接说明，方便在新对话里继续它的工作，并尽量少读内容以节省用量. [Aditya](https://x.com/iadityavikram).
