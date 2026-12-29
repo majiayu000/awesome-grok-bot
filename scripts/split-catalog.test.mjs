@@ -4,6 +4,7 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync,
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import { MAX_MARKDOWN_BYTES } from "./catalog-files.mjs";
 
 const category = "inbox-calendar";
 const entries = ["A", "B"].map((id) => ({ category, import: `https://x.ai/bot/${id}` }));
@@ -33,6 +34,34 @@ function fixture(t, chinese = inline) {
   }
   return { dir, put, read, run, snapshot };
 }
+
+test("check the final UTF-8 volume size before replacing either README", (t) => {
+  const shares = Array.from({ length: 2000 }, (_, i) => ({ category, import: "https://x.ai/bot/share-" + i }));
+  const line = (e, padding = "") => `- [Share](${e.import}) - 目录${padding}. [Notes](templates/example/).`;
+  const source = (list) => "## Inbox & calendar\n\n" + list.join("\n") + "\n";
+  const volume = (list) => "# Inbox & calendar\n\n返回 [README](../../README.zh-CN.md)\n\n" +
+    list.join("\n").replaceAll("](templates/", "](../../templates/") + "\n";
+  const short = shares.map((e) => line(e));
+  for (const extra of [0, 1]) {
+    const fill = MAX_MARKDOWN_BYTES + extra - Buffer.byteLength(volume(short));
+    const full = shares.map((e, i) => line(e, "a".repeat(Math.floor(fill / shares.length) + (i < fill % shares.length ? 1 : 0))));
+    assert.equal(Buffer.byteLength(volume(full)), MAX_MARKDOWN_BYTES + extra);
+    assert.ok(Buffer.byteLength(source(full)) < MAX_MARKDOWN_BYTES, "only the generated volume crosses the limit");
+    const f = fixture(t, source(full));
+    f.put("README.md", source(short));
+    f.put("catalog.json", JSON.stringify({ entries: shares }));
+    const before = f.snapshot();
+    const result = f.run();
+    if (!extra) {
+      assert.equal(result.status, 0, result.stderr);
+      assert.equal(f.read(zh), volume(full));
+    } else {
+      assert.equal(result.status, 1, "oversize translation must stop both migrations");
+      assert.ok(result.stderr.includes(zh + " would be " + (MAX_MARKDOWN_BYTES + 1) + " bytes"), result.stderr);
+      assert.deepEqual(f.snapshot(), before);
+    }
+  }
+});
 
 test("migrate complete lists once and leave linked sections untouched on rerun", (t) => {
   const f = fixture(t);

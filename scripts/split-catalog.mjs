@@ -6,7 +6,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { CATEGORY_META, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
+import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 import { outsideFenceLines } from "./markdown-fences.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -48,7 +48,10 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
       throw new Error(`${label}: expected the complete set of catalog shares`);
     }
     const back = zh ? "返回 [README](../../README.zh-CN.md)" : "Back to [README](../../README.md)";
-    files.set(rel, `# ${heading}\n\n${back}\n\n${entries.join("\n").replaceAll("](templates/", "](../../templates/")}\n`);
+    const content = `# ${heading}\n\n${back}\n\n${entries.join("\n").replaceAll("](templates/", "](../../templates/")}\n`;
+    const bytes = Buffer.byteLength(content);
+    if (bytes > MAX_MARKDOWN_BYTES) throw new Error(`${label}: ${rel} would be ${bytes} bytes (limit ${MAX_MARKDOWN_BYTES})`);
+    files.set(rel, content);
     const link = catalogLinkLine(category, readmeName, members.length);
     // Retain the source heading’s line ending without normalizing untouched text.
     const cr = lines[i].endsWith("\r") ? "\r" : "";
