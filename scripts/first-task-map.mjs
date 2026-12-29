@@ -20,7 +20,8 @@ function guideRows(markdown, heading, known) {
       current = boundary[1] === "##" && title === heading ? [] : null;
       if (current) sections.push(current);
     } else if (current) {
-      current.push(line);
+      // A pipe table can start with up to three spaces without becoming an indented code block.
+      current.push(line.replace(/^ {1,3}(?=\|)/, ""));
     }
   }
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);

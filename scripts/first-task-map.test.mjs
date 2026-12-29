@@ -193,3 +193,17 @@ test("a trailing pipe is optional on the task delimiter and data rows", () => {
     assert.throws(() => taskMap(entries, starters("a").replace("Read only |", end), checks("b")), /Malformed task row/);
   }
 });
+
+test("lightly indented guide tables and their final rows retain coverage", () => {
+  for (const count of [1, 2, 3]) {
+    const spaces = " ".repeat(count);
+    const all = (md) => md.replace(/^\|/gm, spaces + "|");
+    const last = (md) => md.replace("| [Example](https://x.ai/bot/b)", spaces + "| [Example](https://x.ai/bot/b)");
+    for (const indent of [all, last]) {
+      const rows = taskMap(entries, indent(starters("a", "b")), indent(checks("a", "b")));
+      assert.deepEqual(rows.slice(0, 2).map((r) => [r.starterRow, r.checkRow]), [[1, 1], [2, 2]]);
+    }
+  }
+  const code = (md) => md.replace(/^\|/gm, "    |");
+  assert.throws(() => taskMap(entries, code(starters("a")), checks("b")), /Expected a task table/);
+});
