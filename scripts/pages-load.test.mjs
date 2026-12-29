@@ -83,6 +83,42 @@ test("a match in the other language stays visible without duplicating ordinary r
   assert.equal(requests.length, 1);
 });
 
+for (const phase of ["headers", "body"]) {
+  test("a stalled catalog request (" + phase + ") exposes Retry without replacing the static catalog", async () => {
+    const deadlines = [];
+    const { $, controls, requests } = openPage("en", {
+      AbortSignal: { timeout(ms) {
+        const controller = new AbortController();
+        deadlines.push({ ms, controller });
+        return controller.signal;
+      } },
+    });
+    const first = requests[0];
+    let reject = first.reject;
+    if (phase === "body") {
+      first.resolve({ ok: true, json: () => new Promise((_, fail) => { reject = fail; }) });
+      await tick();
+    }
+    // Model Fetch rejecting the outstanding headers or body read on abort.
+    const signal = first.options.signal;
+    signal?.addEventListener("abort", () => reject(signal.reason), { once: true });
+    deadlines[0]?.controller.abort();
+    await tick();
+    assert.equal($("retryBtn").hidden, false, phase);
+    assert.equal(controls.hidden, true);
+    assert.equal($("allGrid").innerHTML, "static catalog");
+    assert.equal(deadlines[0].ms, 120_000);
+    $("retryBtn").fire();
+    $("retryBtn").fire();
+    assert.equal(requests.length, 2);
+    assert.notEqual(requests[1].options.signal, signal);
+    requests[1].resolve({ ok: true, json: async () => ({ count: 0, entries: [] }) });
+    await tick();
+    assert.equal(controls.hidden, false);
+    assert.equal($("retryBtn").hidden, true);
+  });
+}
+
 test("a failed request stays failed in both languages and preserves the static catalog", async () => {
   const { $, requests, controls } = openPage();
   requests[0].resolve({ ok: false, status: 503 });
