@@ -59,7 +59,7 @@ Do not submit unpublished bots. `import` must be a live share link. Do not inven
 
 ## shelf
 
-`shelf` is editorial navigation (`featured`, `solid`, `studio-door`, `aka`, `raw`). Submitters leave it `raw`. Maintainers re-run `node scripts/apply-shelf.mjs` after bulk ingest. Reachable is not the same as safe; `verified` stays separate.
+`shelf` is editorial navigation (`featured`, `solid`, `studio-door`, `aka`, `raw`). Submitters leave it `raw`. After bulk ingest, maintainers run `npm run refresh:shelves` to update shelf assignments, the Studio doors guide and its displayed count in both READMEs, the Featured first-task index, and the Pages snapshots. Review the resulting shelf changes before committing. Reachable is not the same as safe; `verified` stays separate.
 
 Skills can fail to travel (preview shows them, export ships `skills: []`).
 
