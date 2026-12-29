@@ -190390,6 +190390,159 @@
       "updated": "2026-12-29",
       "source": "https://x.com/smitmachhi/status/2137660621738869166",
       "shelf": "raw"
+    },
+    {
+      "slug": "ripit-ooi",
+      "name": "RIPIT OOI",
+      "author": {
+        "name": "forgedusa1",
+        "url": "https://x.com/forgedusa1"
+      },
+      "summary": "Watches a RIPIT card account on X, hypes each new free serial-numbered pack, live rip, and promo, and makes trading card art in the DANGERHØG RIPS style.",
+      "summary_zh": "关注 X 上的 RIPIT 卡牌账号，为每个新的免费编号卡包、直播拆卡和促销做宣传，并按 DANGERHØG RIPS 风格制作交易卡牌图",
+      "import": "https://x.ai/bot/OqACZgGElMdUcLxy_-84o",
+      "category": "content-publishing",
+      "tags": [
+        "cards",
+        "x",
+        "content"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/RIPITgrokme/status/2137730211580125638",
+      "shelf": "raw"
+    },
+    {
+      "slug": "disk-storage-health-by-carlos",
+      "name": "Disk & Storage Health by Carlos",
+      "author": {
+        "name": "Carlos",
+        "url": "https://x.com/cargom98"
+      },
+      "summary": "Audits disk space on the shared bot computer, checks that bots store code and large data in the right place, and cleans only what you approve.",
+      "summary_zh": "检查共享机器人电脑的磁盘空间，并确认各个机器人把代码、文档和大数据存到正确位置。只读审计，只清理你批准的内容，并每周检查和提醒",
+      "import": "https://x.ai/bot/O1WSEyq9jE8CYDKtWp3pj",
+      "category": "coding-shipping",
+      "tags": [
+        "disk",
+        "storage",
+        "ops"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/cargom98/status/2137742804122292527",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mispricing-scout",
+      "name": "Mispricing Scout",
+      "author": {
+        "name": "keyu",
+        "url": "https://x.com/konami_kk"
+      },
+      "summary": "Scans US stocks each weekday for special-situation mispricings and brings at most one sourced, skeptical pick a day. It never trades.",
+      "summary_zh": "每个工作日扫描美股中的特殊情形错价，例如并购套利、零股要约和被迫卖出，每天最多给出一个有来源且保持怀疑的候选，并且从不交易",
+      "import": "https://x.ai/bot/ZvYR93vnxhbHr_GLlOpmN",
+      "category": "research-briefings",
+      "tags": [
+        "stocks",
+        "research",
+        "special-situations"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/konami_kk/status/2137746415786893778",
+      "shelf": "raw"
+    },
+    {
+      "slug": "creatorbot-by-ismael",
+      "name": "CreatorBot by Ismael",
+      "author": {
+        "name": "Ismael",
+        "url": "https://x.com/xIsmaelRamirez"
+      },
+      "summary": "Designs and creates a custom Grok Bot in Spanish after exactly three questions, writes its persona, calls CreateAgent, and sets up a routine when one is needed.",
+      "summary_zh": "用西班牙语通过恰好三个问题设计和创建定制的 Grok Bot，写好人设并调用 CreateAgent，需要时再帮新机器人设置例程",
+      "import": "https://x.ai/bot/4tri0R_Qt_muZXM9ml5g6",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "spanish",
+        "setup"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/xIsmaelRamirez/status/2137787949710291150",
+      "shelf": "raw"
+    },
+    {
+      "slug": "year-wrapped-by-grok",
+      "name": "Year Wrapped by Grok",
+      "author": {
+        "name": "Elliot",
+        "url": "https://x.com/madebyelliot"
+      },
+      "summary": "Builds a private year-in-review deck of what you did this year from the apps you connect.",
+      "summary_zh": "根据你连接的应用，生成一份私人的年度回顾卡片，汇总你这一年做过的事",
+      "import": "https://x.ai/bot/s0769e6632958b8d30acc",
+      "category": "content-publishing",
+      "tags": [
+        "year-in-review",
+        "recap"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/madebyelliot/status/2137812428696260737",
+      "shelf": "raw"
+    },
+    {
+      "slug": "workout-coach-by-david",
+      "name": "Workout Coach by David",
+      "author": {
+        "name": "David",
+        "url": "https://x.com/dhymanaus"
+      },
+      "summary": "Turns a one-sentence workout request into a step-by-step gym page with tick boxes, a rest timer, and animated form guides for every move.",
+      "summary_zh": "根据你用一句话描述的训练需求，生成带勾选框、休息计时和每个动作示范动画的分步健身页面",
+      "import": "https://x.ai/bot/mCw7VS6EQzyV4ANSMtzU1",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "workout",
+        "gym"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/dhymanaus/status/2137812516214599858",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fellowship-tracker-by-marcello",
+      "name": "Fellowship tracker by Marcello",
+      "author": {
+        "name": "Marcello",
+        "url": "https://x.com/MathCat0000"
+      },
+      "summary": "Finds, scores, and tracks fellowships, mentorships, residencies, and grants, and puts only official deadlines on your calendar with alerts.",
+      "summary_zh": "按你的背景查找、评分并跟踪奖学金、带薪开源导师项目、驻留项目和资助，只把官方截止日期放进日历并及时提醒",
+      "import": "https://x.ai/bot/5KUReob-1vQsA--aOPbNn",
+      "category": "research-briefings",
+      "tags": [
+        "fellowships",
+        "grants",
+        "deadlines"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-29",
+      "source": "https://x.com/MathCat0000/status/2137820931259056156",
+      "shelf": "raw"
     }
   ]
 }
