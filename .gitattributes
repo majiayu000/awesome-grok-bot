@@ -9,3 +9,4 @@
 /docs/sitemap.xml text eol=lf
 /docs/*.txt text eol=lf
 /llms.txt text eol=lf
+/scripts/build-pages-index.mjs text eol=lf
