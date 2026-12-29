@@ -417,6 +417,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [OpenMausBot](https://github.com/milind-soni/OpenMausBot) - Open-source Grok Bot alternative with a virtual machine that bots can use.
 - [pi-box](https://github.com/ahmadaccino/pi-box) - Open-source Grok Bot-shaped personal agent. Pi harness, any container, skills-first plugins.
 - [LocalFleet](https://github.com/Varun-Patkar/LocalFleet) - Local-first bot team in a chat app. Per-bot desktop containers on a shared filesystem.
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat workspace connecting local Grok Build, Claude Code, Codex, and OpenCode agents into shared channels with mobile/web steering and zero per-seat fees ([GitHub](https://github.com/alookai/alook)).
 - [rakazo](https://github.com/elie222/rakazo) - Open-source alternative. Choose your own model and sandbox.
 - [guaca](https://github.com/madebywelch/guaca) - Another self-hosted take on persistent computer-use agents.
 - [OpenGrokBot](https://github.com/wolfqing/OpenGrokBot) - OpenClaw plus bring-your-own-model, assembled as a Bot stand-in.
