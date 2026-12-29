@@ -53,12 +53,14 @@
     "summary": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 160
+      "maxLength": 160,
+      "pattern": "\\S"
     },
     "summary_zh": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 160
+      "maxLength": 160,
+      "pattern": "\\S"
     },
     "job": {
       "type": "string",
