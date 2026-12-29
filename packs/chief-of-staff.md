@@ -9,7 +9,7 @@ One share cannot install this roster.
 | Seat | How to get it | First move |
 | --- | --- | --- |
 | Chief of Staff | Create a new bot from the official starter. Not a share link. | Digest only. Do not send or change meetings. |
-| [Fixer](https://x.ai/bot/jiF_km66YLNm5LBVJ5_Ho) | Community share (`templates/fixer`) | Restate job and approval boundary. Do not message people. |
+| [Fixer](https://x.ai/bot/jiF_km66YLNm5LBVJ5_Ho) | Community share ([Fixer setup](../templates/fixer/SETUP.md)) | Restate job and approval boundary. Do not message people. |
 | Specialists | Official starters in [docs/official-starters.md](../docs/official-starters.md), or a factory like [dr eggbot](https://x.ai/bot/93gOz3op1UQdBdbekQFLK) | One safe task each, then maybe a routine |
 
 Start with CoS + one specialist in the lane that eats your week. Add Fixer when the CoS needs an operator who actually does the work. Do not import a pile of bots on day one (50-bot cap, shared computer).

@@ -4,7 +4,7 @@ Paraphrase of the public share preview. Read the live page for full standing ins
 
 The life door. A stranger's clone starts empty. A standing life inbox, and the person who opens life rooms.
 
-Pair with [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0). One share cannot install the pair. See packs/two-door-work-life.md.
+Pair with [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0). One share cannot install the pair. See the [Work + Life pack](../../packs/two-door-work-life.md).
 
 ## Job
 

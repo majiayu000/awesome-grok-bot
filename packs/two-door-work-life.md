@@ -2,10 +2,10 @@
 
 One share installs one bot. Tyler publishes two doors. Import both, then reconnect tools on **your** account. Clones start empty.
 
-| Door | Import | Job |
+| Door (public share) | Local setup guide | Job |
 | --- | --- | --- |
-| [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0) | `templates/work` | Standing work inbox and work rooms |
-| [Life](https://x.ai/bot/6I-yjMRU1BmiYNfZgWXBK) | `templates/life` | Standing life inbox and life rooms |
+| [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0) | [Work setup](../templates/work/SETUP.md) | Standing work inbox and work rooms |
+| [Life](https://x.ai/bot/6I-yjMRU1BmiYNfZgWXBK) | [Life setup](../templates/life/SETUP.md) | Standing life inbox and life rooms |
 
 ## Assemble
 
