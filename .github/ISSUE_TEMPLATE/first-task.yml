@@ -18,6 +18,13 @@ body:
     validations:
       required: true
   - type: input
+    id: imported-name
+    attributes:
+      label: Bot name shown after import / 导入后显示的 Bot 名称
+      description: Use only a public or fictional name. If the displayed name is private, enter “Name withheld”. If blocked before import, enter “Not imported”. / 只填公开或虚构的名称。名称涉及隐私时填“名称已隐去”；若在导入前受阻，填“未导入”。
+    validations:
+      required: true
+  - type: input
     id: environment
     attributes:
       label: Date, app version and connected tools / 日期、应用版本和已连接的工具
