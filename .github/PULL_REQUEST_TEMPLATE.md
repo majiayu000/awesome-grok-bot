@@ -9,7 +9,8 @@
 - Category:
 - English summary (`summary`):
 - Chinese summary (`summary_zh`):
-- [ ] I opened the public share page.
+- [ ] I opened the public share page. For this submission I left `verified` as `false` and `shelf` as `raw`. A reachable page is not a documented maintainer import and first task.
+- [ ] I set the top-level `catalog.json` field `generated` to the source snapshot date (`YYYY-MM-DD`).
 - [ ] I added the entry to `catalog.json` and appended its row to the last category file in each language. In each README, I updated the category row, full-list count, and grand total (`Total` / `合计`).
 - [ ] I ran `npm run build:pages` and included the generated changes.
 - [ ] If I added PROFILE.md / SETUP.md, I followed the [entry spec](https://github.com/majiayu000/awesome-grok-bot/blob/main/docs/entry-spec.md).
