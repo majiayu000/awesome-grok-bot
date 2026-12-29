@@ -67,7 +67,7 @@ export function browsePages(entries) {
   const seen = new Set();
   for (const entry of entries) {
     if (!groups.has(entry.category)) throw new Error("Unknown browse category");
-    if (!/^https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+$/.test(entry.import) || seen.has(entry.import)) {
+    if (typeof entry.import !== "string" || !/^https:\/\/x\.ai\/bot\/[A-Za-z0-9_-]+$/.test(entry.import) || seen.has(entry.import)) {
       throw new Error("Invalid or duplicate browse share");
     }
     seen.add(entry.import);

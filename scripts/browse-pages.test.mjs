@@ -73,3 +73,12 @@ test("static pages escape catalog text and keep editorial shelves separate from 
   const tooMany = Array.from({ length: 25_601 }, (_, n) => ({ ...entry, import: entry.import + n }));
   assert.throws(() => browsePages(tooMany), /count exceeds budget/);
 });
+
+test("static browse pages reject array-valued share URLs before coercion", () => {
+  const entry = { category: "inbox-calendar", import: "https://x.ai/bot/Test_Id", name: "Example" };
+  for (const value of [[entry.import], [[entry.import]]]) {
+    assert.throws(() => browsePages([{ ...entry, import: value }]), /Invalid/);
+    assert.throws(() => browsePages([entry, { ...entry, import: value }]), /Invalid|duplicate/);
+  }
+  assert.ok(browsePages([entry]).pages.has("inbox-calendar.html"));
+});
