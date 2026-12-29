@@ -226,6 +226,22 @@ test("explicit Grok Bot fleet hubs stay discoverable without promoting generic m
   }
 });
 
+test("canonically equivalent names share an aka group without changing the display names", (t) => {
+  const names = ["Caf\u00e9", "Cafe\u0301", "Cafe", "m\u00b2", "m2"];
+  const rows = names.map((name, index) => ({
+    slug: "fixture-" + index, name, summary: "Collect notes.", updated: "2026-09-16",
+    import: "https://x.ai/bot/fixture-" + index,
+  }));
+  for (const ordered of [rows, [...rows].reverse()]) {
+    const f = fixture(t, ordered);
+    const result = f.run();
+    assert.deepEqual(result.map((row) => row.name), ordered.map((row) => row.name));
+    assert.deepEqual(result.map((row) => row.shelf),
+      ordered.map(({ slug }) => slug === "fixture-1" ? "aka" : "raw"));
+    assert.deepEqual(f.run(), result);
+  }
+});
+
 test("untracked name duplicates still collapse and featured seeds still win", (t) => {
   const featured = structuredClone(catalog.entries.find((item) => item.import.endsWith("/z7xup0Ax1SBl2K84PELqF")));
   const duplicate = { ...entry("pet-ad-studio"), name: `  ${featured.name.toUpperCase()}  ` };
@@ -275,9 +291,9 @@ test("same-day duplicates keep the same studio door across host locales", (t) =>
 
 test("the English studio guide keeps its order on a Chinese-language host", (t) => {
   const rows = Array.from({ length: 78 }, (_, i) => door(`desk-${i}`, `Desk ${i}`));
-  // Canonically equivalent labels compare equal; the slug must break the tie.
+  // Distinct labels compare in English order even on a Chinese-language host.
   const f = fixture(t, [
-    door("genesis", "起元 · Genesis"), door("z", "Café"), door("a", "Cafe\u0301"), ...rows,
+    door("genesis", "起元 · Genesis"), door("z", "Caffè"), door("a", "Cafe\u0301"), ...rows,
   ]);
   const guide = () => readFileSync(join(f.dir, "docs", "studio-doors.md"), "utf8");
   f.run("en_US.UTF-8");
