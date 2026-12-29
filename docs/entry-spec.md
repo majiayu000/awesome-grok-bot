@@ -18,9 +18,14 @@ for featured / PROFILE / SETUP style entries (and a strong recommend for solid).
 | First-party marketplace plugins (by plugin id) | Personal / internal memories |
 | Relevant workflow memories without personal / internal details | |
 
-After **Add to Grok Bot**, the importer must reconnect plugins and supply their
-own keys. Skills can fail to travel (preview shows them, export ships
-`skills: []` - forum 169911). Inspect the template details, including skills and memories, before relying on it.
+After **Add to Grok Bot**, inspect the imported instructions, skills, routines and
+memories. The preview can list skills that the export omits (`skills: []`, forum
+169911). For the [first trial](vetting.md#run-a-documented-first-task), pause
+routines and leave external connectors disconnected. Use synthetic input in
+chat. If the task needs account access, stop and record it as blocked.
+
+After the trial, reconnect only what the importer chooses for a later task. A
+chat-only recipe needs no connector or key; an optional plugin can stay disconnected.
 
 Custom MCP and non-standard scripts are never in the template. Encode setup
 steps in SETUP.md / `post_install` so the end user can rebuild the flow.
@@ -43,7 +48,7 @@ the catalog row.
 Write the recipe framing in plain language:
 
 1. **What ships** - name / skills / routines / relevant non-personal workflow memories / first-party plugins (ids or names).
-2. **What to reconnect** - plugins and connectors the importer must attach.
+2. **What to reconnect later** - distinguish required and optional connectors for each later task. Say when none are needed.
 3. **Secrets** - env **names** only (never values). Point at Cursor Secrets /
    plugin auth, not paste-into-SETUP.
 4. **First safe task** - same text as `first_safe_task`.
@@ -61,7 +66,7 @@ rows may omit them.
 | `connectors` / `connectors_optional` | string[] | Structured first-party / known plugins. Prefer these when you know the list. |
 | `plugins_needed` | string[] | Freeform reconnect checklist (first-party names and/or remote MCP labels). |
 | `secrets_needed` | string[] | Env var **NAMES** only (`^[A-Za-z_][A-Za-z0-9_]*$`). Never values. |
-| `post_install` | string | Short after-Add note (reconnect, check skills, run first safe task). |
+| `post_install` | string | Describe the disconnected first task and any optional setup for later work. |
 | `acceptance` | string | Proof of done for coding bots (CI, screenshot, table). |
 | `mcp_custom` | boolean | True when the flow needs custom MCP the share cannot copy. |
 
