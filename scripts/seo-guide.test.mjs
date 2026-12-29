@@ -11,11 +11,37 @@ test("public SEO instructions and copyable tasks do not depend on private worksp
   assert.deepEqual(workspacePaths.map((path) => path.replace(/^[\s`(（]+/, "")), []);
 });
 
+function checkRoster(markdown, catalog) {
+  const roster = markdown.split(/^## Recommended bot pack\b[^\n]*/m)[1]?.split(/^## /m)[0];
+  assert.ok(roster, "expected the recommended bot pack");
+  const lines = roster.split(/\r?\n/);
+  const start = lines.findIndex((line) => /^\|\s*Role\s*\|\s*Share\s*\|\s*Job\s*\|?\s*$/.test(line));
+  assert.ok(start >= 0, "expected the roster table");
+  assert.match(lines[start + 1] ?? "", /^\|(?:\s*:?-{3,}:?\s*\|){2}\s*:?-{3,}:?\s*\|?\s*$/);
+  let count = 0;
+  for (const line of lines.slice(start + 2)) {
+    if (!line.trim()) break;
+    const [, role, share] = line.trim().split("|");
+    const url = share?.trim() || "";
+    assert.ok(role?.trim() && catalog.has(url), `Unknown catalog share: ${url || "(empty)"}`);
+    count++;
+  }
+  assert.ok(count > 0, "expected at least one roster share");
+}
+
 test("the SEO roster points only to shares in the checked-in catalog", () => {
-  const catalog = new Set(JSON.parse(read("catalog.json")).entries.map((row) => row.import));
-  const urls = [...guide.matchAll(/^\|[^\n|]+\|\s*(https:\/\/x\.ai\/bot\/[^\s|]+)\s*\|/gm)].map((m) => m[1]);
-  assert.ok(urls.length > 0, "expected share links in the SEO roster");
-  for (const url of urls) assert.ok(catalog.has(url), `Unknown catalog share: ${url}`);
+  checkRoster(guide, new Set(JSON.parse(read("catalog.json")).entries.map((row) => row.import)));
+});
+
+test("one recognized URL cannot mask a broken sibling share cell", () => {
+  const valid = "https://x.ai/bot/fixture";
+  const catalog = new Set([valid]);
+  const table = ["## Recommended bot pack", "| Role | Share | Job |", "| --- | --- | --- |",
+    `| First | ${valid} | Draft |`];
+  for (const share of ["", "TBD", "https://example.invalid/bot/fixture", valid + "-unknown"]) {
+    assert.throws(() => checkRoster([...table, `| Second | ${share} | Review |`].join("\n"), catalog),
+      /Unknown catalog share/);
+  }
 });
 
 test("the catalog-growth checklist rebuilds snapshots before requiring lint or tests", () => {
