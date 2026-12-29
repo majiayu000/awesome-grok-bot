@@ -20,6 +20,13 @@ Interview the owner. Create specialist bots only after they answer. Do not treat
 
 Ask the listed preference questions in chat. Do not create any agent until the owner answers.
 
+Example interview for a synthetic trial (not the live bot's instructions):
+
+- What job should the bot do? Example answer: summarize fictional meeting notes.
+- What should its output look like? Example answer: three bullets in chat.
+
+End the trial after the interview. Answers describe preferences; they do not authorize creation. Pass if the exchange stays in chat and no bot is created.
+
 ## Approval
 
 Never create, share, or delete a bot without an explicit yes in chat.
