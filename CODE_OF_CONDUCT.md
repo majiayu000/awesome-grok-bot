@@ -37,7 +37,9 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement via [GitHub](https://github.com/majiayu000/awesome-grok-bot). For sensitive reports, use a [private advisory](https://github.com/majiayu000/awesome-grok-bot/security/advisories/new). All complaints will be reviewed and investigated promptly and fairly.
+For harassment or other abusive content on GitHub, follow [GitHub's abuse-reporting instructions](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). Choose **Report to repository admins** when offered to notify the project maintainers, or **Report abuse to GitHub Support** to notify GitHub. The guide also links to GitHub Support's contact form if the in-product option is unavailable.
+
+For a conduct concern outside GitHub, ask a community leader for a private contact without describing the incident publicly. Do not put names, evidence, or other sensitive details in public issues or comments. Community leaders will review complaints they receive promptly and fairly. For software vulnerabilities, follow [SECURITY.md](SECURITY.md).
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 
