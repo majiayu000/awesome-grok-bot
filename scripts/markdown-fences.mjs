@@ -1,9 +1,17 @@
+// GFM type-6 block tags consume literal HTML until a blank line, even after a closing tag.
+const blockTag = /^ {0,3}<\/?(?:address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|nav|noframes|ol|optgroup|option|p|param|section|source|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?=[ \t>]|\/>|$)/i;
+
 // Keep examples, HTML literal blocks and block comments out of navigable Markdown.
 export function outsideFenceLines(markdown) {
   let fence = "";
   let comment = false;
   let rawHtml = false;
+  let blockHtml = false;
   return markdown.replaceAll("\r\n", "\n").split("\n").map((line) => {
+    if (blockHtml || (!fence && !comment && !rawHtml && blockTag.test(line))) {
+      blockHtml = !/^[ \t]*$/.test(line);
+      return "";
+    }
     // CommonMark type-1 HTML blocks take precedence over Markdown inside them.
     if (rawHtml || (!fence && !comment && /^ {0,3}<(?:pre|script|style|textarea)(?=[ \t>]|$)/i.test(line))) {
       rawHtml = !/<\/(?:pre|script|style|textarea)>/i.test(line);
