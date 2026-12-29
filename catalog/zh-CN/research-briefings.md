@@ -1019,3 +1019,5 @@
 - [Area Study Builder by SFDelta](https://x.ai/bot/Wh8eU8DHERdxxAxiYse4k) - 根据公开资料整理区域研究档案，包含 HTML 和 PDF 报告、大幅打印地图、返程路线图和 KMZ 文件. [SFDelta](https://x.com/SFDeltaActual).
 - [Nghiên cứu Hợp nhất Tâm 0 · Sinh học by Trần](https://x.ai/bot/NU53K2RAA6YmZSJbmNMXf) - 按七层视角研究仿生系统架构，把已核实的科学和工程事实与假设或设计目标分开，并协助对照硬件架构和整理技术方案. [Trần](https://x.com/anhttp8).
 - [Family History Bot by Brantley](https://x.ai/bot/XmxmYWmHbmvxbQ474GDMR) - 研究祖先、核对原始资料、找出重复或被合并的档案，并用免费家谱资料协助维护家族树. [Brantley](https://x.com/Brantley_Brum).
+- [Mispricing Scout](https://x.ai/bot/ZvYR93vnxhbHr_GLlOpmN) - 每个工作日扫描美股中的特殊情形错价，例如并购套利、零股要约和被迫卖出，每天最多给出一个有来源且保持怀疑的候选，并且从不交易. [keyu](https://x.com/konami_kk).
+- [Fellowship tracker by Marcello](https://x.ai/bot/5KUReob-1vQsA--aOPbNn) - 按你的背景查找、评分并跟踪奖学金、带薪开源导师项目、驻留项目和资助，只把官方截止日期放进日历并及时提醒. [Marcello](https://x.com/MathCat0000).
