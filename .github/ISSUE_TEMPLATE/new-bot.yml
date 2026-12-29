@@ -42,9 +42,16 @@ body:
     validations:
       required: true
   - type: textarea
-    id: why
+    id: summary
     attributes:
-      label: Why it is awesome
-      description: One sentence.
+      label: English summary
+      description: One plain English sentence describing what this bot does (up to 160 characters).
+    validations:
+      required: true
+  - type: textarea
+    id: summary_zh
+    attributes:
+      label: 中文简介 / Chinese summary
+      description: 用一句中文说明这个 Bot 的用途，最多 160 个字符。
     validations:
       required: true
