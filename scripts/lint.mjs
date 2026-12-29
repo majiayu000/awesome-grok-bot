@@ -181,10 +181,14 @@ for (const entry of catalog.entries) {
 
   for (const file of ["entry.json", "PROFILE.md", "SETUP.md"]) {
     const path = join(dir, file);
+    let contents;
     try {
-      readFileSync(path, "utf8");
+      contents = readFileSync(path, "utf8");
     } catch {
       fail(`missing ${path}`);
+    }
+    if (file.endsWith(".md") && !contents.trim()) {
+      fail(`${entry.slug}/${file}: expected non-empty template documentation`);
     }
   }
 
