@@ -785,7 +785,7 @@
     // Fold only that width range and its space: general NFKC would conflate m² with m2.
     return String(value || '').replace(/[！-～]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0))
       .replace(/\u3000/g, ' ').normalize('NFC').toLowerCase()
-      .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/𝕏/gu, 'x');
+      .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[\u2010\u2011–—]/g, '-').replace(/𝕏/gu, 'x');
   }
 
   function shelfRank(shelf) {

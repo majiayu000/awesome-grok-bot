@@ -143,6 +143,19 @@ test("ordinary search remains case-insensitive across existing fields", () => {
   assert.deepEqual(search("  "), ["first", "second"]);
 });
 
+test("ordinary and nonbreaking hyphens find the same shares", () => {
+  const rows = [
+    { ...entries[0], summary: "Home networking: Wi\u2011Fi." },
+    { ...entries[1], summary_zh: "Wi-Fi 网络。" },
+  ];
+  for (const q of ["Wi-Fi", "Wi\u2010Fi", "Wi\u2011Fi"]) {
+    assert.deepEqual(search(q, "", "", rows), ["first", "second"]);
+    assert.deepEqual(search(q, "coding-shipping", "", rows), ["second"]);
+  }
+  assert.deepEqual(search("Wi\u2212Fi", "", "", rows), []); // mathematical minus
+  assert.deepEqual(search(entries[0].import.replace("-7", "\u20117"), "", "", rows), []);
+});
+
 test("typographic and plain punctuation match each other within titles and summaries", () => {
   const pool = [
     { ...entries[0], name: "Editor's Desk — Planning" },
