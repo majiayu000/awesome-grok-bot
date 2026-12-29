@@ -20,11 +20,12 @@ Quota math: 1 Chief + 4 × 3 = **13 bots**. That is already a quarter of the 50-
 
 ## How to assemble (nothing to Add from his post)
 
-1. Create a new Chief, or start from the official CoS starter in [docs/official-starters.md](../docs/official-starters.md). First task is digest only. Do not send mail or change meetings.
-2. For **one** product you actually own, create three new bots: Head, Growth, Maintainer. Put the job from the table in each description. Reconnect only the plugins that seat needs.
+1. Use a dedicated test account with an empty cloud computer. Create a new Chief, or start from the official CoS starter in [docs/official-starters.md](../docs/official-starters.md). Keep the first digest in chat. Do not send mail or change meetings.
+2. For **one** product, create three seats: Head, Growth, Maintainer. Put each job from the table in its description. Leave external connectors disconnected and routines off.
 3. Point Chief at those three in chat once: Heads report weekly, Growth does not ship without Head seeing it, Maintainer does not invent work.
-4. Optional imports from this catalog if a seat matches: [Fixer](https://x.ai/bot/jiF_km66YLNm5LBVJ5_Ho) as an operator, [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0) as a standing inbox. Still reconnect your own tools.
-5. Do not enable routines until the first read-only task on each seat looks right. Do not import twelve random catalog rows to "fill" the org chart.
+4. Optional imports if a seat matches: [Fixer](https://x.ai/bot/jiF_km66YLNm5LBVJ5_Ho) as an operator, [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0) as a standing inbox. Inspect each imported profile and pause its routines before the trial.
+5. Paste this invented update in each seat’s chat: “Paper Kite fixed duplicate headings. Its release note is still a draft.” Ask Chief for a one-line digest, Head for a release decision to review, Growth for one proposed experiment, and Maintainer for a check to run later. Each returns text in chat. If a seat asks for account access, stop and record its trial as blocked.
+6. Only after a seat passes, decide which plugins it needs and whether to enable a routine. See the [first-task checklist](../docs/vetting.md#run-a-documented-first-task). Do not import twelve random catalog rows to fill the org chart.
 
 v1's Doers (builder, designer, writer, video) and Reviewers are extra bots. Add a Doer only when a Head has a named job that week. Reviewers stay gates: they do not ship.
 

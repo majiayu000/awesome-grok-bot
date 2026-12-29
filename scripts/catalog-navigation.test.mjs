@@ -15,7 +15,7 @@ function checkNavigation(markdown, path, readme, neighbors) {
   assert.ok(nav.startsWith(readme === "README.md" ? "Back to [README](" : "返回 [README]("), path);
   // This generated row contains plain prose and links. Escapes, code, and raw HTML
   // can leave matching Markdown visible only as text, or hide it entirely.
-  assert.doesNotMatch(nav, /[`\\<>]/, path);
+  assert.doesNotMatch(nav, /[`\\<>]|!\[/, path);
   const links = Array.from(nav.matchAll(/(?<!!)\[([^\]]+)\]\(([^)]+)\)/g), (match) => match.slice(1));
   assert.deepEqual(links, [
     ["README", `../../${readme}`],
@@ -41,7 +41,7 @@ test("literal or hidden next-volume text cannot stand in for a navigation link",
   for (const [readme, back] of [["README.md", "Back to"], ["README.zh-CN.md", "返回"]]) {
     const header = `# Part 1\n\n${back} [README](../../${readme}) · `;
     checkNavigation(header + link, "part-1.md", readme, [next]);
-    for (const inert of ["!" + link, "`" + link + "`", "\\" + link, "<!-- " + link + " -->"]) {
+    for (const inert of ["!" + link, "`" + link + "`", "\\" + link, "<!-- " + link + " -->", "![Volume " + link + "](cover.png)"]) {
       assert.throws(() => checkNavigation(header + inert, "part-1.md", readme, [next]), { code: "ERR_ASSERTION" });
     }
   }
