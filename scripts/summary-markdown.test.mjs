@@ -165,6 +165,27 @@ test("studio-door generation escapes summaries and preserves catalog text across
   assert.equal(readFileSync(join(f.dir, "catalog.json"), "utf8"), catalog);
 });
 
+test("lint rejects duplicate visible Studio doors totals while ignoring fenced copies", (t) => {
+  const f = fixture(t);
+  for (const name of ["README.md", "README.zh-CN.md"]) {
+    const path = join(f.dir, name);
+    const source = readFileSync(path, "utf8");
+    const current = source.split(/\r?\n/).find((line) => /^(Studio doors \(|工作室门（)/.test(line));
+    assert.ok(current, name);
+    const stale = current.replace(/\*\*(\d+)\*\*/, (_, n) => `**${Number(n) + 1}**`);
+    for (const extra of [current, stale]) {
+      writeFileSync(path, source + "\n\n" + extra + "\n");
+      const result = f.run("lint.mjs");
+      assert.equal(result.status, 1, name + ": duplicate accepted");
+      assert.match(result.stderr, /expected one visible Studio doors count, found 2/);
+    }
+    writeFileSync(path, source + "\n\n```md\n" + stale + "\n```\n");
+    const control = f.run("lint.mjs");
+    assert.equal(control.status, 0, control.stderr);
+    writeFileSync(path, source);
+  }
+});
+
 test("lint rejects stale or missing studio-door summaries in either README", (t) => {
   for (const name of ["README.md", "README.zh-CN.md"]) {
     for (const missing of [false, true]) {

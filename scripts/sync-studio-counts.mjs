@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { outsideFenceLines } from "./markdown-fences.mjs";
 
-const patterns = {
+export const studioCountPatterns = {
   "README.md": /^(Studio doors \(orchestrators, installers, front desks\): \*\*)\d+(\*\* listed in \[docs\/studio-doors\.md\]\(docs\/studio-doors\.md\)\.)$/,
   "README.zh-CN.md": /^(工作室门（调度、安装器、前台）共 \*\*)\d+(\*\* 条，见 \[docs\/studio-doors\.md\]\(docs\/studio-doors\.md\)。)$/,
 };
@@ -10,7 +10,7 @@ const patterns = {
 export function updatedStudioCounts(read, count) {
   if (!Number.isSafeInteger(count) || count < 0) throw new Error("Invalid studio-door count");
   const updates = new Map();
-  for (const [name, pattern] of Object.entries(patterns)) {
+  for (const [name, pattern] of Object.entries(studioCountPatterns)) {
     const original = read(name);
     const matches = outsideFenceLines(original).flatMap((line, i) => pattern.test(line) ? [i] : []);
     if (matches.length !== 1) throw new Error(name + ": expected one visible Studio doors count");
