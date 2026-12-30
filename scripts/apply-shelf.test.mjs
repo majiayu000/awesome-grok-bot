@@ -321,3 +321,29 @@ test("the linked studio guide survives a refresh as the shelf shrinks to zero", 
     assert.equal(readFileSync(guidePath, "utf8"), guide);
   }
 });
+
+test("ambiguous untracked catalog identities leave all shelf outputs unchanged", (t) => {
+  const tracked = templateRow("tracked", "personal-admin");
+  const a = templateRow("first", "personal-admin");
+  const b = templateRow("second", "personal-admin");
+  for (const field of ["slug", "import"]) {
+    const copy = { ...b, [field]: a[field] };
+    for (const pair of [[a, copy], [copy, a]]) {
+      const f = fixture(t, [tracked, ...pair], [tracked]);
+      writeFileSync(join(f.dir, "docs", "studio-doors.md"), "prior guide\n");
+      const paths = ["catalog.json", "templates/tracked/entry.json", "docs/studio-doors.md"];
+      const snapshot = () => paths.map((p) => readFileSync(join(f.dir, p)));
+      const before = snapshot();
+      assert.throws(() => f.run(), (error) => {
+        assert.equal(error.status, 1);
+        assert.ok(error.stderr.toString().includes(`catalog.json: duplicate ${field} ${a[field]}`));
+        return true;
+      });
+      assert.deepEqual(snapshot(), before);
+    }
+  }
+  const valid = fixture(t, [tracked, a, b], [tracked]);
+  const shelves = valid.run().map((row) => row.shelf);
+  assert.equal(shelves.length, 3);
+  assert.ok(shelves.includes("aka"), "distinct shares may still have the same display name");
+});

@@ -171,6 +171,16 @@ for (const slug of templateSlugs) {
   }
 }
 
+// Lint requires unique slugs and shares across the whole catalog, not only templates.
+// Reject ambiguous bulk imports before rewriting the catalog, templates, or guide.
+for (const field of ["slug", "import"]) {
+  const seen = new Set();
+  for (const row of catalog.entries) {
+    if (seen.has(row[field])) throw new Error(`catalog.json: duplicate ${field} ${row[field]}`);
+    seen.add(row[field]);
+  }
+}
+
 writeFileSync(catalogPath, JSON.stringify(catalog, null, 2) + "\n");
 for (const [file, entry] of templates) {
   writeFileSync(join(root, file), JSON.stringify(entry, null, 2) + "\n");
