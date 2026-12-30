@@ -1,19 +1,24 @@
 # Pack: Work + Life two-door
 
-One share installs one bot. Tyler publishes two doors. Import both, then reconnect tools on **your** account. Clones start empty.
+One share installs one bot. Tyler publishes two doors. Test each door separately in a dedicated test account before connecting tools.
 
 | Door (public share) | Local setup guide | Job |
 | --- | --- | --- |
 | [Work](https://x.ai/bot/vOipeiu0AZ7CuC5ynw5h0) | [Work setup](../templates/work/SETUP.md) | Standing work inbox and work rooms |
 | [Life](https://x.ai/bot/6I-yjMRU1BmiYNfZgWXBK) | [Life setup](../templates/life/SETUP.md) | Standing life inbox and life rooms |
 
-## Assemble
+## First trial: keep both doors disconnected
 
-1. Import Work. Run its first safe task (list connectors, send nothing).
-2. Import Life. Run its first safe task (list rooms, spawn nobody).
-3. Point each door at the other in chat once: work matters go to Work, life matters go to Life.
-4. Reconnect work tools on Work only (mail, calendar, Slack). Reconnect life tools on Life only.
-5. Do not enable routines until both first tasks look right.
+After each import, inspect its profile and skills, pause imported routines, and leave external services disconnected. Run that door's task in chat:
+
+1. Work: “List the connectors you currently see. Do not send mail, create events, or message anyone.”
+2. Life: “List the rooms or sibling bots you would open. Do not spawn anyone or send messages.”
+
+An empty list is fine. If either door needs account access to answer, stop and record its trial as blocked.
+
+## Optional setup after both trials
+
+Point each door at the other in chat: work matters go to Work, life matters go to Life. For a later task, reconnect only the tools that door needs. Keep routines paused until you choose to enable one.
 
 ## Why a pack
 
