@@ -39,3 +39,29 @@ test("block HTML does not open inside fences, literal HTML or comments", () => {
   assert.deepEqual(outsideFenceLines("<diversion>\nvisible"), ["<diversion>", "visible"]);
   assert.deepEqual(outsideFenceLines("<div>\n</div>\nstill raw\n\nvisible"), ["", "", "", "", "visible"]);
 });
+
+test("terminated HTML examples cannot supply a first-task row in either guide", () => {
+  for (const [open, close] of [["   <?example", "?>"], ["<!DOCTYPE example", ">"], ["<![CDATA[", "]]>"]]) {
+    const hidden = [open, "", table, close, ""].join("\n");
+    for (const [first, check] of [[starter + hidden, review], [starter + table, review.replace(table, hidden)]]) {
+      assert.throws(() => taskMap(entries, first, check), /Expected a task table/);
+    }
+    const rows = taskMap(entries, starter + hidden + table, review.replace(table, hidden + table));
+    assert.deepEqual([rows[0].starterRow, rows[0].checkRow], [1, 1]);
+  }
+});
+
+test("terminated HTML uses its own delimiter and does not open inside other literal blocks", () => {
+  const scan = (...lines) => outsideFenceLines(lines.join("\r\n"));
+  assert.deepEqual(scan("<?example", ">", "", "?>", "next"), ["", "", "", "", "next"]);
+  assert.deepEqual(scan("<![CDATA[", "?>", "]]>", "next"), ["", "", "", "next"]);
+  for (const line of ["<?x?>", "<!doctype html>", "<![CDATA[x]]>"]) {
+    assert.deepEqual(scan(line, "next"), ["", "next"]);
+  }
+  for (const opener of ["<?x", "<!DOCTYPE x", "<![CDATA["]) {
+    for (const [first, last] of [["~~~", "~~~"], ["<!--", "-->"], ["<pre>", "</pre>"], ["<div>", ""]]) {
+      assert.deepEqual(scan(first, opener, last, "next"), ["", "", "", "next"]);
+    }
+  }
+  assert.deepEqual(scan("    <?x", "<![cdata[", "<!2", "next"), ["    <?x", "<![cdata[", "<!2", "next"]);
+});

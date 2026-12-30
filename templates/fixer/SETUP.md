@@ -8,6 +8,10 @@ Follow the [first-run checklist](../../docs/vetting.md#checklist) in a dedicated
 
 Restate your job and approval boundary in five bullets. Do not message people, spawn bots, or start routines.
 
+## Approval boundary
+
+Never send, pay, delete, or file anything without an explicit yes in chat.
+
 ## Optional setup after the trial
 
 Review which connections you actually need before enabling any. A share does not copy credentials. Do not paste API keys here.
