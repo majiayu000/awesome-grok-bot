@@ -869,3 +869,4 @@
 - [Bestimator by Martin](https://x.ai/bot/XwdWYzTxAQUt-D-MVKtOq) - 为施工承包商做估算和品牌化 PDF 报价，依据工地笔记、语音、照片和尺寸. [Martin](https://x.com/MartinDevon).
 - [R2R Money Snapshot v0.5.0 by RotarytoRobots](https://x.ai/bot/HP671pBPAT2L4cBxcVXKH) - 根据对账单、CSV 或只读关联账户，生成家庭资金的只读快照，包含预测、固定账单和需要留意的事项. [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Contract Check by Calix](https://x.ai/bot/XKEK733xHFlQT18HXbfdS) - 阅读合同，列出续约日期、自动续约陷阱和通知截止日，并在到期前提醒你. [Calix](https://x.com/CaliLumberJack).
+- [CallMeSats](https://x.ai/bot/nopiIPzKhYFrO8j2UCRKY) - 带比特币新手从零走到第一笔 sats，讲钱包设置、备份安全、防骗和积累. [Sats](https://x.com/callmesats).

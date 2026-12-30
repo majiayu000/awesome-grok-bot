@@ -191093,6 +191093,28 @@
       "updated": "2026-12-30",
       "source": "https://x.com/CaliLumberJack/status/2137935404724539461",
       "shelf": "raw"
+    },
+    {
+      "slug": "callmesats",
+      "name": "CallMeSats",
+      "author": {
+        "name": "Sats",
+        "url": "https://x.com/callmesats"
+      },
+      "summary": "Guides Bitcoin beginners from zero to their first sats, covering wallet setup, backup safety, scam spotting, and stacking.",
+      "summary_zh": "带比特币新手从零走到第一笔 sats，讲钱包设置、备份安全、防骗和积累",
+      "import": "https://x.ai/bot/nopiIPzKhYFrO8j2UCRKY",
+      "category": "finance-ops",
+      "tags": [
+        "bitcoin",
+        "beginners",
+        "guide"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-30",
+      "source": "https://x.com/callmesats/status/2137976669985992881",
+      "shelf": "raw"
     }
   ]
 }

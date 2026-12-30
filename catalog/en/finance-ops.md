@@ -869,3 +869,4 @@ Back to [README](../../README.md)
 - [Bestimator by Martin](https://x.ai/bot/XwdWYzTxAQUt-D-MVKtOq) - Estimates and branded PDF quotes for trade contractors, from job notes, voice transcripts, photos, and measurements. [Martin](https://x.com/MartinDevon).
 - [R2R Money Snapshot v0.5.0 by RotarytoRobots](https://x.ai/bot/HP671pBPAT2L4cBxcVXKH) - Read-only household money snapshot from statements, CSVs, or linked read-only accounts, with forecasts, recurring bills, and watch-outs. [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Contract Check by Calix](https://x.ai/bot/XKEK733xHFlQT18HXbfdS) - Reads contracts, quotes renewal dates, auto-renew traps, and notice deadlines, and reminds you before they pass. [Calix](https://x.com/CaliLumberJack).
+- [CallMeSats](https://x.ai/bot/nopiIPzKhYFrO8j2UCRKY) - Guides Bitcoin beginners from zero to their first sats, covering wallet setup, backup safety, scam spotting, and stacking. [Sats](https://x.com/callmesats).
