@@ -120,13 +120,13 @@ This is a manual roster. Each link below opens one share; there is no pack insta
 
 **Enable / homepage (one-time)**
 
+Choose the method before running: keep `PUT` to update an existing Pages site, or change it to `POST` to enable Pages for the first time. The homepage is set only if the Pages request succeeds.
+
 ```bash
-gh api -X POST repos/majiayu000/awesome-grok-bot/pages \
-  -f build_type=legacy -f source[branch]=main -f source[path]=/docs
-# or update if already exists:
-gh api -X PUT repos/majiayu000/awesome-grok-bot/pages \
-  -f build_type=legacy -f source[branch]=main -f source[path]=/docs
-gh repo edit majiayu000/awesome-grok-bot --homepage https://majiayu000.github.io/awesome-grok-bot/
+pages_method=PUT
+gh api -X "$pages_method" repos/majiayu000/awesome-grok-bot/pages \
+  -f build_type=legacy -f 'source[branch]=main' -f 'source[path]=/docs' &&
+  gh repo edit majiayu000/awesome-grok-bot --homepage https://majiayu000.github.io/awesome-grok-bot/
 ```
 
 ---
