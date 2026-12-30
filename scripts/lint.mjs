@@ -4,12 +4,13 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 import { outsideFenceLines } from "./markdown-fences.mjs";
+import { parseUniqueJson } from "./json-members.mjs";
 import { studioCountPatterns } from "./sync-studio-counts.mjs";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const entrySchema = JSON.parse(readFileSync(join(root, "schema", "entry.schema.json"), "utf8"));
+const entrySchema = readJson(join(root, "schema", "entry.schema.json"));
 for (const category of entrySchema.properties.category.enum) {
   if (!CATEGORY_META[category]) throw new Error(`Missing README metadata for category: ${category}`);
 }
@@ -73,9 +74,9 @@ function validateSchema(value, schema, label) {
   }
 }
 
-function readJson(path) {
+function readJson(path, contents) {
   try {
-    return JSON.parse(readFileSync(path, "utf8"));
+    return parseUniqueJson(contents ?? readFileSync(path, "utf8"));
   } catch (err) {
     fail(`${path}: ${err.message}`);
   }
@@ -148,7 +149,7 @@ const excludedImports = new Set(readJson(join(root, "catalog-exclusions.json")).
 const catalogPath = join(root, "catalog.json");
 const catalogText = readFileSync(catalogPath, "utf8");
 scanSecrets("catalog.json", catalogText);
-const catalog = JSON.parse(catalogText);
+const catalog = readJson(catalogPath, catalogText);
 if (!Array.isArray(catalog.entries)) fail("catalog.json: entries must be an array");
 
 const templatesDir = join(root, "templates");
