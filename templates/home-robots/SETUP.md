@@ -8,6 +8,10 @@ Follow the [first-run checklist](../../docs/vetting.md#checklist) in a dedicated
 
 List connected robots and their current status. Do not start, pause, dock, or change any robot.
 
+## Approval boundary
+
+Never start, pause, dock, or change a robot without an explicit yes in chat.
+
 ## Optional setup after the trial
 
 Review which connections you actually need before enabling any. A share does not copy credentials. Do not paste API keys here.
