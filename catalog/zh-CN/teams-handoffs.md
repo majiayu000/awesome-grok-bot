@@ -1015,3 +1015,5 @@
 - [Howard · Business Goal Bot by Martin](https://x.ai/bot/w1FowH8lUM3Tq_hqJrgHg) - 帮你或团队达成一两个最重要目标，跟踪驱动指标，维护记分板，并主持每周问责会. [Martin](https://x.com/MartinDevon).
 - [Fathomed Crew Scheduler by CompanyFramework](https://x.ai/bot/J87ok1N3xyJByVVngOTmb) - 根据工单、人员空闲、交付和约束，为承包商生成每周班组计划，并标出人手不足的地方. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [Chief of Staff by Chadney](https://x.ai/bot/CLuKESQoNCx_X_7TTzYzZ) - 面向创始人和经营者的幕僚长，连接邮件、日历和文件，处理晨报、会前简报和待跟进事项. [Chadney](https://x.com/chadneybarcus).
+- [Bot Factory by Maxwell](https://x.ai/bot/fK0JwnLg2CmsKejTwSNu-) - 帮你设计 Grok Bot，先问几个偏好问题，再做出只做一件事、只用一种语气并写明不做什么的机器人. [Maxwell](https://x.com/MaxJones2026).
+- [Bot Fleet Manager by Tanner](https://x.ai/bot/zRKEyH1zNkl5wkYQsKSWO) - 管理你的 Grok Bot 团队，设计专注单一任务的机器人，把长对话机器人换成新的继任者并做好交接，合并或停用机器人，每周两次检查对话长度和用量. [Tanner](https://x.com/tannerwoodrum).

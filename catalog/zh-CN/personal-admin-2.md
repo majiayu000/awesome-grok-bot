@@ -661,3 +661,4 @@
 - [2027 Goals Coach by Sebastian](https://x.ai/bot/BY5NMvXF7auu5g_Sti90u) - 一次问一个问题，帮你找出下一年的目标，并整理进一份目标 Google 文档. [Sebastian](https://x.com/sebgarciax).
 - [数学学习 by CliffordChenX](https://x.ai/bot/DbDt6bQBbuQ_FHytFTUuh) - 陪你学数学的助手：平时按教材分块自学，考前按考点专项备考，两种模式随时切换. [CliffordChenX](https://x.com/CliffordChenX).
 - [Form Filler by Wesley](https://x.ai/bot/_SWAPXZ__N95a4Hy18MHY) - 根据保存的个人资料填写多页网页表单并上传简历，在提交前停下，方便你先检查. [Wesley](https://x.com/wesleykeetch).
+- [Herald by Brian](https://x.ai/bot/a4GY8xNlCD90N1smjClKQ) - 文献型家谱研究员，只用公开记录和档案追溯家族树，不用 DNA，把每条关联标为已核实、可能或假设，注明具体出处，并维护持续更新的家族史页面. [Brian](https://x.com/brianthefavored).

@@ -1023,3 +1023,5 @@
 - [Fellowship tracker by Marcello](https://x.ai/bot/5KUReob-1vQsA--aOPbNn) - 按你的背景查找、评分并跟踪奖学金、带薪开源导师项目、驻留项目和资助，只把官方截止日期放进日历并及时提醒. [Marcello](https://x.com/MathCat0000).
 - [Marc · Strategy by Martin](https://x.ai/bot/7QanMHuH7u6x9T7_gHunu) - 面向创始人和经营者的策略伙伴，帮你决定在哪里竞争、押注什么，再把选择落成重要目标. [Martin](https://x.com/MartinDevon).
 - [Transparency Checker by TeezumJott](https://x.ai/bot/RfrqE0qWaAj2MQyPqQAtF) - 用剩余的每周 AI 额度对照 CORDIS 核查欧盟资助项目，重算数字并交叉检查分析. [TeezumJott](https://x.com/TeezumJott).
+- [Civic Watchdog by Skeptical](https://x.ai/bot/cw-9YbMrYmz2Yq28gH4Zf) - 告诉它你住在哪里，它会审查你所在的城市、县、学校董事会和州议会，追踪税款和拨款，标出浪费和内部交易，并起草公共记录申请和投诉. [Skeptical](https://x.com/killerdeals24).
+- [Mindshare Leaderboard by Gomtu](https://x.ai/bot/WSb2i4qpG2gJecTII9tNm) - 说出任意加密项目，它搜索 X 上发过相关内容的账号并打分，生成可交互的影响力排行榜，拖动滑块可按浏览、点赞、回复、转发、引用和收藏重新排序. [Gomtu](https://x.com/gomtu_xyz).
