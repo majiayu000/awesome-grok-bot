@@ -4,6 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 import { outsideFenceLines } from "./markdown-fences.mjs";
+import { studioCountPatterns } from "./sync-studio-counts.mjs";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 
@@ -307,7 +308,9 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
   const studioDoors = readmeName === "README.md"
     ? `Studio doors (orchestrators, installers, front desks): **${studioDoorCount}** listed in [docs/studio-doors.md](docs/studio-doors.md).`
     : `工作室门（调度、安装器、前台）共 **${studioDoorCount}** 条，见 [docs/studio-doors.md](docs/studio-doors.md)。`;
-  if (!lines.includes(studioDoors)) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
+  const summaries = lines.filter((line) => studioCountPatterns[readmeName].test(line));
+  if (summaries.length > 1) fail(`${readmeName}: expected one visible Studio doors count, found ${summaries.length}`);
+  if (summaries[0] !== studioDoors) fail(`${readmeName}: missing or stale studio-door summary: ${studioDoors}`);
 }
 
 // The READMEs link to this guide even for an empty shelf. Their count alone
