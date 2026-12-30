@@ -26,6 +26,16 @@ function guideRows(markdown, heading, known) {
   }
   if (sections.length !== 1) throw new Error(`Expected one section: ${heading}`);
   const [lines] = sections;
+  // GFM does not require a leading border on data rows. Inside the guide
+  // table, a first-column share link still identifies a row without it.
+  let inTable = false;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (inTable && /^ {0,3}\[/.test(line) && /(?<!\\)\|/.test(line)) {
+      lines[i] = "| " + line.trimStart();
+    }
+    inTable = lines[i].startsWith("|");
+  }
   const rows = lines.filter((line) => line.startsWith("|"));
   if (rows.length < 3 || !/^\|(?:\s*:?-+:?\s*\|){2}\s*:?-+:?\s*\|?[ \t]*$/.test(rows[1])) {
     throw new Error(`Expected a task table: ${heading}`);
