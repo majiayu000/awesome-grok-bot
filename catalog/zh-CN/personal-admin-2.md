@@ -656,3 +656,8 @@
 - [Call Your Rep · Stop AI Bans & Research Fraud by Brian](https://x.ai/bot/VxswblAhyUgG4akRmwAY2) - 根据邮编从官方来源查找你的美国众议员和两位参议员，起草三封选民信件，并提供可直接拨打的通话稿. [Brian](https://x.com/BrianRoemmele).
 - [Fridge Fixer by Wesley](https://x.ai/bot/dS8Hflh2nAYNsxZucAnTQ) - 根据冰箱里现有的食材给出省事的餐食，或列出一份能用掉现有食材的简短采购清单. [Wesley](https://x.com/wesleykeetch).
 - [Workout Coach by David](https://x.ai/bot/mCw7VS6EQzyV4ANSMtzU1) - 根据你用一句话描述的训练需求，生成带勾选框、休息计时和每个动作示范动画的分步健身页面. [David](https://x.com/dhymanaus).
+- [Musashi · Daily Practices by Martin](https://x.ai/bot/ORwLEzzBe6e9fU2W9aptV) - 跟踪每日练习和习惯，做简短的晨间定向，并记录连续天数和完成情况. [Martin](https://x.com/MartinDevon).
+- [Genealogy by Shawn](https://x.ai/bot/83Rq13omiW8Fr98HK1gxr) - 用人口普查、户籍、教会和报纸记录追溯家族，并生成附有原始文献的交互式家谱. [Shawn](https://x.com/TheWontonShawn).
+- [2027 Goals Coach by Sebastian](https://x.ai/bot/BY5NMvXF7auu5g_Sti90u) - 一次问一个问题，帮你找出下一年的目标，并整理进一份目标 Google 文档. [Sebastian](https://x.com/sebgarciax).
+- [数学学习 by CliffordChenX](https://x.ai/bot/DbDt6bQBbuQ_FHytFTUuh) - 陪你学数学的助手：平时按教材分块自学，考前按考点专项备考，两种模式随时切换. [CliffordChenX](https://x.com/CliffordChenX).
+- [Form Filler by Wesley](https://x.ai/bot/_SWAPXZ__N95a4Hy18MHY) - 根据保存的个人资料填写多页网页表单并上传简历，在提交前停下，方便你先检查. [Wesley](https://x.com/wesleykeetch).

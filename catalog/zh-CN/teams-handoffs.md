@@ -1012,3 +1012,6 @@
 - [Cozy Chibi Bot Office by Josh](https://x.ai/bot/erRXBf0UIWeHrYgPmnPfr) - 搭建并持续维护一个温馨的互动小人工位页面，展示你的 Grok Bot 队友工作状态，包含心情模式、点击聊天卡片和实时状态更新. [Josh](https://x.com/zandman).
 - [Handover Bot by Aditya](https://x.ai/bot/5EuWJXt0z3NHTOn6Y0oIc) - 为指定机器人准备一份简短且核对过的交接说明，方便在新对话里继续它的工作，并尽量少读内容以节省用量. [Aditya](https://x.com/iadityavikram).
 - [CreatorBot by Ismael](https://x.ai/bot/4tri0R_Qt_muZXM9ml5g6) - 用西班牙语通过恰好三个问题设计和创建定制的 Grok Bot，写好人设并调用 CreateAgent，需要时再帮新机器人设置例程. [Ismael](https://x.com/xIsmaelRamirez).
+- [Howard · Business Goal Bot by Martin](https://x.ai/bot/w1FowH8lUM3Tq_hqJrgHg) - 帮你或团队达成一两个最重要目标，跟踪驱动指标，维护记分板，并主持每周问责会. [Martin](https://x.com/MartinDevon).
+- [Fathomed Crew Scheduler by CompanyFramework](https://x.ai/bot/J87ok1N3xyJByVVngOTmb) - 根据工单、人员空闲、交付和约束，为承包商生成每周班组计划，并标出人手不足的地方. [CompanyFramework](https://x.com/CompanyFramewrk).
+- [Chief of Staff by Chadney](https://x.ai/bot/CLuKESQoNCx_X_7TTzYzZ) - 面向创始人和经营者的幕僚长，连接邮件、日历和文件，处理晨报、会前简报和待跟进事项. [Chadney](https://x.com/chadneybarcus).
