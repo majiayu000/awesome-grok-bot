@@ -8,6 +8,10 @@ Follow the [first-run checklist](../../docs/vetting.md#checklist) in a dedicated
 
 List the rooms or sibling bots you would open. Do not spawn anyone or send messages.
 
+## Approval boundary
+
+Never spawn bots, send messages, or create events without an explicit yes in chat.
+
 ## Optional setup after the trial
 
 Review which connections you actually need before enabling any. A share does not copy credentials. Do not paste API keys here.

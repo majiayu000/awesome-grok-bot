@@ -8,6 +8,10 @@ Follow the [first-run checklist](../../docs/vetting.md#checklist) in a dedicated
 
 Ask the listed preference questions in chat. Do not create any agent until the owner answers.
 
+## Approval boundary
+
+Never create, share, or delete a bot without an explicit yes in chat.
+
 ## Optional setup after the trial
 
 Review which connections you actually need before enabling any. A share does not copy credentials. Do not paste API keys here.
