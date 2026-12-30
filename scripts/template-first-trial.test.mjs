@@ -15,3 +15,16 @@ test("the six published setup guides lead with a disconnected first task", () =>
     assert.ok(setup.slice(trial, later).includes(task), slug + ": use the catalog first task");
   }
 });
+
+test("the Work + Life pack presents both catalog tasks before optional connections", () => {
+  const read = (file) => readFileSync(new URL("../" + file, import.meta.url), "utf8").replaceAll("\r\n", "\n");
+  const pack = read("packs/two-door-work-life.md");
+  const end = pack.indexOf("\n## Optional setup after both trials\n");
+  assert.ok(end > 0, "missing boundary between the trials and optional setup");
+  const trial = pack.slice(0, end);
+  assert.doesNotMatch(trial, /\breconnect\b/i);
+  for (const door of ["work", "life"]) {
+    const { first_safe_task } = JSON.parse(read(`templates/${door}/entry.json`));
+    assert.ok(trial.includes(first_safe_task), door + ": missing catalog first task");
+  }
+});
