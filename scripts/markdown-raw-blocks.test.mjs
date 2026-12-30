@@ -20,7 +20,7 @@ test("raw HTML examples do not establish Featured guide coverage", () => {
 test("raw HTML blocks preserve line offsets and respect existing fences and comments", () => {
   const lines = ["<Pre>one</PRE>", "visible", "```", "<pre>", "```", "<!--", "<pre>", "-->", "last"];
   assert.deepEqual(outsideFenceLines(lines.join("\r\n")), ["", "visible", "", "", "", "", "", "", "last"]);
-  assert.deepEqual(outsideFenceLines("<prefix>\nvisible"), ["<prefix>", "visible"]);
+  assert.deepEqual(outsideFenceLines("<prefix\nvisible"), ["<prefix", "visible"]);
 });
 
 test("block HTML examples do not create task rows; a blank line resumes Markdown", () => {
@@ -36,7 +36,7 @@ test("block HTML does not open inside fences, literal HTML or comments", () => {
   for (const [open, close] of [["```", "```"], ["<pre>", "</pre>"], ["<!--", "-->"]]) {
     assert.deepEqual(outsideFenceLines([open, "<table>", close, "visible"].join("\n")), ["", "", "", "visible"]);
   }
-  assert.deepEqual(outsideFenceLines("<diversion>\nvisible"), ["<diversion>", "visible"]);
+  assert.deepEqual(outsideFenceLines("<diversion\nvisible"), ["<diversion", "visible"]);
   assert.deepEqual(outsideFenceLines("<div>\n</div>\nstill raw\n\nvisible"), ["", "", "", "", "visible"]);
 });
 
@@ -64,4 +64,30 @@ test("terminated HTML uses its own delimiter and does not open inside other lite
     }
   }
   assert.deepEqual(scan("    <?x", "<![cdata[", "<!2", "next"), ["    <?x", "<![cdata[", "<!2", "next"]);
+});
+
+test("standalone HTML tags cannot establish visible first-task coverage", () => {
+  for (const tag of [
+    '<span class="example">', "   <a href='example'>", "<Warning>", "</ins>",
+    '<custom-box data-label="a > b" hidden />',
+  ]) {
+    const hidden = [tag, table, ""].join("\n");
+    for (const [first, check] of [[starter + hidden, review], [starter + table, review.replace(table, hidden)]]) {
+      assert.throws(() => taskMap(entries, first, check), /Expected a task table/);
+    }
+    const rows = taskMap(entries, starter + hidden + "\n" + table, review.replace(table, hidden + "\n" + table));
+    assert.deepEqual([rows[0].starterRow, rows[0].checkRow], [1, 1]);
+  }
+});
+
+test("standalone tags use blank-line block boundaries without interrupting prose", () => {
+  const scan = (...lines) => outsideFenceLines(lines.join("\r\n"));
+  assert.deepEqual(scan("<prefix>", "raw", "", "visible"), ["", "", "", "visible"]);
+  assert.deepEqual(scan("## Heading", "<span>", "raw", "", "visible"), ["## Heading", "", "", "", "visible"]);
+  assert.deepEqual(scan("```", "```", "<span>", "raw", "", "visible"), ["", "", "", "", "", "visible"]);
+  assert.deepEqual(scan("<!-- closed -->", "<span>", "raw", "", "visible"), ["", "", "", "", "visible"]);
+  assert.deepEqual(scan("paragraph", "<span>", "visible"), ["paragraph", "<span>", "visible"]);
+  for (const line of ["<prefix", "<span> inline", "<span></span>", "    <span>", "<https://example.invalid>"]) {
+    assert.deepEqual(scan(line, "visible"), [line, "visible"]);
+  }
 });
