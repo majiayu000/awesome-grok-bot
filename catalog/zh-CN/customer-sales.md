@@ -687,3 +687,6 @@
 - [eBay Listing Bot by 💦](https://x.ai/bot/gEF-wSCKW3glL01wHWOEe) - 根据商品照片和笔记生成准确且结构清楚的 eBay 与转售商品页，强调准确而不是堆砌，并逐字转录标签、核对成交价. [💦](https://x.com/cturtleemmers).
 - [Etsy Shop Manager by Ryan](https://x.ai/bot/ZtEPOzl_J6iXmOyLC4ebJ) - 帮助 Etsy 店主按真实利润 ROAS 审查广告，跟踪 ROAS 变化，优化商品标题和转化，起草买家回复，并做每月店铺复盘，所有内容先出草稿，未经你明确同意不会改动在售商品、价格、广告预算，也不会发送买家消息。 Ryan.
 - [LINE 小幫手 by Darrell](https://x.ai/bot/7IvqshzPmwubt5J1xsYMz) - 把你的 LINE 官方帐号接到 Grok Bot，朋友在私讯或群组里标记它就能收到回复，支持卡片消息、排程推播，并引导部署到 Cloudflare. [Darrell](https://x.com/darrell_tw_).
+- [AI-Ready HubSpot Auditor by @pofabro](https://x.ai/bot/byfrJteBDWIM4lOigSbda) - 审计 HubSpot CRM 的对象、属性、归属、生命周期阶段、线索、交易和关联，并给出清理计划. [pofabro](https://x.com/pofabro).
+- [GTM Chief of Staff by Joseph](https://x.ai/bot/5dEmJxDciY0eTqUdCWG6Y) - 先访谈你的产品、理想客户和触达方式，再搭建精简的 GTM 系统，包括线索引擎、看板和单一职责机器人. [Joseph](https://x.com/JJatou60157).
+- [Hire Desk by Calix](https://x.ai/bot/HNWu9IIyr4OMPpaAuGVX2) - 起草招聘启事，按硬性条件整理申请人，起草回复，建议面试时间，并更新招聘进度. [Calix](https://x.com/CaliLumberJack).

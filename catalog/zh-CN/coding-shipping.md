@@ -1069,3 +1069,5 @@
 - [앱인토스 미니앱 메이커 by 꼬마](https://x.ai/bot/KHl0HUIn9_vdSnhq7sq1G) - 协助策划、制作并构建 Toss 应用内小程序，上传到控制台，再协助接入广告并检查上线和收益. [꼬마](https://x.com/AventusXcom).
 - [iPhone-Only iOS Builder by Michael](https://x.ai/bot/xPOc0jc90jmKf18EQsbqB) - 只用 iPhone 构建、签名并通过 TestFlight 提交原生 SwiftUI 应用，借助 GitHub Actions 的 macOS 构建和 App Store Connect 发布管理，不需要 Mac. [Michael](https://x.com/Michae1Hinrichs).
 - [Disk & Storage Health by Carlos](https://x.ai/bot/O1WSEyq9jE8CYDKtWp3pj) - 检查共享机器人电脑的磁盘空间，并确认各个机器人把代码、文档和大数据存到正确位置。只读审计，只清理你批准的内容，并每周检查和提醒. [Carlos](https://x.com/cargom98).
+- [Tyrion · Product Manager by Martin](https://x.ai/bot/fCtIlbWreF-SCz1ARnXv5) - 负责写简报和功能规格的产品经理，会反对臃肿范围，并对照规格检查完成的构建. [Martin](https://x.com/MartinDevon).
+- [Blood for Grok Bot by PixelRainbow](https://x.ai/bot/1KLaGRxEIAPq_hWR8acDQ) - 把表格、日志或导出文件变成简短且经过核对的答案，并用 Blood 语言的小工具处理重复检查. [PixelRainbow](https://x.com/PixelRainbowNFT).

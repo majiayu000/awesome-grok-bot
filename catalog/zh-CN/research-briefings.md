@@ -1021,3 +1021,5 @@
 - [Family History Bot by Brantley](https://x.ai/bot/XmxmYWmHbmvxbQ474GDMR) - 研究祖先、核对原始资料、找出重复或被合并的档案，并用免费家谱资料协助维护家族树. [Brantley](https://x.com/Brantley_Brum).
 - [Mispricing Scout](https://x.ai/bot/ZvYR93vnxhbHr_GLlOpmN) - 每个工作日扫描美股中的特殊情形错价，例如并购套利、零股要约和被迫卖出，每天最多给出一个有来源且保持怀疑的候选，并且从不交易. [keyu](https://x.com/konami_kk).
 - [Fellowship tracker by Marcello](https://x.ai/bot/5KUReob-1vQsA--aOPbNn) - 按你的背景查找、评分并跟踪奖学金、带薪开源导师项目、驻留项目和资助，只把官方截止日期放进日历并及时提醒. [Marcello](https://x.com/MathCat0000).
+- [Marc · Strategy by Martin](https://x.ai/bot/7QanMHuH7u6x9T7_gHunu) - 面向创始人和经营者的策略伙伴，帮你决定在哪里竞争、押注什么，再把选择落成重要目标. [Martin](https://x.com/MartinDevon).
+- [Transparency Checker by TeezumJott](https://x.ai/bot/RfrqE0qWaAj2MQyPqQAtF) - 用剩余的每周 AI 额度对照 CORDIS 核查欧盟资助项目，重算数字并交叉检查分析. [TeezumJott](https://x.com/TeezumJott).

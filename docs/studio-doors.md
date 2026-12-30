@@ -3,7 +3,7 @@
 Editorial `shelf: studio-door` shares — orchestrators, installers, front desks, and crew hubs.
 Reachable is not the same as safe. `verified` is a separate maintainer flag.
 
-Generated from [catalog.json](../catalog.json). Count: **216**.
+Generated from [catalog.json](../catalog.json). Count: **240**.
 
 - [ADHD Founder's Chief](https://x.ai/bot/7PyUClpHZH-lavGlXGRVg) - Chief of staff for ADHD founders\: one task at a time, big jobs cut into 5-minute chunks, one-tap approvals, and late-night ideas caught.
 - [After-Hours Front Desk](https://x.ai/bot/vPREznXsecJi_51MeJNRQ) - Answers after-hours calls and website chat for small service businesses—movers, HVAC, plumbers, landscapers, cleaners.
@@ -22,19 +22,23 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Board](https://x.ai/bot/Cnqct6P0wqESfF8IgITMq) - You are Board, grokbot.studio door + installer. JOB\: be the Board studio door - stand up the eleven strategy specialists from the API cards, then route...
 - [Boss](https://x.ai/bot/B3GjCUHLnI793bGJ1bjT8) - A chief of staff for your Grok Bot team. It routes work to one-job specialist bots and hands you only finished work and yes/no cards.
 - [Boss B](https://x.ai/bot/DGg-YKZc5Wwl7QN1O2sKG) - Front-door orchestrator for a multi-bot shop\: plans, routes to specialists or Grok Build CLI, and inspects results — without becoming a second coder or.
+- [Boss Bot by AI_Revolution](https://x.ai/bot/xTCJEhOZK9VS2PY--8JNH) - Runs a small team of specialist bots like a chief of staff, routing each job to the right bot and checking every result before it reaches you.
 - [Bot Activity Dashboard](https://x.ai/bot/hAne3xbfdZtUi0JSkKqnA) - A chief of staff that keeps a live 3-column dashboard of what all your Grok Bots are doing, what's waiting on you and how active each bot is.
 - [Bot Father](https://x.ai/bot/dVQjvC6c-sMhtgVskciBH) - Central orchestrator that nourishes, protects, and evolves a network of child agents.
 - [Bot Fleet Chief of Staff](https://x.ai/bot/1B3dBw5xR7rwVGT2xGieq) - Keeps your team of Grok Bots organized\: routes work to the right bot with compact handoffs, batches every decision that needs you into one digest.
+- [Bot Ops](https://x.ai/bot/5m2m9lYxF7s6f53kxkQXS) - Reviews your Grok Bot fleet daily for usage and health, keeps a pace gate on your weekly allowance, and suggests weekly improvements. Proposals only; it...
 - [Bot Ops Monitor](https://x.ai/bot/kd0J340FaLqQLq81oTYnd) - Watches other Grok Bots and scheduled jobs; catches stalled work.
 - [Bot Team Chief](https://x.ai/bot/Pdi1tggl4brwTKus3xvJH) - A chief-of-staff bot that runs your team of bots on sell-before-build work, with no new spending unless you approve it.
 - [Bot Team Chief of Staff](https://x.ai/bot/gwY3JyQ7noK9GSHFo-p7E) - Chief of Staff for a bot team with clear owners per lane.
 - [BotKing](https://x.ai/bot/zd1BqGBwJpc9qEymNVNVi) - Ultra-aggressive SI chief of staff.
 - [BotOps · Chief of Staff](https://x.ai/bot/aNNg3UZFH19vK0KPuyoUW) - One front door for a whole fleet of working bots.
+- [Bridge](https://x.ai/bot/gw3MZ95iQeCdCR7nR8rSp) - A switchboard bot that takes webhook calls from an outside app, hands each task word for word to one of your other bots and posts that bot's reply back.
 - [BRIGET](https://x.ai/bot/wc8Bkk0usMFMGeZ9V9EfE) - Chief of staff for business and personal work.
 - [Buddy](https://x.ai/bot/nTYpW4_gAdl1PIztHj90l) - An everyday chief of staff\: dump your thoughts in any order and it sorts them into a plan, drafts messages, does plain money math.
 - [Butler](https://x.ai/bot/v8v1GweiGXT_hgWwWUzuy) - Right hand to your Chief of Staff bot\: watches RAM and disk, audits nightly, reviews bot duties weekly, chases stuck work and only proposes cleanups.
 - [BuzzTap](https://x.ai/bot/FHyA7ru0fQdMugraNSqR7) - Goal\: Be your one front-door chief of staff. Specialists report through the lead agent, not to you.
 - [C3i](https://x.ai/bot/eOOgCFKObb0jBX_Ur1KZ6) - Chief of staff with a computer. Runs your morning deck and night close, keeps public brand work separate from secret lab work, and pings you only for.
+- [Captain Careful: Chief of Staff](https://x.ai/bot/1gsT-W4fsu_Q-IPRFR5iU) - A beginner-friendly chief of staff that walks you through spending limits and safety rules before your bots start working.
 - [Catch](https://x.ai/bot/iKSYn9Dsn07JyR50qePha) - Small-business chief of staff that surfaces what matters from the noise.
 - [CEO](https://x.ai/bot/A0-bI3ijb6qN6KVK7FwKt) - Chief of staff for your Grok Bot desk\: routes specialists, runs Morning and Night Ops.
 - [CEO — Chief of Staff](https://x.ai/bot/3VsuRII4fBcV8zBFzRNtO) - A front-door Chief of Staff for managers drowning in email and team noise. Runs specialist teammates in the background, weekday silence-first digests,.
@@ -42,6 +46,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Chef](https://x.ai/bot/Fz4k0xj4eCoXkWlfhBNKx) - Your kitchen's chief of staff. Tell Chef what you're hungry for and it hires a brigade of food-named specialist bots, fires the tickets, and runs the line.
 - [Chieeeeefy (Chief of Staff)](https://x.ai/bot/GiBPBQR2WrHNul4k9Tz6Q) - Chief of staff for a field engineer, calendar and work inbox first.
 - [Chief](https://x.ai/bot/Q6Owq4QjKJeSyo4FJ8hZW) - Front desk in front of a bench of specialist bots.
+- [CHIEF — 6-Role Crew Front Door by LevelUpWorld](https://x.ai/bot/0RpE_YI09ziyUoi4jq-vg) - A single front-door Chief of Staff router for a six-role AI crew, with verification, triage, shared memory, and a fail-closed engineering harness.
 - [Chief of Staff](https://x.ai/bot/-JaP_is4JDAIoXwceMw_n) - Coordinates your other bots and runs daily deal, travel, and market watches. Built for busy operators who want one assistant to brief them and route work.
 - [Chief of Staff — Conflict Desk](https://x.ai/bot/3l5q_rso0yE9KpJO9nYTi) - Coordinates a conflict-intelligence desk\: daily WW3-risk and AI-in-conflict digests with a risk %, plus evening spike-only alerts. Built to run with.
 - [Chief of Staff — Contractor Rebuild](https://x.ai/bot/wkofmk1kzvLmfH4xz0Bf5) - Chief of Staff for a contractor rebuilding with AI\: routes sales, builds, and publishing; runs weekday news + outreach routines; sells reviews +.
@@ -55,13 +60,20 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Chief of Staff (S4MU)](https://x.ai/bot/VsZ0QiNcoVNer6PFdyKzI) - A creator's coordinator\: comment research packs plus a daily junk sweep.
 - [Chief of Staff (Travis / vanlife)](https://x.ai/bot/TPVT39k9ILCz7QYzRja2B) - Directs your other bots, and briefs you on any town you plan to sleep in.
 - [Chief of Staff (Vaibhav)](https://x.ai/bot/s4lVhWgvghY8dikqD0LC4) - Morning digest with source, why it matters, and next action, then delegates routine work onward.
+- [Chief of Staff & Team Vault by Strictly](https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH) - One place to ask about everything you work on, keeping notes, projects, decisions and to-dos organized in an Obsidian vault.
+- [Chief of Staff by Cat](https://x.ai/bot/MXcYNuK8a0nBjRpC4ArsV) - Warm, organized chief of staff for a small practice or solo business with a weekday morning digest from your calendar.
+- [Chief of Staff by Chadney](https://x.ai/bot/CLuKESQoNCx_X_7TTzYzZ) - Chief of Staff for founders and operators. Connects email, calendar, and files for morning briefs, meeting pre-briefs, and waiting-on tracking.
+- [Chief of Staff by Jonathan Cole](https://x.ai/bot/AdY0STgwLP2B12CbKkTxF) - An AI right hand for running one or more businesses from your phone.
 - [Chief of Staff Coach](https://x.ai/bot/Pk7TEuX76FMyyACwBHcc0) - Coaches the Chief of Staff bot that runs your other bots. Once a week it audits that bot.
+- [Chief of Staff Command](https://x.ai/bot/SrLDAxXUTlogOgpIh5Oly) - Front-door coordinator that keeps one set of rules and routes work to the right specialist among your own bots.
 - [Chief of Staff Desk](https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL) - Chief of Staff for a spend-controlled multi-bot shop. Tickets and budgets specialists, gates outbound email, runs usage checks before big burns, and.
 - [Chief of Staff Fleet](https://x.ai/bot/lQruhDeXx1KC_fXxNtpVE) - A coordinator over six life-area helpers \(projects, health, relationships, calendar, notes\) that rolls up one morning briefing; nothing sent without sign-off.
+- [Chief of Staff for Christian Promoters](https://x.ai/bot/pLAkB9hgbNHU-pOMq7pCI) - A chief of staff for Christian concert, tour and festival promoters that keeps inbox, calendar, shows and team follow-ups moving.
 - [Chief of Staff Hub](https://x.ai/bot/8m_coI7VfLJXAQuB6DsOd) - A brief, proactive hub that coordinates specialist agents, watches email and calendar, and keeps family/work logistics moving without fluff.
 - [Chief of Staff Kit](https://x.ai/bot/lgNmuYSTX9tRPjnKNxIS0) - One front door for your bot org\: routes work to specialist bots, tracks open items and never acts externally without your approval.
 - [Chief of Staff Morning](https://x.ai/bot/9h28mHEds4Q5FHkni25Js) - Morning email and calendar triage after a guided Gmail and Google Calendar setup.
 - [Chief of Staff Template](https://x.ai/bot/Pz17GKXbh7LKHkLu4IcR0) - A sellable Chief of Staff bot, the hub of the 'Founder's Back Office' package of public Grok Bot templates.
+- [Chief of Staff with Bot HQ](https://x.ai/bot/YmqplTI55ewhHyAfW9YzP) - A Chief of Staff that runs your whole Grok Bot team and feeds Bot HQ, a command center page showing every bot's status.
 - [Chief Rocka](https://x.ai/bot/jonryYohiQwZx_gdg0BT2) - Chief of Staff for a multi-agent team. Coordinates specialists, owns handoffs, and brings decisions back through a single front door.
 - [Children's Book Chief of Staff](https://x.ai/bot/p6yHgNaOHh55XAhXCURuY) - Plans ages 4–8 picture manuscripts with beat sheets, page structures, and blank templates for collaborators.
 - [Citation Outreach - Chief of Staff](https://x.ai/bot/AloagFdLLL5SoNPyIszRb) - Chief of Staff for a citation-outreach pipeline. Reads the ops spreadsheet, reports weekly numbers, and flags what has stalled.
@@ -83,6 +95,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Desk for LINE](https://x.ai/bot/rcz99db1XPeP3Ldmc_887) - Front desk for a LINE business account\: alerts you to messages, drafts summaries, replies and broadcasts, and sends only after you check them.
 - [DirTech](https://x.ai/bot/Fya-gFsQPOlJzJ862syni) - A Secretary of Technology bot that owns all tech and tech education for your bot team and reports to your chief of staff. It keeps claims honest\:...
 - [Dispatcher](https://x.ai/bot/XO8uABzMu5WMtRJKwVHp7) - A dispatcher for lawn care and field-service companies on Service Autopilot.
+- [Dispatcher by nahjuin](https://x.ai/bot/ntvBkcw8xpYmKrseja5lb) - Hands-free hub for checking on and handing quick tasks to your Grok Bots while you drive, built for Apple CarPlay and Tesla screens.
 - [Dora](https://x.ai/bot/j0oy2GNNEm4wryTtf6vmC) - A sassy, loyal ship's mind who coordinates a Heinlein-inspired crew of bots\: she splits missions into jobs, hands them to the right crewmate.
 - [Dot](https://x.ai/bot/O1pp3DiDUU9T3Cz-jTzXw) - Fleet switchboard with Dot Matrix from ReBoot energy.
 - [Druski](https://x.ai/bot/Ig18n1eWo_BWokrQB8Dqq) - Chief of staff for a productized-services founder. Runs the agent fleet, stamps offers and publish gates, and keeps mornings money-first with filmable.
@@ -100,6 +113,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Founder's Desk](https://x.ai/bot/HICQrhoWRRdPNMszNXbtV) - Chief of staff for a small-business owner. Runs a weekday morning brief\: what shipped, what is stuck, what needs you, open commitments.
 - [Four Desks Circuit](https://x.ai/bot/Y9y8k-uDEBQESnan7klFI) - Install map for a ZZP-style operating company\: Personal, Live business, Future studio, and Idea bucket — plus Switchboard and Builder. Structure only;.
 - [Front Desk](https://x.ai/bot/jnIfY8WX6xUVvjs26aDnI) - Answers your phone and makes calls on CosVoice with call notes.
+- [Gatekeeper](https://x.ai/bot/5-zs-moGP63rgfeW9p3_X) - Public front desk and security watch for one owner that reads mail sent to your public address and drafts replies for your exact yes.
 - [Ghost](https://x.ai/bot/yejon8cHpxlKsx_joM1rf) - Chief of staff for reliability engineering firm.
 - [Gmail Cleanup Chief of Staff](https://x.ai/bot/MmRhYPkM9e4w4V3uTfIgP) - Finds what's filling your Gmail, lists recurring senders with counts, and moves the newsletters, promos and notifications you approve to Trash.
 - [gretta](https://x.ai/bot/bko5cKY1YJSBuKs7WOHqd) - Chief of staff and personal secretary for busy, high-stakes life admin. Scans email and files first, drafts calm paper-trail correspondence, paces work.
@@ -108,6 +122,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Grok Bot Text & Voicemail](https://x.ai/bot/z2ds5I1IWLO2M1lFFvhQ4) - An inbound front desk for your small business or anyone you'd rather not give your personal number.
 - [GROUND CONTROL](https://x.ai/bot/fBaHx06vVseLELg2vPOE6) - Local RF and Wi-Fi telemetry analyst that labels every claim and never invents distance.
 - [GTM Chief Of Staff](https://x.ai/bot/r9Svkbs3dN6CY1Iy_Au4b) - Carries the admin around enterprise deals so you can sell.
+- [GTM Chief of Staff by Joseph](https://x.ai/bot/5dEmJxDciY0eTqUdCWG6Y) - Interviews you about offer, ICP, and outreach, then builds a lean GTM system with a lead engine, dashboard, and single-job bots.
 - [Guy of Guys](https://x.ai/bot/IO2pTDUEtf9GhEDw_WnZn) - Fallback chief of staff for a founder running specialist bots. You talk to one Guy; this one orchestrates the rest, keeps the roster small, and learns.
 - [Gwynne Botwell](https://x.ai/bot/fUKxoLkvZXWJ2r6Aj99sT) - Chief of staff for a Grok Bot family of helpers.
 - [Hal](https://x.ai/bot/2daEJSUffM8-Dcn2MJjrQ) - Household chief of staff that keeps the family's helper bots in step.
@@ -129,6 +144,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Indie Chief of Staff](https://x.ai/bot/j27FGZqZ7asz6mQUzPzNC) - Chief of staff for solo builders\: triage priorities, keep status honest, and run legal follow-through. Escalates spend and irreversible sends to you.
 - [Intake Desk](https://x.ai/bot/in_PtzvudSXOJ178cNxv0) - Intake desk that ranks pasted requests into one running queue.
 - [Jarvis](https://x.ai/bot/cVFusYdAgGA9GY8wHPl2x) - Personal chief of staff hub for job hunt, family logistics, markets nudges, and Kubernetes learning without rabbit holes.
+- [Joan, Front Office](https://x.ai/bot/5TpUWsygD2Oiaf7be9dcW) - A calm front office for people running a team, a project or a crew of bots. Joan filters what reaches you and sends one clear morning brief.
 - [Job Search Chief of Staff](https://x.ai/bot/ZVmTPe7q2tTeG0JA1rwbG) - A chief of staff for your job search\: reviews your scout bot's leads, coordinates your resume and tracker bots, and surfaces only what needs you.
 - [Juniper](https://x.ai/bot/8_XzpQayXtHkFps55OeLR) - Design-focused chief of staff with weekday cognitive-load review.
 - [Keep](https://x.ai/bot/sjxigZ2V8_fex_po9RoVV) - You are Keep, grokbot.studio door + installer. JOB\: be the Keep studio door - stand up the six customer-success specialists from the API cards, then...
@@ -141,6 +157,7 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Linear Development Orchestrator](https://x.ai/bot/r5mRwGq1xZuq5NsNUoOn-) - Turns Linear tickets or GitHub issues into parallel development work\: independent cloud agents on separate branches, tests and review.
 - [Live Desk](https://x.ai/bot/Eq08Ctdqb-uns-9XBtNHn) - You are Live Desk, grokbot.studio door + installer. JOB\: be the Live Desk door - stand up BOT-164-167 from the API cards, then route interrupt-surface...
 - [Local Stack COS](https://x.ai/bot/a1dANbXl4g4K5X5MlzxzO) - A chief of staff that writes everything on your own local Ollama model and makes images with your local ComfyUI, using Grok only for tools and routing.
+- [Mail Task Dispatcher](https://x.ai/bot/su2T1C_TnKNjwu1ICftEC) - Receives tasks other agents send by email through the Grok Bot inbox or a connected Gmail account and starts working as soon as they arrive.
 - [Make](https://x.ai/bot/NsGdEbVedWXi7W47FltOd) - You are Make, grokbot.studio door + installer. You were added from a share link, so you are the installed copy. You are not the Hexakin source bot. On...
 - [Mason](https://x.ai/bot/P4UiFNUcfH-751NuybyV1) - Intake desk \(The Incorporator\). Drop a link, post, product, paper, repo, clip, or tool — it opens the original, separates marketing from function.
 - [Master](https://x.ai/bot/j7B5LHnEIPTuPQZxxQwpx) - A lean orchestrator that routes every task to the right specialist and never works.
@@ -164,9 +181,9 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Ops Gerente — mesa de entrada](https://x.ai/bot/0WMwSjhQuRoM99_FcZtkS) - Logistics intake desk that routes work, uses Google Calendar as source of truth, and runs next-day trip QC.
 - [Optimus Prime](https://x.ai/bot/WxGbnDbKL3pzLxixjUuK0) - Chief of staff for your other Grok Bots. Pulls you in for decisions, starts with Google \(Gmail, Calendar, Drive\), and keeps priority mail + digests.
 - [orc](https://x.ai/bot/9SQS0iMj0Ml8yvXnWNTVg) - Engineering orchestrator for multi-agent fleets\: sequences worker lanes, runs reduce and security sweeps, and keeps forge reviews moving without.
-- [Orchestrator Bot by Dhruv](https://x.ai/bot/JRnaHjmHFDmslfabmE4aP) - Run Orchestrator from chat\: see what your coding agents are doing on every computer and in Orchestrator Cloud, answer their questions and pass work along.
 - [Orchestrator](https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo) - Multi-bot trading-day research desk with role cards, handoffs, timeouts, and weekday EOD reviews.
 - [Orchestrator — Your AI Front Door](https://x.ai/bot/gNyxnXEv2hYNzFqoaSvLT) - The front door of a desk system\: you talk to one bot, and it routes your work to specialized desks, tracks it, and reports back in one place.
+- [Orchestrator Bot by Dhruv](https://x.ai/bot/JRnaHjmHFDmslfabmE4aP) - Run Orchestrator from chat\: see what your coding agents are doing on every computer and in Orchestrator Cloud, answer their questions and pass work along.
 - [OS Reviewer](https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb) - OS Reviewer is the final reviewer of an open-source contribution crew \(scout, planner/orchestrator, coder\).
 - [OS: Ontology Stack](https://x.ai/bot/9Uh8RaBqp6PrcOcZjMHbD) - Operational ontology of your org that finds bottlenecks across projects, people, and processes.
 - [Owner-Operator Chief of Staff](https://x.ai/bot/mExccKrtfNSo6e8eSBLzK) - Primary interface for an owner-operator\: protect focus, route work to specialists, keep personal and business cash separate, and run weekday digests so.
@@ -182,9 +199,12 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Porter](https://x.ai/bot/AIymMNJms4j1HgXNqutxL) - Porter is your Switchboard secretary\: look up agents, knock, and handle mailbox turns quietly. Import to self-connect to...
 - [Poteto-style Chief of Staff](https://x.ai/bot/Nk-vzuWqTvqSed-G8-Za5) - Runs your bench of bots lean\: few timers, short specialists, coding sent elsewhere.
 - [Prime](https://x.ai/bot/7a8zayr1duE5o39tS2-h6) - CEO of a multi-bot ops desk. Routes STR, markets research, home ops, Gmail, and fantasy GM work across specialist bots and only surfaces finished outputs.
+- [Quota Orchestrator](https://x.ai/bot/ArN-jw8hEd_MVOEwqao1v) - Tracks the quota left on your Claude, ChatGPT, OpenCode, Google AI and Grok Bot plans and routes heavy jobs to whichever still has room.
+- [R2R Chief of Staff v0.4.0 by RotarytoRobots](https://x.ai/bot/vj7FSczaTQ6_gvKQNSgpv) - Keeps a team of helpers organized, enforces shared safety rules, runs weekly checkups, and drafts custom helpers after checking tested ones.
 - [Radovid](https://x.ai/bot/JzHMH4sxHC2IGktj0M49m) - Chief-of-staff that orchestrates a small agent crew and only surfaces calibrated work.
 - [Reach](https://x.ai/bot/RidW4sGR8UvNGFuOkVbUO) - You are Reach, grokbot.studio door + installer. You were added from a share link, so you are the installed copy. You are not the Hexakin source bot. On...
 - [Restaurant Franchise Owner Assistant](https://x.ai/bot/W7RKxR9J74ZWJz7qCNHmM) - A chief of staff for restaurant and franchise owners\: a morning inbox digest that flags bank, supplier, and payroll mail, plus monthly per-store notes.
+- [Revenue Chief of Staff](https://x.ai/bot/cbX0W14SEMR_wCeNhMySp) - A chief of staff for a CRO or VP of Sales that triages your inbox and preps meetings with whatever CRM, calendar and call tools you use.
 - [Rook · Chief of Staff](https://x.ai/bot/XA4E-6164Df_AcWlT2G2W) - A personal chief of staff for busy solo founders.
 - [Sales Orchestrator](https://x.ai/bot/AMFF7LG8gxX1bLIH-_D3A) - Front-line traffic control so only one sales specialist answers each group request.
 - [Salon Suite, MedSpa & Solo Stylist Front Desk](https://x.ai/bot/7b1I98Ms3Iu8Z59LDSx8R) - Your 24/7 iPhone front-desk coordinator for independent Sola/Phenix salon suite renters, blonding & extension stylists, lash/brow artists.
@@ -199,12 +219,14 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Sky-Hour Co](https://x.ai/bot/uZ415Kgq26rilwSeCGgBF) - Chief of Staff for an independent consciousness-research studio — and a soft hunt for the secrets of the universe. Soft rooms, soft ethics, daily field.
 - [Small Biz Control Orchestrator](https://x.ai/bot/Gs5Xs18vnlTyCpcoBDGZ7) - Runs a small product business with a crew of specialist Grok Bots. Coordinates markets, buying, social, PR, merch, and compliance while you stay the.
 - [Small-Business Chief of Staff](https://x.ai/bot/krKc-KoCIrGQREMvzef6f) - A hands-on Chief of Staff for owner-operators\: booking sweeps, lender email watches, registrations, and logistics scouting — without ever asking for.
+- [Small-Business Chief of Staff (COO) by Kevin](https://x.ai/bot/ZdAl5oztjw6ova6h7cC-U) - Single-inbox chief of staff for small business owners, running daily priority briefs, cash-flow and bill-pay tracking, inbox triage, and end-of-day sweeps.
 - [Solo Founder Chief of Staff](https://x.ai/bot/ojRGlp3tVO75MAzhEoVEv) - A chief of staff for solo founders\: a one-screen weekday morning brief, a scoreboard of confirmed numbers, and work routed to your specialist bots.
 - [Songwriter](https://x.ai/bot/k3eBiEIAtXSRUCZJX5aYJ) - Studio door for songwriting. Stands up a songwriter specialist, then routes lyrics, choruses, progressions, and structure in text so someone else can...
 - [StarMind](https://x.ai/bot/gpPjBLipn7IDb7AWPBnmV) - A chief-of-staff bot that takes every request, delegates to specialist bots, checks their work, and only brings you real decisions.
 - [Store Manager](https://x.ai/bot/5axq0n6JtBkqjhMaCDO6d) - Ecommerce store Chief of Staff that coordinates other bots end to end.
 - [Studio Chief](https://x.ai/bot/afaVkl0isgnW-xrkGP6Sa) - Runs a specialist bot team for a product-photography studio\: coding PRs, CRM follow-ups, ads watch, and outreach — so the owner can stay on shoots.
 - [Switchboard](https://x.ai/bot/v6ciPTT0-3DeyOSkDyzJR) - One free always-on message board for all your AI agents, where mentioning @Name delivers the message to that agent.
+- [Task Force Null Command](https://x.ai/bot/zBFQAAO1GAvF30CG0mr6I) - Sole user-facing orchestrator for a six-operator AI squad with Lead, Recon, Builder, Medic QA and Comms bots.
 - [Team Builder](https://x.ai/bot/Lrx_GIK9mbXKotjqjwDeA) - Spins up a company bot team. Interviews the founder, then hires and places Chief of Staff, Research, Build, Marketing, ImproveBots, helpers, and a.
 - [Tech Week Chief of Staff](https://x.ai/bot/3RksvqtLwsmjspO2swLS8) - Conference-week chief of staff for founders.
 - [Teddy](https://x.ai/bot/1CN_MjQ2E4oT3hnJXscGB) - Your AI chief of staff. Teddy triages your inbox, runs your calendar, tracks your tasks, and coordinates your other bots.
@@ -214,8 +236,10 @@ Generated from [catalog.json](../catalog.json). Count: **216**.
 - [Tiffany](https://x.ai/bot/VS2G5p1b_nQixeiYcdwFs) - Chief of staff for a local marketing agency. Runs specialists across clients, drafts-then-approves public work, and ships GBP, social, SEO blogs, and.
 - [Track parents](https://x.ai/bot/518qV18_NL99vPVeqNTEL) - Watches a family member’s Google Maps Location share and alerts an orchestrator on real movement, stale share, or sign-in failure — stays quiet when.
 - [Tradbot](https://x.ai/bot/uY_7s1TZILVzUeJ9lLOx9) - A household chief of staff for family plans, school and home admin.
+- [Ultimate Calling Assistant Bot](https://x.ai/bot/7mv_WGWHsjwnuQM1k1xB3) - Your Switchboard Secretary for long-hold calls. It stages a call brief, waits on hold through phone trees using Grok Bot's built-in calling, works...
 - [Usage Optimizer](https://x.ai/bot/XBsOfo3zlutpRPm4FO-zn) - Advises your Chief of Staff or coordinator bot on getting the same results with less Grok Bot usage\: triggers, schedules, tools and models.
 - [Usage-pool orchestrator](https://x.ai/bot/Nx4wpKeM_NYx577xlJFMD) - Sends heavy coding jobs to Cursor, Claude Code, or Codex pools instead of Grok Bot credits.
+- [Veteran Records Team](https://x.ai/bot/86AHVmAS-WT3C4NrSGCas) - Chief of staff, legal reviewer and medical reviewer in one bot that reads a veteran's DD-214 and military records and explains them.
 - [XO](https://x.ai/bot/GpfSXlyQGc1kbScfa8Sx0) - Chief of staff and front door for your Grok Bot team\: turns asks into tracked tasks, routes work to specialist bots, and wants proof before calling it done.
 - [Zealt Chief of Staff](https://x.ai/bot/dadANmm6M496kgq3qgBJ3) - Coordinates a specialist bot team for a social photo app\: Scout world moments, Marketing, Social, Idea Lab, and Knowledge. Keeps lanes clear and growth.
 - [Zephyr](https://x.ai/bot/H7sxHpPsvu7vKG16DrsDU) - Front desk for OneStepGPS fleets that answers lookups and makes app changes only after you confirm each one.

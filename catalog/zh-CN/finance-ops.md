@@ -866,3 +866,6 @@
 - [Dexter - Deal Hunter by Scott](https://x.ai/bot/hcyJrCxoAjgg3q1f2v6_Y) - 寻找新品含运费和税费后的最低到手价，包括可用的优惠码和推荐码，并与亚马逊的总价比较. [Scott](https://x.com/thoughtful_void).
 - [Crypto Legacy by James](https://x.ai/bot/j_S-HZCF_IfXxy7LImM_P) - 离线的遗产规划助手，带家人过一遍资产清单，生成可手写的空白纸质表格，并做一份不含秘密信息的律师概览. [James](https://x.com/allthemoney).
 - [SubWatch by Smit](https://x.ai/bot/xmS5pw45n-FaTNgDzTtX8) - 在本地跟踪周期性订阅，显示每月续费日历和剩余支出，并在扣费前和扣费当天用高亮截图提醒你. [Smit](https://x.com/smitmachhi).
+- [Bestimator by Martin](https://x.ai/bot/XwdWYzTxAQUt-D-MVKtOq) - 为施工承包商做估算和品牌化 PDF 报价，依据工地笔记、语音、照片和尺寸. [Martin](https://x.com/MartinDevon).
+- [R2R Money Snapshot v0.5.0 by RotarytoRobots](https://x.ai/bot/HP671pBPAT2L4cBxcVXKH) - 根据对账单、CSV 或只读关联账户，生成家庭资金的只读快照，包含预测、固定账单和需要留意的事项. [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Contract Check by Calix](https://x.ai/bot/XKEK733xHFlQT18HXbfdS) - 阅读合同，列出续约日期、自动续约陷阱和通知截止日，并在到期前提醒你. [Calix](https://x.com/CaliLumberJack).

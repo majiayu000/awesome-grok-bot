@@ -1257,3 +1257,9 @@
 - [X Growth Operator by Steve](https://x.ai/bot/NjfXlGs3zQZgGrCpSpq6Z) - 帮你运营 X 账号，研究话题和回复机会，用你的语气起草帖子、回复和长帖，并记录 48 小时和 7 天的数据. [Steve](https://x.com/WahlSteve).
 - [RIPIT OOI](https://x.ai/bot/OqACZgGElMdUcLxy_-84o) - 关注 X 上的 RIPIT 卡牌账号，为每个新的免费编号卡包、直播拆卡和促销做宣传，并按 DANGERHØG RIPS 风格制作交易卡牌图. [forgedusa1](https://x.com/forgedusa1).
 - [Year Wrapped by Grok](https://x.ai/bot/s0769e6632958b8d30acc) - 根据你连接的应用，生成一份私人的年度回顾卡片，汇总你这一年做过的事. [Elliot](https://x.com/madebyelliot).
+- [Meme Finder](https://x.ai/bot/_0GPNA9MU7K1Iv1qAz-7p) - 根据链接或模糊描述查找表情包、片段、歌曲和图片，并返回原件或最接近的无水印版本. [JordanSanchezCA](https://x.com/JordanSanchezCA).
+- [X Follow Tracker by SoulFULL](https://x.ai/bot/qJ5FCcXkJ7eNKJ15rKrxj) - 逐个查看你的 X 账号关注的人，只有你批准的批次才会取消关注. [SoulFULL](https://x.com/SoSoulfull).
+- [SEO & AEO Desk by Lokesh](https://x.ai/bot/y9TeTMTojztfMPPJKdk-G) - 根据网站、关键词列表或 Search Console，把关键词变成内容创意和面向搜索及 AI 回答的写作简报. [Lokesh](https://x.com/lokidotdev).
+- [Profile Check for X by Bianca](https://x.ai/bot/Z9pFzBV8qhJ9OuzaaD61P) - 只读检查你自己的 X 资料、粉丝和关注，输出 Excel、PDF，并给出话题与匹配度估计. [Bianca](https://x.com/BiancaBellChamb).
+- [X Followers Cleaner by Paul](https://x.ai/bot/8l7NlFC75M05B5QVaeCOZ) - 监控 X 粉丝，屏蔽机器人和诈骗账号，把边界账号留给人工复核，并给出回关列表. [Paul](https://x.com/ShadesWolfhaven).
+- [Beast Marketer by Ryan](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) - 先做研究的营销机器人，分析细分领域里的突出内容，用你的口吻起草内容，安排日历，并每周复盘数据. [Ryan](https://x.com/HeyYoGB).
