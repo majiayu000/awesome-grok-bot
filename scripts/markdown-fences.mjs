@@ -4,21 +4,26 @@ const blockTag = /^ {0,3}<\/?(?:address|article|aside|base|basefont|blockquote|b
 // Keep examples, HTML literal blocks and block comments out of navigable Markdown.
 export function outsideFenceLines(markdown) {
   let fence = "";
-  let comment = false;
+  let terminator = "";
   let rawHtml = false;
   let blockHtml = false;
   return markdown.replaceAll("\r\n", "\n").split("\n").map((line) => {
-    if (blockHtml || (!fence && !comment && !rawHtml && blockTag.test(line))) {
+    if (blockHtml || (!fence && !terminator && !rawHtml && blockTag.test(line))) {
       blockHtml = !/^[ \t]*$/.test(line);
       return "";
     }
     // CommonMark type-1 HTML blocks take precedence over Markdown inside them.
-    if (rawHtml || (!fence && !comment && /^ {0,3}<(?:pre|script|style|textarea)(?=[ \t>]|$)/i.test(line))) {
+    if (rawHtml || (!fence && !terminator && /^ {0,3}<(?:pre|script|style|textarea)(?=[ \t>]|$)/i.test(line))) {
       rawHtml = !/<\/(?:pre|script|style|textarea)>/i.test(line);
       return "";
     }
-    if (comment || (!fence && /^ {0,3}<!--/.test(line))) {
-      comment = !line.includes("-->");
+    // GFM HTML block types 2–5 end at their own delimiter, not a blank line.
+    if (!fence && !terminator) {
+      const opener = /^ {0,3}(<!--|<\?|<!\[CDATA\[|<![A-Za-z])/.exec(line)?.[1];
+      if (opener) terminator = ({ "<!--": "-->", "<?": "?>", "<![CDATA[": "]]>" })[opener] ?? ">";
+    }
+    if (terminator) {
+      if (line.includes(terminator)) terminator = "";
       return "";
     }
     const marker = /^ {0,3}(`{3,}|~{3,})(.*)$/.exec(line);
