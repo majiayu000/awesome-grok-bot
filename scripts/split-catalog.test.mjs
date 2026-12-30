@@ -25,7 +25,7 @@ function fixture(t, chinese = inline) {
   put("README.md", inline);
   put("README.zh-CN.md", chinese);
   const read = (file) => readFileSync(join(dir, file), "utf8");
-  const run = () => spawnSync(process.execPath, ["scripts/split-catalog.mjs"], { cwd: dir, encoding: "utf8" });
+  const run = (...args) => spawnSync(process.execPath, ["scripts/split-catalog.mjs", ...args], { cwd: dir, encoding: "utf8" });
   function snapshot() {
     return ["README.md", "README.zh-CN.md", en, zh].map((file) => {
       const path = join(dir, file);
@@ -175,4 +175,19 @@ test("an incomplete CRLF translation blocks the LF migration before writes", (t)
   assert.equal(result.status, 1);
   assert.match(result.stderr, /complete set/);
   assert.deepEqual(f.snapshot(), before);
+});
+
+test("help and unsupported flags never migrate a writable checkout", (t) => {
+  const f = fixture(t);
+  const before = f.snapshot();
+  for (const [args, status] of [
+    [["--help"], 0], [["-h"], 0], [["--dry-run"], 2], [["--check"], 2],
+    [["--help", "--check"], 2], [["unexpected"], 2],
+  ]) {
+    const result = f.run(...args);
+    assert.equal(result.status, status);
+    assert.match(status ? result.stderr : result.stdout, /Usage: node scripts\/split-catalog\.mjs/);
+    assert.deepEqual(f.snapshot(), before);
+    assert.ok(!existsSync(join(f.dir, "catalog")));
+  }
 });
