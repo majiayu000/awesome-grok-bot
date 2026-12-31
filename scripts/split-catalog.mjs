@@ -9,6 +9,15 @@ import { fileURLToPath } from "node:url";
 import { CATEGORY_META, MAX_MARKDOWN_BYTES, catalogFilesFor, catalogLinkLine } from "./catalog-files.mjs";
 import { outsideFenceLines } from "./markdown-fences.mjs";
 
+// This is a writable migration, so never ignore a read-only-looking option.
+if (process.argv.length > 2) {
+  const help = process.argv.length === 3 && ["--help", "-h"].includes(process.argv[2]);
+  const usage = "Usage: node scripts/split-catalog.mjs\nWith no arguments, rewrites inline catalog sections in both READMEs.";
+  if (help) console.log(usage);
+  else console.error("Unsupported migration arguments. " + usage);
+  process.exit(help ? 0 : 2);
+}
+
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
 const headings = new Map(Object.entries(CATEGORY_META).map(([cat, meta]) => [`## ${meta.heading}`, cat]));
