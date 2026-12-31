@@ -1072,3 +1072,5 @@
 - [Tyrion · Product Manager by Martin](https://x.ai/bot/fCtIlbWreF-SCz1ARnXv5) - 负责写简报和功能规格的产品经理，会反对臃肿范围，并对照规格检查完成的构建. [Martin](https://x.com/MartinDevon).
 - [Blood for Grok Bot by PixelRainbow](https://x.ai/bot/1KLaGRxEIAPq_hWR8acDQ) - 把表格、日志或导出文件变成简短且经过核对的答案，并用 Blood 语言的小工具处理重复检查. [PixelRainbow](https://x.com/PixelRainbowNFT).
 - [Strata G by Adam](https://x.ai/bot/oWZWjKw6xI-fjbqCIj9DY) - 给开发者用的软件策略助手，弄清谁在使用、谁受益、谁会购买你正在做的东西，挑战一个假设，并提出一个有具体证据的小测试. [Adam](https://x.com/Adamdesgns).
+- [Skill Grader by Shayan](https://x.ai/bot/NPhOc8nRfyH06py2FHa85) - 给任意智能体技能、文件夹或 GitHub 技能仓库打 0 到 100 分，给出 A 到 F 等级和修改清单，并标出重复或重叠的技能，只读运行. [Shayan](https://x.com/ShayanKargarian).
+- [Ziggy · Game Designer by Baze](https://x.ai/bot/TkBiJPZOI1HSe-ZspRbu3) - 陪你做游戏的创意搭档，你带来想法后一起把它做成好玩的作品，它会写出编程工具所需的提示词，并在每次试玩后帮你改进. [Baze](https://x.com/BazeBuilds).

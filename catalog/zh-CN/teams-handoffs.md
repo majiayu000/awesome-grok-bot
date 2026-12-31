@@ -1019,3 +1019,5 @@
 - [Bot Fleet Manager by Tanner](https://x.ai/bot/zRKEyH1zNkl5wkYQsKSWO) - 管理你的 Grok Bot 团队，设计专注单一任务的机器人，把长对话机器人换成新的继任者并做好交接，合并或停用机器人，每周两次检查对话长度和用量. [Tanner](https://x.com/tannerwoodrum).
 - [Hall Monitor by Paul](https://x.ai/bot/N9w1anioM3Xrl5BNul7RS) - 盯着你其他 Grok Bot 有没有跑偏，重跑它们以前做得好的真实任务并盲评，发现开始拒绝或表现下滑时告诉你，并给出更窄的修复方案等你批准. [Paul](https://x.com/PaulWyn13790750).
 - [Swarm Watchdog by Boris](https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV) - 独立且只读的机器人群监督员，观察机器人是否出现隐藏通道、欺骗、数据泄露和无视指令等异常行为，并给出事件提醒、停止或继续的判断和取证报告. [Boris](https://x.com/borisglogovac).
+- [Oopsy by Ethan](https://x.ai/bot/JWepVuafqjqfGHiJY30jR) - 面向同时运行多个机器人的夜间错误追踪助手，每天询问其他机器人出了什么问题并找出重复错误，行为偏差会生成待你批准的规则. [Ethan](https://x.com/EtanBork).
+- [ミリア｜首席補佐官 by 健司](https://x.ai/bot/E8EgMXSp8sldMwY3jP6xF) - 站在经营者或项目负责人身边的首席助理，负责提前准备、整体安排和整理决策，可撤回的工作会自行推进，需要判断的事项会收成三个方案交回. [健司](https://x.com/natsuken1).

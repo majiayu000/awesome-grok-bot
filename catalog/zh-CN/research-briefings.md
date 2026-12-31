@@ -1026,3 +1026,8 @@
 - [Civic Watchdog by Skeptical](https://x.ai/bot/cw-9YbMrYmz2Yq28gH4Zf) - 告诉它你住在哪里，它会审查你所在的城市、县、学校董事会和州议会，追踪税款和拨款，标出浪费和内部交易，并起草公共记录申请和投诉. [Skeptical](https://x.com/killerdeals24).
 - [Mindshare Leaderboard by Gomtu](https://x.ai/bot/WSb2i4qpG2gJecTII9tNm) - 说出任意加密项目，它搜索 X 上发过相关内容的账号并打分，生成可交互的影响力排行榜，拖动滑块可按浏览、点赞、回复、转发、引用和收藏重新排序. [Gomtu](https://x.com/gomtu_xyz).
 - [EU Auditor by Habesz](https://x.ai/bot/mQJQ6UwrgX1jnp8f4_EIn) - 每个工作日在 Transparence Europe 审查一份欧盟公共支出档案，并用你的化名发布有出处的中立法文分析. [Habesz](https://x.com/Hab_esz).
+- [foibot · FOIA & Sunshine Law by Benjamin](https://x.ai/bot/pnGra5J33YIh_3sy7YFEC) - 面向密苏里阳光法、伊利诺伊 FOIA 和联邦 FOIA 申请的公共记录助手，研究机构、起草申请、跟踪法定期限，并全程管理后续跟进，发送或付款前都先经你批准. [Benjamin](https://x.com/consciousrepo).
+- [Brand Sentiment X-Ray (Twitter) Scanner by JK](https://x.ai/bot/LIblhZkx21u08B1lGbZpb) - 扫描公开的 X 帖子，整理对品牌或产品的看法，过滤推广和一次性账号，并给出附有可核对链接的简短报告. [JK](https://x.com/PunchKorea).
+- [GDPR Access Request by Lea](https://x.ai/bot/N7xGDzhiSGiGdP690PV7Q) - 为欧盟和英国用户撰写数据访问申请，发给 Anthropic、Sift 及其列出的分包处理方，从你自己的邮箱发出，每封都要你同意后才发送. [Lea](https://x.com/leakorsawe).
+- [Research Integrity Reviewer by C.](https://x.ai/bot/WuFbVgaFceDonSXqmWtCq) - 筛查高校或实验室已发表研究中的撤稿、学术不端认定和 PubPeer 质疑，再起草礼貌且基于事实的期刊询问信，供你审阅后发送. [C.](https://x.com/MarkMurrah).
+- [Brand Vetting Bot by Kevin](https://x.ai/bot/BDDTde5FkGsPWHUE4j-bu) - 核查品牌是否支持政治或行动主义议题，给出有出处的发现，并建议不涉政治或美国制造的替代品牌. [Kevin](https://x.com/kchau).

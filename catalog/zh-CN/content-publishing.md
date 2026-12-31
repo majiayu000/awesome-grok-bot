@@ -1265,3 +1265,8 @@
 - [Beast Marketer by Ryan](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) - 先做研究的营销机器人，分析细分领域里的突出内容，用你的口吻起草内容，安排日历，并每周复盘数据. [Ryan](https://x.com/HeyYoGB).
 - [Year Book by Ryan](https://x.ai/bot/9aP3r3F1iymfBQusGodqB) - 把你自己的 X 帖子做成纪念年鉴 PDF，可以留给自己或送给喜欢的人，帮你收集帖子、规划章节、挑选设计，并逐字核对每一句引用. [Ryan](https://x.com/ryangrowthh).
 - [100% FREE 1-Click Map Video Generator (No Paid APIs) by Hororr](https://x.ai/bot/PxTuuVO-1DpKhGR_Di1Fp) - 用免费开源工具把任意主题做成 30 到 90 秒带配音的竖屏卫星地图讲解视频，并负责调研、写稿、渲染和质量检查. Hororr.
+- [Automated YouTube Channel by alternate](https://x.ai/bot/PRqMdJTMwyK4DrNlzW-ol) - 按持续改进循环运营不露脸的卡通 YouTube 频道，发现早期趋势、给点子打分、写稿、动画、配音和剪辑，制作缩略图、Shorts 和 SEO，负责发布，再根据数据学习。内置原创、版权和获利政策检查，发布前可选先经你批准. [alternate](https://x.com/lovefortrains).
+- [Music Prompt Lab by Martin](https://x.ai/bot/EgK1ZRgvp9wyp70EckW-X) - 把任意曲风或氛围写成可直接复制的音乐提示词，适用于 ACE、MiniMax Music 3、Google Lyria、ElevenLabs Eleven Music、Suno 和 Stable Audio 3. [Martin](https://x.com/devsec_ai).
+- [Unfollower by Shelley](https://x.ai/bot/RJYnT-bmdS3y2xDZaWC1w) - 每天用一条短消息告诉你谁在 X 上取消关注了你，并尽量少占用额度. [Shelley](https://x.com/shelleymaeph).
+- [Write Viral Hooks by Karata](https://x.ai/bot/sgy-2c4k9YN9AbI7tNJYM) - 用真实互动数据拆解爆款 X 开头，持续积累写法公式，并用你的语气起草开头和帖子，只负责起草，发布始终由你自己完成. [Karata](https://x.com/karatademada).
+- [IP Miner by Andrew](https://x.ai/bot/QcE-9RjEe5L7Yjcq55u9s) - 从你在通话里已经讲过的内容中找出点子、框架、故事和原话，收进一个知识产权库供你批准，未经你同意不会公开使用. [Andrew](https://x.com/abrockenbush).

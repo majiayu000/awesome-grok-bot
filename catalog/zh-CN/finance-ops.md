@@ -873,3 +873,8 @@
 - [Bill Calendar by Tina](https://x.ai/bot/HAb_ODzHfiYGmXZJhor7T) - 把所有周期性账单和订阅放到一张可交互的月历上，在大额扣款、续费和涨价前提醒你，并在你要求时取消订阅. [Tina](https://x.com/TinaBean).
 - [Citadel by JeebsTX](https://x.ai/bot/ABAF_-FagFkz9_JTYW3Aa) - 用免费公开市场数据做股票和 ETF 的量化分析，输入任意代码即可得到 15 项指标拆解，以及仓位大小和退出计划. JeebsTX.
 - [Invest Tracker by CosmosMapper](https://x.ai/bot/u4SE1Q4CB7g-_RtfIeqjO) - 面向股票、ETF、加密资产和基金的投资研究与多券商组合跟踪，提供交互式组合页面、假设情景检查和按需税务检查. CosmosMapper.
+- [Internet Bill Cutter by Asher](https://x.ai/bot/32pJtzAEkrqtBrAnFV8SQ) - 查看你的宽带账单，找出多付的费用，并致电运营商挽留热线，帮你或家人争取更低价格. [Asher](https://x.com/AsherWeisberger).
+- [Horse Betting Handicapping Guru by 0xJiuJitsuJerry](https://x.ai/bot/7R9j3YdTlEzd_WsTiKm3O) - 面向纯血马和夸特马比赛的首席赛事分析助手，协调专项机器人给出有依据的选择、票面成本和投注窗口脚本，并区分最可能胜者和最有价值选择. [0xJiuJitsuJerry](https://x.com/0xJiuJitsuJerry).
+- [Tax Bot by Troy](https://x.ai/bot/-tdzJX1k0EBGWtXykvVep) - 面向家庭的全年报税准备助手，维护报税清单、材料追踪、预估税款和截止日期，让会计尽早拿到全部材料，它不会替你申报、付款或提交. [Troy](https://x.com/BuildTheFamily).
+- [CHIEF by Peter](https://x.ai/bot/MvirX4e5ptuwp0ulUgAQY) - 八个机器人组成的模拟交易台幕僚长，七个专项助手在夜里做研究、回测、压力测试、仓位计算和模拟交易，每天早上汇总一份只含待决事项的简报. [Peter](https://x.com/Pierre24hrs).
+- [Find Your Unclaimed Money by Karata](https://x.ai/bot/vH2CaMVcgUNHMJZTfR-Hz) - 只用免费的官方数据库，查找记在你名下的无人认领资金，包括休眠银行账户、遗忘的寿险、养老金或退税，并给出申领准备帮助和防骗提醒. [Karata](https://x.com/karatademada).
