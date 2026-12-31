@@ -411,6 +411,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [GojiberryAI Sales OS](https://github.com/romangojiberryAI/gojiberryai-sales-os) - Open outbound sales roster for Grok Bot on the GojiberryAI MCP.
 - [deed-page-skill](https://github.com/f-o-x11/deed-page-skill) - This skill supports `.grok-plugin` and remote MCP; publishing uploads your selected HTML file or static folder to deed.page for public access at a permanent `<slug>.deed.page` URL, no account required.
 - [ai-marketing-team](https://github.com/Sujanpatel16/ai-marketing-team) - 25 marketing and growth agent profiles and 78 skills by Sujan Patel, with 22 one-click Grok Bot install links.
+- [Social Post Templates & Hooks](https://sujanpatel.com/ai-resources/social-post-templates/) - Eight free agent skills that draft posts and hooks for eight social platforms, available in [ai-marketing-team](https://github.com/Sujanpatel16/ai-marketing-team).
 
 ### Open-source alternatives
 
