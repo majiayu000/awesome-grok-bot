@@ -10,6 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 import { outsideFenceLines } from "./markdown-fences.mjs";
+import { parseUniqueJson } from "./json-members.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const catalogPath = join(root, "catalog.json");
@@ -72,7 +73,13 @@ function punctuate(text) {
   return /[.!?。！？]$/.test(text) ? text : `${text}.`;
 }
 
-const catalog = JSON.parse(readFileSync(catalogPath, "utf8"));
+// Validate member identity before a refresh can overwrite ambiguous source text.
+let catalog;
+try {
+  catalog = parseUniqueJson(readFileSync(catalogPath, "utf8"));
+} catch (error) {
+  throw new Error("catalog.json: " + error.message);
+}
 if (!Array.isArray(catalog.entries)) {
   console.error("catalog.json: entries must be an array");
   process.exit(1);
@@ -154,9 +161,9 @@ for (const slug of templateSlugs) {
   if (!templates.has(file)) throw new Error(`${file}: no catalog entry for ${slug}`);
   let entry;
   try {
-    entry = JSON.parse(readFileSync(join(root, file), "utf8"));
-  } catch {
-    throw new Error(`${file}: cannot read template JSON`);
+    entry = parseUniqueJson(readFileSync(join(root, file), "utf8"));
+  } catch (error) {
+    throw new Error(file + ": cannot read template JSON: " + error.message);
   }
   if (entry?.slug !== slug) throw new Error(`${file}: expected slug ${slug}`);
   const row = templates.get(file);
