@@ -192278,6 +192278,27 @@
       "verified": false,
       "updated": "2026-12-31",
       "shelf": "raw"
+    },
+    {
+      "slug": "rei-funnel-coach-by-left-main",
+      "name": "REI Funnel Coach by Left Main",
+      "author": {
+        "name": "Stephanie",
+        "url": "https://x.com/LeftMainREI"
+      },
+      "summary": "Diagnoses off-market real estate investing funnels like blood work using Left Main REI's verified KPIs, conversion benchmarks, and $1M-$15M+ Revenue Ceilings",
+      "summary_zh": "基于 Left Main REI 经过验证的房地产投资漏斗转化基准、KPI 标准与 100 万至 1500 万美元以上收入天花板框架，像体检一样诊断场外房产投资销售漏斗并助力盈利扩张。",
+      "import": "https://x.ai/bot/H3P3siJeWoHiOngUMrvU5",
+      "category": "customer-sales",
+      "tags": [
+        "real-estate",
+        "sales",
+        "funnel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "shelf": "raw"
     }
   ]
 }

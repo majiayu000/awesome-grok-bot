@@ -691,3 +691,4 @@
 - [GTM Chief of Staff by Joseph](https://x.ai/bot/5dEmJxDciY0eTqUdCWG6Y) - 先访谈你的产品、理想客户和触达方式，再搭建精简的 GTM 系统，包括线索引擎、看板和单一职责机器人. [Joseph](https://x.com/JJatou60157).
 - [Hire Desk by Calix](https://x.ai/bot/HNWu9IIyr4OMPpaAuGVX2) - 起草招聘启事，按硬性条件整理申请人，起草回复，建议面试时间，并更新招聘进度. [Calix](https://x.com/CaliLumberJack).
 - [Outreach Scout by Track](https://x.ai/bot/s8IYD307fkrdGBtPqUoGd) - 面向任意领域的商务拓展助手，寻找可合作的项目和人选，收集各自的联系方式，并起草个性化的第一条消息，你只需点击发送. [Track](https://x.com/thetrackk).
+- [REI Funnel Coach by Left Main](https://x.ai/bot/H3P3siJeWoHiOngUMrvU5) - 基于 Left Main REI 经过验证的房地产投资漏斗转化基准、KPI 标准与 100 万至 1500 万美元以上收入天花板框架，像体检一样诊断场外房产投资销售漏斗并助力盈利扩张。 [Stephanie](https://x.com/LeftMainREI).
