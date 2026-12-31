@@ -1,7 +1,7 @@
 name: New bot
 description: Propose a live Grok Bot share for the catalog
 title: "Add: "
-labels: ["new-bot"]
+labels: ["enhancement"]
 body:
   - type: input
     id: name
