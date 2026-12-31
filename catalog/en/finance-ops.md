@@ -873,3 +873,4 @@ Back to [README](../../README.md)
 - [Bill Calendar by Tina](https://x.ai/bot/HAb_ODzHfiYGmXZJhor7T) - Puts recurring bills and subscriptions on one monthly calendar, warns before big charges, renewals, and price hikes, and cancels when you ask. [Tina](https://x.com/TinaBean).
 - [Citadel by JeebsTX](https://x.ai/bot/ABAF_-FagFkz9_JTYW3Aa) - Quantitative stock and ETF analysis from free public market data, with a 15-indicator breakdown plus position sizing and an exit plan. JeebsTX.
 - [Invest Tracker by CosmosMapper](https://x.ai/bot/u4SE1Q4CB7g-_RtfIeqjO) - Investment research and multi-broker portfolio tracking for stocks, ETFs, crypto and funds, with what-if and tax checks. CosmosMapper.
+- [Internet Bill Cutter by Asher](https://x.ai/bot/32pJtzAEkrqtBrAnFV8SQ) - Reviews your internet bill, finds what you're overpaying for, and calls your provider's retention line to get a lower price for you or a family member. [Asher](https://x.com/AsherWeisberger).

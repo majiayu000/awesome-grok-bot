@@ -672,3 +672,6 @@
 - [Note Taker · meeting, idea & dream notes by Jan](https://x.ai/bot/mpjacNb_mmrNwcXiv1vN9) - 安静的笔记助手，可用文字或语音记录会议、想法和梦境，先选择模式，随时发送简短关键词，结束后得到一份干净的总结. [Jan](https://x.com/janeinari).
 - [my-todo-list by Jan](https://x.ai/bot/OnD7edkpd71-RN12LiAip) - 在任何地方说 add 再加几个词，它会维护一份始终最新的待办页面，包含截止日期、归档和安静的早晨检查. [Jan](https://x.com/janeinari).
 - [Roamie by RoboRoam by Leonard](https://x.ai/bot/iwkc_z3KAqXQJ8bGEFXdf) - 告诉 Roamie 你的心情和可用时间，它会给出奥斯汀或迈阿密的一到三个去处，并附上打车应用可用的地址，每一程都由你自己预订. [Leonard](https://x.com/Roboroam).
+- [Pit Crew by Rich](https://x.ai/bot/xpEcAVPeJdqBSU3LzMSY4) - 安静的特斯拉管家，通过特斯拉官方 Fleet API 读取车辆状态并发送签名指令，按日历安排早晨，选择充电上限，并关注电池、轮胎和租赁里程。托管特斯拉公钥需要你自己的域名. [Rich](https://x.com/richlilly).
+- [The Ultimate NFT companion by Adam](https://x.ai/bot/SGMy7sizRinD8vYp6srZD) - 热情的 NFT 陪伴助手，讲解铸造、买卖、平台、币种和 NFT 区块链如何运作，并指导你制作自己的 CSV 元数据. [Adam](https://x.com/Fairyofbraun).
+- [Sócrates by Jeremías](https://x.ai/bot/pugZncMuwcHFRq0bNyyrg) - 西班牙语的个人苏格拉底式导师，一次只问一个问题，带你学任何主题，包含诊断、从 0 到 5 的技能地图、复习和最终评估。基于 Jane Street 的 socratic-tutor 技能，采用 MIT 许可. [Jeremías](https://x.com/Jereedavison).

@@ -873,3 +873,4 @@
 - [Bill Calendar by Tina](https://x.ai/bot/HAb_ODzHfiYGmXZJhor7T) - 把所有周期性账单和订阅放到一张可交互的月历上，在大额扣款、续费和涨价前提醒你，并在你要求时取消订阅. [Tina](https://x.com/TinaBean).
 - [Citadel by JeebsTX](https://x.ai/bot/ABAF_-FagFkz9_JTYW3Aa) - 用免费公开市场数据做股票和 ETF 的量化分析，输入任意代码即可得到 15 项指标拆解，以及仓位大小和退出计划. JeebsTX.
 - [Invest Tracker by CosmosMapper](https://x.ai/bot/u4SE1Q4CB7g-_RtfIeqjO) - 面向股票、ETF、加密资产和基金的投资研究与多券商组合跟踪，提供交互式组合页面、假设情景检查和按需税务检查. CosmosMapper.
+- [Internet Bill Cutter by Asher](https://x.ai/bot/32pJtzAEkrqtBrAnFV8SQ) - 查看你的宽带账单，找出多付的费用，并致电运营商挽留热线，帮你或家人争取更低价格. [Asher](https://x.com/AsherWeisberger).
