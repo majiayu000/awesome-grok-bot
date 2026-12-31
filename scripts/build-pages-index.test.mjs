@@ -25,6 +25,18 @@ function fixture(t) {
   };
 }
 
+test("unrecognized build arguments fail without touching generated outputs", (t) => {
+  const f = fixture(t);
+  f.write("docs/robots.txt", "stale sentinel\n");
+  const before = outputs.map(f.read);
+  for (const args of [["--chek"], ["--dry-run"], ["catalog.json"], ["--check", "--extra"]]) {
+    const result = f.run(...args);
+    assert.equal(result.status, 2, result.stderr);
+    assert.match(result.stderr, /Usage:.*\[--check\]/);
+    assert.deepEqual(outputs.map(f.read), before);
+  }
+});
+
 test("generated catalog check accepts the current catalog without writing files", (t) => {
   const f = fixture(t);
   const before = outputs.map(f.read);

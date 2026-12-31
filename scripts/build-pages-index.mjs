@@ -9,7 +9,12 @@ import { CATEGORY_META, catalogFilesFor } from "./catalog-files.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const check = process.argv.includes("--check");
+const args = process.argv.slice(2);
+if (args.some((arg) => arg !== "--check")) {
+  console.error("Usage: node scripts/build-pages-index.mjs [--check]");
+  process.exit(2);
+}
+const check = args.includes("--check");
 const outputs = new Map();
 function emit(path, content) {
   outputs.set(path, content);
