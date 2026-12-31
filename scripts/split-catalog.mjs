@@ -52,7 +52,8 @@ for (const readmeName of ["README.md", "README.zh-CN.md"]) {
       throw new Error(`${label}: cannot replace mixed content with a catalog link`);
     }
     const members = catalog.entries.filter((e) => e.category === category);
-    const links = new Set(entries.map((line) => line.match(/^- \[[^\]]+\]\((https:\/\/x\.ai\/bot\/[\w-]+)\) - /)?.[1]));
+    // Catalog labels can contain escaped closing brackets and backslashes.
+    const links = new Set(entries.map((line) => line.match(/^- \[(?:\\.|[^\\\]])+\]\((https:\/\/x\.ai\/bot\/[\w-]+)\) - /)?.[1]));
     if (entries.length !== members.length || links.size !== members.length || !members.every((e) => links.has(e.import))) {
       throw new Error(`${label}: expected the complete set of catalog shares`);
     }
