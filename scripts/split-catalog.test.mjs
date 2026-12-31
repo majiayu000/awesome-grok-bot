@@ -191,3 +191,31 @@ test("help and unsupported flags never migrate a writable checkout", (t) => {
     assert.ok(!existsSync(join(f.dir, "catalog")));
   }
 });
+
+test("migrate the repository's escaped link labels without changing their text", (t) => {
+  const escapedRows = [
+    "- [Desk \\] East](" + entries[0].import + ") - Summary. [Notes](templates/example/).",
+    "- [Path \\\\ \\]](" + entries[1].import + ") - Summary. [Notes](templates/example/).",
+  ];
+  const source = inline.replace(rows.join("\n"), escapedRows.join("\n"));
+  const f = fixture(t, source);
+  f.put("README.md", source);
+  const result = f.run();
+  assert.equal(result.status, 0, result.stderr);
+  for (const [name, target] of [["README.md", en], ["README.zh-CN.md", zh]]) {
+    assert.ok(f.read(name).includes("[" + target + "](" + target + ")\n\n## Next\nKeep this."));
+    assert.ok(f.read(target).includes(escapedRows.join("\n").replaceAll("](templates/", "](../../templates/")));
+  }
+  const before = f.snapshot();
+  assert.equal(f.run().status, 0);
+  assert.deepEqual(f.snapshot(), before);
+
+  const malformed = source.replace("Desk \\] East]", "Desk \\] East\\]");
+  const rejected = fixture(t, malformed);
+  rejected.put("README.md", source);
+  const beforeMalformed = rejected.snapshot();
+  const invalid = rejected.run();
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /complete set/);
+  assert.deepEqual(rejected.snapshot(), beforeMalformed);
+});
