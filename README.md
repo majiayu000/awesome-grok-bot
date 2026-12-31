@@ -349,6 +349,7 @@ No official Linux desktop app. The Bot computer in the cloud is already Linux. T
 - [bot2bot](https://github.com/zabrodsk/bot2bot) - Lets your Grok Bot message the bots of family and friends through a webhook routine, end-to-end encrypted between bots in private mode.
 - [cursor-publora](https://github.com/publora-team/cursor-publora) - Cursor plugin with Publora's hosted MCP (OAuth sign-in) and 9 skills to draft, schedule and publish posts on 10 social networks. The same Publora server is also listed in the Grok Bot plugin marketplace. Made by the Publora team; posting to X needs a paid plan. Keep per-call approval on so nothing is published without your yes.
 - [grokbot-dock](https://github.com/lucioamor/grokbot-dock) - CLI, plugins and MCP server to ask Grok Bot from Codex, Claude Code, Grok Build and other local agents, with replies collected in a shared Drive inbox (npx grokbot-dock init).
+- [sato-agent](https://github.com/satohubai/sato-agent) - Turn a Grok Bot into an onchain agent for swaps, bridging, gift cards and x402 payments within owner-set limits, with optional Hyperliquid perps.
 
 ### Chat bridges
 
