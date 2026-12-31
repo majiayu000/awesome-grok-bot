@@ -91,3 +91,26 @@ test("standalone tags use blank-line block boundaries without interrupting prose
     assert.deepEqual(scan(line, "visible"), [line, "visible"]);
   }
 });
+
+test("thematic breaks end a paragraph before a standalone HTML example", () => {
+  for (const boundary of [
+    "***", "---", "___", "_ _ _", "- - -", "   * * *", "   _\t_ _",
+    "Heading\n---", "paragraph\n***",
+  ]) {
+    const literal = [boundary, "<span>", table, "</span>", ""].join("\n");
+    for (const [first, check] of [[starter + literal, review], [starter + table, review.replace(table, literal)]]) {
+      assert.throws(() => taskMap(entries, first, check), /Expected a task table/);
+    }
+    const rows = taskMap(entries, starter + literal + "\n" + table,
+      review.replace(table, literal + "\n" + table));
+    assert.deepEqual([rows[0].starterRow, rows[0].checkRow], [1, 1]);
+  }
+  assert.deepEqual(outsideFenceLines("paragraph\n***\n<span>\nraw\n\nvisible"),
+    ["paragraph", "***", "", "", "", "visible"]);
+  // A standalone equals line, a short/mixed break and four-space indentation
+  // inside prose do not end that paragraph.
+  for (const boundary of ["===", "paragraph\n**", "paragraph\n    ***", "paragraph\n*-*"]) {
+    assert.deepEqual(outsideFenceLines(boundary + "\n<span>\nvisible"),
+      [...boundary.split("\n"), "<span>", "visible"]);
+  }
+});
