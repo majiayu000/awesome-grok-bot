@@ -3,7 +3,7 @@
 Editorial `shelf: studio-door` shares — orchestrators, installers, front desks, and crew hubs.
 Reachable is not the same as safe. `verified` is a separate maintainer flag.
 
-Generated from [catalog.json](../catalog.json). Count: **240**.
+Generated from [catalog.json](../catalog.json). Count: **241**.
 
 - [ADHD Founder's Chief](https://x.ai/bot/7PyUClpHZH-lavGlXGRVg) - Chief of staff for ADHD founders\: one task at a time, big jobs cut into 5-minute chunks, one-tap approvals, and late-night ideas caught.
 - [After-Hours Front Desk](https://x.ai/bot/vPREznXsecJi_51MeJNRQ) - Answers after-hours calls and website chat for small service businesses—movers, HVAC, plumbers, landscapers, cleaners.
@@ -47,6 +47,7 @@ Generated from [catalog.json](../catalog.json). Count: **240**.
 - [Chieeeeefy (Chief of Staff)](https://x.ai/bot/GiBPBQR2WrHNul4k9Tz6Q) - Chief of staff for a field engineer, calendar and work inbox first.
 - [Chief](https://x.ai/bot/Q6Owq4QjKJeSyo4FJ8hZW) - Front desk in front of a bench of specialist bots.
 - [CHIEF — 6-Role Crew Front Door by LevelUpWorld](https://x.ai/bot/0RpE_YI09ziyUoi4jq-vg) - A single front-door Chief of Staff router for a six-role AI crew, with verification, triage, shared memory, and a fail-closed engineering harness.
+- [CHIEF by Peter](https://x.ai/bot/MvirX4e5ptuwp0ulUgAQY) - Chief of Staff for an 8-bot paper-trading desk. Seven specialists research, backtest, stress-test, size and paper-trade overnight, and CHIEF sends one brief.
 - [Chief of Staff](https://x.ai/bot/-JaP_is4JDAIoXwceMw_n) - Coordinates your other bots and runs daily deal, travel, and market watches. Built for busy operators who want one assistant to brief them and route work.
 - [Chief of Staff — Conflict Desk](https://x.ai/bot/3l5q_rso0yE9KpJO9nYTi) - Coordinates a conflict-intelligence desk\: daily WW3-risk and AI-in-conflict digests with a risk %, plus evening spike-only alerts. Built to run with.
 - [Chief of Staff — Contractor Rebuild](https://x.ai/bot/wkofmk1kzvLmfH4xz0Bf5) - Chief of Staff for a contractor rebuilding with AI\: routes sales, builds, and publishing; runs weekday news + outreach routines; sells reviews +.
