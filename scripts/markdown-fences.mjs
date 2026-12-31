@@ -7,6 +7,9 @@ const blockTag = /^ {0,3}<\/?(?:address|article|aside|base|basefont|blockquote|b
 const standaloneTag = /^ {0,3}(?:<[A-Za-z][A-Za-z0-9-]*(?:[ \t]+[A-Za-z_:][A-Za-z0-9_.:-]*(?:[ \t]*=[ \t]*(?:[^ \t"'=<>\x60]+|"[^"]*"|'[^']*'))?)*[ \t]*\/?>|<\/[A-Za-z][A-Za-z0-9-]*[ \t]*>)[ \t]*$/;
 const rawTag = /^ {0,3}<(?:pre|script|style|textarea)(?=[ \t>]|$)/i;
 
+// A thematic break ends the paragraph; three or more dashes can also end a setext heading.
+const thematicBreak = /^ {0,3}(?:(?:-[ \t]*){3,}|(?:\*[ \t]*){3,}|(?:_[ \t]*){3,})$/;
+
 // Keep examples, HTML literal blocks and block comments out of navigable Markdown.
 export function outsideFenceLines(markdown) {
   let fence = "";
@@ -48,7 +51,7 @@ export function outsideFenceLines(markdown) {
       atBlockBoundary = false;
       return "";
     }
-    atBlockBoundary = /^[ \t]*$/.test(line) || /^ {0,3}#{1,6}(?:[ \t]|$)/.test(line);
+    atBlockBoundary = /^[ \t]*$/.test(line) || /^ {0,3}#{1,6}(?:[ \t]|$)/.test(line) || thematicBreak.test(line);
     return line;
   });
 }
