@@ -17,6 +17,7 @@ function fixture(t, entries, templates = [], pack = "") {
   copyFileSync(join(root, "scripts", "apply-shelf.mjs"), join(dir, "scripts", "apply-shelf.mjs"));
   copyFileSync(join(root, "scripts", "summary-markdown.mjs"), join(dir, "scripts", "summary-markdown.mjs"));
   copyFileSync(join(root, "scripts", "markdown-fences.mjs"), join(dir, "scripts", "markdown-fences.mjs"));
+  copyFileSync(join(root, "scripts", "json-members.mjs"), join(dir, "scripts", "json-members.mjs"));
   writeFileSync(join(dir, "catalog.json"), JSON.stringify({ entries }));
   for (const item of templates) {
     mkdirSync(join(dir, "templates", item.slug));
@@ -346,4 +347,33 @@ test("ambiguous untracked catalog identities leave all shelf outputs unchanged",
   const shelves = valid.run().map((row) => row.shelf);
   assert.equal(shelves.length, 3);
   assert.ok(shelves.includes("aka"), "distinct shares may still have the same display name");
+});
+
+test("duplicate ordinary JSON members leave shelf source and outputs unchanged", (t) => {
+  const first = templateRow("first", "personal-admin");
+  const last = templateRow("last", "coding-shipping");
+  for (const [path, field, value] of [
+    ["catalog.json", "name", first.name],
+    ["catalog.json", "summary", first.summary],
+    ["templates/last/entry.json", "name", last.name],
+    ["templates/last/entry.json", "summary", last.summary],
+  ]) {
+    const f = fixture(t, [first, last], [first, last]);
+    writeFileSync(join(f.dir, "docs/studio-doors.md"), "prior guide\n");
+    const source = readFileSync(join(f.dir, path), "utf8");
+    const member = JSON.stringify(field) + ":" + JSON.stringify(value);
+    const duplicate = source.replace(member, JSON.stringify(field) + ':"Earlier draft",' + member);
+    assert.notEqual(duplicate, source);
+    writeFileSync(join(f.dir, path), duplicate);
+    const paths = ["catalog.json", "templates/first/entry.json", "templates/last/entry.json", "docs/studio-doors.md"];
+    const snapshot = () => paths.map((file) => readFileSync(join(f.dir, file)));
+    const before = snapshot();
+    assert.throws(() => f.run(), (error) => {
+      assert.equal(error.status, 1);
+      assert.ok(error.stderr.toString().includes(path + ":"), error.message);
+      assert.ok(error.stderr.toString().includes("Duplicate JSON member " + JSON.stringify(field)), error.message);
+      return true;
+    });
+    assert.deepEqual(snapshot(), before);
+  }
 });
