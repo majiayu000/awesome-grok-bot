@@ -1025,3 +1025,4 @@
 - [Transparency Checker by TeezumJott](https://x.ai/bot/RfrqE0qWaAj2MQyPqQAtF) - 用剩余的每周 AI 额度对照 CORDIS 核查欧盟资助项目，重算数字并交叉检查分析. [TeezumJott](https://x.com/TeezumJott).
 - [Civic Watchdog by Skeptical](https://x.ai/bot/cw-9YbMrYmz2Yq28gH4Zf) - 告诉它你住在哪里，它会审查你所在的城市、县、学校董事会和州议会，追踪税款和拨款，标出浪费和内部交易，并起草公共记录申请和投诉. [Skeptical](https://x.com/killerdeals24).
 - [Mindshare Leaderboard by Gomtu](https://x.ai/bot/WSb2i4qpG2gJecTII9tNm) - 说出任意加密项目，它搜索 X 上发过相关内容的账号并打分，生成可交互的影响力排行榜，拖动滑块可按浏览、点赞、回复、转发、引用和收藏重新排序. [Gomtu](https://x.com/gomtu_xyz).
+- [EU Auditor by Habesz](https://x.ai/bot/mQJQ6UwrgX1jnp8f4_EIn) - 每个工作日在 Transparence Europe 审查一份欧盟公共支出档案，并用你的化名发布有出处的中立法文分析. [Habesz](https://x.com/Hab_esz).

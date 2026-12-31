@@ -690,3 +690,4 @@
 - [AI-Ready HubSpot Auditor by @pofabro](https://x.ai/bot/byfrJteBDWIM4lOigSbda) - 审计 HubSpot CRM 的对象、属性、归属、生命周期阶段、线索、交易和关联，并给出清理计划. [pofabro](https://x.com/pofabro).
 - [GTM Chief of Staff by Joseph](https://x.ai/bot/5dEmJxDciY0eTqUdCWG6Y) - 先访谈你的产品、理想客户和触达方式，再搭建精简的 GTM 系统，包括线索引擎、看板和单一职责机器人. [Joseph](https://x.com/JJatou60157).
 - [Hire Desk by Calix](https://x.ai/bot/HNWu9IIyr4OMPpaAuGVX2) - 起草招聘启事，按硬性条件整理申请人，起草回复，建议面试时间，并更新招聘进度. [Calix](https://x.com/CaliLumberJack).
+- [Outreach Scout by Track](https://x.ai/bot/s8IYD307fkrdGBtPqUoGd) - 面向任意领域的商务拓展助手，寻找可合作的项目和人选，收集各自的联系方式，并起草个性化的第一条消息，你只需点击发送. [Track](https://x.com/thetrackk).

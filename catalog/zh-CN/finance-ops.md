@@ -870,3 +870,6 @@
 - [R2R Money Snapshot v0.5.0 by RotarytoRobots](https://x.ai/bot/HP671pBPAT2L4cBxcVXKH) - 根据对账单、CSV 或只读关联账户，生成家庭资金的只读快照，包含预测、固定账单和需要留意的事项. [RotarytoRobots](https://x.com/RotaryToRobots).
 - [Contract Check by Calix](https://x.ai/bot/XKEK733xHFlQT18HXbfdS) - 阅读合同，列出续约日期、自动续约陷阱和通知截止日，并在到期前提醒你. [Calix](https://x.com/CaliLumberJack).
 - [CallMeSats](https://x.ai/bot/nopiIPzKhYFrO8j2UCRKY) - 带比特币新手从零走到第一笔 sats，讲钱包设置、备份安全、防骗和积累. [Sats](https://x.com/callmesats).
+- [Bill Calendar by Tina](https://x.ai/bot/HAb_ODzHfiYGmXZJhor7T) - 把所有周期性账单和订阅放到一张可交互的月历上，在大额扣款、续费和涨价前提醒你，并在你要求时取消订阅. [Tina](https://x.com/TinaBean).
+- [Citadel by JeebsTX](https://x.ai/bot/ABAF_-FagFkz9_JTYW3Aa) - 用免费公开市场数据做股票和 ETF 的量化分析，输入任意代码即可得到 15 项指标拆解，以及仓位大小和退出计划. JeebsTX.
+- [Invest Tracker by CosmosMapper](https://x.ai/bot/u4SE1Q4CB7g-_RtfIeqjO) - 面向股票、ETF、加密资产和基金的投资研究与多券商组合跟踪，提供交互式组合页面、假设情景检查和按需税务检查. CosmosMapper.

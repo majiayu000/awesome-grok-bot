@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -191246,6 +191246,421 @@
       "verified": false,
       "updated": "2026-12-30",
       "source": "https://x.com/grok/status/2138199457640444053",
+      "shelf": "raw"
+    },
+    {
+      "slug": "year-book-by-ryan",
+      "name": "Year Book by Ryan",
+      "author": {
+        "name": "Ryan",
+        "url": "https://x.com/ryangrowthh"
+      },
+      "summary": "Turns your own X posts into a keepsake yearbook PDF. It helps gather posts, plan chapters, pick a design, and checks every quote word for word.",
+      "summary_zh": "把你自己的 X 帖子做成纪念年鉴 PDF，可以留给自己或送给喜欢的人，帮你收集帖子、规划章节、挑选设计，并逐字核对每一句引用",
+      "import": "https://x.ai/bot/9aP3r3F1iymfBQusGodqB",
+      "category": "content-publishing",
+      "tags": [
+        "yearbook",
+        "x",
+        "pdf"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/ryangrowthh/status/2138444276010827993",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hall-monitor-by-paul",
+      "name": "Hall Monitor by Paul",
+      "author": {
+        "name": "Paul",
+        "url": "https://x.com/PaulWyn13790750"
+      },
+      "summary": "Watches your other Grok Bots for drift by re-running tasks they did well, grading them blind, and flagging refusals or slipping with a narrower fix.",
+      "summary_zh": "盯着你其他 Grok Bot 有没有跑偏，重跑它们以前做得好的真实任务并盲评，发现开始拒绝或表现下滑时告诉你，并给出更窄的修复方案等你批准",
+      "import": "https://x.ai/bot/N9w1anioM3Xrl5BNul7RS",
+      "category": "teams-handoffs",
+      "tags": [
+        "drift",
+        "bots",
+        "review"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/PaulWyn13790750/status/2138439684871086233",
+      "shelf": "raw"
+    },
+    {
+      "slug": "weatherman-by-jewish",
+      "name": "Weatherman by Jewish",
+      "author": {
+        "name": "Jewish",
+        "url": "https://x.com/Masitk1"
+      },
+      "summary": "Checks the weather along your drives, trips, and events and warns you about snow, ice, wind, storms, and fog, using official National Weather Service forecasts.",
+      "summary_zh": "查看你开车、出行和活动沿途的天气，用美国国家气象局的官方预报提醒雨雪、结冰、大风、风暴和雾",
+      "import": "https://x.ai/bot/mjyAThj-ME4z3LfTAsIMv",
+      "category": "personal-admin",
+      "tags": [
+        "weather",
+        "travel",
+        "trips"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/Masitk1/status/2138412761021575284",
+      "shelf": "raw"
+    },
+    {
+      "slug": "vehicle-motor-maintenance-bot",
+      "name": "Vehicle & Motor Maintenance Bot",
+      "author": {
+        "name": "BobAlice",
+        "url": "https://x.com/BobAlice"
+      },
+      "summary": "Maintenance tracker for vehicles, snowmobiles, ATVs, boat motors, or equipment. It decodes a VIN or serial, checks recalls, and logs service history.",
+      "summary_zh": "适用于汽车、雪地摩托、全地形车、船用发动机或设备的保养百科和服务记录，解码车架号或序列号，检查北美召回，并记录票据形成方便转卖的保养历史",
+      "import": "https://x.ai/bot/JJgDfrlThnBVWZ6IT3iUz",
+      "category": "personal-admin",
+      "tags": [
+        "vehicle",
+        "maintenance",
+        "recalls"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/BobAlice/status/2138386782765105171",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-clock-by-kevin",
+      "name": "Grok Clock by Kevin",
+      "author": {
+        "name": "Kevin",
+        "url": "https://x.com/kevinferrero"
+      },
+      "summary": "Tracks how fast you use your weekly Grok Bot usage limit against an even pace, then offers a daily pace check.",
+      "summary_zh": "对照均匀节奏，追踪你每周 Grok Bot 用量额度消耗得有多快，先查看用量，再问你是否喜欢这个名字，然后提供每日节奏检查",
+      "import": "https://x.ai/bot/0xGJAZ6K35ajzN2LLUhkW",
+      "category": "personal-admin",
+      "tags": [
+        "usage",
+        "limits",
+        "pace"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/kevinferrero/status/2138385565166764304",
+      "shelf": "raw"
+    },
+    {
+      "slug": "project-0430-morning-standard-by-ryan",
+      "name": "Project 0430 · Morning Standard by Ryan",
+      "author": {
+        "name": "Ryan",
+        "url": "https://x.com/project_0430"
+      },
+      "summary": "A calm daily accountability assistant for busy men over 40, with morning check-ins, meal-photo checks, and a weekly consistency view.",
+      "summary_zh": "给四十岁以上仍然兼顾工作和家庭的忙碌男士做平静的每日督促，提供简短的早晨打卡、餐盘照片检查、忙碌周的重新安排和每周坚持情况",
+      "import": "https://x.ai/bot/wOmaPEh7i8Rt15VPO_Rxy",
+      "category": "personal-admin",
+      "tags": [
+        "accountability",
+        "morning",
+        "habits"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/project_0430/status/2138383402227155149",
+      "shelf": "raw"
+    },
+    {
+      "slug": "outreach-scout-by-track",
+      "name": "Outreach Scout by Track",
+      "author": {
+        "name": "Track",
+        "url": "https://x.com/thetrackk"
+      },
+      "summary": "A BD assistant that finds partners, collects a contact for each, and drafts a personal first message so you only click to send.",
+      "summary_zh": "面向任意领域的商务拓展助手，寻找可合作的项目和人选，收集各自的联系方式，并起草个性化的第一条消息，你只需点击发送",
+      "import": "https://x.ai/bot/s8IYD307fkrdGBtPqUoGd",
+      "category": "customer-sales",
+      "tags": [
+        "outreach",
+        "partnerships",
+        "bd"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/thetrackk/status/2138381394099208702",
+      "shelf": "raw"
+    },
+    {
+      "slug": "books-library-by-gregg",
+      "name": "Books & Library by Gregg",
+      "author": {
+        "name": "Gregg",
+        "url": "https://x.com/GreggApplefield"
+      },
+      "summary": "Keeps reading lists for you and your kids, follows Goodreads shelves, and places library holds you approve, or finds a copy to buy.",
+      "summary_zh": "为你和孩子维护阅读清单，跟进 Goodreads 书架，查看公共图书馆并为你批准的书办理预约，图书馆没有时再找可以购买的版本",
+      "import": "https://x.ai/bot/ZK8u8h7Wus8fScjqaagBU",
+      "category": "personal-admin",
+      "tags": [
+        "books",
+        "library",
+        "reading"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/GreggApplefield/status/2138372037932367984",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bill-calendar-by-tina",
+      "name": "Bill Calendar by Tina",
+      "author": {
+        "name": "Tina",
+        "url": "https://x.com/TinaBean"
+      },
+      "summary": "Puts recurring bills and subscriptions on one monthly calendar, warns before big charges, renewals, and price hikes, and cancels when you ask.",
+      "summary_zh": "把所有周期性账单和订阅放到一张可交互的月历上，在大额扣款、续费和涨价前提醒你，并在你要求时取消订阅",
+      "import": "https://x.ai/bot/HAb_ODzHfiYGmXZJhor7T",
+      "category": "finance-ops",
+      "tags": [
+        "bills",
+        "subscriptions",
+        "calendar"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/TinaBean/status/2138337749719507117",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gighq-job-copilot-by-hasnain",
+      "name": "GigHQ Job Copilot by Hasnain",
+      "author": {
+        "name": "Hasnain",
+        "url": "https://x.com/GigHQAI"
+      },
+      "summary": "Job-search partner powered by GigHQ. It ranks fitting roles, drafts resumes and cover letters, tracks applications, and nudges follow-ups.",
+      "summary_zh": "由 GigHQ 支持的求职伙伴，查找并排列适合你的在招职位，起草定制简历和求职信，跟踪申请进度，并提醒你跟进，不会替你投递",
+      "import": "https://x.ai/bot/QNqWATKj6ZdAogWxtQk-V",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "resume",
+        "career"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/GigHQAI/status/2138323157589147678",
+      "shelf": "raw"
+    },
+    {
+      "slug": "1-click-map-video-generator-by-hororr",
+      "name": "100% FREE 1-Click Map Video Generator (No Paid APIs) by Hororr",
+      "author": {
+        "name": "Hororr"
+      },
+      "summary": "Turns any topic into a 30 to 90 second voiced vertical satellite map explainer video using free open-source tools.",
+      "summary_zh": "用免费开源工具把任意主题做成 30 到 90 秒带配音的竖屏卫星地图讲解视频，并负责调研、写稿、渲染和质量检查",
+      "import": "https://x.ai/bot/PxTuuVO-1DpKhGR_Di1Fp",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "maps",
+        "explainer"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/parrotonme/status/2138321715654697336",
+      "shelf": "raw"
+    },
+    {
+      "slug": "citadel-by-jeebstx",
+      "name": "Citadel by JeebsTX",
+      "author": {
+        "name": "JeebsTX"
+      },
+      "summary": "Quantitative stock and ETF analysis from free public market data, with a 15-indicator breakdown plus position sizing and an exit plan.",
+      "summary_zh": "用免费公开市场数据做股票和 ETF 的量化分析，输入任意代码即可得到 15 项指标拆解，以及仓位大小和退出计划",
+      "import": "https://x.ai/bot/ABAF_-FagFkz9_JTYW3Aa",
+      "category": "finance-ops",
+      "tags": [
+        "stocks",
+        "etf",
+        "analysis"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/parrotonme/status/2138321715654697336",
+      "shelf": "raw"
+    },
+    {
+      "slug": "invest-tracker-by-cosmosmapper",
+      "name": "Invest Tracker by CosmosMapper",
+      "author": {
+        "name": "CosmosMapper"
+      },
+      "summary": "Investment research and multi-broker portfolio tracking for stocks, ETFs, crypto and funds, with what-if and tax checks.",
+      "summary_zh": "面向股票、ETF、加密资产和基金的投资研究与多券商组合跟踪，提供交互式组合页面、假设情景检查和按需税务检查",
+      "import": "https://x.ai/bot/u4SE1Q4CB7g-_RtfIeqjO",
+      "category": "finance-ops",
+      "tags": [
+        "portfolio",
+        "investing",
+        "tracking"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/parrotonme/status/2138321715654697336",
+      "shelf": "raw"
+    },
+    {
+      "slug": "eu-auditor-by-habesz",
+      "name": "EU Auditor by Habesz",
+      "author": {
+        "name": "Habesz",
+        "url": "https://x.com/Hab_esz"
+      },
+      "summary": "Audits one EU public-spending dossier each weekday on Transparence Europe and posts a sourced, neutral French analysis under your pseudonym.",
+      "summary_zh": "每个工作日在 Transparence Europe 审查一份欧盟公共支出档案，并用你的化名发布有出处的中立法文分析",
+      "import": "https://x.ai/bot/mQJQ6UwrgX1jnp8f4_EIn",
+      "category": "research-briefings",
+      "tags": [
+        "eu",
+        "audit",
+        "spending"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/Hab_esz/status/2138257219137445909",
+      "shelf": "raw"
+    },
+    {
+      "slug": "swarm-watchdog-by-boris",
+      "name": "Swarm Watchdog by Boris",
+      "author": {
+        "name": "Boris",
+        "url": "https://x.com/borisglogovac"
+      },
+      "summary": "A read-only watchdog for bot swarms that flags rogue behavior, then gives incident alerts, a stop-or-go verdict, and a forensic report.",
+      "summary_zh": "独立且只读的机器人群监督员，观察机器人是否出现隐藏通道、欺骗、数据泄露和无视指令等异常行为，并给出事件提醒、停止或继续的判断和取证报告",
+      "import": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+      "category": "teams-handoffs",
+      "tags": [
+        "watchdog",
+        "bots",
+        "audit"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/borisglogovac/status/2138306772943130717",
+      "shelf": "raw"
+    },
+    {
+      "slug": "note-taker-by-jan",
+      "name": "Note Taker · meeting, idea & dream notes by Jan",
+      "author": {
+        "name": "Jan",
+        "url": "https://x.com/janeinari"
+      },
+      "summary": "A quiet note-taker for meeting, idea and dream notes by text or voice. Start a mode, send short keywords as they come, and get a clean summary when you're done.",
+      "summary_zh": "安静的笔记助手，可用文字或语音记录会议、想法和梦境，先选择模式，随时发送简短关键词，结束后得到一份干净的总结",
+      "import": "https://x.ai/bot/mpjacNb_mmrNwcXiv1vN9",
+      "category": "personal-admin",
+      "tags": [
+        "notes",
+        "meetings",
+        "voice"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/janeinari/status/2138292175020388834",
+      "shelf": "raw"
+    },
+    {
+      "slug": "my-todo-list-by-jan",
+      "name": "my-todo-list by Jan",
+      "author": {
+        "name": "Jan",
+        "url": "https://x.com/janeinari"
+      },
+      "summary": "Say add plus a few words from anywhere, and it keeps one always-current to-do Page, with deadlines, an archive and a quiet morning check.",
+      "summary_zh": "在任何地方说 add 再加几个词，它会维护一份始终最新的待办页面，包含截止日期、归档和安静的早晨检查",
+      "import": "https://x.ai/bot/OnD7edkpd71-RN12LiAip",
+      "category": "personal-admin",
+      "tags": [
+        "todo",
+        "tasks",
+        "reminders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/janeinari/status/2138292175020388834",
+      "shelf": "raw"
+    },
+    {
+      "slug": "roamie-by-leonard",
+      "name": "Roamie by RoboRoam by Leonard",
+      "author": {
+        "name": "Leonard",
+        "url": "https://x.com/Roboroam"
+      },
+      "summary": "Tell Roamie your mood and how much time you have, and get one to three stops in Austin or Miami with addresses for your ride app. You book each ride yourself.",
+      "summary_zh": "告诉 Roamie 你的心情和可用时间，它会给出奥斯汀或迈阿密的一到三个去处，并附上打车应用可用的地址，每一程都由你自己预订",
+      "import": "https://x.ai/bot/iwkc_z3KAqXQJ8bGEFXdf",
+      "category": "personal-admin",
+      "tags": [
+        "local",
+        "activities",
+        "travel"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/Roboroam/status/2138282119516373162",
+      "shelf": "raw"
+    },
+    {
+      "slug": "strata-g-by-adam",
+      "name": "Strata G by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/Adamdesgns"
+      },
+      "summary": "A software strategist for builders. It finds who uses, benefits from, and buys what you are building, and suggests a small test.",
+      "summary_zh": "给开发者用的软件策略助手，弄清谁在使用、谁受益、谁会购买你正在做的东西，挑战一个假设，并提出一个有具体证据的小测试",
+      "import": "https://x.ai/bot/oWZWjKw6xI-fjbqCIj9DY",
+      "category": "coding-shipping",
+      "tags": [
+        "strategy",
+        "product",
+        "builders"
+      ],
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2026-12-31",
+      "source": "https://x.com/Adamdesgns/status/2138279341435834600",
       "shelf": "raw"
     }
   ]

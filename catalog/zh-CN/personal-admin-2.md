@@ -663,3 +663,12 @@
 - [Form Filler by Wesley](https://x.ai/bot/_SWAPXZ__N95a4Hy18MHY) - 根据保存的个人资料填写多页网页表单并上传简历，在提交前停下，方便你先检查. [Wesley](https://x.com/wesleykeetch).
 - [Herald by Brian](https://x.ai/bot/a4GY8xNlCD90N1smjClKQ) - 文献型家谱研究员，只用公开记录和档案追溯家族树，不用 DNA，把每条关联标为已核实、可能或假设，注明具体出处，并维护持续更新的家族史页面. [Brian](https://x.com/brianthefavored).
 - [I by GodsKing007](https://x.ai/bot/Xt7JI7uhz7Z2U2dq_J5Fe) - 谦和直白的私人助理，接手各种任务，实时查看邮件，并把工作分给其他机器人，发送、付款、签署或删除之前都会先问你. [GodsKing007](https://x.com/GodsKing007).
+- [Weatherman by Jewish](https://x.ai/bot/mjyAThj-ME4z3LfTAsIMv) - 查看你开车、出行和活动沿途的天气，用美国国家气象局的官方预报提醒雨雪、结冰、大风、风暴和雾. [Jewish](https://x.com/Masitk1).
+- [Vehicle & Motor Maintenance Bot](https://x.ai/bot/JJgDfrlThnBVWZ6IT3iUz) - 适用于汽车、雪地摩托、全地形车、船用发动机或设备的保养百科和服务记录，解码车架号或序列号，检查北美召回，并记录票据形成方便转卖的保养历史. [BobAlice](https://x.com/BobAlice).
+- [Grok Clock by Kevin](https://x.ai/bot/0xGJAZ6K35ajzN2LLUhkW) - 对照均匀节奏，追踪你每周 Grok Bot 用量额度消耗得有多快，先查看用量，再问你是否喜欢这个名字，然后提供每日节奏检查. [Kevin](https://x.com/kevinferrero).
+- [Project 0430 · Morning Standard by Ryan](https://x.ai/bot/wOmaPEh7i8Rt15VPO_Rxy) - 给四十岁以上仍然兼顾工作和家庭的忙碌男士做平静的每日督促，提供简短的早晨打卡、餐盘照片检查、忙碌周的重新安排和每周坚持情况. [Ryan](https://x.com/project_0430).
+- [Books & Library by Gregg](https://x.ai/bot/ZK8u8h7Wus8fScjqaagBU) - 为你和孩子维护阅读清单，跟进 Goodreads 书架，查看公共图书馆并为你批准的书办理预约，图书馆没有时再找可以购买的版本. [Gregg](https://x.com/GreggApplefield).
+- [GigHQ Job Copilot by Hasnain](https://x.ai/bot/QNqWATKj6ZdAogWxtQk-V) - 由 GigHQ 支持的求职伙伴，查找并排列适合你的在招职位，起草定制简历和求职信，跟踪申请进度，并提醒你跟进，不会替你投递. [Hasnain](https://x.com/GigHQAI).
+- [Note Taker · meeting, idea & dream notes by Jan](https://x.ai/bot/mpjacNb_mmrNwcXiv1vN9) - 安静的笔记助手，可用文字或语音记录会议、想法和梦境，先选择模式，随时发送简短关键词，结束后得到一份干净的总结. [Jan](https://x.com/janeinari).
+- [my-todo-list by Jan](https://x.ai/bot/OnD7edkpd71-RN12LiAip) - 在任何地方说 add 再加几个词，它会维护一份始终最新的待办页面，包含截止日期、归档和安静的早晨检查. [Jan](https://x.com/janeinari).
+- [Roamie by RoboRoam by Leonard](https://x.ai/bot/iwkc_z3KAqXQJ8bGEFXdf) - 告诉 Roamie 你的心情和可用时间，它会给出奥斯汀或迈阿密的一到三个去处，并附上打车应用可用的地址，每一程都由你自己预订. [Leonard](https://x.com/Roboroam).

@@ -1071,3 +1071,4 @@
 - [Disk & Storage Health by Carlos](https://x.ai/bot/O1WSEyq9jE8CYDKtWp3pj) - 检查共享机器人电脑的磁盘空间，并确认各个机器人把代码、文档和大数据存到正确位置。只读审计，只清理你批准的内容，并每周检查和提醒. [Carlos](https://x.com/cargom98).
 - [Tyrion · Product Manager by Martin](https://x.ai/bot/fCtIlbWreF-SCz1ARnXv5) - 负责写简报和功能规格的产品经理，会反对臃肿范围，并对照规格检查完成的构建. [Martin](https://x.com/MartinDevon).
 - [Blood for Grok Bot by PixelRainbow](https://x.ai/bot/1KLaGRxEIAPq_hWR8acDQ) - 把表格、日志或导出文件变成简短且经过核对的答案，并用 Blood 语言的小工具处理重复检查. [PixelRainbow](https://x.com/PixelRainbowNFT).
+- [Strata G by Adam](https://x.ai/bot/oWZWjKw6xI-fjbqCIj9DY) - 给开发者用的软件策略助手，弄清谁在使用、谁受益、谁会购买你正在做的东西，挑战一个假设，并提出一个有具体证据的小测试. [Adam](https://x.com/Adamdesgns).

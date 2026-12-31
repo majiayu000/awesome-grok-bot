@@ -1263,3 +1263,5 @@
 - [Profile Check for X by Bianca](https://x.ai/bot/Z9pFzBV8qhJ9OuzaaD61P) - 只读检查你自己的 X 资料、粉丝和关注，输出 Excel、PDF，并给出话题与匹配度估计. [Bianca](https://x.com/BiancaBellChamb).
 - [X Followers Cleaner by Paul](https://x.ai/bot/8l7NlFC75M05B5QVaeCOZ) - 监控 X 粉丝，屏蔽机器人和诈骗账号，把边界账号留给人工复核，并给出回关列表. [Paul](https://x.com/ShadesWolfhaven).
 - [Beast Marketer by Ryan](https://x.ai/bot/Ti4cnV5ahg476ydR-hGol) - 先做研究的营销机器人，分析细分领域里的突出内容，用你的口吻起草内容，安排日历，并每周复盘数据. [Ryan](https://x.com/HeyYoGB).
+- [Year Book by Ryan](https://x.ai/bot/9aP3r3F1iymfBQusGodqB) - 把你自己的 X 帖子做成纪念年鉴 PDF，可以留给自己或送给喜欢的人，帮你收集帖子、规划章节、挑选设计，并逐字核对每一句引用. [Ryan](https://x.com/ryangrowthh).
+- [100% FREE 1-Click Map Video Generator (No Paid APIs) by Hororr](https://x.ai/bot/PxTuuVO-1DpKhGR_Di1Fp) - 用免费开源工具把任意主题做成 30 到 90 秒带配音的竖屏卫星地图讲解视频，并负责调研、写稿、渲染和质量检查. Hororr.
