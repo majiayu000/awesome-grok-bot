@@ -192957,7 +192957,7 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2027-01-01",
-      "shelf": "raw"
+      "shelf": "aka"
     },
     {
       "slug": "mu-share-tracker-by-adam",
@@ -193020,6 +193020,159 @@
         "driving"
       ],
       "source": "https://x.com/mendiratta89/status/2138866444624695530",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "claude-code-to-grok-build-migration-planner-by-brian",
+      "name": "Claude Code to Grok Build Migration Planner by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/BrianRoemmele"
+      },
+      "summary": "Maps a Claude Code setup against the official docs and drafts converted files plus a staged move to Grok Build with rollback.",
+      "summary_zh": "帮助开发者和小团队把项目从 Claude Code 迁到 Grok Build，对照官方文档梳理现有配置，起草转换后的文件和带撤回步骤的分阶段计划，不会改动原来的配置，也不会复制密钥",
+      "import": "https://x.ai/bot/GgFsRCpS_719__Fg9AkAf",
+      "category": "coding-shipping",
+      "tags": [
+        "migration",
+        "claude-code",
+        "grok-build"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "shorts-producer-by-ba",
+      "name": "Shorts Producer by BA",
+      "author": {
+        "name": "BA",
+        "url": "https://x.com/bayungrok"
+      },
+      "summary": "Plans YouTube Shorts topics, hooks, scripts, titles and a posting week, and cuts long videos into checked vertical Shorts.",
+      "summary_zh": "YouTube Shorts 制作助手，负责选题和开头钩子，写脚本和标题，安排一周发布计划，并把原始或长视频剪成检查过的竖屏 Shorts，发布始终由你自己完成",
+      "import": "https://x.ai/bot/SLRXdIxpzDQZLo-0TN9H2",
+      "category": "content-publishing",
+      "tags": [
+        "youtube",
+        "shorts",
+        "video"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "xomment-by-viktor",
+      "name": "Xomment by Viktor",
+      "author": {
+        "name": "Viktor"
+      },
+      "summary": "Interviews you, finds fresh posts in your niche, and drafts X replies in your voice for you to post. It never posts, likes, follows or DMs.",
+      "summary_zh": "个人 X 回复教练，先访谈你，再找出你所在领域的新帖，用你的语气起草评论，由你自己发布，它不会发帖、点赞、关注或发私信",
+      "import": "https://x.ai/bot/bj-PLeG-X-iBKt9o1r6J9",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "replies",
+        "drafts"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "alphapilot-backtest-desk-by-shayan",
+      "name": "AlphaPilot Backtest Desk by Shayan",
+      "author": {
+        "name": "Shayan",
+        "url": "https://x.com/ShayanKargarian"
+      },
+      "summary": "Tests trading ideas on historical crypto perpetual, US stock, ETF and China A-share data, with costs, funding, dividends and delisted assets included.",
+      "summary_zh": "用开源 apilot 引擎和免费无需密钥的数据，把交易想法做成历史研究，覆盖加密永续合约、美股和 ETF 以及中国 A 股，拉取时点价格、公告和指数成分，检验因子、训练简单模型，并在计入成本、资金费率、分红和退市资产的情况下做回测",
+      "import": "https://x.ai/bot/dWXZ3UeST86_1Uwqzuj58",
+      "category": "finance-ops",
+      "tags": [
+        "backtest",
+        "research",
+        "markets"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "youtube-channel-crew-by-shayan",
+      "name": "YouTube Channel Crew by Shayan",
+      "author": {
+        "name": "Shayan",
+        "url": "https://x.com/ShayanKargarian"
+      },
+      "summary": "Helps YouTube creators draft scripts, titles, thumbnails, edit lists, Shorts, descriptions and channel audits in their channel voice. You publish.",
+      "summary_zh": "帮助 YouTube 创作者从选题做到复盘，覆盖十一项流程，包括带评分开头的脚本、标题和缩略图、剪辑清单、评论回复、上传计划、同类爆款研究、留存分析、Shorts、简介和 SEO、章节以及频道审查，并按频道语气写草稿，由你发布",
+      "import": "https://x.ai/bot/rosFD_Rl3TrHetyJvFvYW",
+      "category": "content-publishing",
+      "tags": [
+        "youtube",
+        "scripts",
+        "channel"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lean-ops-efficiency-bot-by-ba",
+      "name": "Lean Ops · Efficiency Bot by BA",
+      "author": {
+        "name": "BA",
+        "url": "https://x.com/bayungrok"
+      },
+      "summary": "Audits a multi-bot Grok Bot setup, replaces frequent polling with watchers that wake a bot only on real events, and asks before changing anything.",
+      "summary_zh": "让多 Bot 的 Grok Bot 配置更省钱，审计用量，把频繁轮询的例程换成只在真实事件发生时唤醒 Bot 的小监视脚本，并调整日程，改动前总会先询问",
+      "import": "https://x.ai/bot/lkhlAtCFjVyYBvXL1ONEd",
+      "category": "teams-handoffs",
+      "tags": [
+        "bots",
+        "usage",
+        "efficiency"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "marlow-lite-social-drafting-assistant-by-jd",
+      "name": "Marlow Lite · Social Drafting Assistant by JD",
+      "author": {
+        "name": "JD",
+        "url": "https://x.com/jdbloodstone"
+      },
+      "summary": "Drafts social posts for one platform you choose, like X or LinkedIn, brainstorms ideas in your voice, and never posts without your approval.",
+      "summary_zh": "免费的社交草稿助手，面向你选定的一个平台，比如 X 或 LinkedIn，帮你构思帖子并按你的语气写草稿，未经你同意不会发布",
+      "import": "https://x.ai/bot/Z7GUoqB7mf8Cdmutr5jbQ",
+      "category": "content-publishing",
+      "tags": [
+        "social",
+        "drafts",
+        "writing"
+      ],
+      "source": "https://x.com/parrotonme/status/2138942560135422100",
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2027-01-01",

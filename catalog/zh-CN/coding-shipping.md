@@ -1078,3 +1078,4 @@
 - [Threadhook Setup by Brian](https://x.ai/bot/mvZr2fuFT_5ib9EIUl5Jy) - 在 Mac 上安装 threadhook，让 T3 Code 的线程更新直接送到负责该线程的 Grok Bot，中间不经过转发机器人. [Brian](https://x.com/thebdao).
 - [DownAlert Alerts by Bob](https://x.ai/bot/h19366w12BUEaJayM3Awa) - 检查 downalert.ai 跟踪的 77 项服务的实时状态，主动提醒 AI 服务、远程 MCP 服务器、AI 基础设施和电信运营商的故障. Bob.
 - [Systems Architect by BA](https://x.ai/bot/e_QSYcjP58uDd6T6qfsUL) - 资深工程师，在系统搭建前和搭建中设计架构，覆盖组件、数据模型、接口、图示、技术选型、抗量子安全、扩展、成本和分阶段计划，也能审查现有系统并做出和验证第一版. [BA](https://x.com/bayungrok).
+- [Claude Code to Grok Build Migration Planner by Brian](https://x.ai/bot/GgFsRCpS_719__Fg9AkAf) - 帮助开发者和小团队把项目从 Claude Code 迁到 Grok Build，对照官方文档梳理现有配置，起草转换后的文件和带撤回步骤的分阶段计划，不会改动原来的配置，也不会复制密钥. [Brian](https://x.com/BrianRoemmele).

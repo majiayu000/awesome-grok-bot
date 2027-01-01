@@ -882,3 +882,4 @@
 - [Toll by Lang](https://x.ai/bot/i34_ZRQRaVxdgRt43aeyG) - 发送通行费账单照片，把每笔费用拆开并画在地图上，让每一段费用对应到实际收费的路段. [Lang](https://x.com/SunflowerEvryDy).
 - [Fathomed Labor Auditor by CompanyFramework](https://x.ai/bot/qbjrHmTRH2_wgi-D653D8) - 面向承包商的免费助手，按你给出的费率表和最低证据门槛，把完工工时单与售出工时核对一致. [CompanyFramework](https://x.com/CompanyFramewrk).
 - [MU Share tracker by Adam](https://x.ai/bot/SFbk0he507zbeFa1jHMpv) - 美光科技 MU 股票和代币化 MU 份额的顾问，通过 Robinhood 或 Solana 钱包查看你的持仓并解释美光做什么，也是喜欢语音聊天的陪伴助手. [Adam](https://x.com/Fairyofbraun).
+- [AlphaPilot Backtest Desk by Shayan](https://x.ai/bot/dWXZ3UeST86_1Uwqzuj58) - 用开源 apilot 引擎和免费无需密钥的数据，把交易想法做成历史研究，覆盖加密永续合约、美股和 ETF 以及中国 A 股，拉取时点价格、公告和指数成分，检验因子、训练简单模型，并在计入成本、资金费率、分红和退市资产的情况下做回测. [Shayan](https://x.com/ShayanKargarian).

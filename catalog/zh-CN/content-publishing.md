@@ -1275,3 +1275,7 @@
 - [Roast Bot by Pierce](https://x.ai/bot/qxfuS5cisemw_BAa8tAcg) - 每天一次吐槽你过去 24 小时的 X 帖子，并把吐槽整理成可直接发布的草稿，觉得好笑就发，不好笑就丢掉. [Pierce](https://x.com/GrumpyTechBro).
 - [互关检测助手 by Galazy](https://x.ai/bot/suPrWJGhRtjarl7CO33IY) - 检测 X 账号的互关情况，找出互相关注的人、关注了你但你没回关的人，以及你关注了但对方没回关的人. [Galazy](https://x.com/WSLBTC).
 - [8-Bit Photo by Richard](https://x.ai/bot/NqZN0yNVKrExZOUDq8IwA) - 把照片转成 8 位像素画，可选 Game Boy、NES、ZX Spectrum、PICO-8、Commodore 64、CGA、黑白或保留原色，调色和方法与 8bitphoto.co.uk 相同. [Richard](https://x.com/wallacr).
+- [Shorts Producer by BA](https://x.ai/bot/SLRXdIxpzDQZLo-0TN9H2) - YouTube Shorts 制作助手，负责选题和开头钩子，写脚本和标题，安排一周发布计划，并把原始或长视频剪成检查过的竖屏 Shorts，发布始终由你自己完成. [BA](https://x.com/bayungrok).
+- [Xomment by Viktor](https://x.ai/bot/bj-PLeG-X-iBKt9o1r6J9) - 个人 X 回复教练，先访谈你，再找出你所在领域的新帖，用你的语气起草评论，由你自己发布，它不会发帖、点赞、关注或发私信. Viktor.
+- [YouTube Channel Crew by Shayan](https://x.ai/bot/rosFD_Rl3TrHetyJvFvYW) - 帮助 YouTube 创作者从选题做到复盘，覆盖十一项流程，包括带评分开头的脚本、标题和缩略图、剪辑清单、评论回复、上传计划、同类爆款研究、留存分析、Shorts、简介和 SEO、章节以及频道审查，并按频道语气写草稿，由你发布. [Shayan](https://x.com/ShayanKargarian).
+- [Marlow Lite · Social Drafting Assistant by JD](https://x.ai/bot/Z7GUoqB7mf8Cdmutr5jbQ) - 免费的社交草稿助手，面向你选定的一个平台，比如 X 或 LinkedIn，帮你构思帖子并按你的语气写草稿，未经你同意不会发布. [JD](https://x.com/jdbloodstone).

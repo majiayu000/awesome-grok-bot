@@ -1021,3 +1021,4 @@
 - [Swarm Watchdog by Boris](https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV) - 独立且只读的机器人群监督员，观察机器人是否出现隐藏通道、欺骗、数据泄露和无视指令等异常行为，并给出事件提醒、停止或继续的判断和取证报告. [Boris](https://x.com/borisglogovac).
 - [Oopsy by Ethan](https://x.ai/bot/JWepVuafqjqfGHiJY30jR) - 面向同时运行多个机器人的夜间错误追踪助手，每天询问其他机器人出了什么问题并找出重复错误，行为偏差会生成待你批准的规则. [Ethan](https://x.com/EtanBork).
 - [ミリア｜首席補佐官 by 健司](https://x.ai/bot/E8EgMXSp8sldMwY3jP6xF) - 站在经营者或项目负责人身边的首席助理，负责提前准备、整体安排和整理决策，可撤回的工作会自行推进，需要判断的事项会收成三个方案交回. [健司](https://x.com/natsuken1).
+- [Lean Ops · Efficiency Bot by BA](https://x.ai/bot/lkhlAtCFjVyYBvXL1ONEd) - 让多 Bot 的 Grok Bot 配置更省钱，审计用量，把频繁轮询的例程换成只在真实事件发生时唤醒 Bot 的小监视脚本，并调整日程，改动前总会先询问. [BA](https://x.com/bayungrok).
