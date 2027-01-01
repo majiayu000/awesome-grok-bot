@@ -697,3 +697,4 @@
 - [Reading Coach & Private Tutor by D](https://x.ai/bot/bkWVo0TaMurtI2rtBXZFZ) - 阅读教练兼私人家教，安排每天的学习时段，维护阅读清单，并把任何主题一步步讲到你能复述出来. [D](https://x.com/dgr_874).
 - [Longevity & Health Companion by D](https://x.ai/bot/m4N3K741TwbGqeHATPOWx) - 个人健康与长寿陪伴助手，查找有依据的改善方式，跟踪补剂和化验趋势，只提供事实和可问医生的问题. [D](https://x.com/dgr_874).
 - [File Janitor by Wesley](https://x.ai/bot/r57SbYk99slV4-wVIlB0u) - 每周整理下载文件夹和收据邮件，重命名收据、税务、保修和医疗文件，归档到财务文件夹，逐条记录，并且从不删除. [Wesley](https://x.com/wesleykeetch).
+- [TripWatcher by Nishant](https://x.ai/bot/xXG6fKcm8-hPp0Og6eyTE) - 美国山路和冬季道路的暴雪驾驶助手，说出山口或路线后，结合官方路况、天气和雪崩信息，建议现在出发、等待、改道或原地停留. [Nishant](https://x.com/mendiratta89).

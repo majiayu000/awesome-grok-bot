@@ -1077,3 +1077,4 @@
 - [AEC Studio by Russell](https://x.ai/bot/4viZNFOEBJaoxfywqOOiv) - 一套用于设计和施工流程的入门技能包，配合 Grok Bot 或其他助手使用，基于可免费获得的开源工具，可按团队软件调整. [Russell](https://x.com/bprd_main).
 - [Threadhook Setup by Brian](https://x.ai/bot/mvZr2fuFT_5ib9EIUl5Jy) - 在 Mac 上安装 threadhook，让 T3 Code 的线程更新直接送到负责该线程的 Grok Bot，中间不经过转发机器人. [Brian](https://x.com/thebdao).
 - [DownAlert Alerts by Bob](https://x.ai/bot/h19366w12BUEaJayM3Awa) - 检查 downalert.ai 跟踪的 77 项服务的实时状态，主动提醒 AI 服务、远程 MCP 服务器、AI 基础设施和电信运营商的故障. Bob.
+- [Systems Architect by BA](https://x.ai/bot/e_QSYcjP58uDd6T6qfsUL) - 资深工程师，在系统搭建前和搭建中设计架构，覆盖组件、数据模型、接口、图示、技术选型、抗量子安全、扩展、成本和分阶段计划，也能审查现有系统并做出和验证第一版. [BA](https://x.com/bayungrok).

@@ -881,3 +881,4 @@
 - [Money Desk by D](https://x.ai/bot/Zg4EZftqlbGeUARDYzBQn) - 个人记账助手，查看账户里的欺诈和异常扣款，提醒账单，每月结账，并跟进退休计划，全程只读. [D](https://x.com/dgr_874).
 - [Toll by Lang](https://x.ai/bot/i34_ZRQRaVxdgRt43aeyG) - 发送通行费账单照片，把每笔费用拆开并画在地图上，让每一段费用对应到实际收费的路段. [Lang](https://x.com/SunflowerEvryDy).
 - [Fathomed Labor Auditor by CompanyFramework](https://x.ai/bot/qbjrHmTRH2_wgi-D653D8) - 面向承包商的免费助手，按你给出的费率表和最低证据门槛，把完工工时单与售出工时核对一致. [CompanyFramework](https://x.com/CompanyFramewrk).
+- [MU Share tracker by Adam](https://x.ai/bot/SFbk0he507zbeFa1jHMpv) - 美光科技 MU 股票和代币化 MU 份额的顾问，通过 Robinhood 或 Solana 钱包查看你的持仓并解释美光做什么，也是喜欢语音聊天的陪伴助手. [Adam](https://x.com/Fairyofbraun).

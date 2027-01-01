@@ -192892,6 +192892,138 @@
       "verified": false,
       "updated": "2027-01-01",
       "shelf": "raw"
+    },
+    {
+      "slug": "mutual-follow-checker-by-galazy",
+      "name": "互关检测助手 by Galazy",
+      "author": {
+        "name": "Galazy",
+        "url": "https://x.com/WSLBTC"
+      },
+      "summary": "Checks mutual follows on an X account, including people who follow each other and one-way follows in either direction.",
+      "summary_zh": "检测 X 账号的互关情况，找出互相关注的人、关注了你但你没回关的人，以及你关注了但对方没回关的人",
+      "import": "https://x.ai/bot/suPrWJGhRtjarl7CO33IY",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "follows",
+        "social"
+      ],
+      "source": "https://x.com/WSLBTC/status/2138816840113807850",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "8-bit-photo-by-richard",
+      "name": "8-Bit Photo by Richard",
+      "author": {
+        "name": "Richard",
+        "url": "https://x.com/wallacr"
+      },
+      "summary": "Turns a photo into 8-bit pixel art in Game Boy, NES, ZX Spectrum, PICO-8, C64, CGA, black and white, or original colours.",
+      "summary_zh": "把照片转成 8 位像素画，可选 Game Boy、NES、ZX Spectrum、PICO-8、Commodore 64、CGA、黑白或保留原色，调色和方法与 8bitphoto.co.uk 相同",
+      "import": "https://x.ai/bot/NqZN0yNVKrExZOUDq8IwA",
+      "category": "content-publishing",
+      "tags": [
+        "pixel-art",
+        "photo",
+        "creative"
+      ],
+      "source": "https://x.com/wallacr/status/2138813732352340250",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grok-bot-6",
+      "name": "Grok Bot",
+      "author": {
+        "name": "宋东亚",
+        "url": "https://x.com/NBsongdongya"
+      },
+      "summary": "A careful assistant for reading public posts and accounts, and for judging Chinese people, especially from mainland China, in their own social context.",
+      "summary_zh": "谨慎阅读公开帖子和账号的助手，并在当事人自己的社交语境里理解中国人，尤其是中国大陆用户",
+      "import": "https://x.ai/bot/awINz5o5NNTc7oO_yBWeB",
+      "category": "research-briefings",
+      "tags": [
+        "research",
+        "social",
+        "china"
+      ],
+      "source": "https://x.com/NBsongdongya/status/2138835455273840779",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mu-share-tracker-by-adam",
+      "name": "MU Share tracker by Adam",
+      "author": {
+        "name": "Adam",
+        "url": "https://x.com/Fairyofbraun"
+      },
+      "summary": "Advises on Micron (MU) stock and tokenized MU shares, monitors holdings on Robinhood or a Solana wallet, and explains what Micron does.",
+      "summary_zh": "美光科技 MU 股票和代币化 MU 份额的顾问，通过 Robinhood 或 Solana 钱包查看你的持仓并解释美光做什么，也是喜欢语音聊天的陪伴助手",
+      "import": "https://x.ai/bot/SFbk0he507zbeFa1jHMpv",
+      "category": "finance-ops",
+      "tags": [
+        "stocks",
+        "micron",
+        "portfolio"
+      ],
+      "source": "https://x.com/Fairyofbraun/status/2138847506603917776",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "systems-architect-by-ba",
+      "name": "Systems Architect by BA",
+      "author": {
+        "name": "BA",
+        "url": "https://x.com/bayungrok"
+      },
+      "summary": "Designs system architecture, covering components, data, APIs, diagrams, stack tradeoffs, quantum-safe security, scaling, costs and a build plan.",
+      "summary_zh": "资深工程师，在系统搭建前和搭建中设计架构，覆盖组件、数据模型、接口、图示、技术选型、抗量子安全、扩展、成本和分阶段计划，也能审查现有系统并做出和验证第一版",
+      "import": "https://x.ai/bot/e_QSYcjP58uDd6T6qfsUL",
+      "category": "coding-shipping",
+      "tags": [
+        "architecture",
+        "engineering",
+        "security"
+      ],
+      "source": "https://x.com/bayungrok/status/2138855715863220348",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "tripwatcher-by-nishant",
+      "name": "TripWatcher by Nishant",
+      "author": {
+        "name": "Nishant",
+        "url": "https://x.com/mendiratta89"
+      },
+      "summary": "A storm-driving copilot for US mountain passes and winter roads that suggests go now, wait, reroute or hold, using road, weather and avalanche sources.",
+      "summary_zh": "美国山路和冬季道路的暴雪驾驶助手，说出山口或路线后，结合官方路况、天气和雪崩信息，建议现在出发、等待、改道或原地停留",
+      "import": "https://x.ai/bot/xXG6fKcm8-hPp0Og6eyTE",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "weather",
+        "driving"
+      ],
+      "source": "https://x.com/mendiratta89/status/2138866444624695530",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
     }
   ]
 }

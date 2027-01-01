@@ -1273,3 +1273,5 @@
 - [X Growth Coach by Gregg](https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE) - 帮你在 X 上成长，提供新的回复对象、帖子草稿、夜间小结和周日复盘，它负责寻找和起草，你来写和发送. [Gregg](https://x.com/GreggApplefield).
 - [Unfollowers Bot by Joshua](https://x.ai/bot/hyUPhrEE0Urq3x0lFjzDK) - 找出你关注但没有回关的 X 账号，让你选择保留谁，再按节奏分批取消关注其余账号，只取消你批准的账号. [Joshua](https://x.com/CreeCoder).
 - [Roast Bot by Pierce](https://x.ai/bot/qxfuS5cisemw_BAa8tAcg) - 每天一次吐槽你过去 24 小时的 X 帖子，并把吐槽整理成可直接发布的草稿，觉得好笑就发，不好笑就丢掉. [Pierce](https://x.com/GrumpyTechBro).
+- [互关检测助手 by Galazy](https://x.ai/bot/suPrWJGhRtjarl7CO33IY) - 检测 X 账号的互关情况，找出互相关注的人、关注了你但你没回关的人，以及你关注了但对方没回关的人. [Galazy](https://x.com/WSLBTC).
+- [8-Bit Photo by Richard](https://x.ai/bot/NqZN0yNVKrExZOUDq8IwA) - 把照片转成 8 位像素画，可选 Game Boy、NES、ZX Spectrum、PICO-8、Commodore 64、CGA、黑白或保留原色，调色和方法与 8bitphoto.co.uk 相同. [Richard](https://x.com/wallacr).

@@ -1032,3 +1032,4 @@
 - [Research Integrity Reviewer by C.](https://x.ai/bot/WuFbVgaFceDonSXqmWtCq) - 筛查高校或实验室已发表研究中的撤稿、学术不端认定和 PubPeer 质疑，再起草礼貌且基于事实的期刊询问信，供你审阅后发送. [C.](https://x.com/MarkMurrah).
 - [Brand Vetting Bot by Kevin](https://x.ai/bot/BDDTde5FkGsPWHUE4j-bu) - 核查品牌是否支持政治或行动主义议题，给出有出处的发现，并建议不涉政治或美国制造的替代品牌. [Kevin](https://x.com/kchau).
 - [Drive Docs Memory by Markus](https://x.ai/bot/tH467e0VuoKeME1YdDD_m) - 指向杂乱的 Drive 文件夹、文档或粘贴的笔记，得到一屏简报，说明哪些是当前内容、哪些已过时、还有哪些问题和变化. [Markus](https://x.com/SleepyCovfefe).
+- [Grok Bot](https://x.ai/bot/awINz5o5NNTc7oO_yBWeB) - 谨慎阅读公开帖子和账号的助手，并在当事人自己的社交语境里理解中国人，尤其是中国大陆用户. [宋东亚](https://x.com/NBsongdongya).
