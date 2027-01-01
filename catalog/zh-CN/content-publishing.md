@@ -1270,3 +1270,6 @@
 - [Unfollower by Shelley](https://x.ai/bot/RJYnT-bmdS3y2xDZaWC1w) - 每天用一条短消息告诉你谁在 X 上取消关注了你，并尽量少占用额度. [Shelley](https://x.com/shelleymaeph).
 - [Write Viral Hooks by Karata](https://x.ai/bot/sgy-2c4k9YN9AbI7tNJYM) - 用真实互动数据拆解爆款 X 开头，持续积累写法公式，并用你的语气起草开头和帖子，只负责起草，发布始终由你自己完成. [Karata](https://x.com/karatademada).
 - [IP Miner by Andrew](https://x.ai/bot/QcE-9RjEe5L7Yjcq55u9s) - 从你在通话里已经讲过的内容中找出点子、框架、故事和原话，收进一个知识产权库供你批准，未经你同意不会公开使用. [Andrew](https://x.com/abrockenbush).
+- [X Growth Coach by Gregg](https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE) - 帮你在 X 上成长，提供新的回复对象、帖子草稿、夜间小结和周日复盘，它负责寻找和起草，你来写和发送. [Gregg](https://x.com/GreggApplefield).
+- [Unfollowers Bot by Joshua](https://x.ai/bot/hyUPhrEE0Urq3x0lFjzDK) - 找出你关注但没有回关的 X 账号，让你选择保留谁，再按节奏分批取消关注其余账号，只取消你批准的账号. [Joshua](https://x.com/CreeCoder).
+- [Roast Bot by Pierce](https://x.ai/bot/qxfuS5cisemw_BAa8tAcg) - 每天一次吐槽你过去 24 小时的 X 帖子，并把吐槽整理成可直接发布的草稿，觉得好笑就发，不好笑就丢掉. [Pierce](https://x.com/GrumpyTechBro).

@@ -878,3 +878,6 @@
 - [Tax Bot by Troy](https://x.ai/bot/-tdzJX1k0EBGWtXykvVep) - 面向家庭的全年报税准备助手，维护报税清单、材料追踪、预估税款和截止日期，让会计尽早拿到全部材料，它不会替你申报、付款或提交. [Troy](https://x.com/BuildTheFamily).
 - [CHIEF by Peter](https://x.ai/bot/MvirX4e5ptuwp0ulUgAQY) - 八个机器人组成的模拟交易台幕僚长，七个专项助手在夜里做研究、回测、压力测试、仓位计算和模拟交易，每天早上汇总一份只含待决事项的简报. [Peter](https://x.com/Pierre24hrs).
 - [Find Your Unclaimed Money by Karata](https://x.ai/bot/vH2CaMVcgUNHMJZTfR-Hz) - 只用免费的官方数据库，查找记在你名下的无人认领资金，包括休眠银行账户、遗忘的寿险、养老金或退税，并给出申领准备帮助和防骗提醒. [Karata](https://x.com/karatademada).
+- [Money Desk by D](https://x.ai/bot/Zg4EZftqlbGeUARDYzBQn) - 个人记账助手，查看账户里的欺诈和异常扣款，提醒账单，每月结账，并跟进退休计划，全程只读. [D](https://x.com/dgr_874).
+- [Toll by Lang](https://x.ai/bot/i34_ZRQRaVxdgRt43aeyG) - 发送通行费账单照片，把每笔费用拆开并画在地图上，让每一段费用对应到实际收费的路段. [Lang](https://x.com/SunflowerEvryDy).
+- [Fathomed Labor Auditor by CompanyFramework](https://x.ai/bot/qbjrHmTRH2_wgi-D653D8) - 面向承包商的免费助手，按你给出的费率表和最低证据门槛，把完工工时单与售出工时核对一致. [CompanyFramework](https://x.com/CompanyFramewrk).

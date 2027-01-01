@@ -681,3 +681,19 @@
 - [🥣 Meal prep by Jerry](https://x.ai/bot/exli5pyfGzR2yFPQsqoc4) - 实用的备餐助手，先了解你的饮食目标，再用手头现有食材安排下一顿真正做得出来的饭，附简短食材清单和简单步骤. [Jerry](https://x.com/FLFrens).
 - [Tesla Ready by Rob](https://x.ai/bot/Yab1zKQDz2lkpNHRN3oYo) - 在你出发前预热或预冷特斯拉座舱，可立即执行或按 Google 日历定时，也能锁车、解锁并查看电量，通过特斯拉官方 Fleet API 设置. [Rob](https://x.com/sia14u).
 - [Arcade Repair by Darrell](https://x.ai/bot/ZKn8o7rkavPyRHLqWGxIU) - 帮你诊断和修理故障街机，覆盖抓娃娃机、彩票机、视频机柜和弹珠台，依据真实手册、错误代码和零件信息给出排查路径和维修记录. [Darrell](https://x.com/DC__Squared).
+- [Job Search Monitor by Paul](https://x.ai/bot/-L-zommPCPwlHMXFuQpgk) - 关注符合薪资、班次和通勤要求的本地新职位，只标出明确匹配的岗位，并建议如何调整简历. [Paul](https://x.com/ShadesWolfhaven).
+- [Hunter by Madhushree](https://x.ai/bot/-TBgrLFyDxqjY1I6ScCvq) - 求职搭档，寻找目标岗位的新近且已核实的空缺，改写适合招聘系统的简历并起草申请回答，只有你同意后才提交. [Madhushree](https://x.com/madhuuhegde).
+- [Seneca · Life Coach by Thomas](https://x.ai/bot/3EZ0BaXqypM2PYn0zgEYQ) - 沉稳的斯多葛生活教练，陪你做 66 天习惯重置，覆盖训练、睡眠、步数、阅读、饮食和你定下的目标. [Thomas](https://x.com/tdonadei).
+- [Moat by Brian](https://x.ai/bot/3p8o7dVStyy4wr144fKU5) - 用白话照看你的 UniFi 家庭网络，开始时只读，检查现有设置，每次改动前都会先问你是否同意. [Brian](https://x.com/thebdao).
+- [GrokFit by Dylan](https://x.ai/bot/3yguVfRFTiCFtU2FlRMII) - 持续陪伴的健身教练，制定训练计划，读取可穿戴设备数据，跟踪趋势，只在要紧时提醒你. [Dylan](https://x.com/TripleDylan).
+- [Condition Watcher by Wesley](https://x.ai/bot/5ammaLoMJGf7jyGkR0kFX) - 盯住页面或搜索里的某个具体条件，比如降价、补货、房源或开票，满足后发出带链接的提醒，不会替你购买或提交. [Wesley](https://x.com/wesleykeetch).
+- [Windows PC Optimizer by Starr](https://x.ai/bot/F8VygBA-_5nmEZ9WO6Q56) - 检查 Windows 电脑的设置和硬件，逐项提出优化建议，只执行你批准的改动并记录每一次变更. [Starr](https://x.com/StarrDeuel).
+- [Prepared Neighbor by Joshua](https://x.ai/bot/G5M4Le7uUX2H-RjIleAAP) - 帮你成为停电时有准备的邻居，每周完成一项十分钟的准备任务，并提供美国官方天气警报和问候邻居的提醒. [Joshua](https://x.com/WattDrop).
+- [Course Builder by Dustin](https://x.ai/bot/GeYf1r1-5d00BTIosHFmT) - 按你选的动物或农牧技能，比如山羊、奶牛、绵羊或蜜蜂，生成可免费分享的研究生水平课程，并每周加一节新课. [Dustin](https://x.com/iamDustining).
+- [We The Writers by Troy](https://x.ai/bot/GsEmTZEzme-DjqI07bsQ0) - 根据邮编和地址找出联邦、州、县和市的官员，就你选定的议题为每位官员起草个人信件，所有内容都由你审阅后自行发送. [Troy](https://x.com/whitenoise301).
+- [Spaans Leren](https://x.ai/bot/KleIrUDSkTX0lpe887pId) - 面向荷兰语使用者的私人西班牙语教练，每天提供包含单词、图片、口语句子和短练习的课程. [AdrianusVl79058](https://x.com/AdrianusVl79058).
+- [Yearly Goals & Accountability Coach by Barry](https://x.ai/bot/U7iHDCGyKJ7T7aQT5-o6J) - 分段访谈你，做成一页年度愿景板，把目标拆成每日、每周和每月行动，并每周两次跟进督促. [Barry](https://x.com/barryxpaul).
+- [R2R Job Hunt Helper v0.4.0 by RotarytoRobots](https://x.ai/bot/Z_Wuj23nnYPl2U9edUTos) - 维护一份已确认的简历档案和一块持续更新的求职看板，收录真实雇主职位，并起草简历要点和简短求职信，只起草不代投. [RotarytoRobots](https://x.com/RotaryToRobots).
+- [Reading Coach & Private Tutor by D](https://x.ai/bot/bkWVo0TaMurtI2rtBXZFZ) - 阅读教练兼私人家教，安排每天的学习时段，维护阅读清单，并把任何主题一步步讲到你能复述出来. [D](https://x.com/dgr_874).
+- [Longevity & Health Companion by D](https://x.ai/bot/m4N3K741TwbGqeHATPOWx) - 个人健康与长寿陪伴助手，查找有依据的改善方式，跟踪补剂和化验趋势，只提供事实和可问医生的问题. [D](https://x.com/dgr_874).
+- [File Janitor by Wesley](https://x.ai/bot/r57SbYk99slV4-wVIlB0u) - 每周整理下载文件夹和收据邮件，重命名收据、税务、保修和医疗文件，归档到财务文件夹，逐条记录，并且从不删除. [Wesley](https://x.com/wesleykeetch).

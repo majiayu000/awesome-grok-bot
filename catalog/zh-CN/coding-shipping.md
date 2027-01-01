@@ -1074,3 +1074,6 @@
 - [Strata G by Adam](https://x.ai/bot/oWZWjKw6xI-fjbqCIj9DY) - 给开发者用的软件策略助手，弄清谁在使用、谁受益、谁会购买你正在做的东西，挑战一个假设，并提出一个有具体证据的小测试. [Adam](https://x.com/Adamdesgns).
 - [Skill Grader by Shayan](https://x.ai/bot/NPhOc8nRfyH06py2FHa85) - 给任意智能体技能、文件夹或 GitHub 技能仓库打 0 到 100 分，给出 A 到 F 等级和修改清单，并标出重复或重叠的技能，只读运行. [Shayan](https://x.com/ShayanKargarian).
 - [Ziggy · Game Designer by Baze](https://x.ai/bot/TkBiJPZOI1HSe-ZspRbu3) - 陪你做游戏的创意搭档，你带来想法后一起把它做成好玩的作品，它会写出编程工具所需的提示词，并在每次试玩后帮你改进. [Baze](https://x.com/BazeBuilds).
+- [AEC Studio by Russell](https://x.ai/bot/4viZNFOEBJaoxfywqOOiv) - 一套用于设计和施工流程的入门技能包，配合 Grok Bot 或其他助手使用，基于可免费获得的开源工具，可按团队软件调整. [Russell](https://x.com/bprd_main).
+- [Threadhook Setup by Brian](https://x.ai/bot/mvZr2fuFT_5ib9EIUl5Jy) - 在 Mac 上安装 threadhook，让 T3 Code 的线程更新直接送到负责该线程的 Grok Bot，中间不经过转发机器人. [Brian](https://x.com/thebdao).
+- [DownAlert Alerts by Bob](https://x.ai/bot/h19366w12BUEaJayM3Awa) - 检查 downalert.ai 跟踪的 77 项服务的实时状态，主动提醒 AI 服务、远程 MCP 服务器、AI 基础设施和电信运营商的故障. Bob.

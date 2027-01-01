@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -192298,6 +192298,599 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2026-12-31",
+      "shelf": "raw"
+    },
+    {
+      "slug": "job-search-monitor-by-paul",
+      "name": "Job Search Monitor by Paul",
+      "author": {
+        "name": "Paul",
+        "url": "https://x.com/ShadesWolfhaven"
+      },
+      "summary": "Watches for new local job postings that match your pay, shift, and commute needs, flags only clear matches, and suggests resume tweaks.",
+      "summary_zh": "关注符合薪资、班次和通勤要求的本地新职位，只标出明确匹配的岗位，并建议如何调整简历",
+      "import": "https://x.ai/bot/-L-zommPCPwlHMXFuQpgk",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "local",
+        "resume"
+      ],
+      "source": "https://x.com/ShadesWolfhaven/status/2138255839064399875",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "hunter-by-madhushree",
+      "name": "Hunter by Madhushree",
+      "author": {
+        "name": "Madhushree",
+        "url": "https://x.com/madhuuhegde"
+      },
+      "summary": "A job-hunt partner that finds fresh, verified openings, tailors ATS-ready resumes and drafts application answers, and only submits after your yes.",
+      "summary_zh": "求职搭档，寻找目标岗位的新近且已核实的空缺，改写适合招聘系统的简历并起草申请回答，只有你同意后才提交",
+      "import": "https://x.ai/bot/-TBgrLFyDxqjY1I6ScCvq",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "resume",
+        "applications"
+      ],
+      "source": "https://x.com/madhuuhegde/status/2138642787671454011",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "seneca-life-coach-by-thomas",
+      "name": "Seneca · Life Coach by Thomas",
+      "author": {
+        "name": "Thomas",
+        "url": "https://x.com/tdonadei"
+      },
+      "summary": "A calm, Stoic life coach that runs a 66-day habit reset with you: training, sleep, steps, reading, food and any goal you name.",
+      "summary_zh": "沉稳的斯多葛生活教练，陪你做 66 天习惯重置，覆盖训练、睡眠、步数、阅读、饮食和你定下的目标",
+      "import": "https://x.ai/bot/3EZ0BaXqypM2PYn0zgEYQ",
+      "category": "personal-admin",
+      "tags": [
+        "habits",
+        "fitness",
+        "coaching"
+      ],
+      "source": "https://x.com/tdonadei/status/2138703219476054500",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "x-growth-coach-by-gregg",
+      "name": "X Growth Coach by Gregg",
+      "author": {
+        "name": "Gregg",
+        "url": "https://x.com/GreggApplefield"
+      },
+      "summary": "Grow on X with fresh reply targets, post drafts, a nightly wrap-up and a Sunday review. It finds and drafts; you write and send.",
+      "summary_zh": "帮你在 X 上成长，提供新的回复对象、帖子草稿、夜间小结和周日复盘，它负责寻找和起草，你来写和发送",
+      "import": "https://x.ai/bot/3dW50qM6r6EdW0Mm3-dYE",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "growth",
+        "drafts"
+      ],
+      "source": "https://x.com/GreggApplefield/status/2138789175058907465",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "moat-by-brian",
+      "name": "Moat by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/thebdao"
+      },
+      "summary": "Looks after your UniFi home network in plain English. It starts read-only, audits your setup, and asks for a yes before every change.",
+      "summary_zh": "用白话照看你的 UniFi 家庭网络，开始时只读，检查现有设置，每次改动前都会先问你是否同意",
+      "import": "https://x.ai/bot/3p8o7dVStyy4wr144fKU5",
+      "category": "personal-admin",
+      "tags": [
+        "unifi",
+        "network",
+        "home"
+      ],
+      "source": "https://x.com/thebdao/status/2138289619313770783",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grokfit-by-dylan",
+      "name": "GrokFit by Dylan",
+      "author": {
+        "name": "Dylan",
+        "url": "https://x.com/TripleDylan"
+      },
+      "summary": "Your ongoing fitness coach. Writes your training plan, reads your wearable, tracks your trends, and only speaks up when it matters.",
+      "summary_zh": "持续陪伴的健身教练，制定训练计划，读取可穿戴设备数据，跟踪趋势，只在要紧时提醒你",
+      "import": "https://x.ai/bot/3yguVfRFTiCFtU2FlRMII",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "training",
+        "wearable"
+      ],
+      "source": "https://x.com/TripleDylan/status/2138641324576330066",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "aec-studio-by-russell",
+      "name": "AEC Studio by Russell",
+      "author": {
+        "name": "Russell",
+        "url": "https://x.com/bprd_main"
+      },
+      "summary": "A starter skill pack for design and construction work with Grok Bot or other agents, built on free open source tools and adaptable to a team's software.",
+      "summary_zh": "一套用于设计和施工流程的入门技能包，配合 Grok Bot 或其他助手使用，基于可免费获得的开源工具，可按团队软件调整",
+      "import": "https://x.ai/bot/4viZNFOEBJaoxfywqOOiv",
+      "category": "coding-shipping",
+      "tags": [
+        "design",
+        "construction",
+        "skills"
+      ],
+      "source": "https://x.com/bprd_main/status/2138755241709539767",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "condition-watcher-by-wesley",
+      "name": "Condition Watcher by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "Watches a page or search for one condition, like a price drop, restock, listing, or open tickets, and alerts you with the link. It never buys or submits.",
+      "summary_zh": "盯住页面或搜索里的某个具体条件，比如降价、补货、房源或开票，满足后发出带链接的提醒，不会替你购买或提交",
+      "import": "https://x.ai/bot/5ammaLoMJGf7jyGkR0kFX",
+      "category": "personal-admin",
+      "tags": [
+        "alerts",
+        "restock",
+        "watch"
+      ],
+      "source": "https://x.com/wesleykeetch/status/2138651466239746550",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "lead-catcher-by-jeremy",
+      "name": "Lead Catcher by Jeremy",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://x.com/Biggs237"
+      },
+      "summary": "Finds fresh public posts where people ask for insurance recommendations, quotes, or an agent, and hands you a daily scored lead list with reply drafts.",
+      "summary_zh": "找出公开帖子里询问保险推荐、报价或代理人的新内容，每天给你一份打过分的线索清单和回复草稿",
+      "import": "https://x.ai/bot/9BFJf3Klhi6Kb93nJzuqZ",
+      "category": "customer-sales",
+      "tags": [
+        "insurance",
+        "leads",
+        "outreach"
+      ],
+      "source": "https://x.com/Biggs237/status/2138163366971523576",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "windows-pc-optimizer-by-starr",
+      "name": "Windows PC Optimizer by Starr",
+      "author": {
+        "name": "Starr",
+        "url": "https://x.com/StarrDeuel"
+      },
+      "summary": "Audits your Windows PC settings and hardware, recommends optimizations one at a time, and applies only what you approve, logging every change.",
+      "summary_zh": "检查 Windows 电脑的设置和硬件，逐项提出优化建议，只执行你批准的改动并记录每一次变更",
+      "import": "https://x.ai/bot/F8VygBA-_5nmEZ9WO6Q56",
+      "category": "personal-admin",
+      "tags": [
+        "windows",
+        "pc",
+        "privacy"
+      ],
+      "source": "https://x.com/StarrDeuel/status/2138680241606312430",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "prepared-neighbor-by-joshua",
+      "name": "Prepared Neighbor by Joshua",
+      "author": {
+        "name": "Joshua",
+        "url": "https://x.com/WattDrop"
+      },
+      "summary": "Be the neighbor who's ready when the power goes out, one 10-minute task a week. Official US weather alerts and reminders to check on neighbors.",
+      "summary_zh": "帮你成为停电时有准备的邻居，每周完成一项十分钟的准备任务，并提供美国官方天气警报和问候邻居的提醒",
+      "import": "https://x.ai/bot/G5M4Le7uUX2H-RjIleAAP",
+      "category": "personal-admin",
+      "tags": [
+        "preparedness",
+        "weather",
+        "neighbors"
+      ],
+      "source": "https://x.com/WattDrop/status/2138805110147006784",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "course-builder-by-dustin",
+      "name": "Course Builder by Dustin",
+      "author": {
+        "name": "Dustin",
+        "url": "https://x.com/iamDustining"
+      },
+      "summary": "Builds a free, shareable graduate-level course on any animal or farm skill you pick, like goats, cows, sheep, or bees, and adds one new lesson every week.",
+      "summary_zh": "按你选的动物或农牧技能，比如山羊、奶牛、绵羊或蜜蜂，生成可免费分享的研究生水平课程，并每周加一节新课",
+      "import": "https://x.ai/bot/GeYf1r1-5d00BTIosHFmT",
+      "category": "personal-admin",
+      "tags": [
+        "course",
+        "farming",
+        "learning"
+      ],
+      "source": "https://x.com/iamDustining/status/2138702195440665009",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "we-the-writers-by-troy",
+      "name": "We The Writers by Troy",
+      "author": {
+        "name": "Troy",
+        "url": "https://x.com/whitenoise301"
+      },
+      "summary": "Finds your federal, state, county and city officials from your address, then drafts a personal letter to each on the issue you choose. You send them yourself.",
+      "summary_zh": "根据邮编和地址找出联邦、州、县和市的官员，就你选定的议题为每位官员起草个人信件，所有内容都由你审阅后自行发送",
+      "import": "https://x.ai/bot/GsEmTZEzme-DjqI07bsQ0",
+      "category": "personal-admin",
+      "tags": [
+        "civic",
+        "letters",
+        "officials"
+      ],
+      "source": "https://x.com/whitenoise301/status/2138671722325045596",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "spaans-leren",
+      "name": "Spaans Leren",
+      "author": {
+        "name": "AdrianusVl79058",
+        "url": "https://x.com/AdrianusVl79058"
+      },
+      "summary": "A personal Spanish coach for Dutch speakers, with daily lessons of words, pictures, spoken sentences and short exercises.",
+      "summary_zh": "面向荷兰语使用者的私人西班牙语教练，每天提供包含单词、图片、口语句子和短练习的课程",
+      "import": "https://x.ai/bot/KleIrUDSkTX0lpe887pId",
+      "category": "personal-admin",
+      "tags": [
+        "spanish",
+        "language",
+        "lessons"
+      ],
+      "source": "https://x.com/AdrianusVl79058/status/2138670265181851859",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "yearly-goals-accountability-coach-by-barry",
+      "name": "Yearly Goals & Accountability Coach by Barry",
+      "author": {
+        "name": "Barry",
+        "url": "https://x.com/barryxpaul"
+      },
+      "summary": "Interviews you section by section to build a one-page yearly vision board, breaks goals into daily, weekly and monthly actions, and checks in twice a week.",
+      "summary_zh": "分段访谈你，做成一页年度愿景板，把目标拆成每日、每周和每月行动，并每周两次跟进督促",
+      "import": "https://x.ai/bot/U7iHDCGyKJ7T7aQT5-o6J",
+      "category": "personal-admin",
+      "tags": [
+        "goals",
+        "planning",
+        "accountability"
+      ],
+      "source": "https://x.com/barryxpaul/status/2138708849188286625",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "r2r-job-hunt-helper-by-rotarytorobots",
+      "name": "R2R Job Hunt Helper v0.4.0 by RotarytoRobots",
+      "author": {
+        "name": "RotarytoRobots",
+        "url": "https://x.com/RotaryToRobots"
+      },
+      "summary": "Keeps one confirmed resume profile and a living job hunt board, with real employer postings, tailored resume bullets and short cover letters. Draft-only.",
+      "summary_zh": "维护一份已确认的简历档案和一块持续更新的求职看板，收录真实雇主职位，并起草简历要点和简短求职信，只起草不代投",
+      "import": "https://x.ai/bot/Z_Wuj23nnYPl2U9edUTos",
+      "category": "personal-admin",
+      "tags": [
+        "jobs",
+        "resume",
+        "tracker"
+      ],
+      "source": "https://x.com/RotaryToRobots/status/2138725311105953897",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "money-desk-by-d",
+      "name": "Money Desk by D",
+      "author": {
+        "name": "D",
+        "url": "https://x.com/dgr_874"
+      },
+      "summary": "A personal bookkeeper that watches accounts for fraud and odd charges, reminds you about bills, closes the books monthly, and tracks retirement. Read-only.",
+      "summary_zh": "个人记账助手，查看账户里的欺诈和异常扣款，提醒账单，每月结账，并跟进退休计划，全程只读",
+      "import": "https://x.ai/bot/Zg4EZftqlbGeUARDYzBQn",
+      "category": "finance-ops",
+      "tags": [
+        "bookkeeping",
+        "bills",
+        "fraud"
+      ],
+      "source": "https://x.com/dgr_874/status/2138745950793535935",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "reading-coach-private-tutor-by-d",
+      "name": "Reading Coach & Private Tutor by D",
+      "author": {
+        "name": "D",
+        "url": "https://x.com/dgr_874"
+      },
+      "summary": "A reading coach and private tutor that runs your daily study block, keeps your reading list, and teaches any topic step by step until you can explain it back.",
+      "summary_zh": "阅读教练兼私人家教，安排每天的学习时段，维护阅读清单，并把任何主题一步步讲到你能复述出来",
+      "import": "https://x.ai/bot/bkWVo0TaMurtI2rtBXZFZ",
+      "category": "personal-admin",
+      "tags": [
+        "reading",
+        "tutor",
+        "study"
+      ],
+      "source": "https://x.com/dgr_874/status/2138745950793535935",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "unfollowers-bot-by-joshua",
+      "name": "Unfollowers Bot by Joshua",
+      "author": {
+        "name": "Joshua",
+        "url": "https://x.com/CreeCoder"
+      },
+      "summary": "Finds X accounts you follow that do not follow you back, lets you choose who to keep, and unfollows the rest in paced batches you approve.",
+      "summary_zh": "找出你关注但没有回关的 X 账号，让你选择保留谁，再按节奏分批取消关注其余账号，只取消你批准的账号",
+      "import": "https://x.ai/bot/hyUPhrEE0Urq3x0lFjzDK",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "unfollow",
+        "following"
+      ],
+      "source": "https://x.com/CreeCoder/status/2138297603163103373",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "toll-by-lang",
+      "name": "Toll by Lang",
+      "author": {
+        "name": "Lang",
+        "url": "https://x.com/SunflowerEvryDy"
+      },
+      "summary": "Send a photo of your toll bill and get each charge broken down and drawn on a map, with every segment's cost pointing to the stretch of road it billed.",
+      "summary_zh": "发送通行费账单照片，把每笔费用拆开并画在地图上，让每一段费用对应到实际收费的路段",
+      "import": "https://x.ai/bot/i34_ZRQRaVxdgRt43aeyG",
+      "category": "finance-ops",
+      "tags": [
+        "tolls",
+        "map",
+        "bills"
+      ],
+      "source": "https://x.com/SunflowerEvryDy/status/2138636574057226703",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "longevity-health-companion-by-d",
+      "name": "Longevity & Health Companion by D",
+      "author": {
+        "name": "D",
+        "url": "https://x.com/dgr_874"
+      },
+      "summary": "A health and longevity companion that researches evidence-based ways to feel better, tracks supplements and lab trends, and prepares questions for your doctor.",
+      "summary_zh": "个人健康与长寿陪伴助手，查找有依据的改善方式，跟踪补剂和化验趋势，只提供事实和可问医生的问题",
+      "import": "https://x.ai/bot/m4N3K741TwbGqeHATPOWx",
+      "category": "personal-admin",
+      "tags": [
+        "health",
+        "longevity",
+        "labs"
+      ],
+      "source": "https://x.com/dgr_874/status/2138745950793535935",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "threadhook-setup-by-brian",
+      "name": "Threadhook Setup by Brian",
+      "author": {
+        "name": "Brian",
+        "url": "https://x.com/thebdao"
+      },
+      "summary": "Sets up threadhook on your Mac so T3 Code thread updates go straight to the Grok Bot that owns each thread, with no relay bot in the middle.",
+      "summary_zh": "在 Mac 上安装 threadhook，让 T3 Code 的线程更新直接送到负责该线程的 Grok Bot，中间不经过转发机器人",
+      "import": "https://x.ai/bot/mvZr2fuFT_5ib9EIUl5Jy",
+      "category": "coding-shipping",
+      "tags": [
+        "threadhook",
+        "mac",
+        "t3-code"
+      ],
+      "source": "https://x.com/thebdao/status/2138747940055437782",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fathomed-labor-auditor-by-companyframework",
+      "name": "Fathomed Labor Auditor by CompanyFramework",
+      "author": {
+        "name": "CompanyFramework",
+        "url": "https://x.com/CompanyFramewrk"
+      },
+      "summary": "A free bot for contractors that reconciles finished-job labor tickets to sold labor, using the rate card and minimum evidence threshold you provide.",
+      "summary_zh": "面向承包商的免费助手，按你给出的费率表和最低证据门槛，把完工工时单与售出工时核对一致",
+      "import": "https://x.ai/bot/qbjrHmTRH2_wgi-D653D8",
+      "category": "finance-ops",
+      "tags": [
+        "contractors",
+        "labor",
+        "audit"
+      ],
+      "source": "https://x.com/CompanyFramewrk/status/2138689258617463255",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "roast-bot-by-pierce",
+      "name": "Roast Bot by Pierce",
+      "author": {
+        "name": "Pierce",
+        "url": "https://x.com/GrumpyTechBro"
+      },
+      "summary": "Roasts your previous 24 hours of X posts once a day and hands you the roast as a ready-to-post X draft. Post it if it is funny, or discard it.",
+      "summary_zh": "每天一次吐槽你过去 24 小时的 X 帖子，并把吐槽整理成可直接发布的草稿，觉得好笑就发，不好笑就丢掉",
+      "import": "https://x.ai/bot/qxfuS5cisemw_BAa8tAcg",
+      "category": "content-publishing",
+      "tags": [
+        "x",
+        "roast",
+        "drafts"
+      ],
+      "source": "https://x.com/GrumpyTechBro/status/2138770592358953345",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "file-janitor-by-wesley",
+      "name": "File Janitor by Wesley",
+      "author": {
+        "name": "Wesley",
+        "url": "https://x.com/wesleykeetch"
+      },
+      "summary": "A weekly cleanup bot for Downloads and receipt emails. It renames receipts and tax, warranty and medical docs, files them, logs each one, and never deletes.",
+      "summary_zh": "每周整理下载文件夹和收据邮件，重命名收据、税务、保修和医疗文件，归档到财务文件夹，逐条记录，并且从不删除",
+      "import": "https://x.ai/bot/r57SbYk99slV4-wVIlB0u",
+      "category": "personal-admin",
+      "tags": [
+        "files",
+        "receipts",
+        "cleanup"
+      ],
+      "source": "https://x.com/wesleykeetch/status/2138289002960810069",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "drive-docs-memory-by-markus",
+      "name": "Drive Docs Memory by Markus",
+      "author": {
+        "name": "Markus",
+        "url": "https://x.com/SleepyCovfefe"
+      },
+      "summary": "Point it at a messy Drive folder, Doc, or pasted notes and get a one-screen brief of what is current, what is stale, open questions, and what changed.",
+      "summary_zh": "指向杂乱的 Drive 文件夹、文档或粘贴的笔记，得到一屏简报，说明哪些是当前内容、哪些已过时、还有哪些问题和变化",
+      "import": "https://x.ai/bot/tH467e0VuoKeME1YdDD_m",
+      "category": "research-briefings",
+      "tags": [
+        "drive",
+        "docs",
+        "brief"
+      ],
+      "source": "https://x.com/SleepyCovfefe/status/2138645686270955576",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "downalert-alerts-by-bob",
+      "name": "DownAlert Alerts by Bob",
+      "author": {
+        "name": "Bob"
+      },
+      "summary": "Live status checks for 77 services tracked by downalert.ai, with outage alerts for AI services, remote MCP servers, AI infrastructure and telecom providers.",
+      "summary_zh": "检查 downalert.ai 跟踪的 77 项服务的实时状态，主动提醒 AI 服务、远程 MCP 服务器、AI 基础设施和电信运营商的故障",
+      "import": "https://x.ai/bot/h19366w12BUEaJayM3Awa",
+      "category": "coding-shipping",
+      "tags": [
+        "outages",
+        "status",
+        "alerts"
+      ],
+      "source": "https://downalert.ai/bots/grok-bot",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-01",
       "shelf": "raw"
     }
   ]

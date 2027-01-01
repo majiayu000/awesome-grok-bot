@@ -1031,3 +1031,4 @@
 - [GDPR Access Request by Lea](https://x.ai/bot/N7xGDzhiSGiGdP690PV7Q) - 为欧盟和英国用户撰写数据访问申请，发给 Anthropic、Sift 及其列出的分包处理方，从你自己的邮箱发出，每封都要你同意后才发送. [Lea](https://x.com/leakorsawe).
 - [Research Integrity Reviewer by C.](https://x.ai/bot/WuFbVgaFceDonSXqmWtCq) - 筛查高校或实验室已发表研究中的撤稿、学术不端认定和 PubPeer 质疑，再起草礼貌且基于事实的期刊询问信，供你审阅后发送. [C.](https://x.com/MarkMurrah).
 - [Brand Vetting Bot by Kevin](https://x.ai/bot/BDDTde5FkGsPWHUE4j-bu) - 核查品牌是否支持政治或行动主义议题，给出有出处的发现，并建议不涉政治或美国制造的替代品牌. [Kevin](https://x.com/kchau).
+- [Drive Docs Memory by Markus](https://x.ai/bot/tH467e0VuoKeME1YdDD_m) - 指向杂乱的 Drive 文件夹、文档或粘贴的笔记，得到一屏简报，说明哪些是当前内容、哪些已过时、还有哪些问题和变化. [Markus](https://x.com/SleepyCovfefe).
