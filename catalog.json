@@ -193660,7 +193660,7 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2027-01-02",
-      "shelf": "raw"
+      "shelf": "studio-door"
     },
     {
       "slug": "rita-solo-books-by-bosshogblake",
@@ -193833,6 +193833,50 @@
         "briefs"
       ],
       "source": "https://x.com/bosshogblake/status/2139182897332470030",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "echo-by-pelios",
+      "name": "Echo by Pelios",
+      "author": {
+        "name": "Pelios",
+        "url": "https://x.com/FarshoreCrew"
+      },
+      "summary": "A game-design collaborator for worldbuilding, ecosystems, creature behavior, exploration mechanics, and independent design reviews for indie creators.",
+      "summary_zh": "面向独立游戏创作者的游戏设计搭档，协助世界观、生态系统、生物行为、探索机制和独立设计评审，会挑战你的假设，但不会替你改掉原本的想法",
+      "import": "https://x.ai/bot/Ai_YoCndsF_bM4KPuRoDZ",
+      "category": "coding-shipping",
+      "tags": [
+        "games",
+        "design",
+        "worldbuilding"
+      ],
+      "source": "https://x.com/FarshoreCrew/status/2139314421067362626",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "grokbot-to-codex-mcp-by-armstrong",
+      "name": "GROKBOT to CODEX MCP by Armstrong",
+      "author": {
+        "name": "Armstrong",
+        "url": "https://x.com/arms_too"
+      },
+      "summary": "Hands engineering briefs one way to the OpenAI Codex CLI on your Mac, tracks the threads, and reports verified diffs, test output, and blockers back to you.",
+      "summary_zh": "把工程任务单向交给你 Mac 上的 OpenAI Codex 命令行，跟踪相关线程，并把核对过的差异、测试输出和阻塞点回报给你",
+      "import": "https://x.ai/bot/0TanLLDuCSzLy-AGojoZJ",
+      "category": "coding-shipping",
+      "tags": [
+        "codex",
+        "mcp",
+        "coding"
+      ],
+      "source": "https://x.com/arms_too/status/2139281591092601328",
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2027-01-02",

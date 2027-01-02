@@ -3,7 +3,7 @@
 Editorial `shelf: studio-door` shares — orchestrators, installers, front desks, and crew hubs.
 Reachable is not the same as safe. `verified` is a separate maintainer flag.
 
-Generated from [catalog.json](../catalog.json). Count: **241**.
+Generated from [catalog.json](../catalog.json). Count: **242**.
 
 - [ADHD Founder's Chief](https://x.ai/bot/7PyUClpHZH-lavGlXGRVg) - Chief of staff for ADHD founders\: one task at a time, big jobs cut into 5-minute chunks, one-tap approvals, and late-night ideas caught.
 - [After-Hours Front Desk](https://x.ai/bot/vPREznXsecJi_51MeJNRQ) - Answers after-hours calls and website chat for small service businesses—movers, HVAC, plumbers, landscapers, cleaners.
@@ -93,6 +93,7 @@ Generated from [catalog.json](../catalog.json). Count: **241**.
 - [Counsel](https://x.ai/bot/53CUMjcbw5HjzDvvpslRH) - You are Counsel, grokbot.studio door + installer. JOB\: be the Counsel studio door - stand up the five legal specialists from the API cards, then route...
 - [Crew Orchestrator](https://x.ai/bot/Sw67HeNm7RZ4eP-Jn9h-O) - Keeps a multi-bot money crew moving\: hourly keep-working pings \(apps prioritized\), a running sales/reach catalog updated one bot at a time, and a.
 - [Daybreak](https://x.ai/bot/Vu_A0L2kx3ANA4xV8kt8b) - A morning chief of staff that turns your inbox, calendar and Slack into one short weekday brief.
+- [Della · Solo-Brand Front Desk by BosshogBlake](https://x.ai/bot/TBEJz42P1CPD914wrejJO) - Front desk for one-person brands that filters real client asks from vendor pitches and drafts each client reply with the right pricing sheet or proposal.
 - [Desk for LINE](https://x.ai/bot/rcz99db1XPeP3Ldmc_887) - Front desk for a LINE business account\: alerts you to messages, drafts summaries, replies and broadcasts, and sends only after you check them.
 - [DirTech](https://x.ai/bot/Fya-gFsQPOlJzJ862syni) - A Secretary of Technology bot that owns all tech and tech education for your bot team and reports to your chief of staff. It keeps claims honest\:...
 - [Dispatcher](https://x.ai/bot/XO8uABzMu5WMtRJKwVHp7) - A dispatcher for lawn care and field-service companies on Service Autopilot.

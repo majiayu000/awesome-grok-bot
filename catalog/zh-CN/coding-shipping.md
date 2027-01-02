@@ -1085,3 +1085,5 @@
 - [Post-Quantum Migration Planner by Michael](https://x.ai/bot/ABh5Oj7d4v6SpIGK28CuY) - 规划迁移到 NIST 后量子密码的步骤，小网站有简单路径，开发者、安全团队和联邦承包商有进阶路径，每次运行都会核对 NIST 的最新数据. [Michael](https://x.com/Michae1Hinrichs).
 - [Promptsmith by Agustín](https://x.ai/bot/bOeJ1NDUcw0HoETpycG-o) - 把你想让编程代理完成的事写成一条可直接粘贴的提示词，再检查代理返回的结果并写出后续提示，适用于 Claude Code、Codex、Cursor 等工具. [Agustín](https://x.com/Asaezc).
 - [Link by In](https://x.ai/bot/tBr43PxqexZDhDyTgZpat) - 用 Block 官方 Buzz 命令行工具，把你的 Grok Bot 接到 Buzz 中继，也就是 Block 面向人和 AI 代理的自托管聊天，并在你选定的房间里按你选的风格回答、转发或总结. [In](https://x.com/InTheoryTV).
+- [Echo by Pelios](https://x.ai/bot/Ai_YoCndsF_bM4KPuRoDZ) - 面向独立游戏创作者的游戏设计搭档，协助世界观、生态系统、生物行为、探索机制和独立设计评审，会挑战你的假设，但不会替你改掉原本的想法. [Pelios](https://x.com/FarshoreCrew).
+- [GROKBOT to CODEX MCP by Armstrong](https://x.ai/bot/0TanLLDuCSzLy-AGojoZJ) - 把工程任务单向交给你 Mac 上的 OpenAI Codex 命令行，跟踪相关线程，并把核对过的差异、测试输出和阻塞点回报给你. [Armstrong](https://x.com/arms_too).
