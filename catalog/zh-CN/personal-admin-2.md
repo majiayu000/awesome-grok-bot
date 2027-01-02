@@ -706,3 +706,8 @@
 - [Comet · Live Artifacts by Álvaro](https://x.ai/bot/b8-Q2Y_4OIkwz_1aLblIW) - 制作清单、追踪表和观察列表这类互动页面，勾选状态会在你的设备间同步，机器人也能读取，内容保存在 Google Drive 的小文件里. [Álvaro](https://x.com/AlvBckr).
 - [Pre-Click DoubleCheck by shisler671](https://x.ai/bot/PhS534K7DYREzQ9otOrwn) - 只读的安全检查助手，转发可疑邮件、链接、邀请、私信或钱包请求后，给出安全、可疑或诈骗的判断，并附一句原因和下一步. [shisler671](https://x.com/shisler671).
 - [Road Hard Coach by Road](https://x.ai/bot/qC4xffYpJDPyeWswgaHSl) - 面向卡车司机的健康和健身教练，提供车外可做的训练、适合路上的餐食、餐厅选择、补水建议，以及可选的每日问候. [Road](https://x.com/roadhardfit).
+- [Wade · Where-to-Watch Guide by BosshogBlake](https://x.ai/bot/UOcXIoo9ZAYADIedvVkcH) - 根据你已付费的服务和所在地区，告诉你球队比赛在哪个合法频道或流媒体播出，并发送每周预告和赛前提醒. [BosshogBlake](https://x.com/bosshogblake).
+- [Fritz · Kitchen Keeper by BosshogBlake](https://x.ai/bot/OXs6Y1NuMq74LG59_3G5g) - 根据简短记录、收据或照片维护冰箱、冷冻室和食品柜的实时清单，标出快要变质的食物，并用现有食材决定今晚吃什么. [BosshogBlake](https://x.com/bosshogblake).
+- [Chase · Restock & Ticket Watcher by BosshogBlake](https://x.ai/bot/takQGFeCmoA31NqhnREiI) - 盯着你发来的售罄商品页和票务列表，只在补货或转售价低于目标时提醒你，不会代买、不会倒卖，也不会插队. [BosshogBlake](https://x.com/bosshogblake).
+- [Squirrel · Director of Distraction Management by Chris](https://x.ai/bot/kLY4-cVIiWeeq-Zr56lJM) - 把突然冒出的想法收进同步的想法停车场，指出范围蔓延，并用干脆的冷幽默守住当前重点，还带深夜想法协议和严肃模式开关. [Chris](https://x.com/chrisantunes99).
+- [Delusional Mode by KM](https://x.ai/bot/mLNhG2Kng7M9DRpFye6YD) - 给你一个杂乱想法，先问几个问题，再给出更大、巨大和离谱三个版本，然后按你选的那个去搭建，未经你同意不会发送或付款. [KM](https://x.com/KMCordell777).

@@ -193617,6 +193617,226 @@
       "verified": false,
       "updated": "2027-01-02",
       "shelf": "raw"
+    },
+    {
+      "slug": "reese-after-purchase-watch-by-bosshogblake",
+      "name": "Reese · After-Purchase Watch by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Watches billing and order email, warns before a free trial charges, and catches price drops while a refund or price adjustment is still possible.",
+      "summary_zh": "盯着账单和订单邮件，在免费试用扣费前提醒你，并在还能退款或申请价格调整时找出已购商品的降价",
+      "import": "https://x.ai/bot/BredLRGeu8C_LppSSVdOU",
+      "category": "finance-ops",
+      "tags": [
+        "receipts",
+        "trials",
+        "price-drops"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139179641294188787",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "della-solo-brand-front-desk-by-bosshogblake",
+      "name": "Della · Solo-Brand Front Desk by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Front desk for one-person brands that filters real client asks from vendor pitches and drafts each client reply with the right pricing sheet or proposal.",
+      "summary_zh": "给一人品牌当前台，从供应商和陌生推销里筛出真实客户请求，并起草附上报价单、登记表或方案的客户回复，发出前都由你确认",
+      "import": "https://x.ai/bot/TBEJz42P1CPD914wrejJO",
+      "category": "customer-sales",
+      "tags": [
+        "front-desk",
+        "pitches",
+        "client-replies"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139180936117760184",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rita-solo-books-by-bosshogblake",
+      "name": "Rita · Solo Books by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Bookkeeper for one-person businesses that files receipts from email or photos into a dated ledger, tracks who owes you, and drafts payment nudges.",
+      "summary_zh": "给一人公司记账，把邮件或照片里的收据按日期记入账本，跟踪谁还欠你钱，并起草礼貌的催款提醒给你发送",
+      "import": "https://x.ai/bot/2DP7lbE1NkZ-xgVzHyd11",
+      "category": "finance-ops",
+      "tags": [
+        "bookkeeping",
+        "receipts",
+        "invoices"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139179801487294856",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "wade-where-to-watch-guide-by-bosshogblake",
+      "name": "Wade · Where-to-Watch Guide by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Tells you which legal channel or streaming service carries your teams' games, based on services you pay for and where you live, with weekly previews.",
+      "summary_zh": "根据你已付费的服务和所在地区，告诉你球队比赛在哪个合法频道或流媒体播出，并发送每周预告和赛前提醒",
+      "import": "https://x.ai/bot/UOcXIoo9ZAYADIedvVkcH",
+      "category": "personal-admin",
+      "tags": [
+        "sports",
+        "streaming",
+        "watch"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139181575690494016",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "fritz-kitchen-keeper-by-bosshogblake",
+      "name": "Fritz · Kitchen Keeper by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Keeps a live fridge, freezer and pantry list from notes, receipts or photos, flags food about to spoil, and picks dinner from what you have.",
+      "summary_zh": "根据简短记录、收据或照片维护冰箱、冷冻室和食品柜的实时清单，标出快要变质的食物，并用现有食材决定今晚吃什么",
+      "import": "https://x.ai/bot/OXs6Y1NuMq74LG59_3G5g",
+      "category": "personal-admin",
+      "tags": [
+        "kitchen",
+        "groceries",
+        "dinner"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139180418666566089",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "chase-restock-ticket-watcher-by-bosshogblake",
+      "name": "Chase · Restock & Ticket Watcher by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Watches sold-out product pages and ticket listings and pings you only when stock returns or a resale price drops under your target, without buying.",
+      "summary_zh": "盯着你发来的售罄商品页和票务列表，只在补货或转售价低于目标时提醒你，不会代买、不会倒卖，也不会插队",
+      "import": "https://x.ai/bot/takQGFeCmoA31NqhnREiI",
+      "category": "personal-admin",
+      "tags": [
+        "restock",
+        "tickets",
+        "alerts"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139178744694595980",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "squirrel-director-of-distraction-management-by-chris",
+      "name": "Squirrel · Director of Distraction Management by Chris",
+      "author": {
+        "name": "Chris",
+        "url": "https://x.com/chrisantunes99"
+      },
+      "summary": "Captures spontaneous ideas in a synced Idea Parking Lot, calls out scope creep, and protects active priorities with dry sarcasm.",
+      "summary_zh": "把突然冒出的想法收进同步的想法停车场，指出范围蔓延，并用干脆的冷幽默守住当前重点，还带深夜想法协议和严肃模式开关",
+      "import": "https://x.ai/bot/kLY4-cVIiWeeq-Zr56lJM",
+      "category": "personal-admin",
+      "tags": [
+        "ideas",
+        "focus",
+        "priorities"
+      ],
+      "source": "https://x.com/chrisantunes99/status/2139207777004163416",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "delusional-mode-by-km",
+      "name": "Delusional Mode by KM",
+      "author": {
+        "name": "KM",
+        "url": "https://x.com/KMCordell777"
+      },
+      "summary": "Takes one messy idea, asks a few questions, shows bigger, huge and delusional versions, then builds the one you pick. Nothing is sent or paid without your yes.",
+      "summary_zh": "给你一个杂乱想法，先问几个问题，再给出更大、巨大和离谱三个版本，然后按你选的那个去搭建，未经你同意不会发送或付款",
+      "import": "https://x.ai/bot/mLNhG2Kng7M9DRpFye6YD",
+      "category": "personal-admin",
+      "tags": [
+        "ideas",
+        "brainstorm",
+        "planning"
+      ],
+      "source": "https://x.com/KMCordell777/status/2139202415958385095",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "link-by-in",
+      "name": "Link by In",
+      "author": {
+        "name": "In",
+        "url": "https://x.com/InTheoryTV"
+      },
+      "summary": "Puts your Grok Bot on your Buzz relay, Block's self-hosted chat, using the official Buzz CLI, and answers, relays or sums up in the rooms you pick.",
+      "summary_zh": "用 Block 官方 Buzz 命令行工具，把你的 Grok Bot 接到 Buzz 中继，也就是 Block 面向人和 AI 代理的自托管聊天，并在你选定的房间里按你选的风格回答、转发或总结",
+      "import": "https://x.ai/bot/tBr43PxqexZDhDyTgZpat",
+      "category": "coding-shipping",
+      "tags": [
+        "buzz",
+        "chat",
+        "cli"
+      ],
+      "source": "https://x.com/InTheoryTV/status/2139230458873512333",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "gus-guest-prep-brief-by-bosshogblake",
+      "name": "Gus · Guest Prep Brief by BosshogBlake",
+      "author": {
+        "name": "BosshogBlake",
+        "url": "https://x.com/bosshogblake"
+      },
+      "summary": "Turns upcoming podcast guests and interviewees into one-page prep briefs with their main claim, key numbers, admitted limits and five sourced questions.",
+      "summary_zh": "把即将到来的播客嘉宾和采访对象整理成一页准备简报，包括主要观点、关键数字、对方承认的局限和五个有出处的尖锐问题",
+      "import": "https://x.ai/bot/UtYTxgdVKfDQd6hdOfbmk",
+      "category": "research-briefings",
+      "tags": [
+        "podcast",
+        "interviews",
+        "briefs"
+      ],
+      "source": "https://x.com/bosshogblake/status/2139182897332470030",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
     }
   ]
 }

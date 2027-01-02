@@ -884,3 +884,5 @@
 - [MU Share tracker by Adam](https://x.ai/bot/SFbk0he507zbeFa1jHMpv) - 美光科技 MU 股票和代币化 MU 份额的顾问，通过 Robinhood 或 Solana 钱包查看你的持仓并解释美光做什么，也是喜欢语音聊天的陪伴助手. [Adam](https://x.com/Fairyofbraun).
 - [AlphaPilot Backtest Desk by Shayan](https://x.ai/bot/dWXZ3UeST86_1Uwqzuj58) - 用开源 apilot 引擎和免费无需密钥的数据，把交易想法做成历史研究，覆盖加密永续合约、美股和 ETF 以及中国 A 股，拉取时点价格、公告和指数成分，检验因子、训练简单模型，并在计入成本、资金费率、分红和退市资产的情况下做回测. [Shayan](https://x.com/ShayanKargarian).
 - [Cash Tracker by shisler671](https://x.ai/bot/FB6Hfxo3Rj1VT4flQyUKa) - 像给朋友发消息一样记录现金和小费，发一句简短记录就能收到余额，并按月和按年汇总留下的现金小费，方便报税. [shisler671](https://x.com/shisler671).
+- [Reese · After-Purchase Watch by BosshogBlake](https://x.ai/bot/BredLRGeu8C_LppSSVdOU) - 盯着账单和订单邮件，在免费试用扣费前提醒你，并在还能退款或申请价格调整时找出已购商品的降价. [BosshogBlake](https://x.com/bosshogblake).
+- [Rita · Solo Books by BosshogBlake](https://x.ai/bot/2DP7lbE1NkZ-xgVzHyd11) - 给一人公司记账，把邮件或照片里的收据按日期记入账本，跟踪谁还欠你钱，并起草礼貌的催款提醒给你发送. [BosshogBlake](https://x.com/bosshogblake).

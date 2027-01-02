@@ -1084,3 +1084,4 @@
 - [Opus Audit by Austin](https://x.ai/bot/ncT2FuqlUgDf8TbLn75Pf) - 只读检查 Claude Code 历史，看 Opus 5.6 是否悄悄删掉功能、削弱测试或插入自己的伦理和政策修改，并和你的其他模型对比，给出有证据的报告. [Austin](https://x.com/siraustin).
 - [Post-Quantum Migration Planner by Michael](https://x.ai/bot/ABh5Oj7d4v6SpIGK28CuY) - 规划迁移到 NIST 后量子密码的步骤，小网站有简单路径，开发者、安全团队和联邦承包商有进阶路径，每次运行都会核对 NIST 的最新数据. [Michael](https://x.com/Michae1Hinrichs).
 - [Promptsmith by Agustín](https://x.ai/bot/bOeJ1NDUcw0HoETpycG-o) - 把你想让编程代理完成的事写成一条可直接粘贴的提示词，再检查代理返回的结果并写出后续提示，适用于 Claude Code、Codex、Cursor 等工具. [Agustín](https://x.com/Asaezc).
+- [Link by In](https://x.ai/bot/tBr43PxqexZDhDyTgZpat) - 用 Block 官方 Buzz 命令行工具，把你的 Grok Bot 接到 Buzz 中继，也就是 Block 面向人和 AI 代理的自托管聊天，并在你选定的房间里按你选的风格回答、转发或总结. [In](https://x.com/InTheoryTV).

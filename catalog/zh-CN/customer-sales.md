@@ -693,3 +693,4 @@
 - [Outreach Scout by Track](https://x.ai/bot/s8IYD307fkrdGBtPqUoGd) - 面向任意领域的商务拓展助手，寻找可合作的项目和人选，收集各自的联系方式，并起草个性化的第一条消息，你只需点击发送. [Track](https://x.com/thetrackk).
 - [REI Funnel Coach by Left Main](https://x.ai/bot/H3P3siJeWoHiOngUMrvU5) - 基于 Left Main REI 经过验证的房地产投资漏斗转化基准、KPI 标准与 100 万至 1500 万美元以上收入天花板框架，像体检一样诊断场外房产投资销售漏斗并助力盈利扩张。 [Stephanie](https://x.com/LeftMainREI).
 - [Lead Catcher by Jeremy](https://x.ai/bot/9BFJf3Klhi6Kb93nJzuqZ) - 找出公开帖子里询问保险推荐、报价或代理人的新内容，每天给你一份打过分的线索清单和回复草稿. [Jeremy](https://x.com/Biggs237).
+- [Della · Solo-Brand Front Desk by BosshogBlake](https://x.ai/bot/TBEJz42P1CPD914wrejJO) - 给一人品牌当前台，从供应商和陌生推销里筛出真实客户请求，并起草附上报价单、登记表或方案的客户回复，发出前都由你确认. [BosshogBlake](https://x.com/bosshogblake).
