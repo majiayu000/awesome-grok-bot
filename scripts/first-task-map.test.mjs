@@ -207,3 +207,17 @@ test("lightly indented guide tables and their final rows retain coverage", () =>
   const code = (md) => md.replace(/^\|/gm, "    |");
   assert.throws(() => taskMap(entries, code(starters("a")), checks("b")), /Expected a task table/);
 });
+
+test("unbordered share rows keep their rendered row numbers in both guides", () => {
+  const unborder = (md, slug, indent = "") => md.replace(
+    `| [Example](https://x.ai/bot/${slug})`, indent + `[Example](https://x.ai/bot/${slug})`
+  );
+  for (const indent of ["", " ", "   "]) {
+    const a = unborder(unborder(starters("a", "b", "c"), "b", indent), "c", indent);
+    const b = unborder(checks("c", "b", "a"), "b", indent);
+    const rows = taskMap(entries, a, b);
+    assert.deepEqual(rows.slice(0, 3).map((r) => [r.starterRow, r.checkRow]), [[1, 3], [2, 2], [3, 1]]);
+  }
+  const gap = starters("a").replace("\r\n\r\n## More", "\r\n\r\n[Example](https://x.ai/bot/d) | Prose | Outside\r\n\r\n## More");
+  assert.equal(taskMap(entries, gap, checks("b"))[3].starterRow, null);
+});
