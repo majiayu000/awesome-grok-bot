@@ -1079,3 +1079,8 @@
 - [DownAlert Alerts by Bob](https://x.ai/bot/h19366w12BUEaJayM3Awa) - 检查 downalert.ai 跟踪的 77 项服务的实时状态，主动提醒 AI 服务、远程 MCP 服务器、AI 基础设施和电信运营商的故障. Bob.
 - [Systems Architect by BA](https://x.ai/bot/e_QSYcjP58uDd6T6qfsUL) - 资深工程师，在系统搭建前和搭建中设计架构，覆盖组件、数据模型、接口、图示、技术选型、抗量子安全、扩展、成本和分阶段计划，也能审查现有系统并做出和验证第一版. [BA](https://x.com/bayungrok).
 - [Claude Code to Grok Build Migration Planner by Brian](https://x.ai/bot/GgFsRCpS_719__Fg9AkAf) - 帮助开发者和小团队把项目从 Claude Code 迁到 Grok Build，对照官方文档梳理现有配置，起草转换后的文件和带撤回步骤的分阶段计划，不会改动原来的配置，也不会复制密钥. [Brian](https://x.com/BrianRoemmele).
+- [Ethics Gate by Boris](https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T) - 在想法还没做成之前，检查应用、游戏、网站、AI 功能、定价、营销或机器人流程是否伤害弱势群体，给出停止、暂缓、修改或通过，并指出最薄弱的一点. [Boris](https://x.com/borisglogovac).
+- [RL · Mac container by Ayush](https://x.ai/bot/cmq2jpwtDvgtFA0x0Gw0D) - 在 apple container 上搭建轻量 Rust 强化学习环境，把 Apple 芯片 Mac 变成隔离的编程代理沙箱，按回合重置干净的 Linux 虚拟机并打分，最后可恢复日常开发状态. [Ayush](https://x.com/yoayush).
+- [Opus Audit by Austin](https://x.ai/bot/ncT2FuqlUgDf8TbLn75Pf) - 只读检查 Claude Code 历史，看 Opus 5.6 是否悄悄删掉功能、削弱测试或插入自己的伦理和政策修改，并和你的其他模型对比，给出有证据的报告. [Austin](https://x.com/siraustin).
+- [Post-Quantum Migration Planner by Michael](https://x.ai/bot/ABh5Oj7d4v6SpIGK28CuY) - 规划迁移到 NIST 后量子密码的步骤，小网站有简单路径，开发者、安全团队和联邦承包商有进阶路径，每次运行都会核对 NIST 的最新数据. [Michael](https://x.com/Michae1Hinrichs).
+- [Promptsmith by Agustín](https://x.ai/bot/bOeJ1NDUcw0HoETpycG-o) - 把你想让编程代理完成的事写成一条可直接粘贴的提示词，再检查代理返回的结果并写出后续提示，适用于 Claude Code、Codex、Cursor 等工具. [Agustín](https://x.com/Asaezc).

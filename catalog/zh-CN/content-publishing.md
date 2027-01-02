@@ -1279,3 +1279,6 @@
 - [Xomment by Viktor](https://x.ai/bot/bj-PLeG-X-iBKt9o1r6J9) - 个人 X 回复教练，先访谈你，再找出你所在领域的新帖，用你的语气起草评论，由你自己发布，它不会发帖、点赞、关注或发私信. Viktor.
 - [YouTube Channel Crew by Shayan](https://x.ai/bot/rosFD_Rl3TrHetyJvFvYW) - 帮助 YouTube 创作者从选题做到复盘，覆盖十一项流程，包括带评分开头的脚本、标题和缩略图、剪辑清单、评论回复、上传计划、同类爆款研究、留存分析、Shorts、简介和 SEO、章节以及频道审查，并按频道语气写草稿，由你发布. [Shayan](https://x.com/ShayanKargarian).
 - [Marlow Lite · Social Drafting Assistant by JD](https://x.ai/bot/Z7GUoqB7mf8Cdmutr5jbQ) - 免费的社交草稿助手，面向你选定的一个平台，比如 X 或 LinkedIn，帮你构思帖子并按你的语气写草稿，未经你同意不会发布. [JD](https://x.com/jdbloodstone).
+- [three.ws 3D Studio by three](https://x.ai/bot/9vM44KuL6W4dypb4_LyQR) - 把文字或照片变成 3D 模型或可绑定骨骼的虚拟形象，可在 3D 或 AR 中查看、继续修改、让它说话，或准备 3D 打印，需要已验证邮箱的免费账号. [three](https://x.com/trythreews).
+- [Motion-Loop Post Studio by Build](https://x.ai/bot/GngJdLrp0_rpzzYLPFr9P) - 把想法、对比或一组数字做成适合社交信息流的无声循环动图视频，用免费工具在代码里渲染，交付前会检查解码帧. [Build](https://x.com/BuildNotBoughtV).
+- [Backlinks Engine by Michael](https://x.ai/bot/tCo1q7E15Qd9y1MJcqJ2e) - 每天为你的网站组合建设白帽外链，途径包括免费目录、GitHub awesome 列表的拉取请求、记者邀约和需你批准的外联草稿，并给出每日记分板. [Michael](https://x.com/michaelokeje).

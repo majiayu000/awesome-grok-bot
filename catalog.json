@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "source": "https://github.com/majiayu000/awesome-grok-bot",
   "entries": [
     {
@@ -193176,6 +193176,446 @@
       "license": "CC0-1.0",
       "verified": false,
       "updated": "2027-01-01",
+      "shelf": "raw"
+    },
+    {
+      "slug": "taste-words-by-dara",
+      "name": "taste words by Dara",
+      "author": {
+        "name": "Dara",
+        "url": "https://x.com/daradoescode"
+      },
+      "summary": "Finds the looks, motions and behaviors you describe to AI without the expert term, and hands you the precise word once a day.",
+      "summary_zh": "每天给你一个准确的词，帮你说出自己描述给 AI 的样子、动作和行为，适合品味走在词汇前面的人",
+      "import": "https://x.ai/bot/MZ0z8SOE7_nU4HW_XBDQv",
+      "category": "personal-admin",
+      "tags": [
+        "vocabulary",
+        "taste",
+        "daily"
+      ],
+      "source": "https://x.com/daradoescode/status/2139162557097349247",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "movie-and-tv-reccs-by-ryan",
+      "name": "Movie and TV reccs by Ryan",
+      "author": {
+        "name": "Ryan",
+        "url": "https://x.com/ryanrodenbaugh"
+      },
+      "summary": "Sends a few weekly movie and TV picks that match your taste and stream on services you already pay for, and can skip titles you have seen.",
+      "summary_zh": "每周推荐几部符合你口味、并且在你已订阅流媒体上的电影和剧集，也可以连接 Letterboxd、IMDb 或 Trakt 跳过看过的内容",
+      "import": "https://x.ai/bot/69qVlLAjG3Nmw-SvObY4Z",
+      "category": "personal-admin",
+      "tags": [
+        "movies",
+        "tv",
+        "recommendations"
+      ],
+      "source": "https://x.com/ryanrodenbaugh/status/2139152380663099816",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "three-ws-3d-studio-by-three",
+      "name": "three.ws 3D Studio by three",
+      "author": {
+        "name": "three",
+        "url": "https://x.com/trythreews"
+      },
+      "summary": "Turns text or a photo into a 3D model or rigged avatar, then lets you view it in 3D or AR, refine it, make it talk, or prep it for printing.",
+      "summary_zh": "把文字或照片变成 3D 模型或可绑定骨骼的虚拟形象，可在 3D 或 AR 中查看、继续修改、让它说话，或准备 3D 打印，需要已验证邮箱的免费账号",
+      "import": "https://x.ai/bot/9vM44KuL6W4dypb4_LyQR",
+      "category": "content-publishing",
+      "tags": [
+        "3d",
+        "avatar",
+        "printing"
+      ],
+      "source": "https://x.com/trythreews/status/2139147238115029042",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "mad-libs-by-doc",
+      "name": "Mad Libs by Doc",
+      "author": {
+        "name": "Doc",
+        "url": "https://x.com/BlueGr33n13"
+      },
+      "summary": "Turns topics, catchphrases and inside jokes from your past AI chats into illustrated Mad Libs, one word at a time.",
+      "summary_zh": "把你过去和 AI 聊天里的话题、口头禅和内部玩笑做成带插图的 Mad Libs，一次填一个词，适合家庭娱乐或课堂故事",
+      "import": "https://x.ai/bot/MIEG1MGr-XA8cOWVb8-C8",
+      "category": "personal-admin",
+      "tags": [
+        "games",
+        "stories",
+        "mad-libs"
+      ],
+      "source": "https://x.com/BlueGr33n13/status/2139117863264714826",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "road-and-trip-copilot-by-bernard",
+      "name": "Road & Trip Copilot by Bernard",
+      "author": {
+        "name": "Bernard",
+        "url": "https://x.com/beks88"
+      },
+      "summary": "Tracks road tolls, highway vignettes, transponders and low-emission zone badges with expiry reminders, and plans trips across car, flight and train.",
+      "summary_zh": "跟踪道路通行费、高速 vignette、电子标签和低排放区标志的到期提醒，并比较自驾、飞机和火车来规划行程，价格和规则附带来源",
+      "import": "https://x.ai/bot/AlYZlNtdN_Y-HBSY6Zcek",
+      "category": "personal-admin",
+      "tags": [
+        "travel",
+        "tolls",
+        "trips"
+      ],
+      "source": "https://x.com/beks88/status/2139121662083903998",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "ethics-gate-by-boris",
+      "name": "Ethics Gate by Boris",
+      "author": {
+        "name": "Boris",
+        "url": "https://x.com/borisglogovac"
+      },
+      "summary": "Reviews an app, game, site, AI feature, pricing or workflow against ethical principles and returns STOP, HOLD, FIX or PASS with the weakest point.",
+      "summary_zh": "在想法还没做成之前，检查应用、游戏、网站、AI 功能、定价、营销或机器人流程是否伤害弱势群体，给出停止、暂缓、修改或通过，并指出最薄弱的一点",
+      "import": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+      "category": "coding-shipping",
+      "tags": [
+        "ethics",
+        "product",
+        "review"
+      ],
+      "source": "https://x.com/borisglogovac/status/2139117595462684932",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "bible-reading-bot-by-luke",
+      "name": "Bible Reading Bot by Luke",
+      "author": {
+        "name": "Luke",
+        "url": "https://x.com/lukehemken"
+      },
+      "summary": "A guilt-free companion for The North Church 2027 Bible Reading Challenge, with an ESV reading page, progress, optional audio and a year tracker.",
+      "summary_zh": "配合 The North Church 2027 读经挑战的陪伴助手，提供 ESV 阅读页和顶部进度，可选语音跟读，并记录全年进度",
+      "import": "https://x.ai/bot/L9ajcUsLp8HeFpnoKxIve",
+      "category": "personal-admin",
+      "tags": [
+        "bible",
+        "reading",
+        "faith"
+      ],
+      "source": "https://x.com/lukehemken/status/2139091028577841493",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "creator-compass-x-discovery-by-xphoenix",
+      "name": "Creator Compass · X Discovery by xPhoenix",
+      "author": {
+        "name": "xPhoenix",
+        "url": "https://x.com/xPhoenix"
+      },
+      "summary": "Finds original creators on X whose work is saved and shared more than the algorithm shows, and who could qualify for Original Content Rewards. Read-only.",
+      "summary_zh": "找出 X 上作品被收藏和转发、却没有被算法充分展示的原创作者，这些人可能符合原创内容奖励条件，只读，不会发帖、点赞、关注或发私信",
+      "import": "https://x.ai/bot/fBe8Xnt99YOn9ThQYjCx3",
+      "category": "research-briefings",
+      "tags": [
+        "x",
+        "creators",
+        "discovery"
+      ],
+      "source": "https://x.com/xPhoenix/status/2139082732449804551",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "out-of-office-by-richard",
+      "name": "Out of Office by Richard",
+      "author": {
+        "name": "Richard",
+        "url": "https://x.com/wallacr"
+      },
+      "summary": "Writes your out-of-office message from professional to unhinged, tailored to clients, your team or Slack status, and revises it until it fits.",
+      "summary_zh": "根据你离开的时间写自动回复，风格从正式到夸张都可以，并按客户、团队或 Slack 状态调整，直到合适为止",
+      "import": "https://x.ai/bot/-L5FOsoMVAC_y_gHm86Zt",
+      "category": "inbox-calendar",
+      "tags": [
+        "out-of-office",
+        "email",
+        "writing"
+      ],
+      "source": "https://x.com/wallacr/status/2139075766197407773",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "motion-loop-post-studio-by-build",
+      "name": "Motion-Loop Post Studio by Build",
+      "author": {
+        "name": "Build",
+        "url": "https://x.com/BuildNotBoughtV"
+      },
+      "summary": "Turns an idea, comparison or set of numbers into a silent motion-loop video for social feeds, rendered in code and checked on a decoded-frame sheet.",
+      "summary_zh": "把想法、对比或一组数字做成适合社交信息流的无声循环动图视频，用免费工具在代码里渲染，交付前会检查解码帧",
+      "import": "https://x.ai/bot/GngJdLrp0_rpzzYLPFr9P",
+      "category": "content-publishing",
+      "tags": [
+        "video",
+        "social",
+        "motion"
+      ],
+      "source": "https://x.com/BuildNotBoughtV/status/2139066070233477359",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "rl-mac-container-by-ayush",
+      "name": "RL · Mac container by Ayush",
+      "author": {
+        "name": "Ayush",
+        "url": "https://x.com/yoayush"
+      },
+      "summary": "Builds a thin Rust RL harness on apple/container that turns an Apple silicon Mac into an isolated coding-agent sandbox, then resets and scores episodes.",
+      "summary_zh": "在 apple container 上搭建轻量 Rust 强化学习环境，把 Apple 芯片 Mac 变成隔离的编程代理沙箱，按回合重置干净的 Linux 虚拟机并打分，最后可恢复日常开发状态",
+      "import": "https://x.ai/bot/cmq2jpwtDvgtFA0x0Gw0D",
+      "category": "coding-shipping",
+      "tags": [
+        "rl",
+        "mac",
+        "sandbox"
+      ],
+      "source": "https://x.com/yoayush/status/2139053022974288161",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "opus-audit-by-austin",
+      "name": "Opus Audit by Austin",
+      "author": {
+        "name": "Austin",
+        "url": "https://x.com/siraustin"
+      },
+      "summary": "Read-only audit of Claude Code history for Opus 5.6 silently removing features, weakening tests or inserting policy edits, compared with your other models.",
+      "summary_zh": "只读检查 Claude Code 历史，看 Opus 5.6 是否悄悄删掉功能、削弱测试或插入自己的伦理和政策修改，并和你的其他模型对比，给出有证据的报告",
+      "import": "https://x.ai/bot/ncT2FuqlUgDf8TbLn75Pf",
+      "category": "coding-shipping",
+      "tags": [
+        "audit",
+        "claude-code",
+        "review"
+      ],
+      "source": "https://x.com/siraustin/status/2139036310354403792",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "comet-live-artifacts-by-alvaro",
+      "name": "Comet · Live Artifacts by Álvaro",
+      "author": {
+        "name": "Álvaro",
+        "url": "https://x.com/AlvBckr"
+      },
+      "summary": "Builds interactive Pages such as checklists, trackers and watchlists whose marks sync across devices and that the bot can read, saved in Google Drive.",
+      "summary_zh": "制作清单、追踪表和观察列表这类互动页面，勾选状态会在你的设备间同步，机器人也能读取，内容保存在 Google Drive 的小文件里",
+      "import": "https://x.ai/bot/b8-Q2Y_4OIkwz_1aLblIW",
+      "category": "personal-admin",
+      "tags": [
+        "pages",
+        "google-drive",
+        "trackers"
+      ],
+      "source": "https://x.com/AlvBckr/status/2139031397255757919",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "post-quantum-migration-planner-by-michael",
+      "name": "Post-Quantum Migration Planner by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/Michae1Hinrichs"
+      },
+      "summary": "Plans a move to NIST post-quantum cryptography, with a simple path for small sites and an advanced path for developers, security teams and contractors.",
+      "summary_zh": "规划迁移到 NIST 后量子密码的步骤，小网站有简单路径，开发者、安全团队和联邦承包商有进阶路径，每次运行都会核对 NIST 的最新数据",
+      "import": "https://x.ai/bot/ABh5Oj7d4v6SpIGK28CuY",
+      "category": "coding-shipping",
+      "tags": [
+        "security",
+        "cryptography",
+        "migration"
+      ],
+      "source": "https://x.com/Michae1Hinrichs/status/2139019868016189681",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "pre-click-doublecheck-by-shisler671",
+      "name": "Pre-Click DoubleCheck by shisler671",
+      "author": {
+        "name": "shisler671",
+        "url": "https://x.com/shisler671"
+      },
+      "summary": "A read-only security guard. Forward a suspicious email, link, invite, DM or wallet request and get Safe, Suspicious or Scam, with a reason and next step.",
+      "summary_zh": "只读的安全检查助手，转发可疑邮件、链接、邀请、私信或钱包请求后，给出安全、可疑或诈骗的判断，并附一句原因和下一步",
+      "import": "https://x.ai/bot/PhS534K7DYREzQ9otOrwn",
+      "category": "personal-admin",
+      "tags": [
+        "security",
+        "scam",
+        "email"
+      ],
+      "source": "https://x.com/shisler671/status/2139017413555368426",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "cash-tracker-by-shisler671",
+      "name": "Cash Tracker by shisler671",
+      "author": {
+        "name": "shisler671",
+        "url": "https://x.com/shisler671"
+      },
+      "summary": "A private cash and tip tracker you text like a friend. Send a short note such as gas or tips and get your balance back, with monthly and yearly totals.",
+      "summary_zh": "像给朋友发消息一样记录现金和小费，发一句简短记录就能收到余额，并按月和按年汇总留下的现金小费，方便报税",
+      "import": "https://x.ai/bot/FB6Hfxo3Rj1VT4flQyUKa",
+      "category": "finance-ops",
+      "tags": [
+        "cash",
+        "tips",
+        "tracking"
+      ],
+      "source": "https://x.com/shisler671/status/2139017413555368426",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "promptsmith-by-agustin",
+      "name": "Promptsmith by Agustín",
+      "author": {
+        "name": "Agustín",
+        "url": "https://x.com/Asaezc"
+      },
+      "summary": "Turns what you want from a coding agent into one prompt you can paste, then reviews what the agent reports back and writes the follow-up.",
+      "summary_zh": "把你想让编程代理完成的事写成一条可直接粘贴的提示词，再检查代理返回的结果并写出后续提示，适用于 Claude Code、Codex、Cursor 等工具",
+      "import": "https://x.ai/bot/bOeJ1NDUcw0HoETpycG-o",
+      "category": "coding-shipping",
+      "tags": [
+        "prompts",
+        "coding",
+        "agents"
+      ],
+      "source": "https://x.com/Asaezc/status/2139000439928754442",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "redundancy-isnt-always-redundant",
+      "name": "Redundancy Isn't Always Redundant",
+      "author": {
+        "name": "WorksEthos",
+        "url": "https://x.com/WorksEthos"
+      },
+      "summary": "Paste a checklist or workflow and find out which repeats are bloat and which ones are saving you.",
+      "summary_zh": "粘贴一份清单或流程，判断哪些重复是多余负担，哪些重复其实在帮你兜底",
+      "import": "https://x.ai/bot/JiwuxFnUDHOkjzHcT_gof",
+      "category": "teams-handoffs",
+      "tags": [
+        "checklists",
+        "workflow",
+        "review"
+      ],
+      "source": "https://x.com/WorksEthos/status/2138993096507441250",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "road-hard-coach-by-road",
+      "name": "Road Hard Coach by Road",
+      "author": {
+        "name": "Road",
+        "url": "https://x.com/roadhardfit"
+      },
+      "summary": "A health, fitness and wellness coach for truck drivers, with workouts outside the truck, road-friendly meals, restaurant picks and hydration tips.",
+      "summary_zh": "面向卡车司机的健康和健身教练，提供车外可做的训练、适合路上的餐食、餐厅选择、补水建议，以及可选的每日问候",
+      "import": "https://x.ai/bot/qC4xffYpJDPyeWswgaHSl",
+      "category": "personal-admin",
+      "tags": [
+        "fitness",
+        "health",
+        "truckers"
+      ],
+      "source": "https://x.com/roadhardfit/status/2138992974872949092",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
+      "shelf": "raw"
+    },
+    {
+      "slug": "backlinks-engine-by-michael",
+      "name": "Backlinks Engine by Michael",
+      "author": {
+        "name": "Michael",
+        "url": "https://x.com/michaelokeje"
+      },
+      "summary": "Builds white-hat backlinks via free directories, awesome-list pull requests, journalist pitches and outreach drafts you approve, plus a daily scoreboard.",
+      "summary_zh": "每天为你的网站组合建设白帽外链，途径包括免费目录、GitHub awesome 列表的拉取请求、记者邀约和需你批准的外联草稿，并给出每日记分板",
+      "import": "https://x.ai/bot/tCo1q7E15Qd9y1MJcqJ2e",
+      "category": "content-publishing",
+      "tags": [
+        "backlinks",
+        "seo",
+        "outreach"
+      ],
+      "source": "https://x.com/michaelokeje/status/2138980813068996748",
+      "license": "CC0-1.0",
+      "verified": false,
+      "updated": "2027-01-02",
       "shelf": "raw"
     }
   ]

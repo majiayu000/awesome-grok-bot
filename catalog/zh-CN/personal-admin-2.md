@@ -698,3 +698,11 @@
 - [Longevity & Health Companion by D](https://x.ai/bot/m4N3K741TwbGqeHATPOWx) - 个人健康与长寿陪伴助手，查找有依据的改善方式，跟踪补剂和化验趋势，只提供事实和可问医生的问题. [D](https://x.com/dgr_874).
 - [File Janitor by Wesley](https://x.ai/bot/r57SbYk99slV4-wVIlB0u) - 每周整理下载文件夹和收据邮件，重命名收据、税务、保修和医疗文件，归档到财务文件夹，逐条记录，并且从不删除. [Wesley](https://x.com/wesleykeetch).
 - [TripWatcher by Nishant](https://x.ai/bot/xXG6fKcm8-hPp0Og6eyTE) - 美国山路和冬季道路的暴雪驾驶助手，说出山口或路线后，结合官方路况、天气和雪崩信息，建议现在出发、等待、改道或原地停留. [Nishant](https://x.com/mendiratta89).
+- [taste words by Dara](https://x.ai/bot/MZ0z8SOE7_nU4HW_XBDQv) - 每天给你一个准确的词，帮你说出自己描述给 AI 的样子、动作和行为，适合品味走在词汇前面的人. [Dara](https://x.com/daradoescode).
+- [Movie and TV reccs by Ryan](https://x.ai/bot/69qVlLAjG3Nmw-SvObY4Z) - 每周推荐几部符合你口味、并且在你已订阅流媒体上的电影和剧集，也可以连接 Letterboxd、IMDb 或 Trakt 跳过看过的内容. [Ryan](https://x.com/ryanrodenbaugh).
+- [Mad Libs by Doc](https://x.ai/bot/MIEG1MGr-XA8cOWVb8-C8) - 把你过去和 AI 聊天里的话题、口头禅和内部玩笑做成带插图的 Mad Libs，一次填一个词，适合家庭娱乐或课堂故事. [Doc](https://x.com/BlueGr33n13).
+- [Road & Trip Copilot by Bernard](https://x.ai/bot/AlYZlNtdN_Y-HBSY6Zcek) - 跟踪道路通行费、高速 vignette、电子标签和低排放区标志的到期提醒，并比较自驾、飞机和火车来规划行程，价格和规则附带来源. [Bernard](https://x.com/beks88).
+- [Bible Reading Bot by Luke](https://x.ai/bot/L9ajcUsLp8HeFpnoKxIve) - 配合 The North Church 2027 读经挑战的陪伴助手，提供 ESV 阅读页和顶部进度，可选语音跟读，并记录全年进度. [Luke](https://x.com/lukehemken).
+- [Comet · Live Artifacts by Álvaro](https://x.ai/bot/b8-Q2Y_4OIkwz_1aLblIW) - 制作清单、追踪表和观察列表这类互动页面，勾选状态会在你的设备间同步，机器人也能读取，内容保存在 Google Drive 的小文件里. [Álvaro](https://x.com/AlvBckr).
+- [Pre-Click DoubleCheck by shisler671](https://x.ai/bot/PhS534K7DYREzQ9otOrwn) - 只读的安全检查助手，转发可疑邮件、链接、邀请、私信或钱包请求后，给出安全、可疑或诈骗的判断，并附一句原因和下一步. [shisler671](https://x.com/shisler671).
+- [Road Hard Coach by Road](https://x.ai/bot/qC4xffYpJDPyeWswgaHSl) - 面向卡车司机的健康和健身教练，提供车外可做的训练、适合路上的餐食、餐厅选择、补水建议，以及可选的每日问候. [Road](https://x.com/roadhardfit).

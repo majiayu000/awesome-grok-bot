@@ -1033,3 +1033,4 @@
 - [Brand Vetting Bot by Kevin](https://x.ai/bot/BDDTde5FkGsPWHUE4j-bu) - 核查品牌是否支持政治或行动主义议题，给出有出处的发现，并建议不涉政治或美国制造的替代品牌. [Kevin](https://x.com/kchau).
 - [Drive Docs Memory by Markus](https://x.ai/bot/tH467e0VuoKeME1YdDD_m) - 指向杂乱的 Drive 文件夹、文档或粘贴的笔记，得到一屏简报，说明哪些是当前内容、哪些已过时、还有哪些问题和变化. [Markus](https://x.com/SleepyCovfefe).
 - [Grok Bot](https://x.ai/bot/awINz5o5NNTc7oO_yBWeB) - 谨慎阅读公开帖子和账号的助手，并在当事人自己的社交语境里理解中国人，尤其是中国大陆用户. [宋东亚](https://x.com/NBsongdongya).
+- [Creator Compass · X Discovery by xPhoenix](https://x.ai/bot/fBe8Xnt99YOn9ThQYjCx3) - 找出 X 上作品被收藏和转发、却没有被算法充分展示的原创作者，这些人可能符合原创内容奖励条件，只读，不会发帖、点赞、关注或发私信. [xPhoenix](https://x.com/xPhoenix).
