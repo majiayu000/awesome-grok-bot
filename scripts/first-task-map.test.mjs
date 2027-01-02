@@ -207,3 +207,33 @@ test("lightly indented guide tables and their final rows retain coverage", () =>
   const code = (md) => md.replace(/^\|/gm, "    |");
   assert.throws(() => taskMap(entries, code(starters("a")), checks("b")), /Expected a task table/);
 });
+
+test("only an odd backslash run escapes a task table pipe delimiter", () => {
+  for (const [header, task, check] of [
+    ["| Bot | Task\\\\| Check |", "Print C:\\\\", "Read only"],
+    ["| Bot | Task\\\\\\\\| Check |", "Print C:\\\\\\\\", "Read only"],
+    ["| Bot | Task | Check\\\\|", "Check a\\|b", "Read only"],
+    ["| Bot | Task | Check |", "Check a\\\\\\|b", "Ends in \\\\"],
+  ]) {
+    const first = starters("a")
+      .replace("| Bot | Task | Check |", header)
+      .replace("Sort two words", task)
+      .replace("Read only", check);
+    const second = checks("b")
+      .replace("| Bot | Task | Check |", header)
+      .replace("Sort two words", task)
+      .replace("Read only", check);
+    const rows = taskMap(entries, first, second);
+    assert.deepEqual(rows.slice(0, 2).map((r) => [r.starterRow, r.checkRow]), [[1, null], [null, 1]]);
+  }
+
+  for (const [badStarter, badCheck, pattern] of [
+    [starters("a").replace("Read only |", "C:\\\\| |"), checks("b"), /Malformed task row/],
+    [starters("a"), checks("b").replace("Read only |", "C:\\\\| |"), /Malformed task row/],
+    [starters("a").replace("Sort two words | Read only |", "Read\\\\| |"), checks("b"), /Malformed task row/],
+    [starters("a").replace("| Bot | Task | Check |", "| Bot | Task | Check\\\\| |"), checks("b"), /Expected a three-column task header/],
+    [starters("a"), checks("b").replace("| Bot | Task | Check |", "| Bot | Task | Check\\\\| |"), /Expected a three-column task header/],
+  ]) {
+    assert.throws(() => taskMap(entries, badStarter, badCheck), pattern);
+  }
+});

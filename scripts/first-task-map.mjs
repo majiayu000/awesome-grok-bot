@@ -6,6 +6,20 @@ import { escapeMarkdownSummary } from "./summary-markdown.mjs";
 const file = (name) => new URL(`../${name}`, import.meta.url);
 const read = (name) => readFileSync(file(name), "utf8");
 
+function splitTableRow(line) {
+  const cells = [];
+  let start = 0;
+  for (let i = 0; i < line.length; i++) {
+    if (line[i] === "\\") i++;
+    else if (line[i] === "|") {
+      cells.push(line.slice(start, i));
+      start = i + 1;
+    }
+  }
+  cells.push(line.slice(start));
+  return cells;
+}
+
 // Only the first column of the guide's table identifies a share. Never use a
 // name match, an example URL in a task, or text elsewhere in the document.
 function guideRows(markdown, heading, known) {
@@ -31,7 +45,7 @@ function guideRows(markdown, heading, known) {
     throw new Error(`Expected a task table: ${heading}`);
   }
   // GFM treats the entire block as prose if the header and delimiter widths differ.
-  const header = rows[0].trimEnd().split(/(?<!\\)\|/).slice(1);
+  const header = splitTableRow(rows[0].trimEnd()).slice(1);
   if (header.at(-1) === "") header.pop(); // optional closing pipe
   if (header.length !== 3) throw new Error(`Expected a three-column task header: ${heading}`);
   // A break ends the Markdown table; later pipe rows have no row number in it.
@@ -41,7 +55,7 @@ function guideRows(markdown, heading, known) {
   }
   const byShare = new Map();
   for (const row of rows.slice(2)) {
-    const cells = row.split(/(?<!\\)\|/).map((cell) => cell.trim());
+    const cells = splitTableRow(row).map((cell) => cell.trim());
     if (cells.at(-1) === "") cells.pop(); // optional closing pipe, as in the header
     if (cells.length !== 4 || cells[0] || !cells[2] || !cells[3]) {
       throw new Error(`Malformed task row: ${heading}`);
